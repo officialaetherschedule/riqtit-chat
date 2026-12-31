@@ -82,7 +82,7 @@ export const TitleHighlight = styled(
 	'span',
 	({ fontColor: _fontColor, isDark: _isDark, ...props }: { fontColor?: string; isDark?: boolean }) => props,
 )`
-	color: ${(p) => (p.isDark ? '#76B7FC' : '#095AD2')};
+	color: ${(p) => (p.isDark ? '#c3acf9' : '#a89bd8')};
 	display: inline-block;
 `;
 

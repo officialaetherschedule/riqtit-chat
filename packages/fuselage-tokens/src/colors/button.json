@@ -2,271 +2,351 @@
   "button": {
     "light": {
       "backgroundPrimaryDefault": {
-        "value": "{colors.b500}"
+        "value": "#7C22E0",
+        "type": "color"
       },
       "backgroundPrimaryHover": {
-        "value": "{colors.b600}"
+        "value": "#8B31F2",
+        "type": "color"
       },
       "backgroundPrimaryPress": {
-        "value": "{colors.b700}"
+        "value": "#6B1BC7",
+        "type": "color"
       },
       "backgroundPrimaryFocus": {
-        "value": "{colors.b500}"
+        "value": "#7C22E0",
+        "type": "color"
       },
       "backgroundPrimaryKeyfocus": {
-        "value": "{colors.b500}"
+        "value": "#7C22E0",
+        "type": "color"
       },
       "backgroundPrimaryDisabled": {
-        "value": "{colors.b200}"
+        "value": "#3E2A85",
+        "type": "color"
       },
       "fontOnPrimary": {
-        "value": "{colors.white}"
+        "value": "#FFFFFF",
+        "type": "color"
       },
       "fontOnPrimaryDisabled": {
-        "value": "{colors.white}"
+        "value": "#B3A6E2",
+        "type": "color"
       },
       "backgroundSecondaryDefault": {
-        "value": "{colors.n400}"
+        "value": "#1D124B",
+        "type": "color"
       },
       "backgroundSecondaryHover": {
-        "value": "{colors.n500}"
+        "value": "#2A1865",
+        "type": "color"
       },
       "backgroundSecondaryPress": {
-        "value": "{colors.n600}"
+        "value": "#322071",
+        "type": "color"
       },
       "backgroundSecondaryFocus": {
-        "value": "{colors.n400}"
+        "value": "#1D124B",
+        "type": "color"
       },
       "backgroundSecondaryKeyfocus": {
-        "value": "{colors.n400}"
+        "value": "#1D124B",
+        "type": "color"
       },
       "backgroundSecondaryDisabled": {
-        "value": "{colors.n300}"
+        "value": "#170E3F",
+        "type": "color"
       },
       "fontOnSecondary": {
-        "value": "{colors.n900}"
+        "value": "#EDE9FB",
+        "type": "color"
       },
       "fontOnSecondaryDisabled": {
-        "value": "{colors.n500}"
+        "value": "#6E60A8",
+        "type": "color"
       },
       "backgroundSecondaryDangerDefault": {
-        "value": "{colors.n400}"
+        "value": "#1D124B",
+        "type": "color"
       },
       "backgroundSecondaryDangerHover": {
-        "value": "{colors.n500}"
+        "value": "#2A1865",
+        "type": "color"
       },
       "backgroundSecondaryDangerPress": {
-        "value": "{colors.n600}"
+        "value": "#322071",
+        "type": "color"
       },
       "backgroundSecondaryDangerFocus": {
-        "value": "{colors.n400}"
+        "value": "#1D124B",
+        "type": "color"
       },
       "backgroundSecondaryDangerKeyfocus": {
-        "value": "{colors.n400}"
+        "value": "#1D124B",
+        "type": "color"
       },
       "backgroundSecondaryDangerDisabled": {
-        "value": "{colors.n300}"
+        "value": "#170E3F",
+        "type": "color"
       },
       "fontOnSecondaryDanger": {
-        "value": "{colors.r700}"
+        "value": "#FB8195",
+        "type": "color"
       },
       "onSecondaryDangerDisabled": {
-        "value": "{colors.r300}"
+        "value": "#A6596B",
+        "type": "color"
       },
       "backgroundDangerDefault": {
-        "value": "{colors.r500}"
+        "value": "#DC2A46",
+        "type": "color"
       },
       "backgroundDangerHover": {
-        "value": "{colors.r600}"
+        "value": "#EC3A56",
+        "type": "color"
       },
       "backgroundDangerPress": {
-        "value": "{colors.r700}"
+        "value": "#B72340",
+        "type": "color"
       },
       "backgroundDangerFocus": {
-        "value": "{colors.r500}"
+        "value": "#DC2A46",
+        "type": "color"
       },
       "backgroundDangerKeyfocus": {
-        "value": "{colors.r500}"
+        "value": "#DC2A46",
+        "type": "color"
       },
       "backgroundDangerDisabled": {
-        "value": "{colors.r200}"
+        "value": "#5A1B33",
+        "type": "color"
       },
       "fontOnDanger": {
-        "value": "{colors.white}"
+        "value": "#FFFFFF",
+        "type": "color"
       },
       "fontOnDangerDisabled": {
-        "value": "{colors.white}"
+        "value": "#D9A3B2",
+        "type": "color"
       },
       "backgroundSuccessDefault": {
-        "value": "{colors.g800}"
+        "value": "#17A97A",
+        "type": "color"
       },
       "backgroundSuccessHover": {
-        "value": "{colors.g900}"
+        "value": "#1ECB92",
+        "type": "color"
       },
       "backgroundSuccessPress": {
-        "value": "{colors.g1000}"
+        "value": "#128765",
+        "type": "color"
       },
       "backgroundSuccessFocus": {
-        "value": "{colors.g800}"
+        "value": "#17A97A",
+        "type": "color"
       },
       "backgroundSuccessKeyfocus": {
-        "value": "{colors.g800}"
+        "value": "#17A97A",
+        "type": "color"
       },
       "backgroundSuccessDisabled": {
-        "value": "{colors.g200}"
+        "value": "#14452F",
+        "type": "color"
       },
       "fontOnSuccess": {
-        "value": "{colors.white}"
+        "value": "#FFFFFF",
+        "type": "color"
       },
       "fontOnSuccessDisabled": {
-        "value": "{colors.white}"
+        "value": "#A3D9C4",
+        "type": "color"
       }
     },
     "high-contrast": {
       "backgroundPrimaryDefault": {
-        "value": "{colors.b700}"
+        "value": "#7C22E0",
+        "type": "color"
       },
       "backgroundPrimaryHover": {
-        "value": "{colors.b800}"
+        "value": "#8B31F2",
+        "type": "color"
       },
       "backgroundPrimaryPress": {
-        "value": "{colors.b900}"
+        "value": "#6B1BC7",
+        "type": "color"
       },
       "backgroundPrimaryFocus": {
-        "value": "{colors.b700}"
+        "value": "#7C22E0",
+        "type": "color"
       },
       "backgroundPrimaryKeyfocus": {
-        "value": "{colors.b700}"
+        "value": "#7C22E0",
+        "type": "color"
       },
       "backgroundPrimaryDisabled": {
-        "value": "{colors.b200}"
+        "value": "#3E2A85",
+        "type": "color"
       },
       "fontOnPrimary": {
-        "value": "{colors.white}"
+        "value": "#FFFFFF",
+        "type": "color"
       },
       "fontOnPrimaryDisabled": {
-        "value": "{colors.white}"
+        "value": "#B3A6E2",
+        "type": "color"
       },
       "backgroundSecondaryDefault": {
-        "value": "{colors.n400}"
+        "value": "#1D124B",
+        "type": "color"
       },
       "backgroundSecondaryHover": {
-        "value": "{colors.n500}"
+        "value": "#2A1865",
+        "type": "color"
       },
       "backgroundSecondaryPress": {
-        "value": "{colors.n600}"
+        "value": "#322071",
+        "type": "color"
       },
       "backgroundSecondaryFocus": {
-        "value": "{colors.n400}"
+        "value": "#1D124B",
+        "type": "color"
       },
       "backgroundSecondaryKeyfocus": {
-        "value": "{colors.n400}"
+        "value": "#1D124B",
+        "type": "color"
       },
       "backgroundSecondaryDisabled": {
-        "value": "{colors.n300}"
+        "value": "#170E3F",
+        "type": "color"
       },
       "fontOnSecondary": {
-        "value": "{colors.n900}"
+        "value": "#EDE9FB",
+        "type": "color"
       },
       "fontOnSecondaryDisabled": {
-        "value": "{colors.n500}"
+        "value": "#6E60A8",
+        "type": "color"
       },
       "backgroundSecondaryDangerDefault": {
-        "value": "{colors.n400}"
+        "value": "#1D124B",
+        "type": "color"
       },
       "backgroundSecondaryDangerHover": {
-        "value": "{colors.n500}"
+        "value": "#2A1865",
+        "type": "color"
       },
       "backgroundSecondaryDangerPress": {
-        "value": "{colors.n600}"
+        "value": "#322071",
+        "type": "color"
       },
       "backgroundSecondaryDangerFocus": {
-        "value": "{colors.n400}"
+        "value": "#1D124B",
+        "type": "color"
       },
       "backgroundSecondaryDangerKeyfocus": {
-        "value": "{colors.n400}"
+        "value": "#1D124B",
+        "type": "color"
       },
       "backgroundSecondaryDangerDisabled": {
-        "value": "{colors.n300}"
+        "value": "#170E3F",
+        "type": "color"
       },
       "fontOnSecondaryDanger": {
-        "value": "{colors.r900}"
+        "value": "#FB8195",
+        "type": "color"
       },
       "onSecondaryDangerDisabled": {
-        "value": "{colors.r300}"
+        "value": "#A6596B",
+        "type": "color"
       },
       "backgroundDangerDefault": {
-        "value": "{colors.r800}"
+        "value": "#DC2A46",
+        "type": "color"
       },
       "backgroundDangerHover": {
-        "value": "{colors.r900}"
+        "value": "#EC3A56",
+        "type": "color"
       },
       "backgroundDangerPress": {
-        "value": "{colors.r900}"
+        "value": "#B72340",
+        "type": "color"
       },
       "backgroundDangerFocus": {
-        "value": "{colors.r800}"
+        "value": "#DC2A46",
+        "type": "color"
       },
       "backgroundDangerKeyfocus": {
-        "value": "{colors.r800}"
+        "value": "#DC2A46",
+        "type": "color"
       },
       "backgroundDangerDisabled": {
-        "value": "{colors.r200}"
+        "value": "#5A1B33",
+        "type": "color"
       },
       "fontOnDanger": {
-        "value": "{colors.white}"
+        "value": "#FFFFFF",
+        "type": "color"
       },
       "fontOnDangerDisabled": {
-        "value": "{colors.white}"
+        "value": "#D9A3B2",
+        "type": "color"
       },
       "backgroundSuccessDefault": {
-        "value": "{colors.g500}"
+        "value": "#17A97A",
+        "type": "color"
       },
       "backgroundSuccessHover": {
-        "value": "{colors.g600}"
+        "value": "#1ECB92",
+        "type": "color"
       },
       "backgroundSuccessPress": {
-        "value": "{colors.g700}"
+        "value": "#128765",
+        "type": "color"
       },
       "backgroundSuccessFocus": {
-        "value": "{colors.g500}"
+        "value": "#17A97A",
+        "type": "color"
       },
       "backgroundSuccessKeyfocus": {
-        "value": "{colors.g500}"
+        "value": "#17A97A",
+        "type": "color"
       },
       "backgroundSuccessDisabled": {
-        "value": "{colors.g200}"
+        "value": "#14452F",
+        "type": "color"
       },
       "fontOnSuccess": {
-        "value": "{colors.n900}"
+        "value": "#FFFFFF",
+        "type": "color"
       },
       "fontOnSuccessDisabled": {
-        "value": "{colors.white}"
+        "value": "#A3D9C4",
+        "type": "color"
       }
     },
     "dark": {
       "backgroundPrimaryDefault": {
-        "value": "#6D3FC6",
+        "value": "#7C22E0",
         "type": "color"
       },
       "backgroundPrimaryHover": {
-        "value": "#5B2FA8",
+        "value": "#8B31F2",
         "type": "color"
       },
       "backgroundPrimaryPress": {
-        "value": "#4A2588",
+        "value": "#6B1BC7",
         "type": "color"
       },
       "backgroundPrimaryFocus": {
-        "value": "#6D3FC6",
+        "value": "#7C22E0",
         "type": "color"
       },
       "backgroundPrimaryKeyfocus": {
-        "value": "#6D3FC6",
+        "value": "#7C22E0",
         "type": "color"
       },
       "backgroundPrimaryDisabled": {
-        "value": "#2A1650",
+        "value": "#3E2A85",
         "type": "color"
       },
       "fontOnPrimary": {
@@ -274,95 +354,95 @@
         "type": "color"
       },
       "fontOnPrimaryDisabled": {
-        "value": "#6C727A",
+        "value": "#B3A6E2",
         "type": "color"
       },
       "backgroundSecondaryDefault": {
-        "value": "#353B45",
+        "value": "#1D124B",
         "type": "color"
       },
       "backgroundSecondaryHover": {
-        "value": "#404754",
+        "value": "#2A1865",
         "type": "color"
       },
       "backgroundSecondaryPress": {
-        "value": "#4C5362",
+        "value": "#322071",
         "type": "color"
       },
       "backgroundSecondaryFocus": {
-        "value": "#353B45",
+        "value": "#1D124B",
         "type": "color"
       },
       "backgroundSecondaryKeyfocus": {
-        "value": "#353B45",
+        "value": "#1D124B",
         "type": "color"
       },
       "backgroundSecondaryDisabled": {
-        "value": "#353B45",
+        "value": "#170E3F",
         "type": "color"
       },
       "fontOnSecondary": {
-        "value": "#E4E7EA",
+        "value": "#EDE9FB",
         "type": "color"
       },
       "fontOnSecondaryDisabled": {
-        "value": "#6C727A",
+        "value": "#6E60A8",
         "type": "color"
       },
       "backgroundSecondaryDangerDefault": {
-        "value": "#353B45",
+        "value": "#1D124B",
         "type": "color"
       },
       "backgroundSecondaryDangerHover": {
-        "value": "#404754",
+        "value": "#2A1865",
         "type": "color"
       },
       "backgroundSecondaryDangerPress": {
-        "value": "#4C5362",
+        "value": "#322071",
         "type": "color"
       },
       "backgroundSecondaryDangerFocus": {
-        "value": "#353B45",
+        "value": "#1D124B",
         "type": "color"
       },
       "backgroundSecondaryDangerKeyfocus": {
-        "value": "#353B45",
+        "value": "#1D124B",
         "type": "color"
       },
       "backgroundSecondaryDangerDisabled": {
-        "value": "#353B45",
+        "value": "#170E3F",
         "type": "color"
       },
       "fontOnSecondaryDanger": {
-        "value": "#FFC1C9",
+        "value": "#FB8195",
         "type": "color"
       },
       "onSecondaryDangerDisabled": {
-        "value": "#6B0513",
+        "value": "#A6596B",
         "type": "color"
       },
       "backgroundDangerDefault": {
-        "value": "#BB3E4E",
+        "value": "#DC2A46",
         "type": "color"
       },
       "backgroundDangerHover": {
-        "value": "#95323F",
+        "value": "#EC3A56",
         "type": "color"
       },
       "backgroundDangerPress": {
-        "value": "#822C37",
+        "value": "#B72340",
         "type": "color"
       },
       "backgroundDangerFocus": {
-        "value": "#BB3E4E",
+        "value": "#DC2A46",
         "type": "color"
       },
       "backgroundDangerKeyfocus": {
-        "value": "#BB3E4E",
+        "value": "#DC2A46",
         "type": "color"
       },
       "backgroundDangerDisabled": {
-        "value": "#3D2126",
+        "value": "#5A1B33",
         "type": "color"
       },
       "fontOnDanger": {
@@ -370,31 +450,31 @@
         "type": "color"
       },
       "fontOnDangerDisabled": {
-        "value": "#757575",
+        "value": "#D9A3B2",
         "type": "color"
       },
       "backgroundSuccessDefault": {
-        "value": "#1D7256",
+        "value": "#17A97A",
         "type": "color"
       },
       "backgroundSuccessHover": {
-        "value": "#175943",
+        "value": "#1ECB92",
         "type": "color"
       },
       "backgroundSuccessPress": {
-        "value": "#134937",
+        "value": "#128765",
         "type": "color"
       },
       "backgroundSuccessFocus": {
-        "value": "#1D7256",
+        "value": "#17A97A",
         "type": "color"
       },
       "backgroundSuccessKeyfocus": {
-        "value": "#1D7256",
+        "value": "#17A97A",
         "type": "color"
       },
       "backgroundSuccessDisabled": {
-        "value": "#1E4B40",
+        "value": "#14452F",
         "type": "color"
       },
       "fontOnSuccess": {
@@ -402,7 +482,7 @@
         "type": "color"
       },
       "fontOnSuccessDisabled": {
-        "value": "#757575",
+        "value": "#A3D9C4",
         "type": "color"
       }
     }

@@ -2,57 +2,67 @@
   "badge": {
     "light": {
       "level-0": {
-        "value": "{colors.n400}"
+        "value": "#37276F",
+        "type": "color"
       },
       "level-1": {
-        "value": "{colors.n700}"
+        "value": "#6348B8",
+        "type": "color"
       },
       "level-2": {
-        "value": "{colors.b500}"
+        "value": "#A82BE0",
+        "type": "color"
       },
       "level-3": {
-        "value": "{colors.o500}"
+        "value": "#E26D0E",
+        "type": "color"
       },
       "level-4": {
-        "value": "{colors.r500}"
+        "value": "#EC0D2A",
+        "type": "color"
       }
     },
     "high-contrast": {
       "level-0": {
-        "value": "{colors.n400}"
+        "value": "#37276F",
+        "type": "color"
       },
       "level-1": {
-        "value": "{colors.n800}"
+        "value": "#6348B8",
+        "type": "color"
       },
       "level-2": {
-        "value": "{colors.b700}"
+        "value": "#A82BE0",
+        "type": "color"
       },
       "level-3": {
-        "value": "{colors.o900}"
+        "value": "#E26D0E",
+        "type": "color"
       },
       "level-4": {
-        "value": "{colors.r800}"
+        "value": "#EC0D2A",
+        "type": "color"
       }
     },
     "dark": {
       "level-0": {
-        "value": "#404754",
+        "value": "#37276F",
         "type": "color"
       },
       "level-1": {
-        "value": "#6C737A",
+        "value": "#6348B8",
         "type": "color"
       },
       "level-2": {
-        "value": "#6D3FC6",
+        "value": "#A82BE0",
         "type": "color"
       },
       "level-3": {
-        "value": "#955828",
+        "value": "#E26D0E",
         "type": "color"
       },
       "level-4": {
-        "value": "#B43C4C",
+        "value": "#EC0D2A",
         "type": "color"
       }
     }

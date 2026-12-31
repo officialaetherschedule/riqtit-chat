@@ -201,9 +201,9 @@ code {
 }
 
 .code-colors {
-	color: var(--rcx-color-font-default, #1f2329);
-	border-color: var(--rcx-color-stroke-extra-light, #ebecef);
-	background-color: var(--rcx-color-surface-neutral, #e4e7ea);
+	color: var(--rcx-color-font-default, #ede9fb);
+	border-color: var(--rcx-color-stroke-extra-light, #20164e);
+	background-color: var(--rcx-color-surface-neutral, #1d124b);
 }
 
 .code-mirror-box {

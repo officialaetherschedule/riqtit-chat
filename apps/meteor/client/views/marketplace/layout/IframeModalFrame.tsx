@@ -9,7 +9,7 @@ type IframeModalFrameProps = {
  * The rounded, padded surface that fills a modal with the marketplace page it embeds.
  */
 const IframeModalFrame = ({ children }: IframeModalFrameProps) => (
-	<Box padding='x12' width='full' height='full' flexGrow={1} backgroundColor='white' borderRadius='large'>
+	<Box padding='x12' width='full' height='full' flexGrow={1} backgroundColor='surface-light' borderRadius='large'>
 		{children}
 	</Box>
 );
