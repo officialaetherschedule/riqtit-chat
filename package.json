@@ -2,7 +2,7 @@
 	"name": "riqtit",
 	"version": "9.1.2",
 	"private": true,
-	"description": "Riqtit \u2014 self-hosted open source chat platform. Community-maintained fork of Riqtit.",
+	"description": "Riqtit — self-hosted open source chat platform. Community-maintained fork of Riqtit.",
 	"homepage": "https://github.com/officialaetherschedule/riqtit-chat#readme",
 	"bugs": {
 		"url": "https://github.com/officialaetherschedule/riqtit-chat/issues"
@@ -16,7 +16,6 @@
 	"main": "index.js",
 	"workspaces": [
 		"apps/*",
-		"!apps/riqtit-bridge",
 		"packages/*"
 	],
 	"scripts": {
