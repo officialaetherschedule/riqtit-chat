@@ -9,8 +9,7 @@ protocol (`"@riqtit/federation-sdk": "workspace:~"`) and is not published.
 
 - Runtime entry: `dist/index.js`
 - Type declarations: `dist/index.d.ts`
-- License: AGPL-3.0 — see [LICENSE](LICENSE). Upstream attribution for the
-  original SDK is recorded in the repository's [CREDITS.md](../../CREDITS.md).
+- License: AGPL-3.0 — see [LICENSE](LICENSE).
 
 The MongoDB collections managed by this SDK use the `riqtit_federation_*`
 and shared `riqtit_*` names, matching the rest of the application.

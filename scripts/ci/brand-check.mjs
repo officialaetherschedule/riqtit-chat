@@ -2,10 +2,8 @@
 // Riqtit CI: enforces that the repository tree is fully Riqtit-branded.
 //
 // The whole tree must be free of upstream "Rocket.Chat" spellings, except for
-// the legally required attribution kept in exactly three places:
+// the legally required attribution kept in exactly one place:
 //   - LICENSE                 (MIT copyright notice — must be preserved)
-//   - CREDITS.md              (upstream attribution)
-//   - README.md               (only inside its "## Acknowledgements" section)
 //
 // The Unicode rocket emoji name (`:rocket:` / 🚀) is not branding and is
 // allowed in a small allowlist of emoji data/story files.
@@ -20,8 +18,7 @@ const bail = (m) => {
 };
 
 // ---------------------------------------------------------------- allowlists
-const ATTRIBUTION_FILES = new Set(['LICENSE', 'CREDITS.md']);
-const README_ATTRIBUTION_SECTION = '## Acknowledgements';
+const ATTRIBUTION_FILES = new Set(['LICENSE']);
 
 // Files where the word "rocket" is the Unicode rocket emoji (U+1F680), not
 // upstream branding. No "Rocket.Chat"-style spelling is allowed even here.
@@ -95,16 +92,12 @@ function checkAttribution(file) {
 
 function checkReadme() {
 	const readme = readFileSync('README.md', 'utf8');
-	const idx = readme.indexOf(README_ATTRIBUTION_SECTION);
-	if (idx === -1) {
-		bail(`README.md is missing the required "${README_ATTRIBUTION_SECTION}" section`);
+	if (BRAND_RE.test(readme)) {
+		bail('README.md contains upstream branding');
 		return;
 	}
-	if (BRAND_RE.test(readme.slice(0, idx))) {
-		bail('README.md mentions the upstream brand outside the Acknowledgements section');
-	}
-	if (!/Rocket\.Chat/.test(readme.slice(idx))) {
-		bail('Acknowledgements section must credit the upstream project (attribution required)');
+	if (ROCKET_WORD_RE.test(readme)) {
+		bail('README.md contains the word "rocket"');
 	}
 	if ((readme.match(/Riqtit/g) || []).length < 5) {
 		bail('README.md should present Riqtit prominently (fewer than 5 mentions)');

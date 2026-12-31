@@ -114,10 +114,3 @@ Please report vulnerabilities responsibly — see [SECURITY.md](SECURITY.md). Do
 ## License
 
 Riqtit is released under the [MIT license](LICENSE).
-
-## Acknowledgements
-
-Riqtit is a fork of [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat), an open-source team communications platform licensed under the MIT license. Riqtit builds on the work of Rocket.Chat Technologies Corp. and the upstream project's contributors — thank you.
-
-- [CREDITS.md](CREDITS.md) — attribution details for the upstream project
-- [LICENSE](LICENSE) — the MIT license text for this repository

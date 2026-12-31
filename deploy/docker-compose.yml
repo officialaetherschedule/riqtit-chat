@@ -3,9 +3,8 @@
 #   docker compose up -d
 #   open http://localhost:3000
 #
-# The app image is the Riqtit Community Edition build of the same
-# upstream version this fork is based on (see CREDITS.md). To run your own
-# build from this source instead, see DEPLOYMENT.md ("Building your own image").
+# The app image is the official Riqtit Community Edition build. To run your
+# own build from this source instead, see DEPLOYMENT.md ("Building your own image").
 
 services:
   mongodb:
