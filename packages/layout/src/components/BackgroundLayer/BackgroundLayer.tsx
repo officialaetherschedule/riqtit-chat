@@ -14,12 +14,13 @@ const BackgroundLayer = ({ children }: BackgroundLayerProps) => {
 	const darkMode = useDarkMode();
 	const backgroundColor = '#1F055C';
 	const color = '#EDE9FB';
+	const customBackground = darkMode ? backgroundDark : background;
 	const backgroundImage = useMemo(
 		() =>
-			(darkMode ? backgroundDark : background)
-				? `url("${(darkMode ? backgroundDark : background).replace(/"/g, '%22')}")`
+			customBackground
+				? `url("${customBackground.replace(/"/g, '%22')}")`
 				: 'linear-gradient(135deg, #6B18D9 0%, #3A0B8C 32%, #1F055C 58%, #7C22E0 82%, #A855F7 100%)',
-		[background, backgroundDark, darkMode],
+		[customBackground],
 	);
 
 	return (
