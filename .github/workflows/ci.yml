@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    name: Validate (JSON, branding, license, EE-free, deploy)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validate JSON files
+        run: node scripts/ci/validate-json.mjs
+
+      - name: Check Riqtit branding
+        run: node scripts/ci/brand-check.mjs
+
+      - name: Check license attribution is preserved
+        run: node scripts/ci/license-check.mjs
+
+      - name: Ensure tree stays free of Rocket.Chat EE code
+        run: python3 scripts/ci/no-ee-imports.py .
+
+      - name: Validate deployment compose file
+        run: docker compose -f deploy/docker-compose.yml config -q
+
+  shell-syntax:
+    name: Shell script syntax
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: bash -n on all shell scripts
+        run: |
+          fail=0
+          while IFS= read -r -d '' f; do
+            bash -n "$f" || fail=1
+          done < <(find . -path ./.git -prune -o -type f -name '*.sh' -print0)
+          exit $fail
