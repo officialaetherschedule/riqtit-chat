@@ -14,7 +14,7 @@ const sendFCMStub = sinon.stub();
 const pushTokenModelStub = { findAllTokensByUserId: sinon.stub() };
 
 const { Push } = proxyquire.noCallThru().load('./push', {
-	'@rocket.chat/license': { License: { hasOfflineLicense: () => false } },
+	'../../../ee-stubs/license': { License: { hasOfflineLicense: () => false } },
 	'./logger': { logger: loggerStub },
 	'../../../settings': { settings: settingsStub },
 	'./apn': { initAPN: sinon.stub(), sendAPN: sendAPNStub, shutdownAPN: sinon.stub() },

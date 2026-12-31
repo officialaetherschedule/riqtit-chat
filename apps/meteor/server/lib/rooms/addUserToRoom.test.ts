@@ -31,7 +31,7 @@ const Subscriptions = { findOneByRoomIdAndUserId: sandbox.stub(), removeByRoomId
 const AppEvents = { IPreRoomUserJoined: 'IPreRoomUserJoined', IPostRoomUserJoined: 'IPostRoomUserJoined' };
 
 const { addUserToRoom } = p.noCallThru().load('./addUserToRoom.ts', {
-	'@rocket.chat/abac': { AbacContractError },
+	'../../ee-stubs/abac': { AbacContractError },
 	'@rocket.chat/apps': { Apps: { self: { triggerEvent } }, AppEvents },
 	'@rocket.chat/core-services': { Message, Team, Room, ClientSafeError, isClientSafeError },
 	'./roomCoordinator': { roomCoordinator: { getRoomDirectives } },

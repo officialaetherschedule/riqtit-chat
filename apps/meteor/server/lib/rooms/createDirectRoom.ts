@@ -53,7 +53,7 @@ async function applyPreRoomCreateAppEvents<T extends object>(roomInfo: T, userna
 	});
 
 	if (prevent) {
-		throw new ClientSafeError('error-app-prevented', 'A Rocket.Chat App prevented the room creation.');
+		throw new ClientSafeError('error-app-prevented', 'A Riqtit App prevented the room creation.');
 	}
 
 	const result = await Apps.self?.triggerEvent(

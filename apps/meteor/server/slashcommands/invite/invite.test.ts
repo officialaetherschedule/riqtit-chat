@@ -50,7 +50,7 @@ describe('/invite', () => {
 				isClientSafeError,
 			},
 			'@rocket.chat/core-typings': { isBannedSubscription },
-			'@rocket.chat/federation-matrix': { validateFederatedUsername: (username: string) => username === external.username },
+			'../../ee-stubs/federation-matrix': { validateFederatedUsername: (username: string) => username === external.username },
 			'../../meteor-methods/rooms/addUsersToRoom': { addUsersToRoomMethod: addUsers, sanitizeUsername: sanitize },
 			'../../services/room/hooks/BeforeFederationActions': { FederationActions: { shouldPerformFederationAction: shouldFederate } },
 		});

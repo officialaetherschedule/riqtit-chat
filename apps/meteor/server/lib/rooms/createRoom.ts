@@ -195,7 +195,7 @@ async function runPreRoomCreateAppEvents(roomProps: Omit<IRoom, '_id' | '_update
 	});
 
 	if (prevent) {
-		throw new ClientSafeError('error-app-prevented', 'A Rocket.Chat App prevented the room creation.');
+		throw new ClientSafeError('error-app-prevented', 'A Riqtit App prevented the room creation.');
 	}
 
 	const eventResult = await Apps.self?.triggerEvent(

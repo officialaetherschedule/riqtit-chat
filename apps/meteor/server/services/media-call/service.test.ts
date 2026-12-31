@@ -45,7 +45,7 @@ const { MediaCallService } = proxyquire.noCallThru().load('./service', {
 		Presence: {},
 		Authorization: {},
 	},
-	'@rocket.chat/media-calls': { callServer: callServerMock, getSignalsForExistingCall: sandbox.stub() },
+	'../../ee-stubs/media-calls': { callServer: callServerMock, getSignalsForExistingCall: sandbox.stub() },
 	'@rocket.chat/media-signaling': { isClientMediaSignal: sandbox.stub() },
 	'@rocket.chat/ui-voip/dist/ui-kit/getHistoryMessagePayload': { callStateToTranslationKey, getHistoryMessagePayload },
 	'./appEvents': {
@@ -56,7 +56,7 @@ const { MediaCallService } = proxyquire.noCallThru().load('./service', {
 	},
 	'./logger': { logger: loggerMock },
 	'./push/sendVoipPushNotification': { sendVoipPushNotification: sandbox.stub() },
-	'../../../ee/server/lib/contacts/resolveCallerContact': { resolveCallerContact },
+	'../../ee-stubs/server/lib/contacts/resolveCallerContact': { resolveCallerContact },
 	'../../lib/i18n': { i18n: { t: sandbox.stub().returns('text') } },
 	'../../lib/messages/sendMessage': { sendMessage },
 	'../../meteor-methods/messages/createDirectMessage': { createDirectMessage: sandbox.stub() },

@@ -1,24 +1,22 @@
 {
-	"name": "rocket.chat",
+	"name": "riqtit",
 	"version": "9.1.2",
 	"private": true,
-	"description": "Rocket.Chat Monorepo",
-	"homepage": "https://github.com/RocketChat/Rocket.Chat#readme",
+	"description": "Riqtit — self-hosted open source chat platform. Community-maintained fork of Rocket.Chat.",
+	"homepage": "https://github.com/officialaetherschedule/riqtit-chat#readme",
 	"bugs": {
-		"url": "https://github.com/RocketChat/Rocket.Chat/issues"
+		"url": "https://github.com/officialaetherschedule/riqtit-chat/issues"
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/RocketChat/Rocket.Chat.git"
+		"url": "git+https://github.com/officialaetherschedule/riqtit-chat.git"
 	},
 	"license": "MIT",
-	"author": "",
+	"author": "Riqtit",
 	"main": "index.js",
 	"workspaces": [
 		"apps/*",
-		"packages/*",
-		"ee/apps/*",
-		"ee/packages/*"
+		"packages/*"
 	],
 	"scripts": {
 		"build": "turbo run build",

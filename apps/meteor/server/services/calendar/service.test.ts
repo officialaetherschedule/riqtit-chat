@@ -54,7 +54,7 @@ const serviceMocks = {
 		Presence: PresenceMock,
 	},
 	'@rocket.chat/cron': { cronJobs: cronJobsMock },
-	'@rocket.chat/license': { License: LicenseMock },
+	'../../ee-stubs/license': { License: LicenseMock },
 	'../../lib/utils/lib/getUserPreference': { getUserPreference: getUserPreferenceMock },
 	'../../lib/i18n': { i18n: { t: sinon.stub().returns('Outlook: In a meeting') } },
 };
