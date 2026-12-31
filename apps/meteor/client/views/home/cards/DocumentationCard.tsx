@@ -1,5 +1,5 @@
-import type { Card } from '@rocket.chat/fuselage';
-import { links } from '@rocket.chat/ui-client';
+import type { Card } from '@riqtit/fuselage';
+import { links } from '@riqtit/ui-client';
 import type { ComponentProps } from 'react';
 import { useTranslation } from 'react-i18next';
 
@@ -15,7 +15,7 @@ const DocumentationCard = (props: Omit<ComponentProps<typeof Card>, 'type'>) => 
 	return (
 		<GenericCard
 			title={t('Documentation')}
-			body={t('Learn_how_to_unlock_the_myriad_possibilities_of_rocket_chat')}
+			body={t('Learn_how_to_unlock_the_myriad_possibilities_of_riqtit')}
 			buttons={[
 				<GenericCardButton key={1} onClick={() => handleOpenLink(DOCS_URL)} role='link'>
 					{t('See_documentation')}

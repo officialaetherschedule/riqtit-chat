@@ -1,6 +1,6 @@
-import { Box, InputBox } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { GenericMenu } from '@rocket.chat/ui-client';
+import { Box, InputBox } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { GenericMenu } from '@riqtit/ui-client';
 import { endOfDay } from 'date-fns/endOfDay';
 import { endOfMonth } from 'date-fns/endOfMonth';
 import { endOfWeek } from 'date-fns/endOfWeek';

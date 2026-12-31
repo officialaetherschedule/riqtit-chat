@@ -1,5 +1,5 @@
-import type { IImportProgress } from '@rocket.chat/core-typings';
-import type { IStreamer } from '@rocket.chat/streamer';
+import type { IImportProgress } from '@riqtit/core-typings';
+import type { IStreamer } from '@riqtit/streamer';
 
 import notifications from '../../notifications/core/lib/Notifications';
 

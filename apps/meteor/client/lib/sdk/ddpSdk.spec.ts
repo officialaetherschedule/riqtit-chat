@@ -1,6 +1,6 @@
-import { DDPSDK } from '@rocket.chat/ddp-client';
+import { DDPSDK } from '@riqtit/ddp-client';
 
-jest.mock('@rocket.chat/ddp-client', () => ({
+jest.mock('@riqtit/ddp-client', () => ({
 	DDPSDK: {
 		create: jest.fn(() => ({
 			connection: { status: 'connecting', connect: () => new Promise(() => undefined) },

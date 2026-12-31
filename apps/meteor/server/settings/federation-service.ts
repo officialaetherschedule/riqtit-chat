@@ -1,5 +1,5 @@
 import { generateEd25519RandomSecretKey } from '../ee-stubs/federation-matrix';
-import { Random } from '@rocket.chat/random';
+import { Random } from '@riqtit/random';
 import { XMPP_SERVER_DEFAULTS } from '../ee-stubs/xmpp-server';
 
 import { settingsRegistry } from '.';

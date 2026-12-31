@@ -1,5 +1,5 @@
-import type { IUser, IMessage } from '@rocket.chat/core-typings';
-import { Roles, Users } from '@rocket.chat/models';
+import type { IUser, IMessage } from '@riqtit/core-typings';
+import { Roles, Users } from '@riqtit/models';
 
 import { SystemLogger } from './logger/system';
 import { notifyOnUserChangeAsync } from './notifyListener';
@@ -27,7 +27,7 @@ const getData = async <T>(param: T[] | ((params: { adminUser: IUser }) => Promis
 };
 
 export async function sendMessagesToAdmins({
-	fromId = 'rocket.cat',
+	fromId = 'riqtit.bot',
 	checkFrom = true,
 	msgs = [],
 	banners = [],

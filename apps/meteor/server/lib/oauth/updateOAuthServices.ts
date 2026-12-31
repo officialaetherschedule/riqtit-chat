@@ -1,5 +1,5 @@
-import type { ILoginServiceConfiguration, OAuthConfiguration } from '@rocket.chat/core-typings';
-import { LoginServiceConfiguration } from '@rocket.chat/models';
+import type { ILoginServiceConfiguration, OAuthConfiguration } from '@riqtit/core-typings';
+import { LoginServiceConfiguration } from '@riqtit/models';
 
 import { addPassportCustomOAuth } from './addPassportCustomOAuth';
 import { logger } from './logger';

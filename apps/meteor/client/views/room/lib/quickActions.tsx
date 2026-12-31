@@ -1,6 +1,6 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import type { Keys as IconName } from '@rocket.chat/icons';
-import type { TranslationKey } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import type { Keys as IconName } from '@riqtit/icons';
+import type { TranslationKey } from '@riqtit/ui-contexts';
 
 export type QuickActionsActionOptions = Array<{
 	id: string;
@@ -22,11 +22,11 @@ export type QuickActionsActionConfig = {
 };
 
 export enum QuickActionsEnum {
-	MoveQueue = 'rocket-move-to-queue',
-	ChatForward = 'rocket-chat-forward',
-	Transcript = 'rocket-transcript',
-	TranscriptEmail = 'rocket-transcript-email',
-	TranscriptPDF = 'rocket-transcript-pdf',
-	CloseChat = 'rocket-close-chat',
-	OnHoldChat = 'rocket-on-hold-chat',
+	MoveQueue = 'riqtit-move-to-queue',
+	ChatForward = 'riqtit-forward',
+	Transcript = 'riqtit-transcript',
+	TranscriptEmail = 'riqtit-transcript-email',
+	TranscriptPDF = 'riqtit-transcript-pdf',
+	CloseChat = 'riqtit-close-chat',
+	OnHoldChat = 'riqtit-on-hold-chat',
 }

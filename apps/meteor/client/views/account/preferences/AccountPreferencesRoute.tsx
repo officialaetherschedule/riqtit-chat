@@ -1,6 +1,6 @@
-import type { INotificationDesktop } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { PreferencesPage } from '@rocket.chat/ui-account';
+import type { INotificationDesktop } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { PreferencesPage } from '@riqtit/ui-account';
 import { useTranslation } from 'react-i18next';
 
 import { useNotification } from '../../../hooks/notification/useNotification';
@@ -12,7 +12,7 @@ const AccountPreferencesRoute = () => {
 	const sendTestNotification = useStableCallback(() => {
 		void notify({
 			payload: {
-				sender: { _id: 'rocket.cat', username: 'rocket.cat' },
+				sender: { _id: 'riqtit.bot', username: 'riqtit.bot' },
 				rid: 'GENERAL',
 			} as INotificationDesktop['payload'],
 			title: t('Desktop_Notification_Test'),

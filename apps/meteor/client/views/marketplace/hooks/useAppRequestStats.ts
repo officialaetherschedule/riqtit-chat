@@ -1,4 +1,4 @@
-import { useEndpoint, usePermission } from '@rocket.chat/ui-contexts';
+import { useEndpoint, usePermission } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 
 export const useAppRequestStats = () => {

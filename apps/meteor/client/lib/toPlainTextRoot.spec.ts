@@ -1,4 +1,4 @@
-import { parse } from '@rocket.chat/message-parser';
+import { parse } from '@riqtit/message-parser';
 
 import { toPlainTextRoot } from './toPlainTextRoot';
 
@@ -31,7 +31,7 @@ describe('toPlainTextRoot', () => {
 	});
 
 	it('should keep mentions and emojis as literal text', () => {
-		expect(toPlainTextRoot('hey @rocket.cat :smile:')).toEqual([paragraph('hey @rocket.cat :smile:')]);
+		expect(toPlainTextRoot('hey @riqtit.bot :smile:')).toEqual([paragraph('hey @riqtit.bot :smile:')]);
 	});
 
 	describe('line ending normalization', () => {

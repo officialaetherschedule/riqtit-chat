@@ -1,8 +1,8 @@
 import { after, before, beforeEach, describe, it } from 'node:test';
 
-import type { ClientSafeError } from '@rocket.chat/core-services';
-import type { IUsersModel } from '@rocket.chat/model-typings';
-import { registerModel } from '@rocket.chat/models';
+import type { ClientSafeError } from '@riqtit/core-services';
+import type { IUsersModel } from '@riqtit/model-typings';
+import { registerModel } from '@riqtit/models';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';

@@ -1,6 +1,6 @@
-import type { IInviteSubscription } from '@rocket.chat/core-typings';
-import { Box, Button, Chip, States, StatesActions, StatesIcon, StatesLink, StatesSubtitle, StatesTitle } from '@rocket.chat/fuselage';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
+import type { IInviteSubscription } from '@riqtit/core-typings';
+import { Box, Button, Chip, States, StatesActions, StatesIcon, StatesLink, StatesSubtitle, StatesTitle } from '@riqtit/fuselage';
+import { UserAvatar } from '@riqtit/ui-avatar';
 import { useTranslation } from 'react-i18next';
 
 export type RoomInviteBodyProps = {

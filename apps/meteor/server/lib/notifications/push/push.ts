@@ -1,10 +1,10 @@
-import type { IPushToken, RequiredField, Optional, IPushNotificationConfig } from '@rocket.chat/core-typings';
+import type { IPushToken, RequiredField, Optional, IPushNotificationConfig } from '@riqtit/core-typings';
 import { License } from '../../../ee-stubs/license';
-import { PushToken } from '@rocket.chat/models';
-import { ajv } from '@rocket.chat/rest-typings';
-import type { ExtendedFetchOptions } from '@rocket.chat/server-fetch';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
-import { isRecord, pick, truncateString } from '@rocket.chat/tools';
+import { PushToken } from '@riqtit/models';
+import { ajv } from '@riqtit/rest-typings';
+import type { ExtendedFetchOptions } from '@riqtit/server-fetch';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
+import { isRecord, pick, truncateString } from '@riqtit/tools';
 import { JWT } from 'google-auth-library';
 
 import { initAPN, sendAPN, shutdownAPN } from './apn';

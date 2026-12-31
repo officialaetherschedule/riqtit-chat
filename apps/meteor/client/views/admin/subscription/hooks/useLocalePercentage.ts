@@ -1,4 +1,4 @@
-import { useLanguage } from '@rocket.chat/ui-contexts';
+import { useLanguage } from '@riqtit/ui-contexts';
 
 import { getLocalePercentage } from '../../../../lib/getLocalePercentage';
 

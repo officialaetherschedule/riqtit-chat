@@ -1,6 +1,6 @@
-import type { ISetting } from '@rocket.chat/core-typings';
-import { Button } from '@rocket.chat/fuselage';
-import { useToastMessageDispatch, useSetting, useEndpoint } from '@rocket.chat/ui-contexts';
+import type { ISetting } from '@riqtit/core-typings';
+import { Button } from '@riqtit/fuselage';
+import { useToastMessageDispatch, useSetting, useEndpoint } from '@riqtit/ui-contexts';
 import { useMutation } from '@tanstack/react-query';
 import { memo, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';

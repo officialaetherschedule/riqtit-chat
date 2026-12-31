@@ -1,4 +1,4 @@
-import type { LoginServiceConfiguration } from '@rocket.chat/core-typings';
+import type { LoginServiceConfiguration } from '@riqtit/core-typings';
 
 import { BASE_URL, IS_EE } from './config/constants';
 import { Registration } from './page-objects';
@@ -10,7 +10,7 @@ type ServiceConfigurations = {
 	configurations: Array<LoginServiceConfiguration & { loginStyle?: string }>;
 };
 
-const customOAuthAuthorizeUrlPattern = /https:\/\/rocketchat\.com\/authorize/;
+const customOAuthAuthorizeUrlPattern = /https:\/\/riqtit\.com\/authorize/;
 const googleOAuthService = 'google';
 const customOAuthService = 'test';
 

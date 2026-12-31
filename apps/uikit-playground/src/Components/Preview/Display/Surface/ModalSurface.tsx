@@ -1,4 +1,4 @@
-import { css } from '@rocket.chat/css-in-js';
+import { css } from '@riqtit/css-in-js';
 import {
 	Modal,
 	ModalHeader,
@@ -10,7 +10,7 @@ import {
 	ButtonGroup,
 	Button,
 	useStyle,
-} from '@rocket.chat/fuselage';
+} from '@riqtit/fuselage';
 import type { ReactNode } from 'react';
 
 export type ModalSurfaceProps = { children: ReactNode };

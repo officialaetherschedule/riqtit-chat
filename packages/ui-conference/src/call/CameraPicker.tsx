@@ -1,4 +1,4 @@
-import { DeviceMenu, DeviceMenuButton, useDeviceSelection, useRevealDeviceLabels } from '@rocket.chat/ui-media';
+import { DeviceMenu, DeviceMenuButton, useDeviceSelection, useRevealDeviceLabels } from '@riqtit/ui-media';
 import { useTranslation } from 'react-i18next';
 
 import { useCallState } from './context';

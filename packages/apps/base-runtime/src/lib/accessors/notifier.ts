@@ -1,9 +1,9 @@
-import type { IMessageBuilder, INotifier } from '@rocket.chat/apps-engine/definition/accessors';
-import type { ITypingOptions } from '@rocket.chat/apps-engine/definition/accessors/INotifier';
-import { TypingScope } from '@rocket.chat/apps-engine/definition/accessors/INotifier';
-import type { IMessage } from '@rocket.chat/apps-engine/definition/messages';
-import type { IRoom } from '@rocket.chat/apps-engine/definition/rooms';
-import type { IUser } from '@rocket.chat/apps-engine/definition/users';
+import type { IMessageBuilder, INotifier } from '@riqtit/apps-engine/definition/accessors';
+import type { ITypingOptions } from '@riqtit/apps-engine/definition/accessors/INotifier';
+import { TypingScope } from '@riqtit/apps-engine/definition/accessors/INotifier';
+import type { IMessage } from '@riqtit/apps-engine/definition/messages';
+import type { IRoom } from '@riqtit/apps-engine/definition/rooms';
+import type { IUser } from '@riqtit/apps-engine/definition/users';
 
 import { bridgeCall } from '../bridges/bridgeCall';
 import type * as Messenger from '../messenger';

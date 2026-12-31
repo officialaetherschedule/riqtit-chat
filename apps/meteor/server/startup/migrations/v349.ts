@@ -1,5 +1,5 @@
-import type { ISetting } from '@rocket.chat/core-typings';
-import { Settings, Users } from '@rocket.chat/models';
+import type { ISetting } from '@riqtit/core-typings';
+import { Settings, Users } from '@riqtit/models';
 import type { UpdateFilter } from 'mongodb';
 
 import { addMigration } from '../../lib/migrations';

@@ -53,7 +53,7 @@ const buildAt = (ref) => {
 	run('git', ['worktree', 'add', '--detach', dir, ref], root);
 	try {
 		run('yarn', ['install'], dir);
-		run('yarn', ['workspaces', 'foreach', '-Rpt', '--from', '@rocket.chat/fuselage', 'run', 'build'], dir);
+		run('yarn', ['workspaces', 'foreach', '-Rpt', '--from', '@riqtit/fuselage', 'run', 'build'], dir);
 		return exports_(join(dir, 'packages/fuselage/dist'));
 	} finally {
 		run('git', ['worktree', 'remove', '--force', dir], root);

@@ -1,5 +1,5 @@
-import { Box, Button } from '@rocket.chat/fuselage';
-import { useToggle } from '@rocket.chat/fuselage-hooks';
+import { Box, Button } from '@riqtit/fuselage';
+import { useToggle } from '@riqtit/fuselage-hooks';
 import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 

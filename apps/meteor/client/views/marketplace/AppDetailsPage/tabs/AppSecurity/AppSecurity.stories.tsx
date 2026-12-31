@@ -1,4 +1,4 @@
-import { Page } from '@rocket.chat/ui-client';
+import { Page } from '@riqtit/ui-client';
 import type { Meta, StoryObj } from '@storybook/react';
 
 import AppSecurity from './AppSecurity';

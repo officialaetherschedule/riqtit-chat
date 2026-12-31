@@ -1,5 +1,5 @@
-import type { IUser, IRoom } from '@rocket.chat/core-typings';
-import { GenericMenu } from '@rocket.chat/ui-client';
+import type { IUser, IRoom } from '@riqtit/core-typings';
+import { GenericMenu } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import { useUserInfoActions } from '../../hooks/useUserInfoActions';

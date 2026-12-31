@@ -1,4 +1,4 @@
-import type { IMessage } from '@rocket.chat/core-typings';
+import type { IMessage } from '@riqtit/core-typings';
 
 /** `leadingRows` counts the rows the list renders above the first message, such as a header or a loader. */
 export const useKeepMountedMessages = (messages: IMessage[], leadingRows: number): number[] => {

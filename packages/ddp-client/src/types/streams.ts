@@ -1,5 +1,5 @@
-import type { AppStatus } from '@rocket.chat/apps-engine/definition/AppStatus';
-import type { ISetting as AppsSetting } from '@rocket.chat/apps-engine/definition/settings';
+import type { AppStatus } from '@riqtit/apps-engine/definition/AppStatus';
+import type { ISetting as AppsSetting } from '@riqtit/apps-engine/definition/settings';
 import type {
 	IMessage,
 	IRoom,
@@ -25,9 +25,9 @@ import type {
 	MessageAttachment,
 	ISession,
 	PresenceStatusCode,
-} from '@rocket.chat/core-typings';
-import type { ServerMediaSignal } from '@rocket.chat/media-signaling';
-import type * as UiKit from '@rocket.chat/ui-kit';
+} from '@riqtit/core-typings';
+import type { ServerMediaSignal } from '@riqtit/media-signaling';
+import type * as UiKit from '@riqtit/ui-kit';
 
 type ClientAction = 'inserted' | 'updated' | 'removed' | 'changed';
 

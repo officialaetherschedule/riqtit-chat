@@ -1,6 +1,6 @@
-import type { IMessage, IRoom, IUser } from '@rocket.chat/core-typings';
-import { isEditedMessage } from '@rocket.chat/core-typings';
-import { Messages, Subscriptions, NotificationQueue } from '@rocket.chat/models';
+import type { IMessage, IRoom, IUser } from '@riqtit/core-typings';
+import { isEditedMessage } from '@riqtit/core-typings';
+import { Messages, Subscriptions, NotificationQueue } from '@riqtit/models';
 
 import { getMentions, getUserIdsFromHighlights } from '../../../hooks/messages/notifyUsersOnMessage';
 import { callbacks } from '../../callbacks';

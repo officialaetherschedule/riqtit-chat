@@ -26,7 +26,7 @@ import {
 	type IntelligentSearchPipelineConfig,
 	type OpenAICompatibleProviderConfig,
 	type SearchAnswerMessage,
-} from '@rocket.chat/ai-search';
+} from '@riqtit/ai-search';
 import type {
 	AISearchAnswerMessage,
 	AISearchAnswerResult,
@@ -35,12 +35,12 @@ import type {
 	AISearchResult,
 	AISearchStatus,
 	IAISearchService,
-} from '@rocket.chat/core-services';
-import { License, ServiceClass } from '@rocket.chat/core-services';
-import { isBannedSubscription, type IMessage, type IRoom, type ISubscription, type IUser } from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
-import { Messages, Rooms, Subscriptions, Users } from '@rocket.chat/models';
-import { serverFetch, type ExtendedFetchOptions } from '@rocket.chat/server-fetch';
+} from '@riqtit/core-services';
+import { License, ServiceClass } from '@riqtit/core-services';
+import { isBannedSubscription, type IMessage, type IRoom, type ISubscription, type IUser } from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
+import { Messages, Rooms, Subscriptions, Users } from '@riqtit/models';
+import { serverFetch, type ExtendedFetchOptions } from '@riqtit/server-fetch';
 
 import { settings } from '../../settings';
 

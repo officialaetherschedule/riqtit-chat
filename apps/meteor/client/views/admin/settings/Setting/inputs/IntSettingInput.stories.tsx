@@ -1,4 +1,4 @@
-import { Field } from '@rocket.chat/fuselage';
+import { Field } from '@riqtit/fuselage';
 import type { Meta } from '@storybook/react';
 
 import IntSettingInput from './IntSettingInput';

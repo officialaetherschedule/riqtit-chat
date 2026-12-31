@@ -1,9 +1,9 @@
-import type { IRocketChatAssets, ISettingAsset } from '@rocket.chat/core-typings';
+import type { IRiqtitAssets, ISettingAsset } from '@riqtit/core-typings';
 
 import { useAbsoluteUrl } from './useAbsoluteUrl';
 import { useSetting } from './useSetting';
 
-export const useAssetPath = (assetId: keyof IRocketChatAssets): string | undefined => {
+export const useAssetPath = (assetId: keyof IRiqtitAssets): string | undefined => {
 	const asset = useSetting<ISettingAsset>(`Assets_${assetId}`);
 	const absoluteUrl = useAbsoluteUrl();
 

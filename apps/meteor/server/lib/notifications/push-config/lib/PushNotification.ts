@@ -1,9 +1,9 @@
-import type { IMessage, IPushNotificationConfig, IRoom, IUser } from '@rocket.chat/core-typings';
-import { Users } from '@rocket.chat/models';
+import type { IMessage, IPushNotificationConfig, IRoom, IUser } from '@riqtit/core-typings';
+import { Users } from '@riqtit/models';
 
 import { settings } from '../../../../settings';
 import { callbacks } from '../../../callbacks';
-import { RocketChatAssets } from '../../../media/assets';
+import { RiqtitAssets } from '../../../media/assets';
 import { metrics } from '../../../metrics';
 import { getWorkspaceURL } from '../../../utils/getURL';
 import { replaceMentionedUsernamesWithFullNames, parseMessageTextPerUser } from '../../message';
@@ -82,7 +82,7 @@ class PushNotification {
 			notId: this.getNotificationId(rid),
 			gcm: {
 				style: 'inbox',
-				image: RocketChatAssets.getURL('Assets_favicon_192'),
+				image: RiqtitAssets.getURL('Assets_favicon_192'),
 			},
 			...(category !== '' ? { apn: { category } } : {}),
 		};

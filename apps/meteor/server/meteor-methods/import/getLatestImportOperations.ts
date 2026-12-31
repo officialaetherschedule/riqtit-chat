@@ -1,4 +1,4 @@
-import { Imports } from '@rocket.chat/models';
+import { Imports } from '@riqtit/models';
 
 export const executeGetLatestImportOperations = async () => {
 	const data = Imports.find(

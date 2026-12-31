@@ -1,5 +1,5 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { LayoutContext } from '@rocket.chat/ui-contexts';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { LayoutContext } from '@riqtit/ui-contexts';
 import { renderHook } from '@testing-library/react';
 
 import { useUpdateVideoConfUser } from './useUpdateVideoConfUser';

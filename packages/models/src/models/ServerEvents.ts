@@ -3,16 +3,16 @@ import type {
 	IAuditServerActor,
 	IServerEvent,
 	IServerEvents,
-	RocketChatRecordDeleted,
-} from '@rocket.chat/core-typings';
-import { ServerEventType } from '@rocket.chat/core-typings';
-import type { InsertionModel, IServerEventsModel } from '@rocket.chat/model-typings';
+	RiqtitRecordDeleted,
+} from '@riqtit/core-typings';
+import { ServerEventType } from '@riqtit/core-typings';
+import type { InsertionModel, IServerEventsModel } from '@riqtit/model-typings';
 import type { Collection, Db, IndexDescription } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';
 
 export class ServerEventsRaw extends BaseRaw<IServerEvent> implements IServerEventsModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<IServerEvent>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<IServerEvent>>) {
 		super(db, 'server_events', trash);
 	}
 

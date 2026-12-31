@@ -1,5 +1,5 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { ConnectionStatusContext } from '@rocket.chat/ui-contexts';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { ConnectionStatusContext } from '@riqtit/ui-contexts';
 import { render } from '@testing-library/react';
 import type { ReactNode } from 'react';
 import { useContext } from 'react';

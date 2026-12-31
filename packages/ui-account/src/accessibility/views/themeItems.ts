@@ -1,4 +1,4 @@
-import type { TranslationKey } from '@rocket.chat/ui-contexts';
+import type { TranslationKey } from '@riqtit/ui-contexts';
 
 type ThemeItem = {
 	id: string;

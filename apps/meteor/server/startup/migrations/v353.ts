@@ -1,4 +1,4 @@
-import { LoginServiceConfiguration } from '@rocket.chat/models';
+import { LoginServiceConfiguration } from '@riqtit/models';
 
 import { addMigration } from '../../lib/migrations';
 import { settings } from '../../settings';

@@ -5,9 +5,9 @@ import {
 	MessageMetricsReply,
 	MessageMetricsItemIcon,
 	MessageMetricsItemLabel,
-} from '@rocket.chat/fuselage';
-import { useResizeObserver } from '@rocket.chat/fuselage-hooks';
-import { useTimeAgo } from '@rocket.chat/ui-client';
+} from '@riqtit/fuselage';
+import { useResizeObserver } from '@riqtit/fuselage-hooks';
+import { useTimeAgo } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import ThreadMetricsFollow from './ThreadMetricsFollow';

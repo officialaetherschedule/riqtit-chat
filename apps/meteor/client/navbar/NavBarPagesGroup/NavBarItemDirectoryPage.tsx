@@ -1,6 +1,6 @@
-import { NavBarItem } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useRouter, useCurrentRoutePath } from '@rocket.chat/ui-contexts';
+import { NavBarItem } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useRouter, useCurrentRoutePath } from '@riqtit/ui-contexts';
 import type { HTMLAttributes } from 'react';
 
 export type NavBarItemDirectoryPageProps = Omit<HTMLAttributes<HTMLElement>, 'is' | 'color'>;

@@ -1,6 +1,6 @@
-import type { IModerationReport } from '@rocket.chat/core-typings';
-import { Box, Message } from '@rocket.chat/fuselage';
-import { useEndpoint, useSetting } from '@rocket.chat/ui-contexts';
+import type { IModerationReport } from '@riqtit/core-typings';
+import { Box, Message } from '@riqtit/fuselage';
+import { useEndpoint, useSetting } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 

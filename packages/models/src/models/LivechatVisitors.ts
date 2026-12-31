@@ -1,6 +1,6 @@
-import type { DeepWritable, IVisitorExternalIdentifier, ILivechatVisitor, RocketChatRecordDeleted } from '@rocket.chat/core-typings';
-import type { FindPaginated, ILivechatVisitorsModel, DocumentWithProjection, FindOptionsWithProjection } from '@rocket.chat/model-typings';
-import { escapeRegExp } from '@rocket.chat/tools';
+import type { DeepWritable, IVisitorExternalIdentifier, ILivechatVisitor, RiqtitRecordDeleted } from '@riqtit/core-typings';
+import type { FindPaginated, ILivechatVisitorsModel, DocumentWithProjection, FindOptionsWithProjection } from '@riqtit/model-typings';
+import { escapeRegExp } from '@riqtit/tools';
 import type {
 	AggregationCursor,
 	Collection,
@@ -22,7 +22,7 @@ import { Settings } from '../proxies';
 import { BaseRaw } from './BaseRaw';
 
 export class LivechatVisitorsRaw extends BaseRaw<ILivechatVisitor> implements ILivechatVisitorsModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<ILivechatVisitor>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<ILivechatVisitor>>) {
 		super(db, 'livechat_visitor', trash);
 	}
 

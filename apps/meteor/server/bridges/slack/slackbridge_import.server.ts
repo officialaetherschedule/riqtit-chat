@@ -2,8 +2,8 @@
 // TODO: Remove the following lint/ts instructions when the file gets properly converted
 /* oxlint-disable-next-line @typescript-eslint/ban-ts-comment */
 // @ts-nocheck
-import { Rooms, Users } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
+import { Rooms, Users } from '@riqtit/models';
+import { Random } from '@riqtit/random';
 
 import { SlackBridge } from './slackbridge';
 import { i18n } from '../../lib/i18n';
@@ -22,7 +22,7 @@ async function SlackBridgeImport({ command, message, userId }) {
 	msgStream.emit(message.rid, {
 		_id: Random.id(),
 		rid: message.rid,
-		u: { username: 'rocket.cat' },
+		u: { username: 'riqtit.bot' },
 		ts: new Date(),
 		msg: i18n.t('SlackBridge_start', {
 			username: user.username,
@@ -39,7 +39,7 @@ async function SlackBridgeImport({ command, message, userId }) {
 					msgStream.emit(message.rid, {
 						_id: Random.id(),
 						rid: message.rid,
-						u: { username: 'rocket.cat' },
+						u: { username: 'riqtit.bot' },
 						ts: new Date(),
 						msg: i18n.t('SlackBridge_error', {
 							channelName: channel,
@@ -52,7 +52,7 @@ async function SlackBridgeImport({ command, message, userId }) {
 					msgStream.emit(message.rid, {
 						_id: Random.id(),
 						rid: message.rid,
-						u: { username: 'rocket.cat' },
+						u: { username: 'riqtit.bot' },
 						ts: new Date(),
 						msg: i18n.t('SlackBridge_finish', {
 							channelName: channel,
@@ -67,7 +67,7 @@ async function SlackBridgeImport({ command, message, userId }) {
 		msgStream.emit(message.rid, {
 			_id: Random.id(),
 			rid: message.rid,
-			u: { username: 'rocket.cat' },
+			u: { username: 'riqtit.bot' },
 			ts: new Date(),
 			msg: i18n.t('SlackBridge_error', {
 				channelName: channel,

@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { ISubscription } from '@rocket.chat/core-typings';
-import { Subscriptions } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { ISubscription } from '@riqtit/core-typings';
+import { Subscriptions } from '@riqtit/models';
 
 import { notifyOnSubscriptionChangedById } from '../../lib/notifyListener';
 import { getUserNotificationPreference } from '../../lib/utils/getUserNotificationPreference';

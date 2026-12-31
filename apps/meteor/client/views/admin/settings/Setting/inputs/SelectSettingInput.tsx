@@ -1,5 +1,5 @@
-import { Field, FieldHint, FieldLabel, FieldRow, Select } from '@rocket.chat/fuselage';
-import type { TranslationKey } from '@rocket.chat/ui-contexts';
+import { Field, FieldHint, FieldLabel, FieldRow, Select } from '@riqtit/fuselage';
+import type { TranslationKey } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import ResetSettingButton from '../ResetSettingButton';

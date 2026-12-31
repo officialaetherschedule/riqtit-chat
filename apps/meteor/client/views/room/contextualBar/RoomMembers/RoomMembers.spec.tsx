@@ -26,7 +26,7 @@ test('follows the keyboard model of a list of rows', async () => {
 	} as unknown as ReturnType<typeof useUserInfoActions>);
 	const { Default } = composeStories(stories);
 	const [member] = Default.args.members ?? [];
-	render(<Default members={[member, { ...member, _id: 'rocket.dog', username: 'rocket.dog', name: 'Rocket.Dog' }]} />, {
+	render(<Default members={[member, { ...member, _id: 'riqtit.dog', username: 'riqtit.dog', name: 'Riqtit.Dog' }]} />, {
 		wrapper: listWrapper(),
 	});
 

@@ -1,4 +1,4 @@
-import { Field, FieldLabel, InputBox, Stack } from '@rocket.chat/fuselage';
+import { Field, FieldLabel, InputBox, Stack } from '@riqtit/fuselage';
 import { useFormContext } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 

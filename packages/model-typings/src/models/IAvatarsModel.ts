@@ -1,4 +1,4 @@
-import type { IAvatar, IContact, IUser } from '@rocket.chat/core-typings';
+import type { IAvatar, IContact, IUser } from '@riqtit/core-typings';
 import type { FindCursor, FindOptions } from 'mongodb';
 
 import type { IBaseUploadsModel } from './IBaseUploadsModel';

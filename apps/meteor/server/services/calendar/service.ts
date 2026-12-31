@@ -1,12 +1,12 @@
-import type { CalendarBatchOptions, CalendarBatchResult, ICalendarService } from '@rocket.chat/core-services';
-import { Presence, ServiceClassInternal, api } from '@rocket.chat/core-services';
-import type { CalendarEventSource, IUser, ICalendarEvent } from '@rocket.chat/core-typings';
-import { UserStatus } from '@rocket.chat/core-typings';
-import { cronJobs } from '@rocket.chat/cron';
+import type { CalendarBatchOptions, CalendarBatchResult, ICalendarService } from '@riqtit/core-services';
+import { Presence, ServiceClassInternal, api } from '@riqtit/core-services';
+import type { CalendarEventSource, IUser, ICalendarEvent } from '@riqtit/core-typings';
+import { UserStatus } from '@riqtit/core-typings';
+import { cronJobs } from '@riqtit/cron';
 import { License } from '../../ee-stubs/license';
-import { Logger } from '@rocket.chat/logger';
-import type { ImportedCalendarEvent, InsertionModel } from '@rocket.chat/model-typings';
-import { CalendarEvent, Users } from '@rocket.chat/models';
+import { Logger } from '@riqtit/logger';
+import type { ImportedCalendarEvent, InsertionModel } from '@riqtit/model-typings';
+import { CalendarEvent, Users } from '@riqtit/models';
 import type { UpdateResult, DeleteResult } from 'mongodb';
 
 import { getShiftedTime } from './utils/getShiftedTime';

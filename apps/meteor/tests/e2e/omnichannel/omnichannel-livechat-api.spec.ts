@@ -24,7 +24,7 @@ declare const window: Window & {
 	onChatStarted: boolean;
 	onChatEnded: boolean;
 
-	RocketChat: {
+	Riqtit: {
 		livechat: {
 			clearBusinessUnit: () => void;
 			clearDepartment: () => void;
@@ -104,47 +104,47 @@ test.describe('OC - Livechat API', () => {
 
 		test('OC - Livechat API - Open and Close widget', async () => {
 			await test.step('Expect widget to be visible after maximizeWidget()', async () => {
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.maximizeWidget());
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.maximizeWidget());
 
-				await expect(page.frameLocator('#rocketchat-iframe').getByText('Start chat')).toBeVisible();
+				await expect(page.frameLocator('#riqtit-iframe').getByText('Start chat')).toBeVisible();
 			});
 
 			await test.step('Expect widget not be visible after minimizeWidget()', async () => {
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.minimizeWidget());
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.minimizeWidget());
 
-				await expect(page.frameLocator('#rocketchat-iframe').getByText('Start chat')).not.toBeVisible();
+				await expect(page.frameLocator('#riqtit-iframe').getByText('Start chat')).not.toBeVisible();
 			});
 		});
 
 		test('OC - Livechat API - Show and Hide widget', async () => {
 			await test.step('Expect livechat button not be visible after minimizeWidget()', async () => {
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.hideWidget());
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.hideWidget());
 
-				await expect(page.frameLocator('#rocketchat-iframe').getByRole('button', { name: 'Rocket.Chat' })).not.toBeVisible();
+				await expect(page.frameLocator('#riqtit-iframe').getByRole('button', { name: 'Riqtit' })).not.toBeVisible();
 			});
 
 			await test.step('Expect livechat button to be visible after show()', async () => {
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.showWidget());
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.showWidget());
 
-				await expect(page.frameLocator('#rocketchat-iframe').getByRole('button', { name: 'Rocket.Chat' })).toBeVisible();
+				await expect(page.frameLocator('#riqtit-iframe').getByRole('button', { name: 'Riqtit' })).toBeVisible();
 			});
 		});
 
 		test('OC - Livechat API - setLanguage', async () => {
 			await test.step('Expect language to be pt-BR', async () => {
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.maximizeWidget());
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.maximizeWidget());
 
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.setLanguage('pt-BR'));
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.setLanguage('pt-BR'));
 
 				await expect(
-					page.frameLocator('#rocketchat-iframe').getByText('Por favor, conte-nos algumas informações para iniciarmos o chat'),
+					page.frameLocator('#riqtit-iframe').getByText('Por favor, conte-nos algumas informações para iniciarmos o chat'),
 				).toBeVisible();
 			});
 
 			await test.step('Expect language to be en', async () => {
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.setLanguage('en'));
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.setLanguage('en'));
 
-				await expect(page.frameLocator('#rocketchat-iframe').getByText('Please, tell us some information to start the chat')).toBeVisible();
+				await expect(page.frameLocator('#riqtit-iframe').getByText('Please, tell us some information to start the chat')).toBeVisible();
 			});
 		});
 
@@ -153,32 +153,32 @@ test.describe('OC - Livechat API', () => {
 
 			await test.step('Expect setTheme set color', async () => {
 				await poLiveChat.page.evaluate(() => {
-					window.RocketChat.livechat.maximizeWidget();
-					window.RocketChat.livechat.setTheme({ color: 'rgb(50, 50, 50)' });
+					window.Riqtit.livechat.maximizeWidget();
+					window.Riqtit.livechat.setTheme({ color: 'rgb(50, 50, 50)' });
 				});
 
-				await expect(page.frameLocator('#rocketchat-iframe').locator('header')).toHaveCSS('background-color', 'rgb(50, 50, 50)');
+				await expect(page.frameLocator('#riqtit-iframe').locator('header')).toHaveCSS('background-color', 'rgb(50, 50, 50)');
 			});
 
 			await test.step('Expect setTheme set fontColor', async () => {
 				await poLiveChat.page.evaluate(() => {
-					window.RocketChat.livechat.maximizeWidget();
-					window.RocketChat.livechat.setTheme({ fontColor: 'rgb(50, 50, 50)' });
+					window.Riqtit.livechat.maximizeWidget();
+					window.Riqtit.livechat.setTheme({ fontColor: 'rgb(50, 50, 50)' });
 				});
 
-				await expect(page.frameLocator('#rocketchat-iframe').locator('header')).toHaveCSS('color', 'rgb(50, 50, 50)');
+				await expect(page.frameLocator('#riqtit-iframe').locator('header')).toHaveCSS('color', 'rgb(50, 50, 50)');
 			});
 
 			await test.step('expect setTheme set hideExpandChat', async () => {
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.maximizeWidget());
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.maximizeWidget());
 
 				await expect(poLiveChat.btnExpandChat).toBeVisible();
 
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.setTheme({ hideExpandChat: true }));
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.setTheme({ hideExpandChat: true }));
 
 				await expect(poLiveChat.btnExpandChat).not.toBeVisible();
 
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.setTheme({ hideExpandChat: false }));
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.setTheme({ hideExpandChat: false }));
 
 				await expect(poLiveChat.btnExpandChat).toBeVisible();
 			});
@@ -186,34 +186,34 @@ test.describe('OC - Livechat API', () => {
 			// TODO: fix iconColor setTheme property
 			// await test.step('Expect setTheme set iconColor', async () => {
 			// 	await poLiveChat.page.evaluate(() => {
-			// 		window.RocketChat.livechat.maximizeWidget();
-			// 		window.RocketChat.livechat.setTheme({ iconColor: 'rgb(50, 50, 50)' });
+			// 		window.Riqtit.livechat.maximizeWidget();
+			// 		window.Riqtit.livechat.setTheme({ iconColor: 'rgb(50, 50, 50)' });
 			// 	});
 
-			// 	await expect(page.frameLocator('#rocketchat-iframe').locator('header')).toHaveCSS('color', 'rgb(50, 50, 50)');
+			// 	await expect(page.frameLocator('#riqtit-iframe').locator('header')).toHaveCSS('color', 'rgb(50, 50, 50)');
 			// });
 
 			await test.step('Expect setTheme set title', async () => {
 				await poLiveChat.page.evaluate(() => {
-					window.RocketChat.livechat.maximizeWidget();
-					window.RocketChat.livechat.setTheme({ title: 'CustomTitle' });
+					window.Riqtit.livechat.maximizeWidget();
+					window.Riqtit.livechat.setTheme({ title: 'CustomTitle' });
 				});
 
 				await poLiveChat.page.evaluate(
-					(registerGuestVisitor) => window.RocketChat.livechat.registerGuest(registerGuestVisitor),
+					(registerGuestVisitor) => window.Riqtit.livechat.registerGuest(registerGuestVisitor),
 					registerGuestVisitor,
 				);
 
-				await expect(page.frameLocator('#rocketchat-iframe').getByText('CustomTitle')).toBeVisible();
+				await expect(page.frameLocator('#riqtit-iframe').getByText('CustomTitle')).toBeVisible();
 			});
 
 			// await test.step('Expect setTheme set offlineTitle', async () => {
 			// 	await poLiveChat.page.evaluate(() => {
-			// 		window.RocketChat.livechat.maximizeWidget();
-			// 		window.RocketChat.livechat.setTheme({ offlineTitle: 'CustomOfflineTitle' });
+			// 		window.Riqtit.livechat.maximizeWidget();
+			// 		window.Riqtit.livechat.setTheme({ offlineTitle: 'CustomOfflineTitle' });
 			// 	});
 
-			// 	await expect(page.frameLocator('#rocketchat-iframe').getByText('CustomTitle')).toBeVisible();
+			// 	await expect(page.frameLocator('#riqtit-iframe').getByText('CustomTitle')).toBeVisible();
 			// });
 		});
 	});
@@ -322,22 +322,22 @@ test.describe('OC - Livechat API', () => {
 			});
 
 			test('OC - Livechat API - setBusinessUnit', async () => {
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.maximizeWidget());
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.maximizeWidget());
 				await expect(poLiveChat.selectDepartment.getByRole('option', { name: otherDepartment.data.name })).toHaveCount(1);
 
-				await poLiveChat.page.evaluate((unitId) => window.RocketChat.livechat.setBusinessUnit(unitId), unit.data._id);
+				await poLiveChat.page.evaluate((unitId) => window.Riqtit.livechat.setBusinessUnit(unitId), unit.data._id);
 
 				await expect(poLiveChat.selectDepartment.getByRole('option', { name: otherDepartment.data.name })).toHaveCount(0);
 				await expect(poLiveChat.selectDepartment.getByRole('option', { name: unitDepartment.data.name })).toHaveCount(1);
 			});
 
 			test('OC - Livechat API - clearBusinessUnit', async () => {
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.maximizeWidget());
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.maximizeWidget());
 				await expect(poLiveChat.selectDepartment.getByRole('option', { name: otherDepartment.data.name })).toHaveCount(1);
-				await poLiveChat.page.evaluate((unitId) => window.RocketChat.livechat.setBusinessUnit(unitId), unit.data._id);
+				await poLiveChat.page.evaluate((unitId) => window.Riqtit.livechat.setBusinessUnit(unitId), unit.data._id);
 				await expect(poLiveChat.selectDepartment.getByRole('option', { name: otherDepartment.data.name })).toHaveCount(0);
 
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.clearBusinessUnit());
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.clearBusinessUnit());
 
 				await expect(poLiveChat.selectDepartment.getByRole('option', { name: otherDepartment.data.name })).toHaveCount(1);
 			});
@@ -350,12 +350,12 @@ test.describe('OC - Livechat API', () => {
 			const visitor = createFakeVisitor();
 			const departmentA = departments[0].data;
 
-			await poLiveChat.page.evaluate((depId) => window.RocketChat.livechat.setDepartment(depId), departmentA._id);
-			await poLiveChat.page.evaluate(({ _id, username }) => window.RocketChat.livechat.setAgent({ _id, username }), {
+			await poLiveChat.page.evaluate((depId) => window.Riqtit.livechat.setDepartment(depId), departmentA._id);
+			await poLiveChat.page.evaluate(({ _id, username }) => window.Riqtit.livechat.setAgent({ _id, username }), {
 				_id: agent2.data._id,
 				username: agent2.data.username,
 			});
-			await poLiveChat.page.evaluate(() => window.RocketChat.livechat.maximizeWidget());
+			await poLiveChat.page.evaluate(() => window.Riqtit.livechat.maximizeWidget());
 			await poLiveChat.sendMessage(visitor, false);
 			await poLiveChat.onlineAgentMessage.fill('this_a_test_message_from_visitor');
 			await poLiveChat.btnSendMessageToOnlineAgent.click();
@@ -376,15 +376,15 @@ test.describe('OC - Livechat API', () => {
 			const registerGuestVisitor = createFakeVisitorRegistration();
 
 			try {
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.maximizeWidget());
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.maximizeWidget());
 				await poLiveChat.page.evaluate(
-					(registerGuestVisitor) => window.RocketChat.livechat.registerGuest(registerGuestVisitor),
+					(registerGuestVisitor) => window.Riqtit.livechat.registerGuest(registerGuestVisitor),
 					registerGuestVisitor,
 				);
-				await expect(page.frameLocator('#rocketchat-iframe').getByText('Start chat')).not.toBeVisible();
+				await expect(page.frameLocator('#riqtit-iframe').getByText('Start chat')).not.toBeVisible();
 
 				const customFieldResponse = page.waitForResponse('**/api/v1/livechat/custom.field');
-				await poLiveChat.page.evaluate((key) => window.RocketChat.livechat.setCustomField(key, 'custom-value'), customField._id);
+				await poLiveChat.page.evaluate((key) => window.Riqtit.livechat.setCustomField(key, 'custom-value'), customField._id);
 				await customFieldResponse;
 
 				const response = await api.get(`/livechat/visitor/${registerGuestVisitor.token}`);
@@ -412,9 +412,9 @@ test.describe('OC - Livechat API', () => {
 
 			try {
 				await poLiveChat.goto();
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.setParentUrl('http://localhost/integration-page'));
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.setParentUrl('http://localhost/integration-page'));
 
-				await expect(page.frameLocator('#rocketchat-iframe').getByText(triggerMessage)).toBeVisible();
+				await expect(page.frameLocator('#riqtit-iframe').getByText(triggerMessage)).toBeVisible();
 			} finally {
 				await api.delete(`/livechat/triggers/${trigger._id}`);
 			}
@@ -426,9 +426,9 @@ test.describe('OC - Livechat API', () => {
 			const departmentB = departments[1].data;
 			const registerGuestVisitor = createFakeVisitorRegistration({ department: departmentB._id });
 
-			await poLiveChat.page.evaluate(() => window.RocketChat.livechat.maximizeWidget());
+			await poLiveChat.page.evaluate(() => window.Riqtit.livechat.maximizeWidget());
 			await poLiveChat.page.evaluate(
-				(registerGuestVisitor) => window.RocketChat.livechat.registerGuest(registerGuestVisitor),
+				(registerGuestVisitor) => window.Riqtit.livechat.registerGuest(registerGuestVisitor),
 				registerGuestVisitor,
 			);
 			await expect(poLiveChat.onlineAgentMessage).toBeVisible();
@@ -436,7 +436,7 @@ test.describe('OC - Livechat API', () => {
 			const visitorResponse = page.waitForResponse(
 				(response) => response.url().endsWith('/api/v1/livechat/visitor') && response.request().postDataJSON()?.visitor?.department === '',
 			);
-			await poLiveChat.page.evaluate(() => window.RocketChat.livechat.clearDepartment());
+			await poLiveChat.page.evaluate(() => window.Riqtit.livechat.clearDepartment());
 			await visitorResponse;
 
 			await poLiveChat.onlineAgentMessage.fill('this_a_test_message_from_visitor');
@@ -467,15 +467,15 @@ test.describe('OC - Livechat API', () => {
 				});
 
 				// Start chat
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.maximizeWidget());
-				await expect(page.frameLocator('#rocketchat-iframe').getByText('Start chat')).toBeVisible();
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.maximizeWidget());
+				await expect(page.frameLocator('#riqtit-iframe').getByText('Start chat')).toBeVisible();
 
 				await poLiveChat.page.evaluate(
-					(registerGuestVisitor) => window.RocketChat.livechat.registerGuest(registerGuestVisitor),
+					(registerGuestVisitor) => window.Riqtit.livechat.registerGuest(registerGuestVisitor),
 					registerGuestVisitor,
 				);
 
-				await expect(page.frameLocator('#rocketchat-iframe').getByText('Start chat')).not.toBeVisible();
+				await expect(page.frameLocator('#riqtit-iframe').getByText('Start chat')).not.toBeVisible();
 
 				await poLiveChat.onlineAgentMessage.type('this_a_test_message_from_visitor');
 				await poLiveChat.btnSendMessageToOnlineAgent.click();
@@ -488,7 +488,7 @@ test.describe('OC - Livechat API', () => {
 				const depId = departmentB._id;
 
 				await test.step('Expect chat not be transferred', async () => {
-					await poLiveChat.page.evaluate((depId) => window.RocketChat.livechat.setDepartment(depId), depId);
+					await poLiveChat.page.evaluate((depId) => window.Riqtit.livechat.setDepartment(depId), depId);
 
 					await poAuxContext2.poHomeOmnichannel.navbar.searchInput.click();
 					await poAuxContext2.poHomeOmnichannel.navbar.typeSearch(registerGuestVisitor.name);
@@ -507,10 +507,10 @@ test.describe('OC - Livechat API', () => {
 
 				const depId = departmentB._id;
 
-				await poLiveChat.page.evaluate((depId) => window.RocketChat.livechat.setDepartment(depId), depId);
+				await poLiveChat.page.evaluate((depId) => window.Riqtit.livechat.setDepartment(depId), depId);
 
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.maximizeWidget());
-				await expect(page.frameLocator('#rocketchat-iframe').getByText('Start chat')).toBeVisible();
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.maximizeWidget());
+				await expect(page.frameLocator('#riqtit-iframe').getByText('Start chat')).toBeVisible();
 
 				await poLiveChat.sendMessage(registerGuestVisitor, false);
 
@@ -552,15 +552,15 @@ test.describe('OC - Livechat API', () => {
 				});
 
 				// Start chat
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.maximizeWidget());
-				await expect(page.frameLocator('#rocketchat-iframe').getByText('Start chat')).toBeVisible();
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.maximizeWidget());
+				await expect(page.frameLocator('#riqtit-iframe').getByText('Start chat')).toBeVisible();
 
 				await poLiveChat.page.evaluate(
-					(registerGuestVisitor) => window.RocketChat.livechat.registerGuest(registerGuestVisitor),
+					(registerGuestVisitor) => window.Riqtit.livechat.registerGuest(registerGuestVisitor),
 					registerGuestVisitor,
 				);
 
-				await expect(page.frameLocator('#rocketchat-iframe').getByText('Start chat')).not.toBeVisible();
+				await expect(page.frameLocator('#riqtit-iframe').getByText('Start chat')).not.toBeVisible();
 
 				await poLiveChat.onlineAgentMessage.type('this_a_test_message_from_visitor');
 				await poLiveChat.btnSendMessageToOnlineAgent.click();
@@ -573,7 +573,7 @@ test.describe('OC - Livechat API', () => {
 				const depId = departmentB._id;
 
 				await test.step('Expect chat to be transferred', async () => {
-					await poLiveChat.page.evaluate((depId) => window.RocketChat.livechat.transferChat(depId), depId);
+					await poLiveChat.page.evaluate((depId) => window.Riqtit.livechat.transferChat(depId), depId);
 
 					await poAuxContext2.poHomeOmnichannel.navbar.openChat(registerGuestVisitor.name);
 					await poAuxContext2.poHomeOmnichannel.navbar.typeSearch(registerGuestVisitor.name);
@@ -586,15 +586,15 @@ test.describe('OC - Livechat API', () => {
 			const registerGuestVisitor = createFakeVisitorRegistration();
 
 			await test.step('Expect registerGuest to create a valid guest', async () => {
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.maximizeWidget());
-				await expect(page.frameLocator('#rocketchat-iframe').getByText('Start chat')).toBeVisible();
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.maximizeWidget());
+				await expect(page.frameLocator('#riqtit-iframe').getByText('Start chat')).toBeVisible();
 
 				await poLiveChat.page.evaluate(
-					(registerGuestVisitor) => window.RocketChat.livechat.registerGuest(registerGuestVisitor),
+					(registerGuestVisitor) => window.Riqtit.livechat.registerGuest(registerGuestVisitor),
 					registerGuestVisitor,
 				);
 
-				await expect(page.frameLocator('#rocketchat-iframe').getByText('Start chat')).not.toBeVisible();
+				await expect(page.frameLocator('#riqtit-iframe').getByText('Start chat')).not.toBeVisible();
 
 				await poLiveChat.onlineAgentMessage.type('this_a_test_message_from_visitor');
 				await poLiveChat.btnSendMessageToOnlineAgent.click();
@@ -615,16 +615,16 @@ test.describe('OC - Livechat API', () => {
 
 				await new OmnichannelLiveChatEmbedded(pageContext).goto();
 
-				await pageContext.evaluate(() => window.RocketChat.livechat.maximizeWidget());
-				await expect(pageContext.frameLocator('#rocketchat-iframe').getByText('Start chat')).toBeVisible();
+				await pageContext.evaluate(() => window.Riqtit.livechat.maximizeWidget());
+				await expect(pageContext.frameLocator('#riqtit-iframe').getByText('Start chat')).toBeVisible();
 
 				await pageContext.evaluate(
-					(registerGuestVisitor) => window.RocketChat.livechat.registerGuest(registerGuestVisitor),
+					(registerGuestVisitor) => window.Riqtit.livechat.registerGuest(registerGuestVisitor),
 					registerGuestVisitor,
 				);
 
-				await expect(pageContext.frameLocator('#rocketchat-iframe').getByText('Start chat')).not.toBeVisible();
-				await expect(pageContext.frameLocator('#rocketchat-iframe').getByText('this_a_test_message_from_visitor')).toBeVisible();
+				await expect(pageContext.frameLocator('#riqtit-iframe').getByText('Start chat')).not.toBeVisible();
+				await expect(pageContext.frameLocator('#riqtit-iframe').getByText('this_a_test_message_from_visitor')).toBeVisible();
 			});
 		});
 
@@ -634,15 +634,15 @@ test.describe('OC - Livechat API', () => {
 			const registerGuestVisitor2 = createFakeVisitorRegistration();
 
 			await test.step('Expect registerGuest to create guest 1', async () => {
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.maximizeWidget());
-				await expect(poLiveChat.page.frameLocator('#rocketchat-iframe').getByText('Start chat')).toBeVisible();
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.maximizeWidget());
+				await expect(poLiveChat.page.frameLocator('#riqtit-iframe').getByText('Start chat')).toBeVisible();
 
 				await poLiveChat.page.evaluate(
-					(registerGuestVisitor1) => window.RocketChat.livechat.registerGuest(registerGuestVisitor1),
+					(registerGuestVisitor1) => window.Riqtit.livechat.registerGuest(registerGuestVisitor1),
 					registerGuestVisitor1,
 				);
 
-				await expect(poLiveChat.page.frameLocator('#rocketchat-iframe').getByText('Start chat')).not.toBeVisible();
+				await expect(poLiveChat.page.frameLocator('#riqtit-iframe').getByText('Start chat')).not.toBeVisible();
 
 				await poLiveChat.onlineAgentMessage.type('this_a_test_message_from_visitor_1');
 				await poLiveChat.btnSendMessageToOnlineAgent.click();
@@ -656,7 +656,7 @@ test.describe('OC - Livechat API', () => {
 
 			await test.step('Expect registerGuest to create guest 2', async () => {
 				await poLiveChat.page.evaluate(
-					(registerGuestVisitor2) => window.RocketChat.livechat.registerGuest(registerGuestVisitor2),
+					(registerGuestVisitor2) => window.Riqtit.livechat.registerGuest(registerGuestVisitor2),
 					registerGuestVisitor2,
 				);
 
@@ -664,11 +664,11 @@ test.describe('OC - Livechat API', () => {
 				await page.waitForResponse((response) => response.url().includes(`token=${registerGuestVisitor2.token}`));
 
 				await poLiveChat.page
-					.frameLocator('#rocketchat-iframe')
+					.frameLocator('#riqtit-iframe')
 					.getByText('this_a_test_message_from_visitor_1')
 					.waitFor({ state: 'hidden' });
 
-				await expect(poLiveChat.page.frameLocator('#rocketchat-iframe').getByText('Start chat')).not.toBeVisible();
+				await expect(poLiveChat.page.frameLocator('#riqtit-iframe').getByText('Start chat')).not.toBeVisible();
 
 				await poLiveChat.onlineAgentMessage.type('this_a_test_message_from_visitor_2');
 				await poLiveChat.btnSendMessageToOnlineAgent.click();
@@ -682,15 +682,15 @@ test.describe('OC - Livechat API', () => {
 			const registerGuestVisitor = createFakeVisitorRegistration();
 
 			await test.step('Expect registerGuest work with the same token, multiple times', async () => {
-				await poLiveChat.page.evaluate(() => window.RocketChat.livechat.maximizeWidget());
-				await expect(page.frameLocator('#rocketchat-iframe').getByText('Start chat')).toBeVisible();
+				await poLiveChat.page.evaluate(() => window.Riqtit.livechat.maximizeWidget());
+				await expect(page.frameLocator('#riqtit-iframe').getByText('Start chat')).toBeVisible();
 
 				await poLiveChat.page.evaluate(
-					(registerGuestVisitor) => window.RocketChat.livechat.registerGuest(registerGuestVisitor),
+					(registerGuestVisitor) => window.Riqtit.livechat.registerGuest(registerGuestVisitor),
 					registerGuestVisitor,
 				);
 
-				await expect(page.frameLocator('#rocketchat-iframe').getByText('Start chat')).not.toBeVisible();
+				await expect(page.frameLocator('#riqtit-iframe').getByText('Start chat')).not.toBeVisible();
 
 				await poLiveChat.onlineAgentMessage.fill('this_a_test_message_from_visitor');
 				await poLiveChat.btnSendMessageToOnlineAgent.click();
@@ -700,8 +700,8 @@ test.describe('OC - Livechat API', () => {
 				const visitorResponse = page.waitForResponse('**/api/v1/livechat/visitor');
 
 				await poLiveChat.page.evaluate((registerGuestVisitor) => {
-					window.RocketChat.livechat.registerGuest(registerGuestVisitor);
-					window.RocketChat.livechat.registerGuest(registerGuestVisitor);
+					window.Riqtit.livechat.registerGuest(registerGuestVisitor);
+					window.Riqtit.livechat.registerGuest(registerGuestVisitor);
 				}, registerGuestVisitor);
 
 				await visitorResponse;
@@ -718,15 +718,15 @@ test.describe('OC - Livechat API', () => {
 		test('OC - Livechat API - setGuestEmail', async () => {
 			const registerGuestVisitor = createFakeVisitorRegistration();
 			// Start chat
-			await poLiveChat.page.evaluate(() => window.RocketChat.livechat.maximizeWidget());
-			await expect(page.frameLocator('#rocketchat-iframe').getByText('Start chat')).toBeVisible();
+			await poLiveChat.page.evaluate(() => window.Riqtit.livechat.maximizeWidget());
+			await expect(page.frameLocator('#riqtit-iframe').getByText('Start chat')).toBeVisible();
 
 			await poLiveChat.page.evaluate(
-				(registerGuestVisitor) => window.RocketChat.livechat.registerGuest(registerGuestVisitor),
+				(registerGuestVisitor) => window.Riqtit.livechat.registerGuest(registerGuestVisitor),
 				registerGuestVisitor,
 			);
 
-			await expect(page.frameLocator('#rocketchat-iframe').getByText('Start chat')).not.toBeVisible();
+			await expect(page.frameLocator('#riqtit-iframe').getByText('Start chat')).not.toBeVisible();
 
 			await poLiveChat.onlineAgentMessage.fill('this_a_test_message_from_visitor');
 			await poLiveChat.btnSendMessageToOnlineAgent.click();
@@ -738,7 +738,7 @@ test.describe('OC - Livechat API', () => {
 						response.request().postDataJSON()?.visitor?.email === `changed${registerGuestVisitor.email}`,
 				);
 				await poLiveChat.page.evaluate(
-					(registerGuestVisitor) => window.RocketChat.livechat.setGuestEmail(`changed${registerGuestVisitor.email}`),
+					(registerGuestVisitor) => window.Riqtit.livechat.setGuestEmail(`changed${registerGuestVisitor.email}`),
 					registerGuestVisitor,
 				);
 				await visitorResponse;
@@ -757,15 +757,15 @@ test.describe('OC - Livechat API', () => {
 		test('OC - Livechat API - setGuestName', async () => {
 			const registerGuestVisitor = createFakeVisitorRegistration();
 			// Start chat
-			await poLiveChat.page.evaluate(() => window.RocketChat.livechat.maximizeWidget());
-			await expect(page.frameLocator('#rocketchat-iframe').getByText('Start chat')).toBeVisible();
+			await poLiveChat.page.evaluate(() => window.Riqtit.livechat.maximizeWidget());
+			await expect(page.frameLocator('#riqtit-iframe').getByText('Start chat')).toBeVisible();
 
 			await poLiveChat.page.evaluate(
-				(registerGuestVisitor) => window.RocketChat.livechat.registerGuest(registerGuestVisitor),
+				(registerGuestVisitor) => window.Riqtit.livechat.registerGuest(registerGuestVisitor),
 				registerGuestVisitor,
 			);
 
-			await expect(page.frameLocator('#rocketchat-iframe').getByText('Start chat')).not.toBeVisible();
+			await expect(page.frameLocator('#riqtit-iframe').getByText('Start chat')).not.toBeVisible();
 
 			await poLiveChat.onlineAgentMessage.type('this_a_test_message_from_visitor');
 			await poLiveChat.btnSendMessageToOnlineAgent.click();
@@ -774,7 +774,7 @@ test.describe('OC - Livechat API', () => {
 
 			await test.step('Expect setGuestEmail to change a guest email', async () => {
 				await poLiveChat.page.evaluate(
-					(registerGuestVisitor) => window.RocketChat.livechat.setGuestName(`changed${registerGuestVisitor.name}`),
+					(registerGuestVisitor) => window.Riqtit.livechat.setGuestName(`changed${registerGuestVisitor.name}`),
 					registerGuestVisitor,
 				);
 			});
@@ -788,14 +788,14 @@ test.describe('OC - Livechat API', () => {
 			const registerGuestVisitor = createFakeVisitorRegistration();
 
 			// Register guest and send a message
-			await poLiveChat.page.evaluate(() => window.RocketChat.livechat.maximizeWidget());
+			await poLiveChat.page.evaluate(() => window.Riqtit.livechat.maximizeWidget());
 
 			await poLiveChat.page.evaluate(
-				(registerGuestVisitor) => window.RocketChat.livechat.registerGuest(registerGuestVisitor),
+				(registerGuestVisitor) => window.Riqtit.livechat.registerGuest(registerGuestVisitor),
 				registerGuestVisitor,
 			);
 
-			await expect(page.frameLocator('#rocketchat-iframe').getByText('Start chat')).not.toBeVisible();
+			await expect(page.frameLocator('#riqtit-iframe').getByText('Start chat')).not.toBeVisible();
 
 			await poLiveChat.onlineAgentMessage.type('this_a_test_message_from_visitor');
 			await poLiveChat.btnSendMessageToOnlineAgent.click();
@@ -805,16 +805,16 @@ test.describe('OC - Livechat API', () => {
 
 				await new OmnichannelLiveChatEmbedded(pageContext).goto();
 
-				await pageContext.evaluate(() => window.RocketChat.livechat.maximizeWidget());
-				await expect(pageContext.frameLocator('#rocketchat-iframe').getByText('Start chat')).toBeVisible();
+				await pageContext.evaluate(() => window.Riqtit.livechat.maximizeWidget());
+				await expect(pageContext.frameLocator('#riqtit-iframe').getByText('Start chat')).toBeVisible();
 
 				await pageContext.evaluate(
-					(registerGuestVisitor) => window.RocketChat.livechat.setGuestToken(registerGuestVisitor.token),
+					(registerGuestVisitor) => window.Riqtit.livechat.setGuestToken(registerGuestVisitor.token),
 					registerGuestVisitor,
 				);
 
-				await expect(pageContext.frameLocator('#rocketchat-iframe').getByText('Start chat')).not.toBeVisible();
-				await expect(pageContext.frameLocator('#rocketchat-iframe').getByText('this_a_test_message_from_visitor')).toBeVisible();
+				await expect(pageContext.frameLocator('#riqtit-iframe').getByText('Start chat')).not.toBeVisible();
+				await expect(pageContext.frameLocator('#riqtit-iframe').getByText('this_a_test_message_from_visitor')).toBeVisible();
 			});
 		});
 	});
@@ -866,11 +866,11 @@ test.describe('OC - Livechat API', () => {
 				await poLiveChat.page.evaluate(
 					() =>
 						new Promise((resolve: (value?: unknown) => void) => {
-							window.RocketChat.livechat.onChatMaximized(() => {
+							window.Riqtit.livechat.onChatMaximized(() => {
 								resolve();
 							});
 
-							window.RocketChat.livechat.maximizeWidget();
+							window.Riqtit.livechat.maximizeWidget();
 						}),
 				);
 			});
@@ -879,11 +879,11 @@ test.describe('OC - Livechat API', () => {
 				await poLiveChat.page.evaluate(
 					() =>
 						new Promise((resolve: (value?: unknown) => void) => {
-							window.RocketChat.livechat.onChatMinimized(() => {
+							window.Riqtit.livechat.onChatMinimized(() => {
 								resolve();
 							});
 
-							window.RocketChat.livechat.minimizeWidget();
+							window.Riqtit.livechat.minimizeWidget();
 						}),
 				);
 			});
@@ -896,7 +896,7 @@ test.describe('OC - Livechat API', () => {
 				const watchForTrigger = page.waitForFunction(() => window.onChatStarted === true);
 
 				await poLiveChat.page.evaluate(() =>
-					window.RocketChat.livechat.onChatStarted(() => {
+					window.Riqtit.livechat.onChatStarted(() => {
 						window.onChatStarted = true;
 					}),
 				);
@@ -913,7 +913,7 @@ test.describe('OC - Livechat API', () => {
 				const watchForTrigger = page.waitForFunction(() => window.onChatEnded === true);
 
 				await poLiveChat.page.evaluate(() =>
-					window.RocketChat.livechat.onChatEnded(() => {
+					window.Riqtit.livechat.onChatEnded(() => {
 						window.onChatEnded = true;
 					}),
 				);
@@ -931,7 +931,7 @@ test.describe('OC - Livechat API', () => {
 				const watchForTrigger = page.waitForFunction(() => window.onPrechatFormSubmit === true);
 
 				await poLiveChat.page.evaluate(() =>
-					window.RocketChat.livechat.onPrechatFormSubmit(() => {
+					window.Riqtit.livechat.onPrechatFormSubmit(() => {
 						window.onPrechatFormSubmit = true;
 					}),
 				);
@@ -948,7 +948,7 @@ test.describe('OC - Livechat API', () => {
 				const watchForTrigger = page.waitForFunction(() => window.onAssignAgent === true);
 
 				await poLiveChat.page.evaluate(() =>
-					window.RocketChat.livechat.onAssignAgent(() => {
+					window.Riqtit.livechat.onAssignAgent(() => {
 						window.onAssignAgent = true;
 					}),
 				);
@@ -971,7 +971,7 @@ test.describe('OC - Livechat API', () => {
 			const watchForTrigger = page.waitForFunction(() => window.onAgentStatusChange === true);
 
 			await poLiveChat.page.evaluate(() =>
-				window.RocketChat.livechat.onAgentStatusChange(() => {
+				window.Riqtit.livechat.onAgentStatusChange(() => {
 					window.onAgentStatusChange = true;
 				}),
 			);
@@ -993,7 +993,7 @@ test.describe('OC - Livechat API', () => {
 			await poLiveChat.page.reload();
 
 			await poLiveChat.page.evaluate(() =>
-				window.RocketChat.livechat.onOfflineFormSubmit(() => {
+				window.Riqtit.livechat.onOfflineFormSubmit(() => {
 					window.onOfflineFormSubmit = true;
 				}),
 			);
@@ -1009,11 +1009,11 @@ test.describe('OC - Livechat API', () => {
 				await poLiveChat.page.evaluate(
 					() =>
 						new Promise((resolve: (value?: unknown) => void) => {
-							window.RocketChat.livechat.onWidgetHidden(() => {
+							window.Riqtit.livechat.onWidgetHidden(() => {
 								resolve();
 							});
 
-							window.RocketChat.livechat.hideWidget();
+							window.Riqtit.livechat.hideWidget();
 						}),
 				);
 			});
@@ -1022,11 +1022,11 @@ test.describe('OC - Livechat API', () => {
 				await poLiveChat.page.evaluate(
 					() =>
 						new Promise((resolve: (value?: unknown) => void) => {
-							window.RocketChat.livechat.onWidgetShown(() => {
+							window.Riqtit.livechat.onWidgetShown(() => {
 								resolve();
 							});
 
-							window.RocketChat.livechat.showWidget();
+							window.Riqtit.livechat.showWidget();
 						}),
 				);
 			});

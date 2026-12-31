@@ -1,8 +1,8 @@
 import crypto from 'node:crypto';
 
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IDirectoryChannelResult, IDirectoryUserResult, IRoom, IUser } from '@rocket.chat/core-typings';
-import { Settings, Users, WorkspaceCredentials } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IDirectoryChannelResult, IDirectoryUserResult, IRoom, IUser } from '@riqtit/core-typings';
+import { Settings, Users, WorkspaceCredentials } from '@riqtit/models';
 import {
 	ajv,
 	isDirectoryProps,
@@ -17,9 +17,9 @@ import {
 	validateBadRequestErrorResponse,
 	validateForbiddenErrorResponse,
 	validateUnauthorizedErrorResponse,
-} from '@rocket.chat/rest-typings';
-import type { MeApiSuccessResponse } from '@rocket.chat/rest-typings';
-import { escapeHTML } from '@rocket.chat/tools';
+} from '@riqtit/rest-typings';
+import type { MeApiSuccessResponse } from '@riqtit/rest-typings';
+import { escapeHTML } from '@riqtit/tools';
 import EJSON from 'ejson';
 import { Meteor } from 'meteor/meteor';
 
@@ -550,7 +550,7 @@ API.v1.get(
  *                $ref: '#/components/schemas/ApiFailureV1'
  */
 
-declare module '@rocket.chat/rest-typings' {
+declare module '@riqtit/rest-typings' {
 	interface Endpoints {
 		'method.call/:method': {
 			POST: (params: { method: string; args: any[] }) => any;

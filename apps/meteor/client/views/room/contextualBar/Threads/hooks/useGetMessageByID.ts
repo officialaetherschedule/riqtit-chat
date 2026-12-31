@@ -1,5 +1,5 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import type { IMessage } from '@riqtit/core-typings';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useCallback } from 'react';
 
 import { onClientMessageReceived } from '../../../../../lib/onClientMessageReceived';

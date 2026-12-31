@@ -1,4 +1,4 @@
-import { getTimezoneNames } from '@rocket.chat/tools';
+import { getTimezoneNames } from '@riqtit/tools';
 import { useMemo } from 'react';
 
 export const useTimezoneNameList = (): string[] =>

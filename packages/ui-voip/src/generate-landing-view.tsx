@@ -22,7 +22,7 @@ g.document = jsdomWindow.document;
 g.addEventListener = jsdomWindow.addEventListener.bind(jsdomWindow);
 
 // 2. Redirect all React-family CJS requires to this repo's copy.
-//    When @rocket.chat/fuselage is symlinked from a separate dev repo it has its own
+//    When @riqtit/fuselage is symlinked from a separate dev repo it has its own
 //    node_modules/react, which creates a second React instance and breaks hook calls.
 //    Module._resolveFilename runs before the module cache lookup, so this forces every
 //    require('react') — including fuselage's internal ones — to resolve to the same file.
@@ -45,18 +45,18 @@ const { renderToStaticMarkup } = require('react-dom/server') as typeof import('r
 const { flushSync } = require('react-dom') as typeof import('react-dom');
 const { createRoot } = require('react-dom/client') as typeof import('react-dom/client');
 const { States, StatesIcon, StatesSubtitle, StatesTitle, PaletteStyleTag } =
-	require('@rocket.chat/fuselage') as typeof import('@rocket.chat/fuselage');
+	require('@riqtit/fuselage') as typeof import('@riqtit/fuselage');
 
-const fuselageCssPath = require.resolve('@rocket.chat/fuselage/dist/fuselage.css');
+const fuselageCssPath = require.resolve('@riqtit/fuselage/dist/fuselage.css');
 
-// 4. Embed the RocketChat icon font as a base64 data URI.
-//    fuselage.css sets font-family:RocketChat on .rcx-icon but does not include the
-//    @font-face declaration — that lives in @rocket.chat/icons. Inlining the woff2
+// 4. Embed the Riqtit icon font as a base64 data URI.
+//    fuselage.css sets font-family:Riqtit on .rcx-icon but does not include the
+//    @font-face declaration — that lives in @riqtit/icons. Inlining the woff2
 //    makes the HTML fully self-contained with no external font file dependencies.
-const iconFontPath = require.resolve('@rocket.chat/icons/dist/font/rocketchat.woff2');
+const iconFontPath = require.resolve('@riqtit/icons/dist/font/riqtit.woff2');
 const iconFontBase64 = readFileSync(iconFontPath).toString('base64');
 const iconFontCss = `@font-face {
-  font-family: 'RocketChat';
+  font-family: 'Riqtit';
   font-weight: 400;
   font-style: normal;
   font-display: auto;
@@ -110,7 +110,7 @@ function LandingView() {
 
 const body = renderToStaticMarkup(<LandingView />);
 
-// In browser mode (jsdom present), @rocket.chat/css-in-js inserts generated styles
+// In browser mode (jsdom present), @riqtit/css-in-js inserts generated styles
 // into document.head via attachRules. Collect them now so we can inline them.
 // Read the CSSOM rather than the text: in production builds rules are added with insertRule.
 const dynamicStyles = Array.from(jsdomWindow.document.head.querySelectorAll('style'))

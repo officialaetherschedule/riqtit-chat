@@ -1,17 +1,17 @@
-# `@rocket.chat/mp3-encoder`
+# `@riqtit/mp3-encoder`
 
 > A LAME-based MP3 encoder that runs as a web worker.
 
-[![npm](https://img.shields.io/npm/v/@rocket.chat/mp3-encoder?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/mp3-encoder) [![downloads](https://img.shields.io/npm/dw/@rocket.chat/mp3-encoder?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/mp3-encoder)
+[![npm](https://img.shields.io/npm/v/@riqtit/mp3-encoder?style=flat-square)](https://www.npmjs.com/package/@riqtit/mp3-encoder) [![downloads](https://img.shields.io/npm/dw/@riqtit/mp3-encoder?style=flat-square)](https://www.npmjs.com/package/@riqtit/mp3-encoder)
 
-This package is a web worker script that encodes raw audio samples into an MP3 stream. It is a TypeScript port of the LAME encoder, so it needs no native code or WebAssembly. Rocket.Chat uses it to encode voice messages recorded in the browser.
+This package is a web worker script that encodes raw audio samples into an MP3 stream. It is a TypeScript port of the LAME encoder, so it needs no native code or WebAssembly. Riqtit uses it to encode voice messages recorded in the browser.
 
 The package has no exports. You load its built file as a worker and talk to it with `postMessage`.
 
 ## Installation
 
 ```sh
-npm install @rocket.chat/mp3-encoder
+npm install @riqtit/mp3-encoder
 ```
 
 There are no dependencies. The worker script is published as `dist/index.js`, a classic script suitable for `new Worker(url)`.
@@ -20,7 +20,7 @@ There are no dependencies. The worker script is published as `dist/index.js`, a 
 
 ### Serving the worker
 
-Copy or link `node_modules/@rocket.chat/mp3-encoder/dist/index.js` to a path your app serves as a static file, then start a worker from it:
+Copy or link `node_modules/@riqtit/mp3-encoder/dist/index.js` to a path your app serves as a static file, then start a worker from it:
 
 ```ts
 const worker = new Worker('/workers/mp3-encoder/index.js');
@@ -81,19 +81,19 @@ Each `encode` message is treated as a single channel. Mix multi-channel audio do
 
 ## Development
 
-This package lives in the [Rocket.Chat monorepo](https://github.com/RocketChat/Rocket.Chat/tree/develop/packages/mp3-encoder). From the repository root:
+This package lives in the [Riqtit monorepo](https://github.com/officialaetherschedule/riqtit-chat/tree/develop/packages/mp3-encoder). From the repository root:
 
 ```sh
-yarn workspace @rocket.chat/mp3-encoder build
-yarn workspace @rocket.chat/mp3-encoder start
-yarn workspace @rocket.chat/mp3-encoder testunit
-yarn workspace @rocket.chat/mp3-encoder lint
-yarn workspace @rocket.chat/mp3-encoder lint:fix
-yarn workspace @rocket.chat/mp3-encoder typecheck
+yarn workspace @riqtit/mp3-encoder build
+yarn workspace @riqtit/mp3-encoder start
+yarn workspace @riqtit/mp3-encoder testunit
+yarn workspace @riqtit/mp3-encoder lint
+yarn workspace @riqtit/mp3-encoder lint:fix
+yarn workspace @riqtit/mp3-encoder typecheck
 ```
 
 `build` bundles the worker with Rollup; `start` rebuilds on change. The tests encode the WAV files in `testdata/` and compare the result with a known hash, so a change to the encoder that alters its output fails them.
 
 ## License
 
-MIT — see [LICENSE](https://github.com/RocketChat/Rocket.Chat/blob/develop/LICENSE).
+MIT — see [LICENSE](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/LICENSE).

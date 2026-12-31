@@ -1,5 +1,5 @@
-import colors from '@rocket.chat/fuselage-tokens/dist/colors.json';
-import { List, DarkModeProvider, ListItem } from '@rocket.chat/layout';
+import colors from '@riqtit/fuselage-tokens/dist/colors.json';
+import { List, DarkModeProvider, ListItem } from '@riqtit/layout';
 import { useMemo } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { useTranslation } from 'react-i18next';

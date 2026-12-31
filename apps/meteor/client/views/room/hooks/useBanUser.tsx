@@ -1,6 +1,6 @@
-import { escapeHTML } from '@rocket.chat/tools';
-import { GenericModal } from '@rocket.chat/ui-client';
-import { useSetModal, useToastMessageDispatch, useUserRoom, useEndpoint } from '@rocket.chat/ui-contexts';
+import { escapeHTML } from '@riqtit/tools';
+import { GenericModal } from '@riqtit/ui-client';
+import { useSetModal, useToastMessageDispatch, useUserRoom, useEndpoint } from '@riqtit/ui-contexts';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { useCallback } from 'react';
 import { useTranslation } from 'react-i18next';

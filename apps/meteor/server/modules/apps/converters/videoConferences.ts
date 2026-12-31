@@ -1,6 +1,6 @@
-import type { IAppVideoConferencesConverter, AppsVideoConference } from '@rocket.chat/apps';
-import { VideoConf } from '@rocket.chat/core-services';
-import type { VideoConference } from '@rocket.chat/core-typings';
+import type { IAppVideoConferencesConverter, AppsVideoConference } from '@riqtit/apps';
+import { VideoConf } from '@riqtit/core-services';
+import type { VideoConference } from '@riqtit/core-typings';
 import * as z from 'zod';
 
 import { VideoConferenceCodec } from './codecs';

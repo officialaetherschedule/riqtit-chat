@@ -1,7 +1,7 @@
-import type { IVideoConferenceUser, Serialized } from '@rocket.chat/core-typings';
-import { getUserDisplayName } from '@rocket.chat/core-typings';
-import { Avatar, Box, Icon } from '@rocket.chat/fuselage';
-import { useUserAvatarPath } from '@rocket.chat/ui-contexts';
+import type { IVideoConferenceUser, Serialized } from '@riqtit/core-typings';
+import { getUserDisplayName } from '@riqtit/core-typings';
+import { Avatar, Box, Icon } from '@riqtit/fuselage';
+import { useUserAvatarPath } from '@riqtit/ui-contexts';
 import { memo } from 'react';
 
 const MAX_USERS = 3;

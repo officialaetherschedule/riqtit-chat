@@ -1,5 +1,5 @@
-import type { IImport } from '@rocket.chat/core-typings';
-import type { IImportsModel } from '@rocket.chat/model-typings';
+import type { IImport } from '@riqtit/core-typings';
+import type { IImportsModel } from '@riqtit/model-typings';
 import type { Db, Document, UpdateResult, IndexDescription } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';

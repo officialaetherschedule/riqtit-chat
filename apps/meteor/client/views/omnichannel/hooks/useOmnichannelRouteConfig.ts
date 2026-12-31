@@ -1,4 +1,4 @@
-import type { OmichannelRoutingConfig } from '@rocket.chat/core-typings';
+import type { OmichannelRoutingConfig } from '@riqtit/core-typings';
 
 import { useOmnichannel } from './useOmnichannel';
 

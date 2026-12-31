@@ -1,7 +1,7 @@
 import { describe, it } from 'node:test';
 
-import type { ISetting } from '@rocket.chat/core-typings';
-import type { Settings } from '@rocket.chat/models';
+import type { ISetting } from '@riqtit/core-typings';
+import type { Settings } from '@riqtit/models';
 import { expect, spy } from 'chai';
 
 import { CachedSettings } from './CachedSettings';

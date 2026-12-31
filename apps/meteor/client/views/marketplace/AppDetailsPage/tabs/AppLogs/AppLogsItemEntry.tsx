@@ -1,5 +1,5 @@
-import type { ILogItem } from '@rocket.chat/core-typings';
-import { Text } from '@rocket.chat/fuselage';
+import type { ILogItem } from '@riqtit/core-typings';
+import { Text } from '@riqtit/fuselage';
 import DOMPurify from 'dompurify';
 
 import RichContent from '../../../../../components/RichContent';

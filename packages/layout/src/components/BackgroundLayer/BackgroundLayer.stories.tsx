@@ -1,4 +1,4 @@
-import { Tile } from '@rocket.chat/fuselage';
+import { Tile } from '@riqtit/fuselage';
 import type { StoryFn, Meta } from '@storybook/react-webpack5';
 
 import BackgroundLayer from './BackgroundLayer';

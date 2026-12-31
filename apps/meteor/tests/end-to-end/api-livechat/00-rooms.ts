@@ -3,7 +3,7 @@ import { after, afterEach, before, describe, it } from 'node:test';
 import path from 'path';
 
 import { faker } from '@faker-js/faker';
-import type { Credentials } from '@rocket.chat/api-client';
+import type { Credentials } from '@riqtit/api-client';
 import type {
 	IOmnichannelRoom,
 	ILivechatVisitor,
@@ -13,8 +13,8 @@ import type {
 	ISubscription,
 	IOmnichannelBusinessUnit,
 	IUser,
-} from '@rocket.chat/core-typings';
-import { LivechatPriorityWeight } from '@rocket.chat/core-typings';
+} from '@riqtit/core-typings';
+import { LivechatPriorityWeight } from '@riqtit/core-typings';
 import { expect } from 'chai';
 import type { Response } from 'supertest';
 
@@ -364,7 +364,7 @@ describe('LIVECHAT - rooms', () => {
 					'open': true,
 					'createdAt': '{"start":"2018-01-26T00:11:22.345Z","end":"2018-01-26T00:11:22.345Z"}',
 					'closedAt': '{"start":"2018-01-26T00:11:22.345Z","end":"2018-01-26T00:11:22.345Z"}',
-					'tags[]': 'rocket',
+					'tags[]': 'riqtit',
 					'customFields': '{ "docId": "031041" }',
 					'count': 3,
 					'offset': 1,

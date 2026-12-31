@@ -1,4 +1,4 @@
-import { useBreakpoints } from '@rocket.chat/fuselage-hooks';
+import { useBreakpoints } from '@riqtit/fuselage-hooks';
 
 export const useCompactMode = () => {
 	const breakpoint = useBreakpoints();

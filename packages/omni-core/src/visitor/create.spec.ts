@@ -1,16 +1,16 @@
-import { UserStatus } from '@rocket.chat/core-typings';
-import { mockModel } from '@rocket.chat/models/testing';
-import { validateEmail } from '@rocket.chat/tools';
+import { UserStatus } from '@riqtit/core-typings';
+import { mockModel } from '@riqtit/models/testing';
+import { validateEmail } from '@riqtit/tools';
 
 import { registerGuest } from './create';
 
 // Mock the validateEmail function
-jest.mock('@rocket.chat/tools', () => ({
+jest.mock('@riqtit/tools', () => ({
 	validateEmail: jest.fn(),
 }));
 
 // Mock the Logger
-jest.mock('@rocket.chat/logger', () => ({
+jest.mock('@riqtit/logger', () => ({
 	Logger: jest.fn().mockImplementation(() => ({
 		debug: jest.fn(),
 	})),

@@ -1,5 +1,5 @@
-import type { IRoom, ISubscription } from '@rocket.chat/core-typings';
-import { usePermission, useSetting } from '@rocket.chat/ui-contexts';
+import type { IRoom, ISubscription } from '@riqtit/core-typings';
+import { usePermission, useSetting } from '@riqtit/ui-contexts';
 
 import { canPreviewRoom } from '../lib/canPreviewRoom';
 

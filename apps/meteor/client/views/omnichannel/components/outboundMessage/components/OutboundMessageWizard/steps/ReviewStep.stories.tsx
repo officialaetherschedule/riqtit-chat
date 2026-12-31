@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import { WizardContext, StepsLinkedList } from '@rocket.chat/ui-client';
+import { Box } from '@riqtit/fuselage';
+import { WizardContext, StepsLinkedList } from '@riqtit/ui-client';
 import type { Meta, StoryObj } from '@storybook/react';
 
 import ReviewStep from './ReviewStep';
@@ -46,7 +46,7 @@ export const Default: Story = {
 		contactName: 'Jane Smith',
 		agentUsername: 'johndoe',
 		departmentName: 'Support',
-		providerName: 'Rocket.Chat',
+		providerName: 'Riqtit',
 		providerType: 'phone',
 		sender: '+1234567890',
 		recipient: '+0987654321',

@@ -1,4 +1,4 @@
-import type { Option, OptionGroup } from '@rocket.chat/ui-kit';
+import type { Option, OptionGroup } from '@riqtit/ui-kit';
 
 import type { IUIKitSurface } from './IUIKitSurface';
 

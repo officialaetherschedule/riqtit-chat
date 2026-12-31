@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Fails when a file has more rocket.chat/spacing-scale violations than baseline.json allows,
+// Fails when a file has more riqtit/spacing-scale violations than baseline.json allows,
 // or fewer (a stale entry), so the baseline only ever shrinks.
 //
 // Usage: node scripts/spacing-scale/check.mjs [--prune | --suppress-all]
@@ -14,7 +14,7 @@ import { fileURLToPath } from 'node:url';
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '../..');
 const baselinePath = join(here, 'baseline.json');
-const RULE = 'rocket.chat(spacing-scale)';
+const RULE = 'riqtit(spacing-scale)';
 
 const lint = () => {
 	const { ignorePatterns } = JSON.parse(readFileSync(join(root, '.oxlintrc.json'), 'utf8'));

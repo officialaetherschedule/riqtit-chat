@@ -1,4 +1,4 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
 
 import { notificationManager } from '../../../lib/notificationManager';
 

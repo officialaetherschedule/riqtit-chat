@@ -1,4 +1,4 @@
-import { Box } from '@rocket.chat/fuselage';
+import { Box } from '@riqtit/fuselage';
 import type { StoryObj, Meta } from '@storybook/react';
 
 import Item from './Item';
@@ -25,11 +25,11 @@ export const Default: StoryObj<typeof Item> = {
 			_id: 'test',
 			_updatedAt: new Date(),
 			createdBy: {
-				_id: 'rocket.cat',
-				username: 'rocket.cat',
+				_id: 'riqtit.bot',
+				username: 'riqtit.bot',
 			},
 			departmentName: '',
-			userId: 'rocket.cat',
+			userId: 'riqtit.bot',
 			departmentId: '',
 		},
 	},

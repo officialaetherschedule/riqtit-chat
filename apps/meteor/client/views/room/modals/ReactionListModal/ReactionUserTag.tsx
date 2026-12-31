@@ -1,4 +1,4 @@
-import { Box, Tag } from '@rocket.chat/fuselage';
+import { Box, Tag } from '@riqtit/fuselage';
 
 export type ReactionUserTagProps = { displayName: string };
 

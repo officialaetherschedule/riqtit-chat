@@ -1,5 +1,5 @@
-import { Box, Field, FieldLabel, FieldRow, Select } from '@rocket.chat/fuselage';
-import { useStableCallback, useLocalStorage } from '@rocket.chat/fuselage-hooks';
+import { Box, Field, FieldLabel, FieldRow, Select } from '@riqtit/fuselage';
+import { useStableCallback, useLocalStorage } from '@riqtit/fuselage-hooks';
 import type { Dispatch, FormEvent, Key, SetStateAction } from 'react';
 import { useEffect, useId } from 'react';
 import { useTranslation } from 'react-i18next';

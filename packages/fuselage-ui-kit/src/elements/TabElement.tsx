@@ -1,5 +1,5 @@
-import { TabsItem } from '@rocket.chat/fuselage';
-import * as UiKit from '@rocket.chat/ui-kit';
+import { TabsItem } from '@riqtit/fuselage';
+import * as UiKit from '@riqtit/ui-kit';
 import type { Dispatch } from 'react';
 
 import { useUiKitState } from '../hooks/useUiKitState';

@@ -1,7 +1,7 @@
 import type { GetSignedUrlConfig } from '@google-cloud/storage';
 import { Storage } from '@google-cloud/storage';
-import type { IUpload } from '@rocket.chat/core-typings';
-import { Random } from '@rocket.chat/random';
+import type { IUpload } from '@riqtit/core-typings';
+import { Random } from '@riqtit/random';
 
 import { UploadFS } from '../../../../../ufs';
 import type { StoreOptions } from '../../../../../ufs/ufs-store';

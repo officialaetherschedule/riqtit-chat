@@ -1,5 +1,5 @@
-import { States, StatesIcon, StatesTitle, StatesSubtitle, StatesActions, StatesAction, Icon } from '@rocket.chat/fuselage';
-import { CopyErrorReportAction } from '@rocket.chat/ui-client';
+import { States, StatesIcon, StatesTitle, StatesSubtitle, StatesActions, StatesAction, Icon } from '@riqtit/fuselage';
+import { CopyErrorReportAction } from '@riqtit/ui-client';
 import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 

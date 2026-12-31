@@ -1,5 +1,5 @@
-import { ButtonGroup, IconButton, Stack, Text } from '@rocket.chat/fuselage';
-import { useClipboardWithToast } from '@rocket.chat/ui-client';
+import { ButtonGroup, IconButton, Stack, Text } from '@riqtit/fuselage';
+import { useClipboardWithToast } from '@riqtit/ui-client';
 import type { ComponentProps } from 'react';
 import { useTranslation } from 'react-i18next';
 

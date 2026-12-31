@@ -1,5 +1,5 @@
 {
-	"name": "@rocket.chat/peggy-loader",
+	"name": "@riqtit/peggy-loader",
 	"version": "0.32.0",
 	"description": "Peggy loader for webpack",
 	"type": "module",
@@ -14,19 +14,19 @@
 		"loader",
 		"webpack"
 	],
-	"homepage": "https://github.com/RocketChat/Rocket.Chat#readme",
+	"homepage": "https://github.com/officialaetherschedule/riqtit-chat#readme",
 	"bugs": {
-		"url": "https://github.com/RocketChat/Rocket.Chat/issues"
+		"url": "https://github.com/officialaetherschedule/riqtit-chat/issues"
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/RocketChat/Rocket.Chat.git",
+		"url": "git+https://github.com/officialaetherschedule/riqtit-chat.git",
 		"directory": "packages/peggy-loader"
 	},
 	"license": "MIT",
 	"author": {
-		"name": "Rocket.Chat",
-		"url": "https://rocket.chat/"
+		"name": "Riqtit",
+		"url": "https://github.com/officialaetherschedule/riqtit-chat/"
 	},
 	"main": "dist/index.js",
 	"types": "dist/index.d.ts",

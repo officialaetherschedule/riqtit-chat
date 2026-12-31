@@ -1,10 +1,10 @@
 {
-	"name": "@rocket.chat/lint-config",
+	"name": "@riqtit/lint-config",
 	"version": "0.1.0",
-	"description": "Rocket.Chat's JS/TS oxlint config",
+	"description": "Riqtit's JS/TS oxlint config",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/RocketChat/Rocket.Chat.git",
+		"url": "git+https://github.com/officialaetherschedule/riqtit-chat.git",
 		"directory": "packages/lint-config"
 	},
 	"license": "MIT",

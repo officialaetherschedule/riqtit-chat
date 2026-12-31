@@ -1,6 +1,6 @@
 import { before, describe, it } from 'node:test';
 
-import { mockModel } from '@rocket.chat/models/testing';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 
@@ -15,12 +15,12 @@ import { UsersMock } from '../../../../tests/mocks/server/modules/apps/models/Us
 import { AppServerOrchestratorMock } from '../../../../tests/mocks/server/modules/apps/orchestrator.mock';
 
 const { AppMessagesConverter } = proxyquire.noCallThru().load('./messages', {
-	'@rocket.chat/random': {
+	'@riqtit/random': {
 		Random: {
 			id: () => 1,
 		},
 	},
-	'@rocket.chat/core-typings': {
+	'@riqtit/core-typings': {
 		isMessageFromVisitor: (message) => 'token' in message,
 	},
 });
@@ -60,7 +60,7 @@ describe('The AppMessagesConverter instance', () => {
 	const createdAt = new Date('2019-03-30T01:22:08.389Z');
 	const updatedAt = new Date('2019-03-30T01:22:08.412Z');
 
-	describe('when converting a message from Rocket.Chat to the Engine schema', () => {
+	describe('when converting a message from Riqtit to the Engine schema', () => {
 		it('should return `undefined` when `msgObj` is falsy', async () => {
 			const appMessage = await messagesConverter.convertMessage(undefined);
 
@@ -74,7 +74,7 @@ describe('The AppMessagesConverter instance', () => {
 			expect(appMessage).to.have.property('createdAt').which.equalTime(createdAt);
 			expect(appMessage).to.have.property('updatedAt').which.equalTime(updatedAt);
 			expect(appMessage).to.have.property('groupable', false);
-			expect(appMessage).to.have.property('sender').which.includes({ id: 'rocket.cat' });
+			expect(appMessage).to.have.property('sender').which.includes({ id: 'riqtit.bot' });
 			expect(appMessage).to.have.property('room').which.includes({ id: 'GENERAL' });
 
 			expect(appMessage).not.to.have.property('editor');
@@ -87,26 +87,26 @@ describe('The AppMessagesConverter instance', () => {
 		});
 
 		it('should not mutate the original message object', () => {
-			const rocketchatMessageMock = messagesMock.findOneById('SimpleMessageMock');
+			const riqtitMessageMock = messagesMock.findOneById('SimpleMessageMock');
 
-			messagesConverter.convertMessage(rocketchatMessageMock);
+			messagesConverter.convertMessage(riqtitMessageMock);
 
-			expect(rocketchatMessageMock).to.deep.equal({
+			expect(riqtitMessageMock).to.deep.equal({
 				_id: 'SimpleMessageMock',
 				t: 'uj',
 				rid: 'GENERAL',
 				ts: new Date('2019-03-30T01:22:08.389Z'),
-				msg: 'rocket.cat',
+				msg: 'riqtit.bot',
 				u: {
-					_id: 'rocket.cat',
-					username: 'rocket.cat',
+					_id: 'riqtit.bot',
+					username: 'riqtit.bot',
 				},
 				groupable: false,
 				_updatedAt: new Date('2019-03-30T01:22:08.412Z'),
 			});
 		});
 
-		it("should return basic sender info when it's not a Rocket.Chat user (e.g. Livechat Guest)", async () => {
+		it("should return basic sender info when it's not a Riqtit user (e.g. Livechat Guest)", async () => {
 			const appMessage = await messagesConverter.convertMessage(messagesMock.findOneById('LivechatGuestMessageMock'));
 
 			expect(appMessage).to.have.property('sender').which.includes({
@@ -117,47 +117,47 @@ describe('The AppMessagesConverter instance', () => {
 		});
 	});
 
-	describe('when converting a message from the Engine schema back to Rocket.Chat', () => {
+	describe('when converting a message from the Engine schema back to Riqtit', () => {
 		it('should return `undefined` when `message` is falsy', async () => {
-			const rocketchatMessage = await messagesConverter.convertAppMessage(undefined);
+			const riqtitMessage = await messagesConverter.convertAppMessage(undefined);
 
-			expect(rocketchatMessage).to.be.undefined;
+			expect(riqtitMessage).to.be.undefined;
 		});
 
 		it('should return a proper schema', async () => {
-			const rocketchatMessage = await messagesConverter.convertAppMessage(appMessageMock);
+			const riqtitMessage = await messagesConverter.convertAppMessage(appMessageMock);
 
-			expect(rocketchatMessage).to.have.property('_id', 'appMessageMock');
-			expect(rocketchatMessage).to.have.property('rid', 'GENERAL');
-			expect(rocketchatMessage).to.have.property('groupable', false);
-			expect(rocketchatMessage).to.have.property('ts').which.equalTime(createdAt);
-			expect(rocketchatMessage).to.have.property('_updatedAt').which.equalTime(updatedAt);
-			expect(rocketchatMessage).to.have.property('u').which.includes({
-				_id: 'rocket.cat',
-				username: 'rocket.cat',
-				name: 'Rocket.Cat',
+			expect(riqtitMessage).to.have.property('_id', 'appMessageMock');
+			expect(riqtitMessage).to.have.property('rid', 'GENERAL');
+			expect(riqtitMessage).to.have.property('groupable', false);
+			expect(riqtitMessage).to.have.property('ts').which.equalTime(createdAt);
+			expect(riqtitMessage).to.have.property('_updatedAt').which.equalTime(updatedAt);
+			expect(riqtitMessage).to.have.property('u').which.includes({
+				_id: 'riqtit.bot',
+				username: 'riqtit.bot',
+				name: 'Riqtit Bot',
 			});
 		});
 
 		it('should return a proper schema when receiving a partial object', async () => {
-			const rocketchatMessage = await messagesConverter.convertAppMessage(appPartialMessageMock, true);
+			const riqtitMessage = await messagesConverter.convertAppMessage(appPartialMessageMock, true);
 
-			expect(rocketchatMessage).to.have.property('_id', 'appPartialMessageMock');
-			expect(rocketchatMessage).to.have.property('groupable', false);
-			expect(rocketchatMessage).to.have.property('emoji', ':smirk:');
-			expect(rocketchatMessage).to.have.property('alias', 'rocket.feline');
+			expect(riqtitMessage).to.have.property('_id', 'appPartialMessageMock');
+			expect(riqtitMessage).to.have.property('groupable', false);
+			expect(riqtitMessage).to.have.property('emoji', ':smirk:');
+			expect(riqtitMessage).to.have.property('alias', 'riqtit.feline');
 
-			expect(rocketchatMessage).to.not.have.property('ts');
-			expect(rocketchatMessage).to.not.have.property('u');
-			expect(rocketchatMessage).to.not.have.property('rid');
-			expect(rocketchatMessage).to.not.have.property('_updatedAt');
+			expect(riqtitMessage).to.not.have.property('ts');
+			expect(riqtitMessage).to.not.have.property('u');
+			expect(riqtitMessage).to.not.have.property('rid');
+			expect(riqtitMessage).to.not.have.property('_updatedAt');
 		});
 
 		it('should merge `_unmappedProperties_` into the returned message', async () => {
-			const rocketchatMessage = await messagesConverter.convertAppMessage(appMessageMock);
+			const riqtitMessage = await messagesConverter.convertAppMessage(appMessageMock);
 
-			expect(rocketchatMessage).not.to.have.property('_unmappedProperties_');
-			expect(rocketchatMessage).to.have.property('t', 'uj');
+			expect(riqtitMessage).not.to.have.property('_unmappedProperties_');
+			expect(riqtitMessage).to.have.property('t', 'uj');
 		});
 
 		it('should not merge `_unmappedProperties_` into the returned message when receiving a partial object', async () => {
@@ -166,10 +166,10 @@ describe('The AppMessagesConverter instance', () => {
 				t: 'uj',
 			};
 
-			const rocketchatMessage = await messagesConverter.convertAppMessage(invalidPartialMessage, true);
+			const riqtitMessage = await messagesConverter.convertAppMessage(invalidPartialMessage, true);
 
-			expect(rocketchatMessage).to.not.have.property('_unmappedProperties_');
-			expect(rocketchatMessage).to.not.have.property('t');
+			expect(riqtitMessage).to.not.have.property('_unmappedProperties_');
+			expect(riqtitMessage).to.not.have.property('t');
 		});
 
 		it('should throw if message has an invalid room', async () => {

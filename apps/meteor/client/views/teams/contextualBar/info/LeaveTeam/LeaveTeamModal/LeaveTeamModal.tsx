@@ -1,5 +1,5 @@
-import type { IRoom, Serialized } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
+import type { IRoom, Serialized } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
 import { useState, useCallback, useMemo } from 'react';
 
 import LeaveTeamModalChannels from './LeaveTeamModalChannels';

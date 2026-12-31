@@ -1,22 +1,22 @@
 import { afterEach, beforeEach, describe, it } from 'node:test';
 
-import type { MediaCallEvent } from '@rocket.chat/apps';
+import type { MediaCallEvent } from '@riqtit/apps';
 import {
 	isAnsweredCall,
 	isKnownMediaCallHangupReason,
 	isMissedCall,
 	isRejectedCall,
 	mediaCallHangupReasonList,
-} from '@rocket.chat/apps-engine/definition/mediaCalls';
+} from '@riqtit/apps-engine/definition/mediaCalls';
 import type {
 	IMediaCallEndedContext,
 	IMediaCallParticipantJoinedContext,
 	IMediaCallStartedContext,
-} from '@rocket.chat/apps-engine/definition/mediaCalls';
-import { AppInterface, AppMethod } from '@rocket.chat/apps-engine/definition/metadata';
-import type { IMediaCall } from '@rocket.chat/core-typings';
+} from '@riqtit/apps-engine/definition/mediaCalls';
+import { AppInterface, AppMethod } from '@riqtit/apps-engine/definition/metadata';
+import type { IMediaCall } from '@riqtit/core-typings';
 import type { PreCallCreatedHookParams } from '../../ee-stubs/media-calls';
-import { callHangupReasonList } from '@rocket.chat/media-signaling';
+import { callHangupReasonList } from '@riqtit/media-signaling';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
@@ -40,7 +40,7 @@ const i18nMock = {
 
 const { notifyAppsOfMediaCallStarted, notifyAppsOfMediaCallParticipantJoined, notifyAppsOfMediaCallEnded, runPreMediaCallCreatedAppHook } =
 	proxyquire.noCallThru().load('./appEvents', {
-		'@rocket.chat/apps': { Apps: AppsMock, AppEvents: AppInterface },
+		'@riqtit/apps': { Apps: AppsMock, AppEvents: AppInterface },
 		'./logger': { logger: loggerMock },
 		'../../lib/i18n': { i18n: i18nMock },
 		'../../settings': { settings: settingsMock },
@@ -643,7 +643,7 @@ describe('media call hangup reasons', () => {
 	const serverWrittenReasons = ['expired'];
 
 	/**
-	 * PR #41964 stopped Rocket.Chat from writing these, but stored call history still holds
+	 * PR #41964 stopped Riqtit from writing these, but stored call history still holds
 	 * them, so the SDK keeps documenting them for an app that reads older calls.
 	 */
 	const legacyReasonsOnlyInStoredHistory = ['sip-refer-failed'];

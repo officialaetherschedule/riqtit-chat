@@ -1,4 +1,4 @@
-import type { ILivechatBusinessHour } from '@rocket.chat/core-typings';
+import type { ILivechatBusinessHour } from '@riqtit/core-typings';
 
 import { businessHourManager } from '../../../../lib/omnichannel/business-hour';
 

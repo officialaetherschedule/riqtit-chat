@@ -1,4 +1,4 @@
-import type { ICustomSound } from '@rocket.chat/core-typings';
+import type { ICustomSound } from '@riqtit/core-typings';
 import { createContext } from 'react';
 
 export type NotificationSoundsContextValue = {

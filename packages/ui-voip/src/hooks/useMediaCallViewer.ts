@@ -1,5 +1,5 @@
-import { useUserDisplayName } from '@rocket.chat/ui-client';
-import { useUser, useUserAvatarPath } from '@rocket.chat/ui-contexts';
+import { useUserDisplayName } from '@riqtit/ui-client';
+import { useUser, useUserAvatarPath } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 
 export type MediaCallViewer = {

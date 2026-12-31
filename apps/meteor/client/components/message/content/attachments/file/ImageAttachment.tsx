@@ -1,5 +1,5 @@
-import type { ImageAttachmentProps } from '@rocket.chat/core-typings';
-import { useMediaUrl } from '@rocket.chat/ui-contexts';
+import type { ImageAttachmentProps } from '@riqtit/core-typings';
+import { useMediaUrl } from '@riqtit/ui-contexts';
 
 import { useLoadImage } from './hooks/useLoadImage';
 import MarkdownText from '../../../../MarkdownText';

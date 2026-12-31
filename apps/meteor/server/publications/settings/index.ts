@@ -1,6 +1,6 @@
-import type { ISetting, RocketChatRecordDeleted } from '@rocket.chat/core-typings';
-import type { ServerMethods } from '@rocket.chat/ddp-client';
-import { Settings } from '@rocket.chat/models';
+import type { ISetting, RiqtitRecordDeleted } from '@riqtit/core-typings';
+import type { ServerMethods } from '@riqtit/ddp-client';
+import { Settings } from '@riqtit/models';
 import { Meteor } from 'meteor/meteor';
 import type { WithId } from 'mongodb';
 
@@ -8,14 +8,14 @@ import { getSettingPermissionId } from '../../../lib/authorization';
 import { hasPermissionAsync, hasAtLeastOnePermissionAsync } from '../../lib/authorization/hasPermission';
 import { SettingsEvents } from '../../settings';
 
-declare module '@rocket.chat/ddp-client' {
+declare module '@riqtit/ddp-client' {
 	interface ServerMethods {
 		'public-settings/get'(
 			updatedSince?: Date,
-		): Promise<ISetting[] | { update: ISetting[]; remove: WithId<RocketChatRecordDeleted<ISetting>>[] }>;
+		): Promise<ISetting[] | { update: ISetting[]; remove: WithId<RiqtitRecordDeleted<ISetting>>[] }>;
 		'private-settings/get'(
 			updatedSince?: Date,
-		): Promise<ISetting[] | { update: ISetting[]; remove: WithId<RocketChatRecordDeleted<ISetting>>[] }>;
+		): Promise<ISetting[] | { update: ISetting[]; remove: WithId<RiqtitRecordDeleted<ISetting>>[] }>;
 	}
 }
 

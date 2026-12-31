@@ -1,5 +1,5 @@
-import { Box, PaginatedSelectFiltered } from '@rocket.chat/fuselage';
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
+import { Box, PaginatedSelectFiltered } from '@riqtit/fuselage';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
 import type { ComponentProps } from 'react';
 import { memo, useState } from 'react';
 

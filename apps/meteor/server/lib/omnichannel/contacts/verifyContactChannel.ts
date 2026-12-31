@@ -1,5 +1,5 @@
-import type { ILivechatContact } from '@rocket.chat/core-typings';
-import { makeFunction } from '@rocket.chat/patch-injection';
+import type { ILivechatContact } from '@riqtit/core-typings';
+import { makeFunction } from '@riqtit/patch-injection';
 
 export type VerifyContactChannelParams = {
 	contactId: string;

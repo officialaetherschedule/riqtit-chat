@@ -4,7 +4,7 @@ import type {
 	IOutboundPhoneMessageProvider,
 	ValidOutboundProvider,
 	IOutboundMessage,
-} from '@rocket.chat/apps-engine/definition/outboundCommunication';
+} from '@riqtit/apps-engine/definition/outboundCommunication';
 
 import type { AppManager } from '../AppManager';
 import type { OutboundMessageBridge } from '../bridges';

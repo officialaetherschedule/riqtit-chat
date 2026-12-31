@@ -1,4 +1,4 @@
-import { Stack, Text } from '@rocket.chat/fuselage';
+import { Stack, Text } from '@riqtit/fuselage';
 import type { ReactNode } from 'react';
 
 type SecuritySectionProps = {

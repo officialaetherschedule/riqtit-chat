@@ -1,8 +1,8 @@
 // import type { Db } from 'mongodb';
 
-import { ServiceClassInternal } from '@rocket.chat/core-services';
-import type { ISAUMonitorService } from '@rocket.chat/core-services';
-import { getHeader } from '@rocket.chat/tools';
+import { ServiceClassInternal } from '@riqtit/core-services';
+import type { ISAUMonitorService } from '@riqtit/core-services';
+import { getHeader } from '@riqtit/tools';
 
 import { sauEvents } from './events';
 

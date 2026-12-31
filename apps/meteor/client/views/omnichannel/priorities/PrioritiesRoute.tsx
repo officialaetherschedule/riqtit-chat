@@ -1,4 +1,4 @@
-import { usePermission, useRouteParameter } from '@rocket.chat/ui-contexts';
+import { usePermission, useRouteParameter } from '@riqtit/ui-contexts';
 
 import { PrioritiesPage } from './PrioritiesPage';
 import NotAuthorizedPage from '../../notAuthorized/NotAuthorizedPage';

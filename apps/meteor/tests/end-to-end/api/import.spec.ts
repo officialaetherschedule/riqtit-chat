@@ -1,7 +1,7 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import type { IUser } from '@rocket.chat/core-typings';
+import type { Credentials } from '@riqtit/api-client';
+import type { IUser } from '@riqtit/core-typings';
 import { expect } from 'chai';
 import type { Response } from 'supertest';
 
@@ -90,7 +90,7 @@ describe('Imports', () => {
 			['downloadPublicImportFile', { importerKey: 'csv', fileUrl: `${IMPORT_MOCK_SERVER_URL}/users.zip` }],
 			['downloadPendingFiles', {}],
 			['downloadPendingAvatars', {}],
-			['import.addUsers', { users: [{ emails: ['refused@rocket.chat'], importIds: ['refused'] }] }],
+			['import.addUsers', { users: [{ emails: ['refused@riqtit.chat'], importIds: ['refused'] }] }],
 			['startImport', { input: { users: { all: true } } }],
 			['import.run', {}],
 			['import.clear', {}],

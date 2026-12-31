@@ -1,4 +1,4 @@
-import type { LayoutBlock, Option } from '@rocket.chat/ui-kit';
+import type { LayoutBlock, Option } from '@riqtit/ui-kit';
 
 const ids = { appId: 'app-id', blockId: 'block-id', actionId: 'action-id' } as const;
 
@@ -27,7 +27,7 @@ export const sectionWithUsersSelect: readonly LayoutBlock[] = [
 	{
 		type: 'section',
 		text: { type: 'mrkdwn', text: 'Who owns this task?' },
-		accessory: { ...ids, type: 'users_select', initial_user: 'rocket.cat' },
+		accessory: { ...ids, type: 'users_select', initial_user: 'riqtit.bot' },
 	},
 ];
 

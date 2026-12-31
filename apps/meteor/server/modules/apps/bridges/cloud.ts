@@ -1,6 +1,6 @@
-import type { IAppServerOrchestrator } from '@rocket.chat/apps';
-import { CloudWorkspaceBridge } from '@rocket.chat/apps/dist/server/bridges/CloudWorkspaceBridge';
-import type { IWorkspaceToken } from '@rocket.chat/apps-engine/definition/cloud/IWorkspaceToken';
+import type { IAppServerOrchestrator } from '@riqtit/apps';
+import { CloudWorkspaceBridge } from '@riqtit/apps/dist/server/bridges/CloudWorkspaceBridge';
+import type { IWorkspaceToken } from '@riqtit/apps-engine/definition/cloud/IWorkspaceToken';
 
 import { getWorkspaceAccessTokenWithScope } from '../../../lib/cloud';
 

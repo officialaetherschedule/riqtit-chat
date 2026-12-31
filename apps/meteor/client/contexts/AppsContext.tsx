@@ -1,7 +1,7 @@
-import type { AppClientManager } from '@rocket.chat/apps/dist/client/AppClientManager';
-import type { IPermission } from '@rocket.chat/apps-engine/definition/permissions/IPermission';
-import type { ISetting } from '@rocket.chat/apps-engine/definition/settings';
-import type { Serialized } from '@rocket.chat/core-typings';
+import type { AppClientManager } from '@riqtit/apps/dist/client/AppClientManager';
+import type { IPermission } from '@riqtit/apps-engine/definition/permissions/IPermission';
+import type { ISetting } from '@riqtit/apps-engine/definition/settings';
+import type { Serialized } from '@riqtit/core-typings';
 import { createContext } from 'react';
 
 import type { IAppExternalURL } from '../definitions/IAppExternalURL';

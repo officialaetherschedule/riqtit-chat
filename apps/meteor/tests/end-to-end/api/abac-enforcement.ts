@@ -1,9 +1,9 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import type { IRoom, IUser } from '@rocket.chat/core-typings';
-import { TeamType } from '@rocket.chat/core-typings';
-import { Random } from '@rocket.chat/random';
+import type { Credentials } from '@riqtit/api-client';
+import type { IRoom, IUser } from '@riqtit/core-typings';
+import { TeamType } from '@riqtit/core-typings';
+import { Random } from '@riqtit/random';
 import { expect } from 'chai';
 import { MongoClient } from 'mongodb';
 
@@ -66,7 +66,7 @@ import { IS_EE, URL_MONGODB } from '../../e2e/config/constants';
 			const groupDm = await request
 				.post(api('im.create'))
 				.set(credentials)
-				.send({ usernames: [otherUser.username, 'rocket.cat'].join(',') })
+				.send({ usernames: [otherUser.username, 'riqtit.bot'].join(',') })
 				.expect(200);
 			groupDmRoomId = groupDm.body.room._id;
 

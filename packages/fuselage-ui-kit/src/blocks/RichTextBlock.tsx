@@ -1,6 +1,6 @@
-import { Box, Skeleton } from '@rocket.chat/fuselage';
-import { Markup } from '@rocket.chat/gazzodown';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { Box, Skeleton } from '@riqtit/fuselage';
+import { Markup } from '@riqtit/gazzodown';
+import type * as UiKit from '@riqtit/ui-kit';
 import { Suspense, memo, useMemo } from 'react';
 
 import RichTextLine from './RichTextLine';

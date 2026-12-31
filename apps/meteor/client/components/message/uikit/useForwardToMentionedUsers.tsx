@@ -1,7 +1,7 @@
-import type { IMessage, IRoom } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { Random } from '@rocket.chat/random';
-import { useEndpoint, useSetModal, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import type { IMessage, IRoom } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { Random } from '@riqtit/random';
+import { useEndpoint, useSetModal, useToastMessageDispatch } from '@riqtit/ui-contexts';
 
 import { getPermaLinkFromMessage } from '../../../lib/getPermaLink';
 import { Messages } from '../../../stores';

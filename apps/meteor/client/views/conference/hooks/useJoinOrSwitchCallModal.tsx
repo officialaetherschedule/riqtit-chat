@@ -1,7 +1,7 @@
-import type { JoinableVideoConference } from '@rocket.chat/core-typings';
-import { SwitchCallModal } from '@rocket.chat/ui-conference';
-import { useEndpoint, useSetModal } from '@rocket.chat/ui-contexts';
-import { useVideoConfJoinCall } from '@rocket.chat/ui-video-conf';
+import type { JoinableVideoConference } from '@riqtit/core-typings';
+import { SwitchCallModal } from '@riqtit/ui-conference';
+import { useEndpoint, useSetModal } from '@riqtit/ui-contexts';
+import { useVideoConfJoinCall } from '@riqtit/ui-video-conf';
 import { useCallback, useRef } from 'react';
 
 /**

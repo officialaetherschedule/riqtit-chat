@@ -1,6 +1,6 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { Avatar, Badge, Box, IconButton } from '@rocket.chat/fuselage';
-import { SettingsContext } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import { Avatar, Badge, Box, IconButton } from '@riqtit/fuselage';
+import { SettingsContext } from '@riqtit/ui-contexts';
 import type { Meta, StoryObj } from '@storybook/react';
 import type { ComponentPropsWithoutRef, ComponentType } from 'react';
 import { action } from 'storybook/actions';
@@ -76,9 +76,9 @@ const room: IRoom = {
 	autoTranslate: true,
 	autoTranslateLanguage: 'pt-BR',
 	u: {
-		_id: 'rocket.cat',
-		name: 'rocket.cat',
-		username: 'rocket.cat',
+		_id: 'riqtit.bot',
+		name: 'riqtit.bot',
+		username: 'riqtit.bot',
 	},
 	msgs: 123,
 	usersCount: 3,

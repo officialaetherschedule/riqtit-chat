@@ -1,5 +1,5 @@
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
-import type { PaginatedRequest } from '@rocket.chat/rest-typings';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
+import type { PaginatedRequest } from '@riqtit/rest-typings';
 import { useMemo } from 'react';
 
 const sortDir = (sortDir: 'asc' | 'desc'): 1 | -1 => (sortDir === 'asc' ? 1 : -1);

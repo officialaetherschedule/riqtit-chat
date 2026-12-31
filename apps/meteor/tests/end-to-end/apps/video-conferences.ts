@@ -1,8 +1,8 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import { VideoConferenceStatus } from '@rocket.chat/core-typings';
-import type { IUser, VideoConference } from '@rocket.chat/core-typings';
+import type { Credentials } from '@riqtit/api-client';
+import { VideoConferenceStatus } from '@riqtit/core-typings';
+import type { IUser, VideoConference } from '@riqtit/core-typings';
 import { expect } from 'chai';
 import type { Response } from 'supertest';
 
@@ -1260,7 +1260,7 @@ describe('Apps - Video Conferences', () => {
 				const markLeft = (userId: string, leftReason: 'reported' | 'timeout') =>
 					withDatabase((db) =>
 						db
-							.collection<VideoConference>('rocketchat_video_conference')
+							.collection<VideoConference>('riqtit_video_conference')
 							.updateOne(
 								{ _id: callId },
 								{ $set: { 'users.$[user].leftAt': new Date(), 'users.$[user].leftReason': leftReason } },

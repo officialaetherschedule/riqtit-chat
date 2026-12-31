@@ -1,7 +1,7 @@
 import { FocusScope } from '@react-aria/focus';
-import { css } from '@rocket.chat/css-in-js';
-import { Box } from '@rocket.chat/fuselage';
-import { useLayout } from '@rocket.chat/ui-contexts';
+import { css } from '@riqtit/css-in-js';
+import { Box } from '@riqtit/fuselage';
+import { useLayout } from '@riqtit/ui-contexts';
 import { memo } from 'react';
 
 import Sidebar from './Sidebar';

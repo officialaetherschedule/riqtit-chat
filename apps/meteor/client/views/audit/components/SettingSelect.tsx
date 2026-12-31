@@ -1,5 +1,5 @@
-import { Option, PaginatedSelectFiltered } from '@rocket.chat/fuselage';
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
+import { Option, PaginatedSelectFiltered } from '@riqtit/fuselage';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 

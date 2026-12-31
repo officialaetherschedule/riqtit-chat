@@ -1,5 +1,5 @@
-import type { IOmnichannelSourceFromApp } from '@rocket.chat/core-typings';
-import { Box, Icon, type IconColor, type IconProps } from '@rocket.chat/fuselage';
+import type { IOmnichannelSourceFromApp } from '@riqtit/core-typings';
+import { Box, Icon, type IconColor, type IconProps } from '@riqtit/fuselage';
 
 import { useOmnichannelRoomIcon } from './context/OmnichannelRoomIconContext';
 

@@ -75,15 +75,15 @@ describe('AI Search client helpers', () => {
 		});
 
 		it('supports quoted filter values with spaces and does not split them on commas', () => {
-			expect(parseSearchInput('mongo in:"team room" from:"rocket user" in:"a,b"')).toEqual({
+			expect(parseSearchInput('mongo in:"team room" from:"riqtit user" in:"a,b"')).toEqual({
 				text: 'mongo',
-				filters: [appliedFilter('in', 'team room'), appliedFilter('from', 'rocket user'), appliedFilter('in', 'a,b')],
+				filters: [appliedFilter('in', 'team room'), appliedFilter('from', 'riqtit user'), appliedFilter('in', 'a,b')],
 			});
 		});
 
 		it('keeps a quoted filter value in the text until its closing quote is typed', () => {
 			expect(parseSearchInput('mongo in:"team ', { keepDraft: true })).toEqual({ text: 'mongo in:"team ', filters: [] });
-			expect(parseSearchInput('mongo from:"rocket user ')).toEqual({ text: 'mongo from:"rocket user', filters: [] });
+			expect(parseSearchInput('mongo from:"riqtit user ')).toEqual({ text: 'mongo from:"riqtit user', filters: [] });
 		});
 
 		it('matches filter keys case-insensitively', () => {

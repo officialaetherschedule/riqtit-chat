@@ -2,7 +2,7 @@ import { lazy } from 'react';
 
 import { createRouteGroup } from '../../lib/createRouteGroup';
 
-declare module '@rocket.chat/ui-contexts' {
+declare module '@riqtit/ui-contexts' {
 	interface IRouterPaths {
 		'account-index': {
 			pathname: '/account';
@@ -72,10 +72,10 @@ registerAccountRoute('/omnichannel', {
 
 registerAccountRoute('/feature-preview', {
 	name: 'feature-preview',
-	component: lazy(() => import('@rocket.chat/ui-account').then(({ FeaturePreviewPage }) => ({ default: FeaturePreviewPage }))),
+	component: lazy(() => import('@riqtit/ui-account').then(({ FeaturePreviewPage }) => ({ default: FeaturePreviewPage }))),
 });
 
 registerAccountRoute('/accessibility-and-appearance', {
 	name: 'accessibility-and-appearance',
-	component: lazy(() => import('@rocket.chat/ui-account').then(({ AccessibilityPage }) => ({ default: AccessibilityPage }))),
+	component: lazy(() => import('@riqtit/ui-account').then(({ AccessibilityPage }) => ({ default: AccessibilityPage }))),
 });

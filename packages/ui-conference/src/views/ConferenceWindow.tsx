@@ -1,6 +1,6 @@
-import { isInVideoConference } from '@rocket.chat/core-typings';
-import { Box } from '@rocket.chat/fuselage';
-import { useBreakpoints, useLocalStorage, useMediaQuery } from '@rocket.chat/fuselage-hooks';
+import { isInVideoConference } from '@riqtit/core-typings';
+import { Box } from '@riqtit/fuselage';
+import { useBreakpoints, useLocalStorage, useMediaQuery } from '@riqtit/fuselage-hooks';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 
 import ConferencePanelToggles from './ConferencePanelToggles';

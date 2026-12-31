@@ -1,15 +1,15 @@
-import type { ILivechatContact, Serialized } from '@rocket.chat/core-typings';
-import { css } from '@rocket.chat/css-in-js';
-import { Box, Button, ButtonGroup, Callout, IconButton, Tabs, TabsItem, Text, useStyle } from '@rocket.chat/fuselage';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
+import type { ILivechatContact, Serialized } from '@riqtit/core-typings';
+import { css } from '@riqtit/css-in-js';
+import { Box, Button, ButtonGroup, Callout, IconButton, Tabs, TabsItem, Text, useStyle } from '@riqtit/fuselage';
+import { UserAvatar } from '@riqtit/ui-avatar';
 import {
 	ContextualbarHeader,
 	ContextualbarIcon,
 	ContextualbarTitle,
 	ContextualbarClose,
 	ContextualbarDialog,
-} from '@rocket.chat/ui-client';
-import { usePermission, useRouteParameter, useSetModal } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { usePermission, useRouteParameter, useSetModal } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import ReviewContactModal from './ReviewContactModal';

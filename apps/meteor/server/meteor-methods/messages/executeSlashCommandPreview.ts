@@ -1,5 +1,5 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IMessage, RequiredField, SlashCommandPreviewItem } from '@rocket.chat/core-typings';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IMessage, RequiredField, SlashCommandPreviewItem } from '@riqtit/core-typings';
 
 import { slashCommands } from '../../lib/utils/slashCommand';
 

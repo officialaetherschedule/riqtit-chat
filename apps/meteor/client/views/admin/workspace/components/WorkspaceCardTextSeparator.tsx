@@ -1,6 +1,6 @@
-import { Icon, Stack, StatusBullet } from '@rocket.chat/fuselage';
-import type { Keys } from '@rocket.chat/icons';
-import { TextSeparator } from '@rocket.chat/ui-client';
+import { Icon, Stack, StatusBullet } from '@riqtit/fuselage';
+import type { Keys } from '@riqtit/icons';
+import { TextSeparator } from '@riqtit/ui-client';
 import type { ComponentProps, ReactNode } from 'react';
 
 import StatusBulletSlot from '../layout/StatusBulletSlot';

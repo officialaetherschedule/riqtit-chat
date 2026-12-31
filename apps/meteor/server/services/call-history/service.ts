@@ -1,6 +1,6 @@
-import { ServiceClassInternal, type ICallHistoryService } from '@rocket.chat/core-services';
-import type { IUser, CallHistoryItem } from '@rocket.chat/core-typings';
-import { CallHistory } from '@rocket.chat/models';
+import { ServiceClassInternal, type ICallHistoryService } from '@riqtit/core-services';
+import type { IUser, CallHistoryItem } from '@riqtit/core-typings';
+import { CallHistory } from '@riqtit/models';
 
 export class CallHistoryService extends ServiceClassInternal implements ICallHistoryService {
 	protected name = 'call-history';

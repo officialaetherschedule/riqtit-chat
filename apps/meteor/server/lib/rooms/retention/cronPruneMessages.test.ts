@@ -1,7 +1,7 @@
 import { before, beforeEach, describe, it } from 'node:test';
 
-import type { IRoomsModel } from '@rocket.chat/model-typings';
-import { registerModel } from '@rocket.chat/models';
+import type { IRoomsModel } from '@riqtit/model-typings';
+import { registerModel } from '@riqtit/models';
 import { expect } from 'chai';
 import p from 'proxyquire';
 import sinon from 'sinon';
@@ -21,7 +21,7 @@ p.noCallThru().load('./cronPruneMessages.ts', {
 			},
 		},
 	},
-	'@rocket.chat/cron': {
+	'@riqtit/cron': {
 		cronJobs: {
 			has: async () => false,
 			remove: async () => undefined,

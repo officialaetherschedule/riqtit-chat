@@ -1,4 +1,4 @@
-import { InfoPanelLabel, InfoPanelText, useHasLicenseModule } from '@rocket.chat/ui-client';
+import { InfoPanelLabel, InfoPanelText, useHasLicenseModule } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 type MaxChatsPerAgentDisplayProps = {

@@ -18,106 +18,106 @@ test.each([
 		'[Link](https://domain.com/link?a=%28node_filesystem_avail_bytes%29)',
 		[paragraph([link('https://domain.com/link?a=%28node_filesystem_avail_bytes%29', [plain('Link')])])],
 	],
-	['[](https://rocket.chat)', [paragraph([link('https://rocket.chat')])]],
-	['[ ](https://rocket.chat)', [paragraph([link('https://rocket.chat', [plain(' ')])])]],
+	['[](https://github.com/officialaetherschedule/riqtit-chat)', [paragraph([link('https://github.com/officialaetherschedule/riqtit-chat')])]],
+	['[ ](https://github.com/officialaetherschedule/riqtit-chat)', [paragraph([link('https://github.com/officialaetherschedule/riqtit-chat', [plain(' ')])])]],
 
-	['[ test](https://rocket.chat)', [paragraph([link('https://rocket.chat', [plain(' test')])])]],
-	['[ test ](https://rocket.chat)', [paragraph([link('https://rocket.chat', [plain(' test ')])])]],
-	['[title](https://rocket.chat)', [paragraph([link('https://rocket.chat', [plain('title')])])]],
+	['[ test](https://github.com/officialaetherschedule/riqtit-chat)', [paragraph([link('https://github.com/officialaetherschedule/riqtit-chat', [plain(' test')])])]],
+	['[ test ](https://github.com/officialaetherschedule/riqtit-chat)', [paragraph([link('https://github.com/officialaetherschedule/riqtit-chat', [plain(' test ')])])]],
+	['[title](https://github.com/officialaetherschedule/riqtit-chat)', [paragraph([link('https://github.com/officialaetherschedule/riqtit-chat', [plain('title')])])]],
 	['[title](http://localhost)', [paragraph([link('http://localhost', [plain('title')])])]],
 	['[title](http://localhost?testing=true)', [paragraph([link('http://localhost?testing=true', [plain('title')])])]],
-	['[**title**](https://rocket.chat)', [paragraph([link('https://rocket.chat', [bold([plain('title')])])])]],
-	['[~~title~~](https://rocket.chat)', [paragraph([link('https://rocket.chat', [strike([plain('title')])])])]],
-	['[__title__](https://rocket.chat)', [paragraph([link('https://rocket.chat', [italic([plain('title')])])])]],
-	['[__**~~title~~**__](https://rocket.chat)', [paragraph([link('https://rocket.chat', [italic([bold([strike([plain('title')])])])])])]],
+	['[**title**](https://github.com/officialaetherschedule/riqtit-chat)', [paragraph([link('https://github.com/officialaetherschedule/riqtit-chat', [bold([plain('title')])])])]],
+	['[~~title~~](https://github.com/officialaetherschedule/riqtit-chat)', [paragraph([link('https://github.com/officialaetherschedule/riqtit-chat', [strike([plain('title')])])])]],
+	['[__title__](https://github.com/officialaetherschedule/riqtit-chat)', [paragraph([link('https://github.com/officialaetherschedule/riqtit-chat', [italic([plain('title')])])])]],
+	['[__**~~title~~**__](https://github.com/officialaetherschedule/riqtit-chat)', [paragraph([link('https://github.com/officialaetherschedule/riqtit-chat', [italic([bold([strike([plain('title')])])])])])]],
 	[
-		'https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351',
-		[paragraph([link('https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351')])],
+		'https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351',
+		[paragraph([link('https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351')])],
 	],
 	[
-		'<https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351|Test>',
-		[paragraph([link('https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351', [plain('Test')])])],
+		'<https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351|Test>',
+		[paragraph([link('https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351', [plain('Test')])])],
 	],
 	[
-		'[title](https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351)',
-		[paragraph([link('https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351', [plain('title')])])],
+		'[title](https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351)',
+		[paragraph([link('https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351', [plain('title')])])],
 	],
 	[
-		'[**title**](https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351)',
+		'[**title**](https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351)',
 		[
 			paragraph([
-				link('https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351', [bold([plain('title')])]),
+				link('https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351', [bold([plain('title')])]),
 			]),
 		],
 	],
 	[
-		'[~~title~~](https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351)',
+		'[~~title~~](https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351)',
 		[
 			paragraph([
-				link('https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351', [strike([plain('title')])]),
+				link('https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351', [strike([plain('title')])]),
 			]),
 		],
 	],
 	[
-		'[__title__](https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351)',
+		'[__title__](https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351)',
 		[
 			paragraph([
-				link('https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351', [italic([plain('title')])]),
+				link('https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351', [italic([plain('title')])]),
 			]),
 		],
 	],
 	[
-		'[__**~~title~~**__](https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351)',
+		'[__**~~title~~**__](https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351)',
 		[
 			paragraph([
-				link('https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351', [
+				link('https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351', [
 					italic([bold([strike([plain('title')])])]),
 				]),
 			]),
 		],
 	],
 	[
-		'[title](https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351?query=test12-34)',
+		'[title](https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351?query=test12-34)',
 		[
 			paragraph([
-				link('https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351?query=test12-34', [plain('title')]),
+				link('https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351?query=test12-34', [plain('title')]),
 			]),
 		],
 	],
 	[
-		'[title](https://desk.rocket.chat/support/rocketchat/ShowHomePage.do?query=test12-34#Cases/dv/413244000073043351)',
+		'[title](https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do?query=test12-34#Cases/dv/413244000073043351)',
 		[
 			paragraph([
-				link('https://desk.rocket.chat/support/rocketchat/ShowHomePage.do?query=test12-34#Cases/dv/413244000073043351', [plain('title')]),
+				link('https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do?query=test12-34#Cases/dv/413244000073043351', [plain('title')]),
 			]),
 		],
 	],
 	[
-		'[title](https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351?query=test12-34&query2=abc123)',
+		'[title](https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351?query=test12-34&query2=abc123)',
 		[
 			paragraph([
-				link('https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351?query=test12-34&query2=abc123', [
+				link('https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351?query=test12-34&query2=abc123', [
 					plain('title'),
 				]),
 			]),
 		],
 	],
 	[
-		'[title](https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases?query=test12-34&query2=abcd!e/dv/413244000073043351)',
+		'[title](https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases?query=test12-34&query2=abcd!e/dv/413244000073043351)',
 		[
 			paragraph([
-				link('https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases?query=test12-34&query2=abcd!e/dv/413244000073043351', [
+				link('https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases?query=test12-34&query2=abcd!e/dv/413244000073043351', [
 					plain('title'),
 				]),
 			]),
 		],
 	],
 	[
-		'[title](https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351?query=test12-34&query2=abcd!~-._%2B+)',
+		'[title](https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351?query=test12-34&query2=abcd!~-._%2B+)',
 		[
 			paragraph([
 				link(
-					'https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351?query=test12-34&query2=abcd!~-._%2B+',
+					'https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351?query=test12-34&query2=abcd!~-._%2B+',
 					[plain('title')],
 				),
 			]),
@@ -125,7 +125,7 @@ test.each([
 	],
 	['google.com', [paragraph([link('//google.com', [plain('google.com')])])]],
 	['www.google.com', [paragraph([link('//www.google.com', [plain('www.google.com')])])]],
-	['rocket.chat:8080', [paragraph([link('rocket.chat:8080')])]],
+	['riqtit:8080', [paragraph([link('riqtit:8080')])]],
 	['ShouldNotBeALink', [paragraph([plain('ShouldNotBeALink')])]],
 	['http:/ google.com', [paragraph([plain('http:/ '), link('//google.com', [plain('google.com')])])]],
 	['[custom](custom://google.com)', [paragraph([link('custom://google.com', [plain('custom')])])]],
@@ -139,27 +139,27 @@ test.each([
 		[paragraph([link('https://t.me/joinchat/chatexample', [plain('telegram invite')])])],
 	],
 	[
-		'[Github link with hash](https://github.com/RocketChat/Rocket.Chat/pull/26751/files#diff-c87b108ecf1ede549f8ede68eca840fbb330180b927df0b8a0b4df5d06cbd89b)',
+		'[Github link with hash](https://github.com/officialaetherschedule/riqtit-chat/pull/26751/files#diff-c87b108ecf1ede549f8ede68eca840fbb330180b927df0b8a0b4df5d06cbd89b)',
 		[
 			paragraph([
 				link(
-					'https://github.com/RocketChat/Rocket.Chat/pull/26751/files#diff-c87b108ecf1ede549f8ede68eca840fbb330180b927df0b8a0b4df5d06cbd89b',
+					'https://github.com/officialaetherschedule/riqtit-chat/pull/26751/files#diff-c87b108ecf1ede549f8ede68eca840fbb330180b927df0b8a0b4df5d06cbd89b',
 					[plain('Github link with hash')],
 				),
 			]),
 		],
 	],
 	[
-		'[Github link with hash](https://github.com/RocketChat/Rocket.Chat/pull/26751/files#diff)',
-		[paragraph([link('https://github.com/RocketChat/Rocket.Chat/pull/26751/files#diff', [plain('Github link with hash')])])],
+		'[Github link with hash](https://github.com/officialaetherschedule/riqtit-chat/pull/26751/files#diff)',
+		[paragraph([link('https://github.com/officialaetherschedule/riqtit-chat/pull/26751/files#diff', [plain('Github link with hash')])])],
 	],
 	[
-		'[Github link without hash](https://github.com/RocketChat/Rocket.Chat/pull/26751/files)',
-		[paragraph([link('https://github.com/RocketChat/Rocket.Chat/pull/26751/files', [plain('Github link without hash')])])],
+		'[Github link without hash](https://github.com/officialaetherschedule/riqtit-chat/pull/26751/files)',
+		[paragraph([link('https://github.com/officialaetherschedule/riqtit-chat/pull/26751/files', [plain('Github link without hash')])])],
 	],
 	[
-		'[Link with special chars](https://github.com/RocketChat/Rocket.Chat*[/]^_`{}~)',
-		[paragraph([link('https://github.com/RocketChat/Rocket.Chat*[/]^_`{}~', [plain('Link with special chars')])])],
+		'[Link with special chars](https://github.com/officialaetherschedule/riqtit-chat*[/]^_`{}~)',
+		[paragraph([link('https://github.com/officialaetherschedule/riqtit-chat*[/]^_`{}~', [plain('Link with special chars')])])],
 	],
 	[
 		'[Google complex Link](https://www.google.com/url?rct=j&sa=t&url=https://ga.de/freizeit/region-erleben/bonn-und-region-tipps-fuers-wochenende-flohmarkt-rheinaue-weltkindertag-stadtfest_aid-53876987&ct=ga&cd=CAIyHDQ0NzEyYWE3MDA1MGNhNTQ6Y29tOmRlOkRFOlI&usg=AOvVaw3ySYrO9lM0iNSnk43gPVwZ)',
@@ -173,8 +173,8 @@ test.each([
 		],
 	],
 	[
-		'[Rocket.Chat](https://rocket.chat) Inline Text',
-		[paragraph([link('https://rocket.chat', [plain('Rocket.Chat')]), plain(' Inline Text')])],
+		'[Riqtit](https://github.com/officialaetherschedule/riqtit-chat) Inline Text',
+		[paragraph([link('https://github.com/officialaetherschedule/riqtit-chat', [plain('Riqtit')]), plain(' Inline Text')])],
 	],
 	[
 		'https://analytics.zoho.com/open-view/123456789 Same Line',
@@ -186,9 +186,9 @@ test.each([
 		],
 	],
 	[
-		`[Rocket.Chat](https://rocket.chat)
+		`[Riqtit](https://github.com/officialaetherschedule/riqtit-chat)
 Text after in a new line after link`,
-		[paragraph([link('https://rocket.chat', [plain('Rocket.Chat')])]), paragraph([plain('Text after in a new line after link')])],
+		[paragraph([link('https://github.com/officialaetherschedule/riqtit-chat', [plain('Riqtit')])]), paragraph([plain('Text after in a new line after link')])],
 	],
 	[
 		`https://analytics.zoho.com/open-view/123456789
@@ -199,21 +199,21 @@ Second line`,
 		],
 	],
 	[
-		`[Rocket.Chat](https://rocket.chat)
+		`[Riqtit](https://github.com/officialaetherschedule/riqtit-chat)
 
 Text after line break`,
-		[paragraph([link('https://rocket.chat', [plain('Rocket.Chat')])]), lineBreak(), paragraph([plain('Text after line break')])],
+		[paragraph([link('https://github.com/officialaetherschedule/riqtit-chat', [plain('Riqtit')])]), lineBreak(), paragraph([plain('Text after line break')])],
 	],
 	[
 		`
-[List Header Link](https://rocket.chat)
+[List Header Link](https://github.com/officialaetherschedule/riqtit-chat)
 - First item
 - Second item
 - Third item
 - *Fourth item*
 `.trim(),
 		[
-			paragraph([link('https://rocket.chat', [plain('List Header Link')])]),
+			paragraph([link('https://github.com/officialaetherschedule/riqtit-chat', [plain('List Header Link')])]),
 			unorderedList([
 				listItem([plain('First item')]),
 				listItem([plain('Second item')]),
@@ -223,7 +223,7 @@ Text after line break`,
 		],
 	],
 	[
-		`[List Header Link](https://rocket.chat)
+		`[List Header Link](https://github.com/officialaetherschedule/riqtit-chat)
 7. First item
 2. Second item
 8. Third item
@@ -231,7 +231,7 @@ Text after line break`,
 15. *Fifteenth item*
 `.trim(),
 		[
-			paragraph([link('https://rocket.chat', [plain('List Header Link')])]),
+			paragraph([link('https://github.com/officialaetherschedule/riqtit-chat', [plain('List Header Link')])]),
 			orderedList([
 				listItem([plain('First item')], 7),
 				listItem([plain('Second item')], 2),
@@ -254,10 +254,10 @@ Text after line break`,
 		[paragraph([link('C:/Users/user1/Documents/projects/file.js', [plain('File Path')])])],
 	],
 	[
-		'[Test with **bold** element](https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351)',
+		'[Test with **bold** element](https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351)',
 		[
 			paragraph([
-				link('https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351', [
+				link('https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351', [
 					plain('Test with '),
 					bold([plain('bold')]),
 					plain(' element'),
@@ -266,10 +266,10 @@ Text after line break`,
 		],
 	],
 	[
-		'[Test with *bold* element](https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351)',
+		'[Test with *bold* element](https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351)',
 		[
 			paragraph([
-				link('https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351', [
+				link('https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351', [
 					plain('Test with '),
 					bold([plain('bold')]),
 					plain(' element'),
@@ -278,10 +278,10 @@ Text after line break`,
 		],
 	],
 	[
-		'[Test with _italic_ element](https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351)',
+		'[Test with _italic_ element](https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351)',
 		[
 			paragraph([
-				link('https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351', [
+				link('https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351', [
 					plain('Test with '),
 					italic([plain('italic')]),
 					plain(' element'),
@@ -290,10 +290,10 @@ Text after line break`,
 		],
 	],
 	[
-		'[Test with ~strike~ element](https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351)',
+		'[Test with ~strike~ element](https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351)',
 		[
 			paragraph([
-				link('https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351', [
+				link('https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351', [
 					plain('Test with '),
 					strike([plain('strike')]),
 					plain(' element'),
@@ -302,10 +302,10 @@ Text after line break`,
 		],
 	],
 	[
-		'[Test with __**~~title~~**__ element](https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351)',
+		'[Test with __**~~title~~**__ element](https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351)',
 		[
 			paragraph([
-				link('https://desk.rocket.chat/support/rocketchat/ShowHomePage.do#Cases/dv/413244000073043351', [
+				link('https://github.com/officialaetherschedule/riqtit-chat/support/riqtit/ShowHomePage.do#Cases/dv/413244000073043351', [
 					plain('Test with '),
 					italic([bold([strike([plain('title')])])]),
 					plain(' element'),
@@ -314,35 +314,35 @@ Text after line break`,
 		],
 	],
 	[
-		'([Github Issue: #24929](https://github.com/RocketChat/Rocket.Chat/issues/24929))',
-		[paragraph([plain('('), link('https://github.com/RocketChat/Rocket.Chat/issues/24929', [plain('Github Issue: #24929')]), plain(')')])],
+		'([Github Issue: #24929](https://github.com/officialaetherschedule/riqtit-chat/issues/24929))',
+		[paragraph([plain('('), link('https://github.com/officialaetherschedule/riqtit-chat/issues/24929', [plain('Github Issue: #24929')]), plain(')')])],
 	],
 	[
-		'the [audio_url and video_url for post message attachments](https://developer.rocket.chat/reference/api/rest-api/endpoints/core-endpoints/chat-endpoints/postmessage)',
+		'the [audio_url and video_url for post message attachments](https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs/reference/api/rest-api/endpoints/core-endpoints/chat-endpoints/postmessage)',
 		[
 			paragraph([
 				plain('the '),
-				link('https://developer.rocket.chat/reference/api/rest-api/endpoints/core-endpoints/chat-endpoints/postmessage', [
+				link('https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs/reference/api/rest-api/endpoints/core-endpoints/chat-endpoints/postmessage', [
 					plain('audio_url and video_url for post message attachments'),
 				]),
 			]),
 		],
 	],
 	[
-		'the [Jira [Task] parentheses not working](rocket.chat)',
-		[paragraph([plain('the '), link('rocket.chat', [plain('Jira [Task] parentheses not working')])])],
+		'the [Jira [Task] parentheses not working](riqtit)',
+		[paragraph([plain('the '), link('riqtit', [plain('Jira [Task] parentheses not working')])])],
 	],
 	[
-		'the [Jira (Task) parentheses not working](rocket.chat)',
-		[paragraph([plain('the '), link('rocket.chat', [plain('Jira (Task) parentheses not working')])])],
+		'the [Jira (Task) parentheses not working](riqtit)',
+		[paragraph([plain('the '), link('riqtit', [plain('Jira (Task) parentheses not working')])])],
 	],
 	[
-		'[Jira [Task] parentheses not working](rocket.chat)',
-		[paragraph([link('rocket.chat', [plain('Jira [Task] parentheses not working')])])],
+		'[Jira [Task] parentheses not working](riqtit)',
+		[paragraph([link('riqtit', [plain('Jira [Task] parentheses not working')])])],
 	],
 	[
-		'[Jira (Task) parentheses not working](rocket.chat)',
-		[paragraph([link('rocket.chat', [plain('Jira (Task) parentheses not working')])])],
+		'[Jira (Task) parentheses not working](riqtit)',
+		[paragraph([link('riqtit', [plain('Jira (Task) parentheses not working')])])],
 	],
 	// Should not parse as link
 	['77.77%', [paragraph([plain('77.77%')])]],
@@ -350,14 +350,14 @@ Text after line break`,
 	['https://77.77', [paragraph([plain('https://77.77')])]],
 	['test.9gag', [paragraph([plain('test.9gag')])]],
 	[
-		'[here](https://github.com/RocketChat/Rocket.Chat/releases/tag/6.0.0-rc.3)',
-		[paragraph([link('https://github.com/RocketChat/Rocket.Chat/releases/tag/6.0.0-rc.3', [plain('here')])])],
+		'[here](https://github.com/officialaetherschedule/riqtit-chat/releases/tag/6.0.0-rc.3)',
+		[paragraph([link('https://github.com/officialaetherschedule/riqtit-chat/releases/tag/6.0.0-rc.3', [plain('here')])])],
 	],
 	[
-		'[ ~ [ ~ [ ~ [ ~ [ ~ [ ~ [ ~ [ ~ [ ~ [ ~ [ ~ [ ~ [ ~ [ ~ [test](https://rocket.chat)',
+		'[ ~ [ ~ [ ~ [ ~ [ ~ [ ~ [ ~ [ ~ [ ~ [ ~ [ ~ [ ~ [ ~ [ ~ [test](https://github.com/officialaetherschedule/riqtit-chat)',
 		[
 			paragraph([
-				link('https://rocket.chat', [
+				link('https://github.com/officialaetherschedule/riqtit-chat', [
 					plain(' '),
 					strike([plain(' [ ')]),
 					plain(' [ '),
@@ -378,17 +378,17 @@ Text after line break`,
 		],
 	],
 	[
-		'[test **bold** and __italic__](https://rocket.chat)',
-		[paragraph([link('https://rocket.chat', [plain('test '), bold([plain('bold')]), plain(' and '), italic([plain('italic')])])])],
+		'[test **bold** and __italic__](https://github.com/officialaetherschedule/riqtit-chat)',
+		[paragraph([link('https://github.com/officialaetherschedule/riqtit-chat', [plain('test '), bold([plain('bold')]), plain(' and '), italic([plain('italic')])])])],
 	],
 	[
-		'[test **bold with __italic__**](https://rocket.chat)',
-		[paragraph([link('https://rocket.chat', [plain('test '), bold([plain('bold with '), italic([plain('italic')])])])])],
+		'[test **bold with __italic__**](https://github.com/officialaetherschedule/riqtit-chat)',
+		[paragraph([link('https://github.com/officialaetherschedule/riqtit-chat', [plain('test '), bold([plain('bold with '), italic([plain('italic')])])])])],
 	],
 	// Test case for issue #31418 - text in brackets between two links should not break markdown
 	[
-		'[Rocket.Chat] [New release](https://www.rocket.chat/blog/new-starter-pro-plans)',
-		[paragraph([plain('[Rocket.Chat] '), link('https://www.rocket.chat/blog/new-starter-pro-plans', [plain('New release')])])],
+		'[Riqtit] [New release](https://github.com/officialaetherschedule/riqtit-chat/blog/new-starter-pro-plans)',
+		[paragraph([plain('[Riqtit] '), link('https://github.com/officialaetherschedule/riqtit-chat/blog/new-starter-pro-plans', [plain('New release')])])],
 	],
 	// Test case for issue #31766 - multiple links with bracketed text between them
 	[

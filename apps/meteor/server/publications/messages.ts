@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IMessage, IRoom } from '@rocket.chat/core-typings';
-import { Messages } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IMessage, IRoom } from '@riqtit/core-typings';
+import { Messages } from '@riqtit/models';
 import type { FindOptions } from 'mongodb';
 
 import { canAccessRoomIdAsync } from '../lib/authorization/canAccessRoom';

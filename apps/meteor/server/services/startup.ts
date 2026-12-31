@@ -1,5 +1,5 @@
-import { api } from '@rocket.chat/core-services';
-import { Logger } from '@rocket.chat/logger';
+import { api } from '@riqtit/core-services';
+import { Logger } from '@riqtit/logger';
 import { OmnichannelTranscript, QueueWorker } from '../ee-stubs/omnichannel-services';
 
 import { db } from '../database/utils';
@@ -68,7 +68,7 @@ export const registerServices = async (): Promise<void> => {
 	if (!isRunningMs()) {
 		const { Presence } = await import('../ee-stubs/presence');
 
-		const { Authorization } = await import('@rocket.chat/authorization');
+		const { Authorization } = await import('@riqtit/authorization');
 
 		api.registerService(new Presence());
 		api.registerService(new Authorization());

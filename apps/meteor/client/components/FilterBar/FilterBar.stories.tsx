@@ -1,5 +1,5 @@
-import { Button, Select } from '@rocket.chat/fuselage';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { Button, Select } from '@riqtit/fuselage';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import type { Meta, StoryObj } from '@storybook/react';
 
 import FilterBar from './FilterBar';

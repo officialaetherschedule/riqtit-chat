@@ -1,4 +1,4 @@
-import { LivechatClientImpl } from '@rocket.chat/ddp-client';
+import { LivechatClientImpl } from '@riqtit/ddp-client';
 import { parse } from 'query-string';
 
 const host =

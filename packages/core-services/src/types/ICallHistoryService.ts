@@ -1,4 +1,4 @@
-import type { CallHistoryItem, IUser } from '@rocket.chat/core-typings';
+import type { CallHistoryItem, IUser } from '@riqtit/core-typings';
 
 export interface ICallHistoryService {
 	search(

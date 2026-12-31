@@ -1,5 +1,5 @@
-import type { ICustomSound } from '@rocket.chat/core-typings';
-import { NotificationSoundsContext, useCustomSound, useUserPreference } from '@rocket.chat/ui-contexts';
+import type { ICustomSound } from '@riqtit/core-typings';
+import { NotificationSoundsContext, useCustomSound, useUserPreference } from '@riqtit/ui-contexts';
 import { useMemo, type ReactNode } from 'react';
 
 import { useSoundVolume } from '../hooks/useSoundVolume';

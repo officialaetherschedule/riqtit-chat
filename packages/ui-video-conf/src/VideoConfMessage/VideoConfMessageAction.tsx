@@ -1,4 +1,4 @@
-import { IconButton } from '@rocket.chat/fuselage';
+import { IconButton } from '@riqtit/fuselage';
 import type { ComponentProps } from 'react';
 
 const VideoConfMessageAction = ({ icon = 'info', ...props }: ComponentProps<typeof IconButton>) => (

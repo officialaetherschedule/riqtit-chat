@@ -1,11 +1,11 @@
-import type { IContactPublic, Serialized } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import type { IContactPublic, Serialized } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 
 import ContactMenu from './ContactMenu';
 
-jest.mock('@rocket.chat/ui-voip', () => ({
+jest.mock('@riqtit/ui-voip', () => ({
 	usePeekMediaSessionState: () => 'available',
 	useWidgetExternalControls: () => ({ toggleWidget: jest.fn() }),
 }));

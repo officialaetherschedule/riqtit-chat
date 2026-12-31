@@ -1,7 +1,7 @@
-import { api } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import type { Updater } from '@rocket.chat/models';
-import { Users } from '@rocket.chat/models';
+import { api } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import type { Updater } from '@riqtit/models';
+import { Users } from '@riqtit/models';
 import type { ClientSession } from 'mongodb';
 
 import { onceTransactionCommitedSuccessfully } from '../../database/utils';

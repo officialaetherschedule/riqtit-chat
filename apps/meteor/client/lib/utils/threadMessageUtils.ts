@@ -1,5 +1,5 @@
-import type { IMessage, IThreadMessage, MessageAttachment } from '@rocket.chat/core-typings';
-import { createPredicateFromFilter } from '@rocket.chat/mongo-adapter';
+import type { IMessage, IThreadMessage, MessageAttachment } from '@riqtit/core-typings';
+import { createPredicateFromFilter } from '@riqtit/mongo-adapter';
 import type { InfiniteData, QueryClient } from '@tanstack/react-query';
 import type { Condition, Filter } from 'mongodb';
 

@@ -1,5 +1,5 @@
-import { useDebouncedState, useMediaQuery } from '@rocket.chat/fuselage-hooks';
-import { TooltipContext } from '@rocket.chat/ui-contexts';
+import { useDebouncedState, useMediaQuery } from '@riqtit/fuselage-hooks';
+import { TooltipContext } from '@riqtit/ui-contexts';
 import type { ReactNode } from 'react';
 import { useEffect, useMemo, useRef, memo, useState } from 'react';
 

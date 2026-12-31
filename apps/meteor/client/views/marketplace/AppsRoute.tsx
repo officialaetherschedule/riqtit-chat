@@ -1,5 +1,5 @@
-import { PageSkeleton } from '@rocket.chat/ui-client';
-import { useRouteParameter, useRoute, usePermission } from '@rocket.chat/ui-contexts';
+import { PageSkeleton } from '@riqtit/ui-client';
+import { useRouteParameter, useRoute, usePermission } from '@riqtit/ui-contexts';
 import { useState, useEffect } from 'react';
 
 import AppDetailsPage from './AppDetailsPage';

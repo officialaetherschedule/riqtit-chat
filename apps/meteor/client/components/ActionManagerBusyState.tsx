@@ -1,5 +1,5 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box } from '@rocket.chat/fuselage';
+import { css } from '@riqtit/css-in-js';
+import { Box } from '@riqtit/fuselage';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 

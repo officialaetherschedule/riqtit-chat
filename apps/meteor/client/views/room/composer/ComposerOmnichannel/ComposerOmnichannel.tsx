@@ -1,5 +1,5 @@
-import { MessageFooterCallout } from '@rocket.chat/ui-composer';
-import { useUserId } from '@rocket.chat/ui-contexts';
+import { MessageFooterCallout } from '@riqtit/ui-composer';
+import { useUserId } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import { useIsRoomOverMacLimit } from '../../../omnichannel/hooks/useIsRoomOverMacLimit';

@@ -8,7 +8,7 @@ import {
 	StatesSuggestionText,
 	StatesTitle,
 	Stack,
-} from '@rocket.chat/fuselage';
+} from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 export type NoMarketplaceOrInstalledAppMatchesEmptyStateProps = { shouldShowSearchText: boolean; text: string };

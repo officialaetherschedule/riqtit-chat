@@ -1,6 +1,6 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 
-export interface IEmojiCustom extends IRocketChatRecord {
+export interface IEmojiCustom extends IRiqtitRecord {
 	name: string;
 	aliases: string[];
 	extension: string;

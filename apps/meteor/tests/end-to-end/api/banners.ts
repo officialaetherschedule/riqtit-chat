@@ -1,6 +1,6 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { IUser } from '@rocket.chat/core-typings';
+import type { IUser } from '@riqtit/core-typings';
 import { expect } from 'chai';
 import { MongoClient } from 'mongodb';
 
@@ -70,7 +70,7 @@ describe('banners', () => {
 					.db()
 					.collection<IUser>('users')
 					.updateOne(
-						{ _id: 'rocketchat.internal.admin.test' },
+						{ _id: 'riqtit.internal.admin.test' },
 						{
 							$set: {
 								[`banners.${bannerId}`]: {
@@ -80,7 +80,7 @@ describe('banners', () => {
 									text: 'Banner_Text',
 									textArguments: [],
 									modifiers: [],
-									link: 'https://rocket.chat',
+									link: 'https://github.com/officialaetherschedule/riqtit-chat',
 								},
 							},
 						},
@@ -92,7 +92,7 @@ describe('banners', () => {
 					.db()
 					.collection<IUser>('users')
 					.updateOne(
-						{ _id: 'rocketchat.internal.admin.test' },
+						{ _id: 'riqtit.internal.admin.test' },
 						{
 							$unset: { [`banners.${bannerId}`]: 1 },
 						},

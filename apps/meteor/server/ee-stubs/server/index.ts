@@ -1,2 +1,2 @@
-// Riqtit CE: no-op stub replacing Rocket.Chat EE module "ee/server"
+// Riqtit CE: no-op stub replacing Riqtit EE module "ee/server"
 export async function startupApp(): Promise<void> {}

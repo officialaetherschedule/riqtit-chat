@@ -1,5 +1,5 @@
-import { CheckBox } from '@rocket.chat/fuselage';
-import { GenericMenu } from '@rocket.chat/ui-client';
+import { CheckBox } from '@riqtit/fuselage';
+import { GenericMenu } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import type { ContactsColumns } from './hooks/useContactsColumns';

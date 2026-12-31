@@ -1,7 +1,7 @@
 import { faker } from '@faker-js/faker';
-import type { IMessage } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { Random } from '@rocket.chat/random';
+import type { IMessage } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { Random } from '@riqtit/random';
 import { fireEvent, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 

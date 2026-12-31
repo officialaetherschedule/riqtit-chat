@@ -1,5 +1,5 @@
-import type { SettingValue } from '@rocket.chat/core-typings';
-import { cronJobs } from '@rocket.chat/cron';
+import type { SettingValue } from '@riqtit/core-typings';
+import { cronJobs } from '@riqtit/cron';
 
 import * as dataExport from '../lib/dataExport';
 import { settings } from '../settings';

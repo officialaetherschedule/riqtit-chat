@@ -1,8 +1,8 @@
-import { type ILivechatVisitor, type IVisitorExternalIdentifier, UserStatus } from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
-import { LivechatContacts, LivechatDepartment, LivechatVisitors, Users } from '@rocket.chat/models';
-import { makeFunction } from '@rocket.chat/patch-injection';
-import { validateEmail } from '@rocket.chat/tools';
+import { type ILivechatVisitor, type IVisitorExternalIdentifier, UserStatus } from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
+import { LivechatContacts, LivechatDepartment, LivechatVisitors, Users } from '@riqtit/models';
+import { makeFunction } from '@riqtit/patch-injection';
+import { validateEmail } from '@riqtit/tools';
 
 const logger = new Logger('Livechat - Visitor');
 

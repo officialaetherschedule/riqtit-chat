@@ -1,7 +1,7 @@
-import { ServiceClassInternal } from '@rocket.chat/core-services';
-import type { IAnalyticsService } from '@rocket.chat/core-services';
-import type { IAnalyticsSeatRequest } from '@rocket.chat/core-typings';
-import { Analytics } from '@rocket.chat/models';
+import { ServiceClassInternal } from '@riqtit/core-services';
+import type { IAnalyticsService } from '@riqtit/core-services';
+import type { IAnalyticsSeatRequest } from '@riqtit/core-typings';
+import { Analytics } from '@riqtit/models';
 
 export class AnalyticsService extends ServiceClassInternal implements IAnalyticsService {
 	protected name = 'analytics';

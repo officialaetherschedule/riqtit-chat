@@ -1,7 +1,7 @@
-import { api, ClientSafeError } from '@rocket.chat/core-services';
-import { isBannedSubscription, isRoomNativeFederated, isRoomXMPPHostedMuc, type IRoom, type IUser } from '@rocket.chat/core-typings';
-import { Subscriptions, Users, Rooms } from '@rocket.chat/models';
-import { normalizeBareJid } from '@rocket.chat/tools';
+import { api, ClientSafeError } from '@riqtit/core-services';
+import { isBannedSubscription, isRoomNativeFederated, isRoomXMPPHostedMuc, type IRoom, type IUser } from '@riqtit/core-typings';
+import { Subscriptions, Users, Rooms } from '@riqtit/models';
+import { normalizeBareJid } from '@riqtit/tools';
 
 import { hasPermissionAsync } from '../../lib/authorization/hasPermission';
 import { beforeAddUsersToRoom } from '../../lib/callbacks/beforeAddUserToRoom';

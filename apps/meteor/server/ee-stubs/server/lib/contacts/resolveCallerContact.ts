@@ -1,5 +1,5 @@
-// Riqtit CE: no-op stub replacing Rocket.Chat EE module "ee/server/lib/contacts/resolveCallerContact"
-import type { IContact, IUser } from '@rocket.chat/core-typings';
+// Riqtit CE: no-op stub replacing Riqtit EE module "ee/server/lib/contacts/resolveCallerContact"
+import type { IContact, IUser } from '@riqtit/core-typings';
 
 export async function resolveCallerContact(
 	_uid: IUser['_id'],

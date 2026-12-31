@@ -1,7 +1,7 @@
-import { Skeleton } from '@rocket.chat/fuselage';
-import { Markup } from '@rocket.chat/gazzodown';
-import { parse } from '@rocket.chat/message-parser';
-import type { TextObject } from '@rocket.chat/ui-kit';
+import { Skeleton } from '@riqtit/fuselage';
+import { Markup } from '@riqtit/gazzodown';
+import { parse } from '@riqtit/message-parser';
+import type { TextObject } from '@riqtit/ui-kit';
 import { Suspense } from 'react';
 
 import { useAppTranslation } from '../hooks/useAppTranslation';

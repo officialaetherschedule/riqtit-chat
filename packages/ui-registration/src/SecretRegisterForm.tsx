@@ -1,5 +1,5 @@
-import { FormSkeleton } from '@rocket.chat/layout';
-import { useRouteParameter } from '@rocket.chat/ui-contexts';
+import { FormSkeleton } from '@riqtit/layout';
+import { useRouteParameter } from '@riqtit/ui-contexts';
 
 import RegisterForm from './RegisterForm';
 import SecretRegisterInvalidForm from './SecretRegisterInvalidForm';

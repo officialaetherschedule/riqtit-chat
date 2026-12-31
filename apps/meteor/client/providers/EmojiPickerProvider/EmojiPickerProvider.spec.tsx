@@ -1,11 +1,11 @@
-import { usePreviewEmoji } from '@rocket.chat/ui-emoji-picker';
+import { usePreviewEmoji } from '@riqtit/ui-emoji-picker';
 import { renderHook, act } from '@testing-library/react';
 import { useState, type ReactNode } from 'react';
 
 import EmojiPickerProvider from './EmojiPickerProvider';
 
-jest.mock('@rocket.chat/fuselage-hooks', () => {
-	const originalModule = jest.requireActual('@rocket.chat/fuselage-hooks');
+jest.mock('@riqtit/fuselage-hooks', () => {
+	const originalModule = jest.requireActual('@riqtit/fuselage-hooks');
 
 	return {
 		...originalModule,
@@ -24,8 +24,8 @@ jest.mock('../../lib/emoji', () => ({
 	}),
 }));
 
-jest.mock('@rocket.chat/ui-emoji-picker', () => ({
-	...jest.requireActual('@rocket.chat/ui-emoji-picker'),
+jest.mock('@riqtit/ui-emoji-picker', () => ({
+	...jest.requireActual('@riqtit/ui-emoji-picker'),
 	EmojiPicker: () => null,
 }));
 jest.mock('./useUpdateCustomEmoji', () => ({ useUpdateCustomEmoji: () => undefined }));
@@ -50,10 +50,10 @@ describe('EmojiPickerProvider', () => {
 		expect(result.current.emojiToPreview).toBe(firstPreview);
 
 		act(() => {
-			result.current.handlePreview('image://rocket', 'rocket');
+			result.current.handlePreview('image://riqtit', 'riqtit');
 		});
 
-		expect(result.current.emojiToPreview).toEqual({ emoji: 'image://rocket', name: 'rocket' });
+		expect(result.current.emojiToPreview).toEqual({ emoji: 'image://riqtit', name: 'riqtit' });
 		expect(result.current.emojiToPreview).not.toBe(firstPreview);
 	});
 });

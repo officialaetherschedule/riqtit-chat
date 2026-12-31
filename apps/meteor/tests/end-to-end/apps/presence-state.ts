@@ -1,6 +1,6 @@
 import { after, afterEach, before, describe, it } from 'node:test';
 
-import type { App } from '@rocket.chat/core-typings';
+import type { App } from '@riqtit/core-typings';
 import { expect } from 'chai';
 
 import { getCredentials, request, credentials } from '../../data/api-data';

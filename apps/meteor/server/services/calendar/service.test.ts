@@ -1,7 +1,7 @@
 import { afterEach, before, beforeEach, describe, it } from 'node:test';
 
-import { api } from '@rocket.chat/core-services';
-import { mockModel } from '@rocket.chat/models/testing';
+import { api } from '@riqtit/core-services';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import type { DeleteResult, UpdateResult } from 'mongodb';
 import proxyquire from 'proxyquire';
@@ -48,12 +48,12 @@ const LicenseMock = { hasModule: sinon.stub() };
 
 const serviceMocks = {
 	'../../settings': { settings: settingsMock },
-	'@rocket.chat/core-services': {
+	'@riqtit/core-services': {
 		api,
 		ServiceClassInternal: class {},
 		Presence: PresenceMock,
 	},
-	'@rocket.chat/cron': { cronJobs: cronJobsMock },
+	'@riqtit/cron': { cronJobs: cronJobsMock },
 	'../../ee-stubs/license': { License: LicenseMock },
 	'../../lib/utils/lib/getUserPreference': { getUserPreference: getUserPreferenceMock },
 	'../../lib/i18n': { i18n: { t: sinon.stub().returns('Outlook: In a meeting') } },

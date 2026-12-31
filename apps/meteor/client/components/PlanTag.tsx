@@ -1,6 +1,6 @@
-import { Box, Tag } from '@rocket.chat/fuselage';
-import { isTruthy } from '@rocket.chat/tools';
-import { useLicense } from '@rocket.chat/ui-client';
+import { Box, Tag } from '@riqtit/fuselage';
+import { isTruthy } from '@riqtit/tools';
+import { useLicense } from '@riqtit/ui-client';
 
 const developmentTag = process.env.NODE_ENV === 'development' ? 'Development' : null;
 function PlanTag() {

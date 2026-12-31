@@ -1,5 +1,5 @@
-import { Field, FieldHint, FieldLabel, FieldRow, Select } from '@rocket.chat/fuselage';
-import { canonicalizeTimezone } from '@rocket.chat/tools';
+import { Field, FieldHint, FieldLabel, FieldRow, Select } from '@riqtit/fuselage';
+import { canonicalizeTimezone } from '@riqtit/tools';
 
 import { useTimezoneNameList } from '../../../../../hooks/useTimezoneNameList';
 import ResetSettingButton from '../ResetSettingButton';

@@ -1,6 +1,6 @@
-import { Field, FieldLabel, FieldRow, TextInput, Box, Button, ButtonGroup, IconButton } from '@rocket.chat/fuselage';
-import { ContextualbarScrollableContent, ContextualbarFooter, useEndpointUploadMutation, useSingleFileInput } from '@rocket.chat/ui-client';
-import { useToastMessageDispatch, type UploadResult } from '@rocket.chat/ui-contexts';
+import { Field, FieldLabel, FieldRow, TextInput, Box, Button, ButtonGroup, IconButton } from '@riqtit/fuselage';
+import { ContextualbarScrollableContent, ContextualbarFooter, useEndpointUploadMutation, useSingleFileInput } from '@riqtit/ui-client';
+import { useToastMessageDispatch, type UploadResult } from '@riqtit/ui-contexts';
 import fileSize from 'filesize';
 import type { ChangeEvent } from 'react';
 import { useState, useCallback } from 'react';

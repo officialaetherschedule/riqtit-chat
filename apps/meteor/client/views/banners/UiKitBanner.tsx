@@ -1,8 +1,8 @@
-import { Banner, Icon } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { UiKitContext, bannerParser, UiKitBanner as UiKitBannerSurfaceRender, UiKitComponent } from '@rocket.chat/fuselage-ui-kit';
-import { useToastMessageDispatch } from '@rocket.chat/ui-contexts';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { Banner, Icon } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { UiKitContext, bannerParser, UiKitBanner as UiKitBannerSurfaceRender, UiKitComponent } from '@riqtit/fuselage-ui-kit';
+import { useToastMessageDispatch } from '@riqtit/ui-contexts';
+import type * as UiKit from '@riqtit/ui-kit';
 import { useMemo } from 'react';
 
 import { useBannerContextValue } from './hooks/useBannerContextValue';

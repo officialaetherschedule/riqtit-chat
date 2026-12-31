@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, it } from 'node:test';
 
-import type { IAppsEngineService } from '@rocket.chat/core-services';
+import type { IAppsEngineService } from '@riqtit/core-services';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
@@ -11,7 +11,7 @@ const AppsMock = {
 		getManager: sinon.stub(),
 		getStorage: sinon.stub(),
 		getAppSourceStorage: sinon.stub(),
-		getRocketChatLogger: sinon.stub(),
+		getRiqtitLogger: sinon.stub(),
 		triggerEvent: sinon.stub(),
 	},
 };
@@ -24,8 +24,8 @@ const apiMock = {
 const isRunningMsMock = sinon.stub();
 
 const serviceMocks = {
-	'@rocket.chat/apps': { Apps: AppsMock },
-	'@rocket.chat/core-services': {
+	'@riqtit/apps': { Apps: AppsMock },
+	'@riqtit/core-services': {
 		api: apiMock,
 		ServiceClassInternal: class {
 			onEvent = sinon.stub();
@@ -65,7 +65,7 @@ describe('AppsEngineService', () => {
 		AppsMock.self.getManager.reset();
 		AppsMock.self.getStorage.reset();
 		AppsMock.self.getAppSourceStorage.reset();
-		AppsMock.self.getRocketChatLogger.reset();
+		AppsMock.self.getRiqtitLogger.reset();
 		AppsMock.self.triggerEvent.reset();
 		isRunningMsMock.reset();
 	});

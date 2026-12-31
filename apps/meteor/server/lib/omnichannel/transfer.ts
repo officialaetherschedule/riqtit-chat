@@ -1,6 +1,6 @@
-import { Message } from '@rocket.chat/core-services';
-import type { ILivechatDepartment, ILivechatVisitor, IOmnichannelRoom, TransferData } from '@rocket.chat/core-typings';
-import { Users, LivechatRooms, LivechatVisitors, LivechatDepartment } from '@rocket.chat/models';
+import { Message } from '@riqtit/core-services';
+import type { ILivechatDepartment, ILivechatVisitor, IOmnichannelRoom, TransferData } from '@riqtit/core-typings';
+import { Users, LivechatRooms, LivechatVisitors, LivechatDepartment } from '@riqtit/models';
 
 import { normalizeTransferredByData } from './Helper';
 import { RoutingManager } from './RoutingManager';

@@ -1,4 +1,4 @@
-import { css } from '@rocket.chat/css-in-js';
+import { css } from '@riqtit/css-in-js';
 import { fireEvent } from '@testing-library/react';
 
 import AnimatedVisibility from './AnimatedVisibility';

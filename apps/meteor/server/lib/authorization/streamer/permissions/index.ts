@@ -1,21 +1,21 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IPermission, RocketChatRecordDeleted } from '@rocket.chat/core-typings';
-import type { ServerMethods } from '@rocket.chat/ddp-client';
-import { Permissions } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IPermission, RiqtitRecordDeleted } from '@riqtit/core-typings';
+import type { ServerMethods } from '@riqtit/ddp-client';
+import { Permissions } from '@riqtit/models';
 import { Meteor } from 'meteor/meteor';
 import type { WithId } from 'mongodb';
 
-declare module '@rocket.chat/ddp-client' {
+declare module '@riqtit/ddp-client' {
 	interface ServerMethods {
 		'permissions/get'(
 			updatedSince?: Date,
-		): Promise<IPermission[] | { update: IPermission[]; remove: WithId<RocketChatRecordDeleted<IPermission>>[] }>;
+		): Promise<IPermission[] | { update: IPermission[]; remove: WithId<RiqtitRecordDeleted<IPermission>>[] }>;
 	}
 }
 
 export const permissionsGetMethod = async (
 	updatedAt?: Date,
-): Promise<IPermission[] | { update: IPermission[]; remove: WithId<RocketChatRecordDeleted<IPermission>>[] }> => {
+): Promise<IPermission[] | { update: IPermission[]; remove: WithId<RiqtitRecordDeleted<IPermission>>[] }> => {
 	const records = await Permissions.find(updatedAt && { _updatedAt: { $gt: updatedAt } }).toArray();
 
 	if (updatedAt instanceof Date) {

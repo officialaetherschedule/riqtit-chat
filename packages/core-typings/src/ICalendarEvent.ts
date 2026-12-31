@@ -1,10 +1,10 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 import type { IUser } from './IUser';
 
 /** The integration that owns the event. Absent on a local one and on anything the legacy desktop import wrote. */
 export type CalendarEventSource = 'outlook';
 
-export interface ICalendarEvent extends IRocketChatRecord {
+export interface ICalendarEvent extends IRiqtitRecord {
 	startTime: Date;
 	endTime?: Date;
 

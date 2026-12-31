@@ -1,7 +1,7 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IOAuthApps, IUser } from '@rocket.chat/core-typings';
-import { OAuthApps, Users } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IOAuthApps, IUser } from '@riqtit/core-typings';
+import { OAuthApps, Users } from '@riqtit/models';
+import { Random } from '@riqtit/random';
 
 import { parseUriList } from './parseUriList';
 import type { OauthAppsAddParams } from '../../../api/v1/oauthapps';

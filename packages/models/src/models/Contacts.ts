@@ -1,4 +1,4 @@
-import type { IContact, IContactPublic, IUser, RocketChatRecordDeleted } from '@rocket.chat/core-typings';
+import type { IContact, IContactPublic, IUser, RiqtitRecordDeleted } from '@riqtit/core-typings';
 import type {
 	ContactBulkUpsertResult,
 	DocumentWithProjection,
@@ -8,8 +8,8 @@ import type {
 	ImportedContact,
 	LocalContact,
 	LocalContactUpdate,
-} from '@rocket.chat/model-typings';
-import { escapeRegExp } from '@rocket.chat/tools';
+} from '@riqtit/model-typings';
+import { escapeRegExp } from '@riqtit/tools';
 import type { Collection, Db, DeleteResult, Document, Filter, FindCursor, IndexDescription, UpdateFilter, UpdateResult } from 'mongodb';
 import { ObjectId } from 'mongodb';
 
@@ -21,7 +21,7 @@ const LOCAL: IContact['source'] = 'local';
 const PUBLIC_PROJECTION = { uid: 0, externalId: 0, folderId: 0, lastSyncAt: 0 } as const;
 
 export class ContactsRaw extends BaseRaw<IContact> implements IContactsModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<IContact>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<IContact>>) {
 		super(db, 'contacts', trash);
 	}
 

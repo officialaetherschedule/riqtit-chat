@@ -1,4 +1,4 @@
-import { AvatarUrlContext } from '@rocket.chat/ui-contexts';
+import { AvatarUrlContext } from '@riqtit/ui-contexts';
 import type { ReactNode } from 'react';
 import { useMemo } from 'react';
 

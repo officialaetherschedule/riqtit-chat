@@ -1,6 +1,6 @@
-import type { IMessage, IUser } from '@rocket.chat/core-typings';
-import { isFileAttachment, isFileImageAttachment } from '@rocket.chat/core-typings';
-import { escapeRegExp } from '@rocket.chat/tools';
+import type { IMessage, IUser } from '@riqtit/core-typings';
+import { isFileAttachment, isFileImageAttachment } from '@riqtit/core-typings';
+import { escapeRegExp } from '@riqtit/tools';
 
 import { settings } from '../../../settings';
 import { callbacks } from '../../callbacks';

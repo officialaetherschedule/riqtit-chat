@@ -1,6 +1,6 @@
-import { RegisterServerPage, RegisterOfflinePage } from '@rocket.chat/onboarding-ui';
-import { links, useInvalidateLicense } from '@rocket.chat/ui-client';
-import { useEndpoint, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import { RegisterServerPage, RegisterOfflinePage } from '@riqtit/onboarding-ui';
+import { links, useInvalidateLicense } from '@riqtit/ui-client';
+import { useEndpoint, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useMutation, useQuery } from '@tanstack/react-query';
 import type { ComponentProps } from 'react';
 import { useState } from 'react';

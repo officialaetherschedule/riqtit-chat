@@ -1,8 +1,8 @@
-import { Badge } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { defaultFeaturesPreview, usePreferenceFeaturePreviewList } from '@rocket.chat/ui-client';
-import { useRouter } from '@rocket.chat/ui-contexts';
+import { Badge } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { defaultFeaturesPreview, usePreferenceFeaturePreviewList } from '@riqtit/ui-client';
+import { useRouter } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 export const useAccountItems = (): GenericMenuItemProps[] => {

@@ -1,5 +1,5 @@
-import type { ICustomUserStatus } from '@rocket.chat/core-typings';
-import { useEndpoint, useStream } from '@rocket.chat/ui-contexts';
+import type { ICustomUserStatus } from '@riqtit/core-typings';
+import { useEndpoint, useStream } from '@riqtit/ui-contexts';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { useCallback, useEffect } from 'react';
 

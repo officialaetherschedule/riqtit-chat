@@ -1,6 +1,6 @@
-import { ComposerMarkup, ComposerMarkupContext } from '@rocket.chat/gazzodown-alt';
-import type { Options } from '@rocket.chat/message-parser';
-import { parse } from '@rocket.chat/message-parser';
+import { ComposerMarkup, ComposerMarkupContext } from '@riqtit/gazzodown-alt';
+import type { Options } from '@riqtit/message-parser';
+import { parse } from '@riqtit/message-parser';
 import {
 	MessageComposer,
 	MessageComposerAction,
@@ -9,7 +9,7 @@ import {
 	MessageComposerToolbarActions,
 	MessageComposerToolbarSubmit,
 	RichTextComposerInput,
-} from '@rocket.chat/ui-composer';
+} from '@riqtit/ui-composer';
 import type { Meta, StoryObj } from '@storybook/react';
 
 // Mirrors the options RichTextMessageBox feeds the parser: emoticons, KaTeX and colors are all off
@@ -24,9 +24,9 @@ const markdownSample = [
 	'',
 	'Plain text with *bold*, **bold double**, _italic_, ~strike~, ~~strike double~~, `inline code`, ||inline spoiler|| and an escaped \\*asterisk\\*.',
 	'',
-	'Mentions @rocket.cat and #general, emoji :smile: and 😀.',
+	'Mentions @riqtit.bot and #general, emoji :smile: and 😀.',
 	'',
-	'Links [markdown link](https://rocket.chat), <https://rocket.chat|angle bracket link>, bare https://rocket.chat, support@rocket.chat, +15551234567 and ![alt text](https://rocket.chat/logo.png).',
+	'Links [markdown link](https://github.com/officialaetherschedule/riqtit-chat), <https://github.com/officialaetherschedule/riqtit-chat|angle bracket link>, bare https://github.com/officialaetherschedule/riqtit-chat, support@riqtit.chat, +15551234567 and ![alt text](https://github.com/officialaetherschedule/riqtit-chat/logo.png).',
 	'',
 	'Timestamp <t:1700000000:F>, escaped \\<t:1700000000:F> and color:#ff0000.',
 	'',

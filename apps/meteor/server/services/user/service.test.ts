@@ -1,7 +1,7 @@
 import { afterEach, before, describe, it } from 'node:test';
 
-import { BaseRaw } from '@rocket.chat/models';
-import { mockModel } from '@rocket.chat/models/testing';
+import { BaseRaw } from '@riqtit/models';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';

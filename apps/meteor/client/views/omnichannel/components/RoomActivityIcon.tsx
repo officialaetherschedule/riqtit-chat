@@ -1,5 +1,5 @@
-import type { IOmnichannelRoom } from '@rocket.chat/core-typings';
-import { Icon } from '@rocket.chat/fuselage';
+import type { IOmnichannelRoom } from '@riqtit/core-typings';
+import { Icon } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 import { useIsRoomOverMacLimit } from '../hooks/useIsRoomOverMacLimit';

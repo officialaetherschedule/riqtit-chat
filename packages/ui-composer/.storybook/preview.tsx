@@ -1,6 +1,6 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { appRootDecorator, languageGlobalTypes, languageInitialGlobals } from '@rocket.chat/storybook-config/app-root';
-import { parameters, decorators } from '@rocket.chat/storybook-config/preview';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { appRootDecorator, languageGlobalTypes, languageInitialGlobals } from '@riqtit/storybook-config/app-root';
+import { parameters, decorators } from '@riqtit/storybook-config/preview';
 import type { Preview } from '@storybook/react';
 
 const preview: Preview = {

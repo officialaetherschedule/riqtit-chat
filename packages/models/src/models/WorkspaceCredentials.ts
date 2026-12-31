@@ -1,5 +1,5 @@
-import type { IWorkspaceCredentials } from '@rocket.chat/core-typings';
-import type { IWorkspaceCredentialsModel } from '@rocket.chat/model-typings';
+import type { IWorkspaceCredentials } from '@riqtit/core-typings';
+import type { IWorkspaceCredentialsModel } from '@riqtit/model-typings';
 import type { Db, DeleteResult, Filter, IndexDescription, UpdateResult } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';

@@ -1,7 +1,7 @@
-import type { IOmnichannelServiceLevelAgreements, Serialized } from '@rocket.chat/core-typings';
-import { Field, FieldLabel, FieldRow, FieldError, TextInput, Button, NumberInput, ButtonGroup } from '@rocket.chat/fuselage';
-import { ContextualbarFooter, ContextualbarScrollableContent, useFormSubmitWithDirtyCheck } from '@rocket.chat/ui-client';
-import { useToastMessageDispatch, useRoute, useEndpoint } from '@rocket.chat/ui-contexts';
+import type { IOmnichannelServiceLevelAgreements, Serialized } from '@riqtit/core-typings';
+import { Field, FieldLabel, FieldRow, FieldError, TextInput, Button, NumberInput, ButtonGroup } from '@riqtit/fuselage';
+import { ContextualbarFooter, ContextualbarScrollableContent, useFormSubmitWithDirtyCheck } from '@riqtit/ui-client';
+import { useToastMessageDispatch, useRoute, useEndpoint } from '@riqtit/ui-contexts';
 import { useId } from 'react';
 import { useController, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

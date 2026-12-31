@@ -1,6 +1,6 @@
-import type { IAppServerOrchestrator, IAppSettingsConverter, IAppsSetting } from '@rocket.chat/apps';
-import type { ISetting } from '@rocket.chat/core-typings';
-import { Settings } from '@rocket.chat/models';
+import type { IAppServerOrchestrator, IAppSettingsConverter, IAppsSetting } from '@riqtit/apps';
+import type { ISetting } from '@riqtit/core-typings';
+import { Settings } from '@riqtit/models';
 import * as z from 'zod';
 
 import { SettingCodec } from './codecs';

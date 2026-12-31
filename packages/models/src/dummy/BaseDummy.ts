@@ -1,4 +1,4 @@
-import type { RocketChatRecordDeleted } from '@rocket.chat/core-typings';
+import type { RiqtitRecordDeleted } from '@riqtit/core-typings';
 import type {
 	DefaultFields,
 	DocumentWithProjection,
@@ -8,7 +8,7 @@ import type {
 	InsertionModel,
 	DocumentWithDriverProjection,
 	FindOneAndUpdateOptionsWithProjection,
-} from '@rocket.chat/model-typings';
+} from '@riqtit/model-typings';
 import type {
 	BulkWriteOptions,
 	ChangeStream,
@@ -35,7 +35,7 @@ import type { Updater } from '../updater';
 export class BaseDummy<
 	T extends { _id: string },
 	C extends DefaultFields<T> = undefined,
-	TDeleted extends RocketChatRecordDeleted<T> = RocketChatRecordDeleted<T>,
+	TDeleted extends RiqtitRecordDeleted<T> = RiqtitRecordDeleted<T>,
 > implements IBaseModel<T, C, TDeleted> {
 	public readonly col: Collection<T>;
 
@@ -186,7 +186,7 @@ export class BaseDummy<
 	async trashFindOneById<P extends TDeleted>(
 		_id: TDeleted['_id'],
 		_options?: FindOptions<P extends TDeleted ? TDeleted : P>,
-	): Promise<WithId<RocketChatRecordDeleted<P> | TDeleted> | null> {
+	): Promise<WithId<RiqtitRecordDeleted<P> | TDeleted> | null> {
 		return null;
 	}
 

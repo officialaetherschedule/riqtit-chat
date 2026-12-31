@@ -1,6 +1,6 @@
-import { Field, FieldGroup, FieldHint, FieldLabel, FieldRow } from '@rocket.chat/fuselage-forms';
-import { GenericModal } from '@rocket.chat/ui-client';
-import { useEndpoint, useToastMessageDispatch, useUser } from '@rocket.chat/ui-contexts';
+import { Field, FieldGroup, FieldHint, FieldLabel, FieldRow } from '@riqtit/fuselage-forms';
+import { GenericModal } from '@riqtit/ui-client';
+import { useEndpoint, useToastMessageDispatch, useUser } from '@riqtit/ui-contexts';
 import { Controller, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 

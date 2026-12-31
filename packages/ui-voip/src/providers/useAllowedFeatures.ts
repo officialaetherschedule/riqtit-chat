@@ -1,5 +1,5 @@
-import type { CallFeature } from '@rocket.chat/media-signaling';
-import { usePermission } from '@rocket.chat/ui-contexts';
+import type { CallFeature } from '@riqtit/media-signaling';
+import { usePermission } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 
 export const useAllowedFeatures = (supportedFeatures: readonly CallFeature[]): readonly CallFeature[] => {

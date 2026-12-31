@@ -1,6 +1,6 @@
-import type { IUserInRole, Serialized } from '@rocket.chat/core-typings';
-import { Pagination, type TableColumnWidth } from '@rocket.chat/fuselage';
-import type { usePagination } from '@rocket.chat/ui-client';
+import type { IUserInRole, Serialized } from '@riqtit/core-typings';
+import { Pagination, type TableColumnWidth } from '@riqtit/fuselage';
+import type { usePagination } from '@riqtit/ui-client';
 import {
 	GenericTable,
 	GenericTableHeader,
@@ -9,7 +9,7 @@ import {
 	GenericTableLoadingTable,
 	GenericNoResults,
 	GenericError,
-} from '@rocket.chat/ui-client';
+} from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import UsersInRoleTableRow from './UsersInRoleTableRow';

@@ -1,7 +1,7 @@
-import { isTeamRoom, type IRoom } from '@rocket.chat/core-typings';
-import { useButtonPattern, useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useDocumentTitle, HeaderTitle, HeaderTitleButton } from '@rocket.chat/ui-client';
-import { useRoomToolbox } from '@rocket.chat/ui-contexts';
+import { isTeamRoom, type IRoom } from '@riqtit/core-typings';
+import { useButtonPattern, useStableCallback } from '@riqtit/fuselage-hooks';
+import { useDocumentTitle, HeaderTitle, HeaderTitleButton } from '@riqtit/ui-client';
+import { useRoomToolbox } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import HeaderIconWithRoom from './HeaderIconWithRoom';

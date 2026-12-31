@@ -1,6 +1,6 @@
-import type { IApiEndpointMetadata } from '@rocket.chat/apps-engine/definition/api';
-import { Stack, Text } from '@rocket.chat/fuselage';
-import { useAbsoluteUrl } from '@rocket.chat/ui-contexts';
+import type { IApiEndpointMetadata } from '@riqtit/apps-engine/definition/api';
+import { Stack, Text } from '@riqtit/fuselage';
+import { useAbsoluteUrl } from '@riqtit/ui-contexts';
 import { Fragment } from 'react';
 import { useTranslation } from 'react-i18next';
 

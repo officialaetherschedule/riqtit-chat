@@ -1,6 +1,6 @@
 import { before, beforeEach, describe, it } from 'node:test';
 
-import { mockModel } from '@rocket.chat/models/testing';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
@@ -12,9 +12,9 @@ const buildRegistrationDataStub = sinon.stub();
 
 const { registerPreIntentWorkspaceWizard } = proxyquire.noCallThru().load('./registerPreIntentWorkspaceWizard.ts', {
 	'../../ee-stubs/license': { License: { hasOfflineLicense: hasOfflineLicenseStub } },
-	'@rocket.chat/server-fetch': { serverFetch: fetchStub },
+	'@riqtit/server-fetch': { serverFetch: fetchStub },
 	'./buildRegistrationData': { buildWorkspaceRegistrationData: buildRegistrationDataStub },
-	'../../settings': { settings: { get: sinon.stub().returns('https://cloud.rocket.chat') } },
+	'../../settings': { settings: { get: sinon.stub().returns('https://riqtit.chat') } },
 	'../logger/system': { SystemLogger: { error: sinon.stub() } },
 });
 

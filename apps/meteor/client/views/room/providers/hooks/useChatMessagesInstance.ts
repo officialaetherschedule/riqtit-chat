@@ -1,6 +1,6 @@
-import type { IMessage, IRoom } from '@rocket.chat/core-typings';
-import { useUserId } from '@rocket.chat/ui-contexts';
-import { useEmojiPicker } from '@rocket.chat/ui-emoji-picker';
+import type { IMessage, IRoom } from '@riqtit/core-typings';
+import { useUserId } from '@riqtit/ui-contexts';
+import { useEmojiPicker } from '@riqtit/ui-emoji-picker';
 import { useEffect } from 'react';
 
 import { useInstance } from './useInstance';

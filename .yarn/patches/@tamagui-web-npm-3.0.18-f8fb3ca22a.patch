@@ -87,7 +87,7 @@ index 2059de4ec121fbf77cb468c3b4dbffab342ff7b9..d47d1c9536e539878c54807397222f9b
 -	if (!parentId && !isRoot) throw new Error(process.env.NODE_ENV === "development" ? `${import_constants2.MISSING_THEME_MESSAGE}
 -
 -Looked for theme${props.name ? ` "${props.name}"` : ""}, but no parent theme context was found (parentId: ${parentId}).` : import_constants2.MISSING_THEME_MESSAGE);
-+	// Rocket.Chat: a frame with no ThemeProvider above acts as its own root instead of throwing
++	// Riqtit: a frame with no ThemeProvider above acts as its own root instead of throwing
 +	if (!parentId && !isRoot) isRoot = true;
  	if (disable) return states.get(parentId) || {
  		id: "",
@@ -181,7 +181,7 @@ index a9f1ee343940f8677a9967d514e8db8e7abbe937..93d9dfefa8aef2bb2e95bf8d2e607b43
 -	if (!parentId && !isRoot) throw new Error(process.env.NODE_ENV === "development" ? `${MISSING_THEME_MESSAGE}
 -
 -Looked for theme${props.name ? ` "${props.name}"` : ""}, but no parent theme context was found (parentId: ${parentId}).` : MISSING_THEME_MESSAGE);
-+	// Rocket.Chat: a frame with no ThemeProvider above acts as its own root instead of throwing
++	// Riqtit: a frame with no ThemeProvider above acts as its own root instead of throwing
 +	if (!parentId && !isRoot) isRoot = true;
  	if (disable) return states.get(parentId) || {
  		id: "",

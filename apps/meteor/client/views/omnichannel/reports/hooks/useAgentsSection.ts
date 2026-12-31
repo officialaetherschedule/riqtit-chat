@@ -1,5 +1,5 @@
-import { useSort } from '@rocket.chat/ui-client';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import { useSort } from '@riqtit/ui-client';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';

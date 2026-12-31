@@ -1,5 +1,5 @@
-import type { ILivechatContact, Serialized } from '@rocket.chat/core-typings';
-import { GenericMenu } from '@rocket.chat/ui-client';
+import type { ILivechatContact, Serialized } from '@riqtit/core-typings';
+import { GenericMenu } from '@riqtit/ui-client';
 import type { ComponentProps } from 'react';
 
 import PlaceholderButton from './TemplatePlaceholderButton';

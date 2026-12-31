@@ -1,4 +1,4 @@
-import { Random } from '@rocket.chat/random';
+import { Random } from '@riqtit/random';
 import type { Meteor } from 'meteor/meteor';
 
 import { handleLogin } from '../../lib/2fa/overrideLoginMethod';
@@ -32,7 +32,7 @@ export const logoutFromSamlIdp = async (): Promise<boolean> => {
 	}
 
 	if (settings.peek('SAML_Custom_Default_logout_behaviour') === 'Local') {
-		console.info('SAML session not terminated, only the Rocket.Chat session is going to be killed');
+		console.info('SAML session not terminated, only the Riqtit session is going to be killed');
 		return false;
 	}
 

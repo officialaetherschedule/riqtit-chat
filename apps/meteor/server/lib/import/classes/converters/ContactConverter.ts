@@ -1,5 +1,5 @@
-import type { IImportContact, IImportContactRecord } from '@rocket.chat/core-typings';
-import { LivechatVisitors } from '@rocket.chat/models';
+import type { IImportContact, IImportContactRecord } from '@riqtit/core-typings';
+import { LivechatVisitors } from '@riqtit/models';
 
 import { RecordConverter } from './RecordConverter';
 import { createContact } from '../../../omnichannel/contacts/createContact';

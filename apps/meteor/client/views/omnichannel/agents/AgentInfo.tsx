@@ -1,4 +1,4 @@
-import { Box, ButtonGroup, Stack } from '@rocket.chat/fuselage';
+import { Box, ButtonGroup, Stack } from '@riqtit/fuselage';
 import {
 	ContextualbarClose,
 	ContextualbarHeader,
@@ -9,8 +9,8 @@ import {
 	InfoPanelText,
 	UserInfoAvatar,
 	UserInfoUsername,
-} from '@rocket.chat/ui-client';
-import { useEndpoint, useRouter } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useEndpoint, useRouter } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import type { HTMLAttributes } from 'react';
 import { useTranslation } from 'react-i18next';

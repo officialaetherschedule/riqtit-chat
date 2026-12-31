@@ -1,4 +1,4 @@
-import { Tile } from '@rocket.chat/fuselage';
+import { Tile } from '@riqtit/fuselage';
 import type { Meta, StoryFn } from '@storybook/react-webpack5';
 
 import FormPageLayout from './FormPageLayout';

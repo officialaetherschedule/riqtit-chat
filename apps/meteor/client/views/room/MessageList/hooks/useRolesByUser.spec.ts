@@ -1,5 +1,5 @@
-import type { IRole } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import type { IRole } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { renderHook, waitFor } from '@testing-library/react';
 
 import { useRolesByUser } from './useRolesByUser';

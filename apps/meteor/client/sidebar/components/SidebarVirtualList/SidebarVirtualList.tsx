@@ -1,5 +1,5 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { CustomVirtuaScrollbars, useMergedRefsV2 } from '@rocket.chat/ui-client';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { CustomVirtuaScrollbars, useMergedRefsV2 } from '@riqtit/ui-client';
 import type { Key, ReactNode, Ref } from 'react';
 import { useCallback, useEffect, useMemo, useRef } from 'react';
 import { Virtualizer } from 'virtua';

@@ -1,5 +1,5 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { Invites } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import { Invites } from '@riqtit/models';
 
 import { hasPermissionAsync } from '../../authorization/hasPermission';
 

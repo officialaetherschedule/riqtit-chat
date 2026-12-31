@@ -1,6 +1,6 @@
-import { Box, InputBox, Field, FieldLabel, FieldRow } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { GenericMenu } from '@rocket.chat/ui-client';
+import { Box, InputBox, Field, FieldLabel, FieldRow } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { GenericMenu } from '@riqtit/ui-client';
 import { endOfMonth } from 'date-fns/endOfMonth';
 import { format } from 'date-fns/format';
 import { startOfMonth } from 'date-fns/startOfMonth';

@@ -1,8 +1,8 @@
-import type { IMessage, IRoom } from '@rocket.chat/core-typings';
-import { css } from '@rocket.chat/css-in-js';
-import { Box, ButtonGroup, Button, Icon, PositionAnimated } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import type { IMessage, IRoom } from '@riqtit/core-typings';
+import { css } from '@riqtit/css-in-js';
+import { Box, ButtonGroup, Button, Icon, PositionAnimated } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useToastMessageDispatch } from '@riqtit/ui-contexts';
 import type { AllHTMLAttributes, RefObject } from 'react';
 import { useRef, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';

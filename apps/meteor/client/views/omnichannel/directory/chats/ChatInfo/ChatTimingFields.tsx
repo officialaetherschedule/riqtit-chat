@@ -1,5 +1,5 @@
-import type { IOmnichannelRoom, Serialized } from '@rocket.chat/core-typings';
-import { InfoPanelField, InfoPanelLabel, InfoPanelText, useFormatDateAndTime } from '@rocket.chat/ui-client';
+import type { IOmnichannelRoom, Serialized } from '@riqtit/core-typings';
+import { InfoPanelField, InfoPanelLabel, InfoPanelText, useFormatDateAndTime } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import { useFormatDuration } from './useFormatDuration';

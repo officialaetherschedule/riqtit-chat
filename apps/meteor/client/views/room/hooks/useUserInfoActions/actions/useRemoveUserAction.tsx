@@ -1,8 +1,8 @@
-import type { IRoom, IUser, Serialized } from '@rocket.chat/core-typings';
-import { isRoomFederated, isRoomNativeFederated } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { escapeHTML } from '@rocket.chat/tools';
-import { GenericModal, useEndpointMutation } from '@rocket.chat/ui-client';
+import type { IRoom, IUser, Serialized } from '@riqtit/core-typings';
+import { isRoomFederated, isRoomNativeFederated } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { escapeHTML } from '@riqtit/tools';
+import { GenericModal, useEndpointMutation } from '@riqtit/ui-client';
 import {
 	usePermission,
 	useSetModal,
@@ -12,7 +12,7 @@ import {
 	useUserId,
 	useUserRoom,
 	useUserSubscription,
-} from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-contexts';
 import { useQueryClient } from '@tanstack/react-query';
 import { useMemo } from 'react';
 

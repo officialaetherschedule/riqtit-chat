@@ -1,4 +1,4 @@
-import { Box, ButtonGroup } from '@rocket.chat/fuselage';
+import { Box, ButtonGroup } from '@riqtit/fuselage';
 import type { ReactNode } from 'react';
 
 import AttachmentDownload from './content/attachments/structure/AttachmentDownload';

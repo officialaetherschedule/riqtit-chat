@@ -1,10 +1,10 @@
-import type { ILivechatInquiryRecord, ISidebarCategory } from '@rocket.chat/core-typings';
-import { SIDEBAR_SYSTEM_GROUP_KEYS } from '@rocket.chat/core-typings';
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
-import { useIsEnterprise } from '@rocket.chat/ui-client';
-import type { SubscriptionWithRoom } from '@rocket.chat/ui-contexts';
-import { useUserSubscriptions } from '@rocket.chat/ui-contexts';
-import { useVideoConfIncomingCalls, useVideoConfWindowEnabled } from '@rocket.chat/ui-video-conf';
+import type { ILivechatInquiryRecord, ISidebarCategory } from '@riqtit/core-typings';
+import { SIDEBAR_SYSTEM_GROUP_KEYS } from '@riqtit/core-typings';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
+import { useIsEnterprise } from '@riqtit/ui-client';
+import type { SubscriptionWithRoom } from '@riqtit/ui-contexts';
+import { useUserSubscriptions } from '@riqtit/ui-contexts';
+import { useVideoConfIncomingCalls, useVideoConfWindowEnabled } from '@riqtit/ui-video-conf';
 import { useMemo } from 'react';
 
 import { filterGroupVisibility, getRoomCategory, useCategoryList } from './useCategoryList';

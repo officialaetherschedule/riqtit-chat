@@ -1,6 +1,6 @@
-import { Box, Icon, Avatar, StatusBullet } from '@rocket.chat/fuselage';
-import { useUserDisplayName } from '@rocket.chat/ui-client';
-import { useUserAvatarPath, useUserPresence, useUserCard } from '@rocket.chat/ui-contexts';
+import { Box, Icon, Avatar, StatusBullet } from '@riqtit/fuselage';
+import { useUserDisplayName } from '@riqtit/ui-client';
+import { useUserAvatarPath, useUserPresence, useUserCard } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 
 import type { CallHistoryInternalContact } from '../definitions';

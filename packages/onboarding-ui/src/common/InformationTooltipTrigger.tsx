@@ -1,5 +1,5 @@
-import { Icon } from '@rocket.chat/fuselage';
-import { TooltipWrapper } from '@rocket.chat/layout';
+import { Icon } from '@riqtit/fuselage';
+import { TooltipWrapper } from '@riqtit/layout';
 
 type InformationTooltipTriggerProps = {
 	text: string;

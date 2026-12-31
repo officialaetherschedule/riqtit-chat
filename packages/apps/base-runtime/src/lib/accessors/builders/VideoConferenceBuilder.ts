@@ -1,13 +1,13 @@
-import type { IVideoConferenceBuilder } from '@rocket.chat/apps-engine/definition/accessors/IVideoConferenceBuilder';
-import { RocketChatAssociationModel } from '@rocket.chat/apps-engine/definition/metadata/RocketChatAssociations';
-import type { IGroupVideoConference } from '@rocket.chat/apps-engine/definition/videoConferences/IVideoConference';
+import type { IVideoConferenceBuilder } from '@riqtit/apps-engine/definition/accessors/IVideoConferenceBuilder';
+import { RiqtitAssociationModel } from '@riqtit/apps-engine/definition/metadata/RiqtitAssociations';
+import type { IGroupVideoConference } from '@riqtit/apps-engine/definition/videoConferences/IVideoConference';
 
 export type AppVideoConference = Pick<IGroupVideoConference, 'rid' | 'providerName' | 'providerData' | 'title' | 'discussionRid'> & {
 	createdBy: IGroupVideoConference['createdBy']['_id'];
 };
 
 export class VideoConferenceBuilder implements IVideoConferenceBuilder {
-	public kind: RocketChatAssociationModel.VIDEO_CONFERENCE = RocketChatAssociationModel.VIDEO_CONFERENCE;
+	public kind: RiqtitAssociationModel.VIDEO_CONFERENCE = RiqtitAssociationModel.VIDEO_CONFERENCE;
 
 	protected call: AppVideoConference;
 

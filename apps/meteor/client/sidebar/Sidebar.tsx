@@ -1,6 +1,6 @@
-import { Sidebar as FuselageSidebar } from '@rocket.chat/fuselage';
-import { FeaturePreview, FeaturePreviewOff, FeaturePreviewOn } from '@rocket.chat/ui-client';
-import { useLayout, useUserPreference } from '@rocket.chat/ui-contexts';
+import { Sidebar as FuselageSidebar } from '@riqtit/fuselage';
+import { FeaturePreview, FeaturePreviewOff, FeaturePreviewOn } from '@riqtit/ui-client';
+import { useLayout, useUserPreference } from '@riqtit/ui-contexts';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';
 

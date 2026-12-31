@@ -1,6 +1,6 @@
 import { useFocusManager } from '@react-aria/focus';
-import type { IRoom } from '@rocket.chat/core-typings';
-import { useUserRoom } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import { useUserRoom } from '@riqtit/ui-contexts';
 import {
 	useVideoConfAbortCall,
 	useVideoConfAcceptCall,
@@ -9,7 +9,7 @@ import {
 	useVideoConfRejectIncomingCall,
 	useVideoConfStartCall,
 	useVideoConfWindowEnabled,
-} from '@rocket.chat/ui-video-conf';
+} from '@riqtit/ui-video-conf';
 import { useEffect, useState } from 'react';
 
 import IncomingPopup from './IncomingPopup';

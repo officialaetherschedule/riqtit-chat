@@ -1,6 +1,6 @@
-import { Button, ButtonGroup } from '@rocket.chat/fuselage';
-import { useContactsSync } from '@rocket.chat/ui-contacts';
-import { useSetting } from '@rocket.chat/ui-contexts';
+import { Button, ButtonGroup } from '@riqtit/fuselage';
+import { useContactsSync } from '@riqtit/ui-contacts';
+import { useSetting } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import FilterByText from '../../components/FilterByText';

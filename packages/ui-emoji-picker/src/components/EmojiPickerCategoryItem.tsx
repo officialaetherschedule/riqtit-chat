@@ -1,4 +1,4 @@
-import { IconButton } from '@rocket.chat/fuselage';
+import { IconButton } from '@riqtit/fuselage';
 import type { AllHTMLAttributes } from 'react';
 import { useTranslation } from 'react-i18next';
 
@@ -36,8 +36,8 @@ const mapCategoryIcon = (category: string) => {
 		case 'flags':
 			return 'flag';
 
-		case 'rocket':
-			return 'rocket';
+		case 'riqtit':
+			return 'riqtit';
 
 		default:
 			return 'clock';

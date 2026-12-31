@@ -1,5 +1,5 @@
-import type { SelectOption } from '@rocket.chat/fuselage';
-import { Box, Field, FieldLabel, FieldRow, Select } from '@rocket.chat/fuselage';
+import type { SelectOption } from '@riqtit/fuselage';
+import { Box, Field, FieldLabel, FieldRow, Select } from '@riqtit/fuselage';
 import type { ReactNode } from 'react';
 import { useId } from 'react';
 

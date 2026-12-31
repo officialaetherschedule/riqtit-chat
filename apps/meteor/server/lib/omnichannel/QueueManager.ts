@@ -1,6 +1,6 @@
-import { Apps, AppEvents } from '@rocket.chat/apps';
-import { AppsEngineException } from '@rocket.chat/apps-engine/definition/exceptions/AppsEngineException';
-import { Message, Omnichannel, ClientSafeError } from '@rocket.chat/core-services';
+import { Apps, AppEvents } from '@riqtit/apps';
+import { AppsEngineException } from '@riqtit/apps-engine/definition/exceptions/AppsEngineException';
+import { Message, Omnichannel, ClientSafeError } from '@riqtit/core-services';
 import type {
 	ILivechatDepartment,
 	IOmnichannelRoomInfo,
@@ -10,12 +10,12 @@ import type {
 	ILivechatVisitor,
 	IOmnichannelRoom,
 	SelectedAgent,
-} from '@rocket.chat/core-typings';
-import { LivechatInquiryStatus } from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
-import type { InsertionModel } from '@rocket.chat/model-typings';
-import { LivechatContacts, LivechatDepartment, LivechatInquiry, LivechatRooms, Users } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
+} from '@riqtit/core-typings';
+import { LivechatInquiryStatus } from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
+import type { InsertionModel } from '@riqtit/model-typings';
+import { LivechatContacts, LivechatDepartment, LivechatInquiry, LivechatRooms, Users } from '@riqtit/models';
+import { Random } from '@riqtit/random';
 
 import { createLivechatRoom, createLivechatInquiry, allowAgentSkipQueue, prepareLivechatRoom } from './Helper';
 import { RoutingManager } from './RoutingManager';

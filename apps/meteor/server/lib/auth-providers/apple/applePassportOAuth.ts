@@ -1,7 +1,7 @@
 import { createPrivateKey } from 'node:crypto';
 
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { LoginServiceConfiguration, Users } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import { LoginServiceConfiguration, Users } from '@riqtit/models';
 import express from 'express';
 import { Accounts } from 'meteor/accounts-base';
 import passport from 'passport';

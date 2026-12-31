@@ -1,5 +1,5 @@
-import { isEditedMessage } from '@rocket.chat/core-typings';
-import { LivechatInquiry } from '@rocket.chat/models';
+import { isEditedMessage } from '@riqtit/core-typings';
+import { LivechatInquiry } from '@riqtit/models';
 
 import { callbacks } from '../../lib/callbacks';
 import { notifyOnLivechatInquiryChanged } from '../../lib/notifyListener';

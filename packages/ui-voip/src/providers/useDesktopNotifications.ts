@@ -1,4 +1,4 @@
-import { useUserPreference } from '@rocket.chat/ui-contexts';
+import { useUserPreference } from '@riqtit/ui-contexts';
 import { useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 
@@ -33,8 +33,8 @@ export const useDesktopNotifications = (sessionInfo: SessionState) => {
 		}
 
 		if (
-			typeof window.RocketChatDesktop?.dispatchCustomNotification !== 'function' ||
-			typeof window.RocketChatDesktop?.closeCustomNotification !== 'function'
+			typeof window.RiqtitDesktop?.dispatchCustomNotification !== 'function' ||
+			typeof window.RiqtitDesktop?.closeCustomNotification !== 'function'
 		) {
 			return;
 		}
@@ -43,7 +43,7 @@ export const useDesktopNotifications = (sessionInfo: SessionState) => {
 
 		if (sessionInfo.state !== 'ringing') {
 			if (previousCallId.current) {
-				window.RocketChatDesktop.closeCustomNotification(previousCallId.current);
+				window.RiqtitDesktop.closeCustomNotification(previousCallId.current);
 				previousCallId.current = undefined;
 			}
 			return;
@@ -60,7 +60,7 @@ export const useDesktopNotifications = (sessionInfo: SessionState) => {
 				return;
 			}
 
-			window.RocketChatDesktop?.dispatchCustomNotification({
+			window.RiqtitDesktop?.dispatchCustomNotification({
 				type: 'voice',
 				id: sessionInfo.callId,
 				payload: {

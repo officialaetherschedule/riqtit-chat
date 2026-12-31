@@ -1,4 +1,4 @@
-import type { IExchangeSyncLease, IUser } from '@rocket.chat/core-typings';
+import type { IExchangeSyncLease, IUser } from '@riqtit/core-typings';
 import type { DeleteResult, UpdateResult } from 'mongodb';
 
 import type { IBaseModel } from './IBaseModel';

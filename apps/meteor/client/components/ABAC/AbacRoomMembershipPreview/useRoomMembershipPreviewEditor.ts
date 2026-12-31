@@ -1,4 +1,4 @@
-import type { AbacMembershipVerdict } from '@rocket.chat/core-typings';
+import type { AbacMembershipVerdict } from '@riqtit/core-typings';
 
 import { useRoomMembershipPreviewPages } from './useRoomMembershipPreviewPages';
 

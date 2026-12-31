@@ -1,4 +1,4 @@
-import { css } from '@rocket.chat/css-in-js';
+import { css } from '@riqtit/css-in-js';
 
 export const PANEL_INLINE_PADDING = 12;
 

@@ -1,4 +1,4 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 
 export enum LivechatPriorityWeight {
 	LOWEST = 5,
@@ -9,7 +9,7 @@ export enum LivechatPriorityWeight {
 	NOT_SPECIFIED = 99,
 }
 
-export interface ILivechatPriority extends IRocketChatRecord {
+export interface ILivechatPriority extends IRiqtitRecord {
 	name?: string;
 	i18n: string;
 	sortItem: LivechatPriorityWeight;

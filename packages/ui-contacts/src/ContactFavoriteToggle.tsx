@@ -1,6 +1,6 @@
-import { isContactFavoriteEditable } from '@rocket.chat/core-typings';
-import type { IContactPublic, Serialized } from '@rocket.chat/core-typings';
-import { Icon, IconButton, Stack } from '@rocket.chat/fuselage';
+import { isContactFavoriteEditable } from '@riqtit/core-typings';
+import type { IContactPublic, Serialized } from '@riqtit/core-typings';
+import { Icon, IconButton, Stack } from '@riqtit/fuselage';
 import type { MouseEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 

@@ -1,4 +1,4 @@
-import { SidebarBanner, SidebarBannerButton } from '@rocket.chat/fuselage';
+import { SidebarBanner, SidebarBannerButton } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 import { useStatusDisabledModal } from '../../views/admin/customUserStatus/hooks/useStatusDisabledModal';

@@ -1,6 +1,6 @@
-import type { App } from '@rocket.chat/core-typings';
-import { Stack, Tag, Text } from '@rocket.chat/fuselage';
-import { AppAvatar } from '@rocket.chat/ui-avatar';
+import type { App } from '@riqtit/core-typings';
+import { Stack, Tag, Text } from '@riqtit/fuselage';
+import { AppAvatar } from '@riqtit/ui-avatar';
 import { formatDistanceToNow } from 'date-fns/formatDistanceToNow';
 import { useTranslation } from 'react-i18next';
 

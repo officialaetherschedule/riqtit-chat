@@ -1,4 +1,4 @@
-import { Box } from '@rocket.chat/fuselage';
+import { Box } from '@riqtit/fuselage';
 import type { Meta, StoryFn } from '@storybook/react-webpack5';
 
 import TooltipWrapper from './TooltipWrapper';

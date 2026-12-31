@@ -1,4 +1,4 @@
-import { ImageGalleryContext, MarkdownTextContext, ModalProvider, TooltipProvider } from '@rocket.chat/ui-client';
+import { ImageGalleryContext, MarkdownTextContext, ModalProvider, TooltipProvider } from '@riqtit/ui-client';
 import type { ReactNode } from 'react';
 
 import ActionManagerProvider from './ActionManagerProvider';

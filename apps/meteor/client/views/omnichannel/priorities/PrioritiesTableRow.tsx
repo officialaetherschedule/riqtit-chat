@@ -1,5 +1,5 @@
-import type { LivechatPriorityWeight } from '@rocket.chat/core-typings';
-import { GenericTableCell, GenericTableRow } from '@rocket.chat/ui-client';
+import type { LivechatPriorityWeight } from '@riqtit/core-typings';
+import { GenericTableCell, GenericTableRow } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import { PriorityIcon } from './PriorityIcon';

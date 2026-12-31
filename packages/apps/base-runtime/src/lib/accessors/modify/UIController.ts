@@ -1,22 +1,22 @@
-import type { IUIController } from '@rocket.chat/apps-engine/definition/accessors';
+import type { IUIController } from '@riqtit/apps-engine/definition/accessors';
 import type {
 	IUIKitErrorInteractionParam,
 	IUIKitInteractionParam,
 	IUIKitSurfaceViewParam,
-} from '@rocket.chat/apps-engine/definition/accessors/IUIController';
-import { UIKitInteractionType, UIKitSurfaceType } from '@rocket.chat/apps-engine/definition/uikit';
+} from '@riqtit/apps-engine/definition/accessors/IUIController';
+import { UIKitInteractionType, UIKitSurfaceType } from '@riqtit/apps-engine/definition/uikit';
 import {
 	formatContextualBarInteraction,
 	formatErrorInteraction,
 	formatModalClearInteraction,
 	formatModalCloseInteraction,
 	formatModalInteraction,
-} from '@rocket.chat/apps-engine/definition/uikit/UIKitInteractionPayloadFormatter';
+} from '@riqtit/apps-engine/definition/uikit/UIKitInteractionPayloadFormatter';
 import type {
 	IUIKitContextualBarViewParam,
 	IUIKitModalViewParam,
-} from '@rocket.chat/apps-engine/definition/uikit/UIKitInteractionResponder';
-import type { IUser } from '@rocket.chat/apps-engine/definition/users';
+} from '@riqtit/apps-engine/definition/uikit/UIKitInteractionResponder';
+import type { IUser } from '@riqtit/apps-engine/definition/users';
 
 import { AppObjectRegistry } from '../../../AppObjectRegistry';
 import { UIHelper } from '../../UIHelper';

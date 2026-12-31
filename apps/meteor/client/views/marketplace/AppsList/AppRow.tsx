@@ -1,7 +1,7 @@
-import type { App } from '@rocket.chat/core-typings';
-import { Badge, Card, CardBody, CardCol, CardControls, CardHeader, CardRow, CardTitle } from '@rocket.chat/fuselage';
-import { AppAvatar } from '@rocket.chat/ui-avatar';
-import { useRouteParameter, useRouter } from '@rocket.chat/ui-contexts';
+import type { App } from '@riqtit/core-typings';
+import { Badge, Card, CardBody, CardCol, CardControls, CardHeader, CardRow, CardTitle } from '@riqtit/fuselage';
+import { AppAvatar } from '@riqtit/ui-avatar';
+import { useRouteParameter, useRouter } from '@riqtit/ui-contexts';
 import type { KeyboardEvent, MouseEvent } from 'react';
 import { memo } from 'react';
 import semver from 'semver';

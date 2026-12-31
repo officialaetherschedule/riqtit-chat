@@ -1,6 +1,6 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useConnectionStatus, useSetting } from '@rocket.chat/ui-contexts';
+import type { IUser } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useConnectionStatus, useSetting } from '@riqtit/ui-contexts';
 
 import { useIdleActiveEvents } from './useIdleActiveEvents';
 

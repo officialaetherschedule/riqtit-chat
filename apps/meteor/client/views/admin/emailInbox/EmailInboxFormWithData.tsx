@@ -1,7 +1,7 @@
-import type { IEmailInbox } from '@rocket.chat/core-typings';
-import { States, StatesIcon, StatesTitle } from '@rocket.chat/fuselage';
-import { FormSkeleton } from '@rocket.chat/ui-client';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import type { IEmailInbox } from '@riqtit/core-typings';
+import { States, StatesIcon, StatesTitle } from '@riqtit/fuselage';
+import { FormSkeleton } from '@riqtit/ui-client';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 

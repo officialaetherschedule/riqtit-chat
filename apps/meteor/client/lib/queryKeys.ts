@@ -8,9 +8,9 @@ import type {
 	ILivechatAgent,
 	IOutboundProvider,
 	RoomType,
-} from '@rocket.chat/core-typings';
-import type { PaginatedRequest, UsersListStatusParamsGET } from '@rocket.chat/rest-typings';
-import { videoConferenceInfoQueryKey } from '@rocket.chat/ui-video-conf';
+} from '@riqtit/core-typings';
+import type { PaginatedRequest, UsersListStatusParamsGET } from '@riqtit/rest-typings';
+import { videoConferenceInfoQueryKey } from '@riqtit/ui-video-conf';
 
 export const roomsQueryKeys = {
 	all: ['rooms'] as const,

@@ -1,7 +1,7 @@
-import { hashLoginToken } from '@rocket.chat/account-utils';
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { Random } from '@rocket.chat/random';
-import { Users } from '@rocket.chat/models';
+import { hashLoginToken } from '@riqtit/account-utils';
+import { ClientSafeError } from '@riqtit/core-services';
+import { Random } from '@riqtit/random';
+import { Users } from '@riqtit/models';
 
 import { hasPermissionAsync } from '../../../../../server/lib/authorization/hasPermission';
 

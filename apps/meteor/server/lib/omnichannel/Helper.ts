@@ -1,6 +1,6 @@
-import { Apps, AppEvents } from '@rocket.chat/apps';
-import { LivechatTransferEventType } from '@rocket.chat/apps-engine/definition/livechat';
-import { api, Message, Omnichannel, ClientSafeError } from '@rocket.chat/core-services';
+import { Apps, AppEvents } from '@riqtit/apps';
+import { LivechatTransferEventType } from '@riqtit/apps-engine/definition/livechat';
+import { api, Message, Omnichannel, ClientSafeError } from '@riqtit/core-services';
 import type {
 	ILivechatVisitor,
 	IOmnichannelRoom,
@@ -17,16 +17,16 @@ import type {
 	IOmnichannelInquiryExtraData,
 	IOmnichannelRoomExtraData,
 	ILivechatContact,
-} from '@rocket.chat/core-typings';
+} from '@riqtit/core-typings';
 import {
 	LivechatInquiryStatus,
 	LivechatPriorityWeight,
 	OmnichannelSourceType,
 	DEFAULT_SLA_CONFIG,
 	UserStatus,
-} from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
-import type { InsertionModel } from '@rocket.chat/model-typings';
+} from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
+import type { InsertionModel } from '@riqtit/model-typings';
 import {
 	LivechatDepartmentAgents,
 	LivechatInquiry,
@@ -35,8 +35,8 @@ import {
 	Subscriptions,
 	Users,
 	LivechatContacts,
-} from '@rocket.chat/models';
-import { removeEmpty, validateEmail as validatorFunc } from '@rocket.chat/tools';
+} from '@riqtit/models';
+import { removeEmpty, validateEmail as validatorFunc } from '@riqtit/tools';
 import type { ClientSession } from 'mongodb';
 import { ObjectId } from 'mongodb';
 

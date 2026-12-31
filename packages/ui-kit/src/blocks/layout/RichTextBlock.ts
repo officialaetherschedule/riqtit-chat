@@ -99,7 +99,7 @@ export type RichTextAttachmentMentionElement = {
 	style?: RichTextStyle;
 };
 
-/** Mentions a team's members; Rocket.Chat has no user groups, so the id is a team id. */
+/** Mentions a team's members; Riqtit has no user groups, so the id is a team id. */
 export type RichTextUsergroupElement = {
 	type: 'usergroup';
 	usergroup_id: string;

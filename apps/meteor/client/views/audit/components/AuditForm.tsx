@@ -1,5 +1,5 @@
-import type { IAuditLog, IRoom } from '@rocket.chat/core-typings';
-import { Box, Field, FieldLabel, FieldRow, FieldError, TextInput, Button, ButtonGroup, Stack } from '@rocket.chat/fuselage';
+import type { IAuditLog, IRoom } from '@riqtit/core-typings';
+import { Box, Field, FieldLabel, FieldRow, FieldError, TextInput, Button, ButtonGroup, Stack } from '@riqtit/fuselage';
 import type { Dispatch, SetStateAction } from 'react';
 import { useController } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

@@ -1,6 +1,6 @@
-import { Button, ButtonGroup, Margins } from '@rocket.chat/fuselage';
-import { PageHeader } from '@rocket.chat/ui-client';
-import { usePermission, useRoute, useRouteParameter, useSetModal } from '@rocket.chat/ui-contexts';
+import { Button, ButtonGroup, Margins } from '@riqtit/fuselage';
+import { PageHeader } from '@riqtit/ui-client';
+import { usePermission, useRoute, useRouteParameter, useSetModal } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import { GenericResourceUsageSkeleton } from '../../../components/GenericResourceUsage';
@@ -10,7 +10,7 @@ import EnabledAppsCount from './EnabledAppsCount';
 import { useAppsCountQuery } from '../hooks/useAppsCountQuery';
 import { usePrivateAppsEnabled } from '../hooks/usePrivateAppsEnabled';
 import PrivateAppInstallModal from './PrivateAppInstallModal/PrivateAppInstallModal';
-import UpdateRocketChatButton from './UpdateRocketChatButton';
+import UpdateRiqtitButton from './UpdateRiqtitButton';
 
 export type MarketplaceHeaderProps = { title: string; unsupportedVersion: boolean };
 
@@ -73,7 +73,7 @@ const MarketplaceHeader = ({ title, unsupportedVersion }: MarketplaceHeaderProps
 						{t('Upgrade')}
 					</UpgradeButton>
 				)}
-				{unsupportedVersion && isAdmin && context !== 'private' && <UpdateRocketChatButton />}
+				{unsupportedVersion && isAdmin && context !== 'private' && <UpdateRiqtitButton />}
 			</ButtonGroup>
 		</PageHeader>
 	);

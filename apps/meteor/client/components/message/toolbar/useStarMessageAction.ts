@@ -1,6 +1,6 @@
-import type { IMessage, IRoom } from '@rocket.chat/core-typings';
-import { isOmnichannelRoom } from '@rocket.chat/core-typings';
-import { useSetting, useUser } from '@rocket.chat/ui-contexts';
+import type { IMessage, IRoom } from '@riqtit/core-typings';
+import { isOmnichannelRoom } from '@riqtit/core-typings';
+import { useSetting, useUser } from '@riqtit/ui-contexts';
 
 import type { MessageActionConfig } from '../../../lib/MessageAction';
 import { useStarMessageMutation } from '../hooks/useStarMessageMutation';

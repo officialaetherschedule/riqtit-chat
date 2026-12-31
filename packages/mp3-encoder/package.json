@@ -1,25 +1,25 @@
 {
-	"name": "@rocket.chat/mp3-encoder",
+	"name": "@riqtit/mp3-encoder",
 	"version": "0.32.0",
 	"description": "A LAME encoder to be used in web workers",
 	"type": "module",
 	"keywords": [
-		"rocket.chat",
+		"riqtit",
 		"mp3",
 		"encoder"
 	],
 	"bugs": {
-		"url": "https://github.com/RocketChat/Rocket.Chat/issues"
+		"url": "https://github.com/officialaetherschedule/riqtit-chat/issues"
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/RocketChat/Rocket.Chat.git",
+		"url": "git+https://github.com/officialaetherschedule/riqtit-chat.git",
 		"directory": "packages/mp3-encoder"
 	},
 	"license": "MIT",
 	"author": {
-		"name": "Rocket.Chat",
-		"url": "https://rocket.chat/"
+		"name": "Riqtit",
+		"url": "https://github.com/officialaetherschedule/riqtit-chat/"
 	},
 	"main": "dist/index.js",
 	"types": "dist/index.d.ts",
@@ -36,8 +36,8 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"devDependencies": {
-		"@rocket.chat/jest-presets": "workspace:~",
-		"@rocket.chat/tsconfig": "workspace:~",
+		"@riqtit/jest-presets": "workspace:~",
+		"@riqtit/tsconfig": "workspace:~",
 		"@rollup/plugin-commonjs": "~29.0.3",
 		"@rollup/plugin-node-resolve": "~16.0.3",
 		"@rollup/plugin-typescript": "~12.3.0",

@@ -1,4 +1,4 @@
-import { capitalize } from '@rocket.chat/tools';
+import { capitalize } from '@riqtit/tools';
 import type { NextFunction, Request, Response } from 'express';
 
 import { settings } from '../../settings';

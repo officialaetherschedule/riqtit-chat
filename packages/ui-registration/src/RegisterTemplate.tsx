@@ -1,4 +1,4 @@
-import { useSetting } from '@rocket.chat/ui-contexts';
+import { useSetting } from '@riqtit/ui-contexts';
 import type { AllHTMLAttributes, ReactNode } from 'react';
 
 import HorizontalTemplate from './template/HorizontalTemplate';

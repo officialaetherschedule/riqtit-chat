@@ -1,5 +1,5 @@
-import type { CallPreventionRecord } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import type { CallPreventionRecord } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { composeStories } from '@storybook/react';
 import { render } from '@testing-library/react';
 import { axe } from 'jest-axe';

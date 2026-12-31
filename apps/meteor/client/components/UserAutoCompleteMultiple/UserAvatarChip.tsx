@@ -1,6 +1,6 @@
-import { Box, Chip, Icon } from '@rocket.chat/fuselage';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
-import { useUserDisplayName } from '@rocket.chat/ui-client';
+import { Box, Chip, Icon } from '@riqtit/fuselage';
+import { UserAvatar } from '@riqtit/ui-avatar';
+import { useUserDisplayName } from '@riqtit/ui-client';
 import type { ComponentProps } from 'react';
 
 export type UserAvatarChipProps = ComponentProps<typeof Chip> & {

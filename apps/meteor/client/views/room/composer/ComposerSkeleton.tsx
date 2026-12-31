@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import { MessageComposerSkeleton } from '@rocket.chat/ui-composer';
+import { Box } from '@riqtit/fuselage';
+import { MessageComposerSkeleton } from '@riqtit/ui-composer';
 
 const ComposerSkeleton = () => {
 	return (

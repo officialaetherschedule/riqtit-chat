@@ -1,5 +1,5 @@
-import { Icon, Tag } from '@rocket.chat/fuselage';
-import { useHasLicenseModule } from '@rocket.chat/ui-client';
+import { Icon, Tag } from '@riqtit/fuselage';
+import { useHasLicenseModule } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 export type OmnichannelVerificationTagProps = {

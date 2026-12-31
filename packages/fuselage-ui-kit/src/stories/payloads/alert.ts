@@ -1,4 +1,4 @@
-import type * as UiKit from '@rocket.chat/ui-kit';
+import type * as UiKit from '@riqtit/ui-kit';
 
 export const alert: readonly UiKit.LayoutBlock[] = (['default', 'info', 'warning', 'error', 'success'] as const).map((level) => ({
 	type: 'alert',

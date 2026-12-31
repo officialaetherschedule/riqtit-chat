@@ -1,17 +1,17 @@
-import { useUserPreference } from '@rocket.chat/ui-contexts';
-import { useEmojiPicker } from '@rocket.chat/ui-emoji-picker';
+import { useUserPreference } from '@riqtit/ui-contexts';
+import { useEmojiPicker } from '@riqtit/ui-emoji-picker';
 import { render, screen } from '@testing-library/react';
 
 import CannedResponsesComposer from './CannedResponsesComposer';
 import { emoji } from '../../../../../lib/emoji';
 
-jest.mock('@rocket.chat/ui-contexts', () => ({
-	...jest.requireActual('@rocket.chat/ui-contexts'),
+jest.mock('@riqtit/ui-contexts', () => ({
+	...jest.requireActual('@riqtit/ui-contexts'),
 	useUserPreference: jest.fn(),
 }));
 
-jest.mock('@rocket.chat/ui-emoji-picker', () => ({
-	...jest.requireActual('@rocket.chat/ui-emoji-picker'),
+jest.mock('@riqtit/ui-emoji-picker', () => ({
+	...jest.requireActual('@riqtit/ui-emoji-picker'),
 	useEmojiPicker: jest.fn(),
 }));
 

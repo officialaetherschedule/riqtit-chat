@@ -105,8 +105,8 @@ class JIRAReporter implements Reporter {
 
 	private async postComment(issue: string, test: TestCase, payload: { run: number; headSha: string }): Promise<void> {
 		const { location } = test;
-		const testUrl = `https://github.com/RocketChat/Rocket.Chat/blob/${payload.headSha}${location.file.replace(
-			'/home/runner/work/Rocket.Chat/Rocket.Chat',
+		const testUrl = `https://github.com/officialaetherschedule/riqtit-chat/blob/${payload.headSha}${location.file.replace(
+			'/home/runner/work/riqtit-chat/riqtit-chat',
 			'',
 		)}#L${location.line}`;
 
@@ -138,7 +138,7 @@ class JIRAReporter implements Reporter {
 	}
 
 	private async _onTestEnd(test: TestCase, result: TestResult) {
-		if (process.env.REPORTER_ROCKETCHAT_REPORT !== 'true') {
+		if (process.env.REPORTER_RIQTIT_REPORT !== 'true') {
 			return;
 		}
 

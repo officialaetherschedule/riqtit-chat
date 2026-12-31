@@ -1,7 +1,7 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import type { ICalendarEvent, IExchangeCalendarSyncState, ISetting, IUser } from '@rocket.chat/core-typings';
+import type { Credentials } from '@riqtit/api-client';
+import type { ICalendarEvent, IExchangeCalendarSyncState, ISetting, IUser } from '@riqtit/core-typings';
 import { expect } from 'chai';
 import { MongoClient } from 'mongodb';
 import type { Response } from 'supertest';
@@ -687,7 +687,7 @@ describe('[Calendar Events]', () => {
 				),
 			);
 			await withDatabase((db) =>
-				db.collection<IExchangeCalendarSyncState>('rocketchat_exchange_calendar_sync_state').insertOne({
+				db.collection<IExchangeCalendarSyncState>('riqtit_exchange_calendar_sync_state').insertOne({
 					_id: `calendar-events.owner-state-${stamp}`,
 					_updatedAt: new Date(),
 					uid: owner._id,
@@ -699,15 +699,15 @@ describe('[Calendar Events]', () => {
 			);
 
 			expect(
-				await withDatabase((db) => db.collection<ICalendarEvent>('rocketchat_calendar_event').countDocuments({ uid: owner._id })),
+				await withDatabase((db) => db.collection<ICalendarEvent>('riqtit_calendar_event').countDocuments({ uid: owner._id })),
 			).to.be.equal(2);
 
 			await deleteUser(owner);
 
 			const [events, syncStates] = await withDatabase((db) =>
 				Promise.all([
-					db.collection<ICalendarEvent>('rocketchat_calendar_event').countDocuments({ uid: owner._id }),
-					db.collection<IExchangeCalendarSyncState>('rocketchat_exchange_calendar_sync_state').countDocuments({ uid: owner._id }),
+					db.collection<ICalendarEvent>('riqtit_calendar_event').countDocuments({ uid: owner._id }),
+					db.collection<IExchangeCalendarSyncState>('riqtit_exchange_calendar_sync_state').countDocuments({ uid: owner._id }),
 				]),
 			);
 			expect(events).to.be.equal(0);
@@ -729,7 +729,7 @@ describe('[Calendar Events]', () => {
 			// No route accepts `source`, on purpose, so the event the server sync owns is the one that goes in by hand
 			await connection
 				.db()
-				.collection<ICalendarEvent>('rocketchat_calendar_event')
+				.collection<ICalendarEvent>('riqtit_calendar_event')
 				.insertOne({
 					_id: syncedId,
 					_updatedAt: new Date(),
@@ -780,7 +780,7 @@ describe('[Calendar Events]', () => {
 				request.post(api('calendar-events.delete')).set(credentials).send({ eventId: ownId }),
 			]);
 			if (connection) {
-				await connection.db().collection<ICalendarEvent>('rocketchat_calendar_event').deleteOne({ _id: syncedId });
+				await connection.db().collection<ICalendarEvent>('riqtit_calendar_event').deleteOne({ _id: syncedId });
 				await connection.close();
 			}
 		});

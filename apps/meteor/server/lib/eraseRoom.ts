@@ -1,7 +1,7 @@
-import { AppEvents, Apps } from '@rocket.chat/apps';
-import { Message, Team, ClientSafeError } from '@rocket.chat/core-services';
-import type { IRoom, IUser, AtLeast } from '@rocket.chat/core-typings';
-import { Rooms } from '@rocket.chat/models';
+import { AppEvents, Apps } from '@riqtit/apps';
+import { Message, Team, ClientSafeError } from '@riqtit/core-services';
+import type { IRoom, IUser, AtLeast } from '@riqtit/core-typings';
+import { Rooms } from '@riqtit/models';
 
 import { hasPermissionAsync } from './authorization/hasPermission';
 import { deleteRoom } from './rooms/deleteRoom';

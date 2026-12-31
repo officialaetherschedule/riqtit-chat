@@ -1,13 +1,13 @@
-import type { IMessageExtender } from '@rocket.chat/apps-engine/definition/accessors/IMessageExtender';
-import type { IMessage } from '@rocket.chat/apps-engine/definition/messages/IMessage';
-import type { IMessageAttachment } from '@rocket.chat/apps-engine/definition/messages/IMessageAttachment';
-import { RocketChatAssociationModel } from '@rocket.chat/apps-engine/definition/metadata/RocketChatAssociations';
+import type { IMessageExtender } from '@riqtit/apps-engine/definition/accessors/IMessageExtender';
+import type { IMessage } from '@riqtit/apps-engine/definition/messages/IMessage';
+import type { IMessageAttachment } from '@riqtit/apps-engine/definition/messages/IMessageAttachment';
+import { RiqtitAssociationModel } from '@riqtit/apps-engine/definition/metadata/RiqtitAssociations';
 
 export class MessageExtender implements IMessageExtender {
-	public readonly kind: RocketChatAssociationModel.MESSAGE;
+	public readonly kind: RiqtitAssociationModel.MESSAGE;
 
 	constructor(private msg: IMessage) {
-		this.kind = RocketChatAssociationModel.MESSAGE;
+		this.kind = RiqtitAssociationModel.MESSAGE;
 
 		if (!Array.isArray(msg.attachments)) {
 			this.msg.attachments = [];

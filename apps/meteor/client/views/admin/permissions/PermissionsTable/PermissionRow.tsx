@@ -1,6 +1,6 @@
-import type { IRole, IPermission } from '@rocket.chat/core-typings';
-import { Box } from '@rocket.chat/fuselage';
-import { GenericTableRow, GenericTableCell } from '@rocket.chat/ui-client';
+import type { IRole, IPermission } from '@riqtit/core-typings';
+import { Box } from '@riqtit/fuselage';
+import { GenericTableRow, GenericTableCell } from '@riqtit/ui-client';
 import type { TFunction } from 'i18next';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';

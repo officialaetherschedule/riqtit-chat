@@ -1,2 +1,2 @@
-// Riqtit CE: no-op stub replacing Rocket.Chat EE module "ee/server/configuration/videoConference"
+// Riqtit CE: no-op stub replacing Riqtit EE module "ee/server/configuration/videoConference"
 export async function configureVideoConferenceEnterprise(): Promise<void> {}

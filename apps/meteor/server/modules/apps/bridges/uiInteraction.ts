@@ -1,9 +1,9 @@
-import type { IAppServerOrchestrator } from '@rocket.chat/apps';
-import { UiInteractionBridge as AppsEngineUiInteractionBridge } from '@rocket.chat/apps/dist/server/bridges/UiInteractionBridge';
-import type { IUIKitInteraction } from '@rocket.chat/apps-engine/definition/uikit';
-import type { IUser } from '@rocket.chat/apps-engine/definition/users';
-import { api } from '@rocket.chat/core-services';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import type { IAppServerOrchestrator } from '@riqtit/apps';
+import { UiInteractionBridge as AppsEngineUiInteractionBridge } from '@riqtit/apps/dist/server/bridges/UiInteractionBridge';
+import type { IUIKitInteraction } from '@riqtit/apps-engine/definition/uikit';
+import type { IUser } from '@riqtit/apps-engine/definition/users';
+import { api } from '@riqtit/core-services';
+import type * as UiKit from '@riqtit/ui-kit';
 
 import { recordInteractionView } from '../../../lib/uikit/recordedViews';
 import { reportInvalidInteractionBlocks } from '../../../lib/uikit/reportInvalidBlocks';

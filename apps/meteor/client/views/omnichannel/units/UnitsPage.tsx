@@ -1,7 +1,7 @@
-import { Button, ButtonGroup } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { ContextualbarDialog, Page, PageHeader, PageContent } from '@rocket.chat/ui-client';
-import { useRouteParameter, useRouter } from '@rocket.chat/ui-contexts';
+import { Button, ButtonGroup } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { ContextualbarDialog, Page, PageHeader, PageContent } from '@riqtit/ui-client';
+import { useRouteParameter, useRouter } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import UnitEdit from './UnitEdit';

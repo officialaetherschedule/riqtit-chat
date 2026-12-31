@@ -1,7 +1,7 @@
-import { AutoComplete, Box, Option, Chip } from '@rocket.chat/fuselage';
-import { useDebouncedValue, useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { ITEM_MEDIA_SIZE, RoomAvatar } from '@rocket.chat/ui-avatar';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import { AutoComplete, Box, Option, Chip } from '@riqtit/fuselage';
+import { useDebouncedValue, useStableCallback } from '@riqtit/fuselage-hooks';
+import { ITEM_MEDIA_SIZE, RoomAvatar } from '@riqtit/ui-avatar';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import type { ComponentProps } from 'react';
 import { memo, useMemo, useRef, useState } from 'react';

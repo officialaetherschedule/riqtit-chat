@@ -1,5 +1,5 @@
-import { FieldGroup, Accordion, AccordionItem } from '@rocket.chat/fuselage';
-import { useRouteParameter } from '@rocket.chat/ui-contexts';
+import { FieldGroup, Accordion, AccordionItem } from '@riqtit/fuselage';
+import { useRouteParameter } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 
 import AppSetting from './AppSetting';

@@ -1,9 +1,9 @@
-import { Apps } from '@rocket.chat/apps';
-import { AppInstallationSource } from '@rocket.chat/apps/dist/server/storage/IAppStorageItem';
-import { AppStatus, AppStatusUtils } from '@rocket.chat/apps-engine/definition/AppStatus';
+import { Apps } from '@riqtit/apps';
+import { AppInstallationSource } from '@riqtit/apps/dist/server/storage/IAppStorageItem';
+import { AppStatus, AppStatusUtils } from '@riqtit/apps-engine/definition/AppStatus';
 import mem from 'mem';
 
-import { Info } from '../../../../rocketchat.info';
+import { Info } from '../../../../riqtit.info';
 import { SystemLogger } from '../../logger/system';
 
 type AppsStatistics = {

@@ -1,6 +1,6 @@
-import { renderComposerMarkup } from '@rocket.chat/gazzodown-alt';
-import { parse, type Options } from '@rocket.chat/message-parser';
-import { escapeHTML } from '@rocket.chat/tools';
+import { renderComposerMarkup } from '@riqtit/gazzodown-alt';
+import { parse, type Options } from '@riqtit/message-parser';
+import { escapeHTML } from '@riqtit/tools';
 
 import { getSelectionRange, setSelectionRange } from './selectionRange';
 

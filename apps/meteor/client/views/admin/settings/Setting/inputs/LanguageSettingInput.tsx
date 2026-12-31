@@ -1,5 +1,5 @@
-import { Field, FieldHint, FieldLabel, FieldRow, Select } from '@rocket.chat/fuselage';
-import { useLanguages } from '@rocket.chat/ui-contexts';
+import { Field, FieldHint, FieldLabel, FieldRow, Select } from '@riqtit/fuselage';
+import { useLanguages } from '@riqtit/ui-contexts';
 
 import ResetSettingButton from '../ResetSettingButton';
 import type { SettingInputProps } from './types';

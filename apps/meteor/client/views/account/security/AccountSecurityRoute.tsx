@@ -1,4 +1,4 @@
-import { useSetting } from '@rocket.chat/ui-contexts';
+import { useSetting } from '@riqtit/ui-contexts';
 
 import AccountSecurityPage from './AccountSecurityPage';
 import NotAuthorizedPage from '../../notAuthorized/NotAuthorizedPage';

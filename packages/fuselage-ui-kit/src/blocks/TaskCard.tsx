@@ -1,5 +1,5 @@
-import { Box, Icon } from '@rocket.chat/fuselage';
-import * as UiKit from '@rocket.chat/ui-kit';
+import { Box, Icon } from '@riqtit/fuselage';
+import * as UiKit from '@riqtit/ui-kit';
 import { useTranslation } from 'react-i18next';
 
 import RichTextBlock from './RichTextBlock';

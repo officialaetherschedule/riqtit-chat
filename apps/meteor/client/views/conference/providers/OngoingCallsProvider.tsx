@@ -1,8 +1,8 @@
-import { useShortTimeAgo } from '@rocket.chat/ui-client';
-import type { OngoingCallsContextValue } from '@rocket.chat/ui-conference';
-import { OngoingCallsContext, useRinging } from '@rocket.chat/ui-conference';
-import { useEndpoint, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
-import { useVideoConfDismissCall, useVideoConfIncomingCalls } from '@rocket.chat/ui-video-conf';
+import { useShortTimeAgo } from '@riqtit/ui-client';
+import type { OngoingCallsContextValue } from '@riqtit/ui-conference';
+import { OngoingCallsContext, useRinging } from '@riqtit/ui-conference';
+import { useEndpoint, useToastMessageDispatch } from '@riqtit/ui-contexts';
+import { useVideoConfDismissCall, useVideoConfIncomingCalls } from '@riqtit/ui-video-conf';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import type { ReactNode } from 'react';
 import { useCallback, useMemo, useState } from 'react';

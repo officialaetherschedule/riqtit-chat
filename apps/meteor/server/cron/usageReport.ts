@@ -1,7 +1,7 @@
-import { cronJobs } from '@rocket.chat/cron';
+import { cronJobs } from '@riqtit/cron';
 import { AirGappedRestriction } from '../ee-stubs/license';
-import type { Logger } from '@rocket.chat/logger';
-import { Statistics } from '@rocket.chat/models';
+import type { Logger } from '@riqtit/logger';
+import { Statistics } from '@riqtit/models';
 
 import { sendUsageReport } from '../lib/statistics/functions/sendUsageReport';
 

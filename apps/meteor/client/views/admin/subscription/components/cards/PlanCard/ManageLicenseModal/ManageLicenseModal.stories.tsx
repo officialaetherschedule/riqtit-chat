@@ -1,5 +1,5 @@
-import type { BehaviorWithContext } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import type { BehaviorWithContext } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import type { Meta, StoryObj } from '@storybook/react';
 import { action } from 'storybook/actions';
 import { screen, userEvent, expect } from 'storybook/test';

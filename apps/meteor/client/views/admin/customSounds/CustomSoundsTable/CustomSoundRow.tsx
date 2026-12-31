@@ -1,7 +1,7 @@
-import type { ICustomSound } from '@rocket.chat/core-typings';
-import { IconButton, Text } from '@rocket.chat/fuselage';
-import { GenericTableCell, GenericTableRow } from '@rocket.chat/ui-client';
-import { useCustomSound } from '@rocket.chat/ui-contexts';
+import type { ICustomSound } from '@riqtit/core-typings';
+import { IconButton, Text } from '@riqtit/fuselage';
+import { GenericTableCell, GenericTableRow } from '@riqtit/ui-client';
+import { useCustomSound } from '@riqtit/ui-contexts';
 import { useCallback, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 

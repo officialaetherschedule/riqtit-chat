@@ -8,10 +8,10 @@ import {
 	StatesIcon,
 	StatesSubtitle,
 	StatesTitle,
-} from '@rocket.chat/fuselage';
-import { useCopyErrorReport, useThemeMode } from '@rocket.chat/ui-client';
+} from '@riqtit/fuselage';
+import { useCopyErrorReport, useThemeMode } from '@riqtit/ui-client';
 
-import { Info } from '../../../rocketchat.info';
+import { Info } from '../../../riqtit.info';
 import { router } from '../../providers/RouterProvider';
 
 export type AppErrorPageProps = {

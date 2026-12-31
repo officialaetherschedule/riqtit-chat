@@ -1,7 +1,7 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { isDirectMessageRoom } from '@rocket.chat/core-typings';
-import { useUserDisplayName } from '@rocket.chat/ui-client';
-import { useUserSubscription } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import { isDirectMessageRoom } from '@riqtit/core-typings';
+import { useUserDisplayName } from '@riqtit/ui-client';
+import { useUserSubscription } from '@riqtit/ui-contexts';
 
 /**
  *

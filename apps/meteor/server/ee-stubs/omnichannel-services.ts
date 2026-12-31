@@ -1,5 +1,5 @@
-// Riqtit CE: no-op stub replacing Rocket.Chat EE module "@rocket.chat/omnichannel-services"
-import { ServiceClassInternal } from '@rocket.chat/core-services';
+// Riqtit CE: no-op stub replacing Riqtit EE module "@riqtit/omnichannel-services"
+import { ServiceClassInternal } from '@riqtit/core-services';
 
 export class QueueWorker extends ServiceClassInternal {
 	protected name = 'queue-worker';

@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import { makeFunction } from '@rocket.chat/patch-injection';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import { makeFunction } from '@riqtit/patch-injection';
 import escape from 'lodash.escape';
 
 import type { SaveUserData } from './saveUser';

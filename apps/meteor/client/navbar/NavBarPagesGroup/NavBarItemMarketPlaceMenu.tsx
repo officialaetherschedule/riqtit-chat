@@ -1,6 +1,6 @@
-import { NavBarItem } from '@rocket.chat/fuselage';
-import { GenericMenu } from '@rocket.chat/ui-client';
-import { useCurrentRoutePath } from '@rocket.chat/ui-contexts';
+import { NavBarItem } from '@riqtit/fuselage';
+import { GenericMenu } from '@riqtit/ui-client';
+import { useCurrentRoutePath } from '@riqtit/ui-contexts';
 import type { HTMLAttributes } from 'react';
 import { useTranslation } from 'react-i18next';
 

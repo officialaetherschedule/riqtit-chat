@@ -1,5 +1,5 @@
-import { Box, Icon } from '@rocket.chat/fuselage';
-import { ExternalLink } from '@rocket.chat/ui-client';
+import { Box, Icon } from '@riqtit/fuselage';
+import { ExternalLink } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 export type MapViewFallbackProps = {

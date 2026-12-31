@@ -1,8 +1,8 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import type { ISidebarCategory, IUser } from '@rocket.chat/core-typings';
-import { Random } from '@rocket.chat/random';
+import type { Credentials } from '@riqtit/api-client';
+import type { ISidebarCategory, IUser } from '@riqtit/core-typings';
+import { Random } from '@riqtit/random';
 import { expect } from 'chai';
 
 import { getCredentials, api, request, credentials } from '../../data/api-data';

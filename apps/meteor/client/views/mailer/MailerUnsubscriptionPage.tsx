@@ -1,6 +1,6 @@
-import { Box, Callout, Throbber } from '@rocket.chat/fuselage';
-import { HeroLayout } from '@rocket.chat/layout';
-import { useToastMessageDispatch, useRouteParameter, useEndpoint } from '@rocket.chat/ui-contexts';
+import { Box, Callout, Throbber } from '@riqtit/fuselage';
+import { HeroLayout } from '@riqtit/layout';
+import { useToastMessageDispatch, useRouteParameter, useEndpoint } from '@riqtit/ui-contexts';
 import { useMutation } from '@tanstack/react-query';
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';

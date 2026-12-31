@@ -80,13 +80,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@arr/every@npm:^1.0.0":
-  version: 1.0.1
-  resolution: "@arr/every@npm:1.0.1"
-  checksum: 10/fc33cd8f3244db7053b89898fc0d1753dd17f40328a443d8640dc15578ed74c59d8e12fe8de87ddb20a2cee578dc0dd9fbb94eb77ef209158fb615bb904b684f
-  languageName: node
-  linkType: hard
-
 "@asamuzakjp/css-color@npm:^2.8.2":
   version: 2.8.3
   resolution: "@asamuzakjp/css-color@npm:2.8.3"
@@ -4898,13 +4891,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@matrix-org/matrix-sdk-crypto-wasm@npm:^15.3.0":
-  version: 15.3.0
-  resolution: "@matrix-org/matrix-sdk-crypto-wasm@npm:15.3.0"
-  checksum: 10/cbc89a80c7e3e81ce3de6d90b87862a81292a0abe1a8588c953191128b8e37e2049b975a19f80a53c8fcb8b875467f2d0c7e44fa5a7b7ffbb7a95a04a2d168e8
-  languageName: node
-  linkType: hard
-
 "@mdx-js/react@npm:^3.0.0":
   version: 3.0.1
   resolution: "@mdx-js/react@npm:3.0.1"
@@ -6636,13 +6622,6 @@ __metadata:
   bin:
     playwright: cli.js
   checksum: 10/e18a4eb626c7bc6cba212ff2e197cf9ae2e4da1c91bfdf08a744d62e27222751173e4b220fa27da72286a89a3b4dea7c09daf384d23708f284b64f98e9a63a88
-  languageName: node
-  linkType: hard
-
-"@polka/url@npm:^0.5.0":
-  version: 0.5.0
-  resolution: "@polka/url@npm:0.5.0"
-  checksum: 10/3f007adf9c271b28992ebff1df6424e75e7d579493c66969356a9b5dada18480583744dbc28a7467371fa10eb794a5e1dc1f3fcd359c0b5685f4f9c6592cd312
   languageName: node
   linkType: hard
 
@@ -8620,79 +8599,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rocket.chat/abac@workspace:^, @rocket.chat/abac@workspace:ee/packages/abac":
+"@riqtit/account-utils@workspace:^, @riqtit/account-utils@workspace:packages/account-utils":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/abac@workspace:ee/packages/abac"
+  resolution: "@riqtit/account-utils@workspace:packages/account-utils"
   dependencies:
-    "@rocket.chat/core-services": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/rest-typings": "workspace:^"
-    "@rocket.chat/server-fetch": "workspace:^"
-    "@rocket.chat/tools": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@types/node": "npm:~24.13.6"
-    jest: "npm:~30.5.2"
-    mem: "npm:^8.1.1"
-    mongodb: "npm:6.16.0"
-    mongodb-memory-server: "npm:^10.2.3"
-    p-limit: "npm:3.1.0"
-    typescript: "npm:~7.0.2"
-  languageName: unknown
-  linkType: soft
-
-"@rocket.chat/account-service@workspace:ee/apps/account-service":
-  version: 0.0.0-use.local
-  resolution: "@rocket.chat/account-service@workspace:ee/apps/account-service"
-  dependencies:
-    "@rocket.chat/core-services": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/model-typings": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/network-broker": "workspace:^"
-    "@rocket.chat/rest-typings": "workspace:^"
-    "@rocket.chat/tools": "workspace:^"
-    "@rocket.chat/tracing": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@types/bcrypt": "npm:^6.0.0"
-    "@types/node": "npm:~24.13.6"
-    "@types/polka": "npm:^0.5.8"
-    "@types/prometheus-gc-stats": "npm:^0.6.4"
-    bcrypt: "npm:^6.0.0"
-    ejson: "npm:^2.2.3"
-    eventemitter3: "npm:^5.0.4"
-    mem: "npm:^8.1.1"
-    moleculer: "npm:^0.14.36"
-    mongodb: "npm:6.16.0"
-    nats: "npm:^2.28.2"
-    pino: "npm:10.3.1"
-    polka: "npm:^0.5.2"
-    prom-client: "npm:^14.2.0"
-    prometheus-gc-stats: "npm:^1.1.0"
-    ts-node: "npm:^10.9.2"
-    typescript: "npm:~7.0.2"
-  languageName: unknown
-  linkType: soft
-
-"@rocket.chat/account-utils@workspace:^, @rocket.chat/account-utils@workspace:packages/account-utils":
-  version: 0.0.0-use.local
-  resolution: "@rocket.chat/account-utils@workspace:packages/account-utils"
-  dependencies:
-    "@rocket.chat/random": "workspace:^"
-    "@rocket.chat/sha256": "workspace:^"
+    "@riqtit/random": "workspace:^"
+    "@riqtit/sha256": "workspace:^"
     "@types/bcrypt": "npm:^6.0.0"
     bcrypt: "npm:^6.0.0"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/agenda@workspace:^, @rocket.chat/agenda@workspace:packages/agenda":
+"@riqtit/agenda@workspace:^, @riqtit/agenda@workspace:packages/agenda":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/agenda@workspace:packages/agenda"
+  resolution: "@riqtit/agenda@workspace:packages/agenda"
   dependencies:
     "@types/debug": "npm:^4.1.13"
     cron: "npm:~1.8.2"
@@ -8705,25 +8626,25 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ai-search@workspace:^, @rocket.chat/ai-search@workspace:packages/ai-search":
+"@riqtit/ai-search@workspace:^, @riqtit/ai-search@workspace:packages/ai-search":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ai-search@workspace:packages/ai-search"
+  resolution: "@riqtit/ai-search@workspace:packages/ai-search"
   dependencies:
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
     jest: "npm:~30.5.2"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/api-client@workspace:^, @rocket.chat/api-client@workspace:packages/api-client":
+"@riqtit/api-client@workspace:^, @riqtit/api-client@workspace:packages/api-client":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/api-client@workspace:packages/api-client"
+  resolution: "@riqtit/api-client@workspace:packages/api-client"
   dependencies:
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/rest-typings": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/rest-typings": "workspace:^"
+    "@riqtit/tsconfig": "workspace:*"
     "@types/strict-uri-encode": "npm:^2.0.2"
     filter-obj: "npm:^3.0.0"
     jest: "npm:~30.5.2"
@@ -8735,11 +8656,11 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/apps-engine@workspace:^, @rocket.chat/apps-engine@workspace:packages/apps-engine":
+"@riqtit/apps-engine@workspace:^, @riqtit/apps-engine@workspace:packages/apps-engine":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/apps-engine@workspace:packages/apps-engine"
+  resolution: "@riqtit/apps-engine@workspace:packages/apps-engine"
   dependencies:
-    "@rocket.chat/ui-kit": "workspace:~"
+    "@riqtit/ui-kit": "workspace:~"
     "@types/node": "npm:~24.13.6"
     npm-run-all: "npm:^4.1.5"
     typedoc: "npm:~0.28.20"
@@ -8748,16 +8669,16 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/apps@workspace:^, @rocket.chat/apps@workspace:packages/apps":
+"@riqtit/apps@workspace:^, @riqtit/apps@workspace:packages/apps":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/apps@workspace:packages/apps"
+  resolution: "@riqtit/apps@workspace:packages/apps"
   dependencies:
-    "@rocket.chat/apps-engine": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/model-typings": "workspace:^"
-    "@rocket.chat/tools": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/apps-engine": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/logger": "workspace:^"
+    "@riqtit/model-typings": "workspace:^"
+    "@riqtit/tools": "workspace:^"
+    "@riqtit/tsconfig": "workspace:*"
     "@types/debug": "npm:^4.1.13"
     "@types/lodash.clonedeep": "npm:^4.5.9"
     "@types/node": "npm:~24.13.6"
@@ -8781,49 +8702,15 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/authorization-service@workspace:ee/apps/authorization-service":
+"@riqtit/authorization@workspace:^, @riqtit/authorization@workspace:packages/authorization":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/authorization-service@workspace:ee/apps/authorization-service"
+  resolution: "@riqtit/authorization@workspace:packages/authorization"
   dependencies:
-    "@rocket.chat/abac": "workspace:^"
-    "@rocket.chat/authorization": "workspace:^"
-    "@rocket.chat/core-services": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/model-typings": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/network-broker": "workspace:^"
-    "@rocket.chat/rest-typings": "workspace:^"
-    "@rocket.chat/tracing": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@types/node": "npm:~24.13.6"
-    "@types/polka": "npm:^0.5.8"
-    "@types/prometheus-gc-stats": "npm:^0.6.4"
-    ejson: "npm:^2.2.3"
-    eventemitter3: "npm:^5.0.4"
-    mem: "npm:^8.1.1"
-    moleculer: "npm:^0.14.36"
-    mongodb: "npm:6.16.0"
-    nats: "npm:^2.28.2"
-    pino: "npm:10.3.1"
-    polka: "npm:^0.5.2"
-    prom-client: "npm:^14.2.0"
-    prometheus-gc-stats: "npm:^1.1.0"
-    ts-node: "npm:^10.9.2"
-    typescript: "npm:~7.0.2"
-  languageName: unknown
-  linkType: soft
-
-"@rocket.chat/authorization@workspace:^, @rocket.chat/authorization@workspace:packages/authorization":
-  version: 0.0.0-use.local
-  resolution: "@rocket.chat/authorization@workspace:packages/authorization"
-  dependencies:
-    "@rocket.chat/core-services": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/core-services": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/models": "workspace:^"
+    "@riqtit/tsconfig": "workspace:*"
     "@types/node": "npm:~24.13.6"
     jest: "npm:~30.5.2"
     mem: "npm:^8.1.1"
@@ -8832,20 +8719,20 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/base64@workspace:^, @rocket.chat/base64@workspace:packages/base64":
+"@riqtit/base64@workspace:^, @riqtit/base64@workspace:packages/base64":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/base64@workspace:packages/base64"
+  resolution: "@riqtit/base64@workspace:packages/base64"
   dependencies:
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
     jest: "npm:~30.5.2"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/cas-validate@workspace:^, @rocket.chat/cas-validate@workspace:packages/cas-validate":
+"@riqtit/cas-validate@workspace:^, @riqtit/cas-validate@workspace:packages/cas-validate":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/cas-validate@workspace:packages/cas-validate"
+  resolution: "@riqtit/cas-validate@workspace:packages/cas-validate"
   dependencies:
     cheerio: "npm:1.0.0"
     jest: "npm:~30.5.2"
@@ -8853,38 +8740,38 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/core-services@workspace:^, @rocket.chat/core-services@workspace:packages/core-services":
+"@riqtit/core-services@workspace:^, @riqtit/core-services@workspace:packages/core-services":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/core-services@workspace:packages/core-services"
+  resolution: "@riqtit/core-services@workspace:packages/core-services"
   dependencies:
-    "@rocket.chat/apps": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/federation-sdk": "npm:0.10.0"
-    "@rocket.chat/http-router": "workspace:^"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/media-signaling": "workspace:^"
-    "@rocket.chat/message-parser": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/rest-typings": "workspace:^"
-    "@rocket.chat/tracing": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@rocket.chat/ui-kit": "workspace:~"
+    "@riqtit/apps": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/federation-sdk": "workspace:~"
+    "@riqtit/http-router": "workspace:^"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/media-signaling": "workspace:^"
+    "@riqtit/message-parser": "workspace:^"
+    "@riqtit/models": "workspace:^"
+    "@riqtit/rest-typings": "workspace:^"
+    "@riqtit/tracing": "workspace:^"
+    "@riqtit/tsconfig": "workspace:*"
+    "@riqtit/ui-kit": "workspace:~"
     jest: "npm:~30.5.2"
     mongodb: "npm:6.16.0"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/core-typings@workspace:^, @rocket.chat/core-typings@workspace:packages/core-typings, @rocket.chat/core-typings@workspace:~":
+"@riqtit/core-typings@workspace:^, @riqtit/core-typings@workspace:packages/core-typings, @riqtit/core-typings@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/core-typings@workspace:packages/core-typings"
+  resolution: "@riqtit/core-typings@workspace:packages/core-typings"
   dependencies:
-    "@rocket.chat/apps-engine": "workspace:^"
-    "@rocket.chat/fuselage": "workspace:^"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/message-parser": "workspace:^"
-    "@rocket.chat/ui-kit": "workspace:~"
+    "@riqtit/apps-engine": "workspace:^"
+    "@riqtit/fuselage": "workspace:^"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/message-parser": "workspace:^"
+    "@riqtit/ui-kit": "workspace:~"
     "@types/express": "npm:^4.17.25"
     "@typescript/native-preview": "npm:7.0.0-dev.20260707.2"
     mongodb: "npm:6.16.0"
@@ -8898,31 +8785,31 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/cron@workspace:^, @rocket.chat/cron@workspace:packages/cron":
+"@riqtit/cron@workspace:^, @riqtit/cron@workspace:packages/cron":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/cron@workspace:packages/cron"
+  resolution: "@riqtit/cron@workspace:packages/cron"
   dependencies:
-    "@rocket.chat/agenda": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/random": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/agenda": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/logger": "workspace:^"
+    "@riqtit/models": "workspace:^"
+    "@riqtit/random": "workspace:^"
+    "@riqtit/tsconfig": "workspace:*"
     mongodb: "npm:6.16.0"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/css-in-js@workspace:^, @rocket.chat/css-in-js@workspace:packages/css-in-js, @rocket.chat/css-in-js@workspace:~":
+"@riqtit/css-in-js@workspace:^, @riqtit/css-in-js@workspace:packages/css-in-js, @riqtit/css-in-js@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/css-in-js@workspace:packages/css-in-js"
+  resolution: "@riqtit/css-in-js@workspace:packages/css-in-js"
   dependencies:
     "@emotion/hash": "npm:^0.9.2"
-    "@rocket.chat/css-supports": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/memo": "workspace:~"
-    "@rocket.chat/stylis-logical-props-middleware": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:~"
+    "@riqtit/css-supports": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/memo": "workspace:~"
+    "@riqtit/stylis-logical-props-middleware": "workspace:~"
+    "@riqtit/tsconfig": "workspace:~"
     "@rollup/plugin-commonjs": "npm:~29.0.3"
     "@rollup/plugin-json": "npm:~6.1.0"
     "@rollup/plugin-node-resolve": "npm:~16.0.3"
@@ -8935,51 +8822,51 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/css-supports@workspace:packages/css-supports, @rocket.chat/css-supports@workspace:~":
+"@riqtit/css-supports@workspace:packages/css-supports, @riqtit/css-supports@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/css-supports@workspace:packages/css-supports"
+  resolution: "@riqtit/css-supports@workspace:packages/css-supports"
   dependencies:
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/memo": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/memo": "workspace:~"
+    "@riqtit/tsconfig": "workspace:~"
     jest: "npm:~30.5.2"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ddp-client@workspace:^, @rocket.chat/ddp-client@workspace:packages/ddp-client, @rocket.chat/ddp-client@workspace:~":
+"@riqtit/ddp-client@workspace:^, @riqtit/ddp-client@workspace:packages/ddp-client, @riqtit/ddp-client@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ddp-client@workspace:packages/ddp-client"
+  resolution: "@riqtit/ddp-client@workspace:packages/ddp-client"
   dependencies:
-    "@rocket.chat/api-client": "workspace:^"
-    "@rocket.chat/apps-engine": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/media-signaling": "workspace:^"
-    "@rocket.chat/rest-typings": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@rocket.chat/ui-kit": "workspace:~"
+    "@riqtit/api-client": "workspace:^"
+    "@riqtit/apps-engine": "workspace:^"
+    "@riqtit/core-typings": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/media-signaling": "workspace:^"
+    "@riqtit/rest-typings": "workspace:^"
+    "@riqtit/tsconfig": "workspace:*"
+    "@riqtit/ui-kit": "workspace:~"
     "@types/ws": "npm:^8.18.2"
     jest: "npm:~30.5.2"
     jest-websocket-mock: "npm:~2.5.0"
     typescript: "npm:~7.0.2"
     ws: "npm:~8.21.3"
   peerDependencies:
-    "@rocket.chat/emitter": "workspace:~"
+    "@riqtit/emitter": "workspace:~"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ddp-server@workspace:^, @rocket.chat/ddp-server@workspace:packages/ddp-server":
+"@riqtit/ddp-server@workspace:^, @riqtit/ddp-server@workspace:packages/ddp-server":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ddp-server@workspace:packages/ddp-server"
+  resolution: "@riqtit/ddp-server@workspace:packages/ddp-server"
   dependencies:
-    "@rocket.chat/core-services": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/ddp-client": "workspace:~"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/streamer": "workspace:^"
+    "@riqtit/core-services": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/ddp-client": "workspace:~"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/logger": "workspace:^"
+    "@riqtit/streamer": "workspace:^"
     "@types/ejson": "npm:^2.2.2"
     "@types/node": "npm:~24.13.6"
     "@types/underscore": "npm:^1.13.0"
@@ -8994,70 +8881,20 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ddp-streamer@workspace:ee/apps/ddp-streamer":
+"@riqtit/desktop-api@workspace:^, @riqtit/desktop-api@workspace:packages/desktop-api, @riqtit/desktop-api@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ddp-streamer@workspace:ee/apps/ddp-streamer"
-  dependencies:
-    "@rocket.chat/apps-engine": "workspace:^"
-    "@rocket.chat/core-services": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/ddp-server": "workspace:^"
-    "@rocket.chat/instance-status": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:*"
-    "@rocket.chat/model-typings": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/network-broker": "workspace:^"
-    "@rocket.chat/rest-typings": "workspace:^"
-    "@rocket.chat/streamer": "workspace:^"
-    "@rocket.chat/tracing": "workspace:^"
-    "@types/ejson": "npm:^2.2.2"
-    "@types/node": "npm:~24.13.6"
-    "@types/polka": "npm:^0.5.8"
-    "@types/prometheus-gc-stats": "npm:^0.6.4"
-    "@types/underscore": "npm:^1.13.0"
-    "@types/ws": "npm:^8.18.2"
-    ejson: "npm:^2.2.3"
-    eventemitter3: "npm:^5.0.4"
-    jaeger-client: "npm:^3.19.0"
-    jest: "npm:~30.5.2"
-    mem: "npm:^8.1.1"
-    moleculer: "npm:^0.14.36"
-    mongodb: "npm:6.16.0"
-    nats: "npm:^2.28.2"
-    pino: "npm:10.3.1"
-    pino-pretty: "npm:13.1.3"
-    polka: "npm:^0.5.2"
-    prom-client: "npm:^14.2.0"
-    prometheus-gc-stats: "npm:^1.1.0"
-    sharp: "npm:^0.35.5"
-    ts-node: "npm:^10.9.2"
-    typescript: "npm:~7.0.2"
-    underscore: "npm:^1.13.8"
-    ws: "npm:~8.21.3"
-  languageName: unknown
-  linkType: soft
-
-"@rocket.chat/desktop-api@workspace:^, @rocket.chat/desktop-api@workspace:packages/desktop-api, @rocket.chat/desktop-api@workspace:~":
-  version: 0.0.0-use.local
-  resolution: "@rocket.chat/desktop-api@workspace:packages/desktop-api"
+  resolution: "@riqtit/desktop-api@workspace:packages/desktop-api"
   dependencies:
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/emitter@npm:^0.33.0":
-  version: 0.33.1
-  resolution: "@rocket.chat/emitter@npm:0.33.1"
-  checksum: 10/f01bcba11da5258a809334ccd1156e5a0618d960866b9d820ab4cfcf025f58abe131bbe5be0f02c19b7d0d63f8355f02fffbd1591f05491e9e6b2def173cfb3f
-  languageName: node
-  linkType: hard
-
-"@rocket.chat/emitter@workspace:packages/emitter, @rocket.chat/emitter@workspace:~":
+"@riqtit/emitter@workspace:packages/emitter, @riqtit/emitter@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/emitter@workspace:packages/emitter"
+  resolution: "@riqtit/emitter@workspace:packages/emitter"
   dependencies:
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/tsconfig": "workspace:~"
     "@rollup/plugin-terser": "npm:~1.0.0"
     "@rollup/plugin-typescript": "npm:~12.3.0"
     jest: "npm:~30.5.2"
@@ -9066,21 +8903,21 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/exchange@workspace:^, @rocket.chat/exchange@workspace:packages/exchange":
+"@riqtit/exchange@workspace:^, @riqtit/exchange@workspace:packages/exchange":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/exchange@workspace:packages/exchange"
+  resolution: "@riqtit/exchange@workspace:packages/exchange"
   dependencies:
-    "@rocket.chat/core-services": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/model-typings": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/ntlm": "workspace:^"
-    "@rocket.chat/random": "workspace:^"
-    "@rocket.chat/server-fetch": "workspace:^"
-    "@rocket.chat/tools": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/core-services": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/logger": "workspace:^"
+    "@riqtit/model-typings": "workspace:^"
+    "@riqtit/models": "workspace:^"
+    "@riqtit/ntlm": "workspace:^"
+    "@riqtit/random": "workspace:^"
+    "@riqtit/server-fetch": "workspace:^"
+    "@riqtit/tools": "workspace:^"
+    "@riqtit/tsconfig": "workspace:*"
     "@xmldom/xmldom": "npm:~0.8.15"
     jest: "npm:~30.5.2"
     mongodb: "npm:6.16.0"
@@ -9088,57 +8925,20 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/favicon@workspace:^, @rocket.chat/favicon@workspace:packages/favicon":
+"@riqtit/favicon@workspace:^, @riqtit/favicon@workspace:packages/favicon":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/favicon@workspace:packages/favicon"
+  resolution: "@riqtit/favicon@workspace:packages/favicon"
   dependencies:
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/federation-matrix@workspace:^, @rocket.chat/federation-matrix@workspace:ee/packages/federation-matrix":
+"@riqtit/federation-sdk@workspace:packages/federation-sdk, @riqtit/federation-sdk@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/federation-matrix@workspace:ee/packages/federation-matrix"
-  dependencies:
-    "@rocket.chat/core-services": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/ddp-client": "workspace:^"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/federation-sdk": "npm:0.10.0"
-    "@rocket.chat/http-router": "workspace:^"
-    "@rocket.chat/license": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/network-broker": "workspace:^"
-    "@rocket.chat/rest-typings": "workspace:^"
-    "@types/lodash.debounce": "npm:^4.0.9"
-    "@types/node": "npm:~24.13.6"
-    "@types/sanitize-html": "npm:~2.16.2"
-    emojibase: "npm:^17.0.0"
-    emojibase-data: "npm:^17.0.0"
-    jest: "npm:~30.5.2"
-    jest-qase-reporter: "npm:^2.6.0"
-    lodash.debounce: "npm:^4.0.8"
-    marked: "npm:^16.1.2"
-    matrix-js-sdk: "npm:^38.4.0"
-    mem: "npm:^8.1.1"
-    mongodb: "npm:6.16.0"
-    pino: "npm:10.3.1"
-    pino-pretty: "npm:13.1.3"
-    reflect-metadata: "npm:^0.2.2"
-    sanitize-html: "npm:~2.18.1"
-    tsyringe: "npm:^4.10.0"
-    tweetnacl: "npm:^1.0.3"
-    typescript: "npm:~7.0.2"
-  languageName: unknown
-  linkType: soft
-
-"@rocket.chat/federation-sdk@npm:0.10.0":
-  version: 0.10.0
-  resolution: "@rocket.chat/federation-sdk@npm:0.10.0"
+  resolution: "@riqtit/federation-sdk@workspace:packages/federation-sdk"
   dependencies:
     "@datastructures-js/priority-queue": "npm:^6.3.5"
     "@noble/ed25519": "npm:^3.0.0"
-    "@rocket.chat/emitter": "npm:^0.33.0"
     mongodb: "npm:^6.16.0"
     pino: "npm:^10.3.1"
     reflect-metadata: "npm:^0.2.2"
@@ -9146,22 +8946,19 @@ __metadata:
     tweetnacl: "npm:^1.0.3"
     yaml: "npm:^2.7.1"
     zod: "npm:~4.3.6"
-  peerDependencies:
-    typescript: ~5.9.2
-  checksum: 10/730f8e5dc3d7629ad1c9c55f531371908876cd0836f3d5c0dab022f737add543484a7edbcddd24f3006a407447366af15530defd307c88c6016eb498d577e1a2
-  languageName: node
-  linkType: hard
+  languageName: unknown
+  linkType: soft
 
-"@rocket.chat/fuselage-forms@workspace:^, @rocket.chat/fuselage-forms@workspace:packages/fuselage-forms":
+"@riqtit/fuselage-forms@workspace:^, @riqtit/fuselage-forms@workspace:packages/fuselage-forms":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/fuselage-forms@workspace:packages/fuselage-forms"
+  resolution: "@riqtit/fuselage-forms@workspace:packages/fuselage-forms"
   dependencies:
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/storybook-config": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:~"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/storybook-config": "workspace:~"
+    "@riqtit/tsconfig": "workspace:~"
     "@testing-library/dom": "npm:~10.4.2"
     "@testing-library/react": "npm:~16.3.3"
     "@testing-library/user-event": "npm:~14.6.7"
@@ -9176,21 +8973,21 @@ __metadata:
     storybook: "npm:~10.6.5"
     typescript: "npm:~7.0.2"
   peerDependencies:
-    "@rocket.chat/fuselage": 2.0.0
-    "@rocket.chat/fuselage-hooks": 0.44.1
+    "@riqtit/fuselage": 2.0.0
+    "@riqtit/fuselage-hooks": 0.44.1
     react: "*"
     react-dom: "*"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/fuselage-hooks@workspace:^, @rocket.chat/fuselage-hooks@workspace:packages/fuselage-hooks":
+"@riqtit/fuselage-hooks@workspace:^, @riqtit/fuselage-hooks@workspace:packages/fuselage-hooks":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/fuselage-hooks@workspace:packages/fuselage-hooks"
+  resolution: "@riqtit/fuselage-hooks@workspace:packages/fuselage-hooks"
   dependencies:
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:~"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/fuselage-tokens": "workspace:^"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/tsconfig": "workspace:~"
     "@rollup/plugin-commonjs": "npm:~29.0.3"
     "@rollup/plugin-json": "npm:~6.1.0"
     "@rollup/plugin-node-resolve": "npm:~16.0.3"
@@ -9213,16 +9010,16 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/fuselage-toastbar@workspace:^, @rocket.chat/fuselage-toastbar@workspace:packages/fuselage-toastbar":
+"@riqtit/fuselage-toastbar@workspace:^, @riqtit/fuselage-toastbar@workspace:packages/fuselage-toastbar":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/fuselage-toastbar@workspace:packages/fuselage-toastbar"
+  resolution: "@riqtit/fuselage-toastbar@workspace:packages/fuselage-toastbar"
   dependencies:
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/storybook-config": "workspace:~"
-    "@rocket.chat/styled": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:~"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/storybook-config": "workspace:~"
+    "@riqtit/styled": "workspace:~"
+    "@riqtit/tsconfig": "workspace:~"
     "@testing-library/dom": "npm:~10.4.2"
     "@testing-library/react": "npm:~16.3.3"
     "@testing-library/user-event": "npm:~14.6.7"
@@ -9235,47 +9032,47 @@ __metadata:
     storybook: "npm:~10.6.5"
     typescript: "npm:~7.0.2"
   peerDependencies:
-    "@rocket.chat/fuselage": 2.0.0
-    "@rocket.chat/styled": 0.35.0
+    "@riqtit/fuselage": 2.0.0
+    "@riqtit/styled": 0.35.0
     react: "*"
     react-dom: "*"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/fuselage-tokens@workspace:^, @rocket.chat/fuselage-tokens@workspace:packages/fuselage-tokens":
+"@riqtit/fuselage-tokens@workspace:^, @riqtit/fuselage-tokens@workspace:packages/fuselage-tokens":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/fuselage-tokens@workspace:packages/fuselage-tokens"
+  resolution: "@riqtit/fuselage-tokens@workspace:packages/fuselage-tokens"
   dependencies:
     change-case: "npm:~5.4.4"
     style-dictionary: "npm:~5.5.3"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/fuselage-ui-kit@workspace:^, @rocket.chat/fuselage-ui-kit@workspace:packages/fuselage-ui-kit, @rocket.chat/fuselage-ui-kit@workspace:~":
+"@riqtit/fuselage-ui-kit@workspace:^, @riqtit/fuselage-ui-kit@workspace:packages/fuselage-ui-kit, @riqtit/fuselage-ui-kit@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/fuselage-ui-kit@workspace:packages/fuselage-ui-kit"
+  resolution: "@riqtit/fuselage-ui-kit@workspace:packages/fuselage-ui-kit"
   dependencies:
     "@nivo/bar": "npm:0.88.0"
     "@nivo/core": "npm:0.88.0"
     "@nivo/line": "npm:0.88.0"
     "@nivo/pie": "npm:0.88.0"
-    "@rocket.chat/apps-engine": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/gazzodown": "workspace:^"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/mock-providers": "workspace:^"
-    "@rocket.chat/storybook-config": "workspace:~"
-    "@rocket.chat/styled": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@rocket.chat/ui-avatar": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
-    "@rocket.chat/ui-kit": "workspace:~"
-    "@rocket.chat/ui-video-conf": "workspace:^"
+    "@riqtit/apps-engine": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/fuselage-tokens": "workspace:^"
+    "@riqtit/gazzodown": "workspace:^"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/mock-providers": "workspace:^"
+    "@riqtit/storybook-config": "workspace:~"
+    "@riqtit/styled": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
+    "@riqtit/ui-avatar": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
+    "@riqtit/ui-kit": "workspace:~"
+    "@riqtit/ui-video-conf": "workspace:^"
     "@storybook/react": "npm:~10.6.5"
     "@storybook/react-webpack5": "npm:~10.6.5"
     "@tanstack/react-query": "npm:~5.65.1"
@@ -9300,15 +9097,15 @@ __metadata:
     "@nivo/core": 0.88.0
     "@nivo/line": 0.88.0
     "@nivo/pie": 0.88.0
-    "@rocket.chat/apps-engine": "workspace:^"
-    "@rocket.chat/fuselage": 2.0.0
-    "@rocket.chat/fuselage-hooks": 0.44.1
-    "@rocket.chat/icons": 0.53.0
-    "@rocket.chat/styled": 0.35.0
-    "@rocket.chat/ui-avatar": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
-    "@rocket.chat/ui-kit": "workspace:^"
-    "@rocket.chat/ui-video-conf": "workspace:^"
+    "@riqtit/apps-engine": "workspace:^"
+    "@riqtit/fuselage": 2.0.0
+    "@riqtit/fuselage-hooks": 0.44.1
+    "@riqtit/icons": 0.53.0
+    "@riqtit/styled": 0.35.0
+    "@riqtit/ui-avatar": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
+    "@riqtit/ui-kit": "workspace:^"
+    "@riqtit/ui-video-conf": "workspace:^"
     "@tanstack/react-query": "*"
     i18next: "*"
     react: "*"
@@ -9317,19 +9114,19 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/fuselage@workspace:^, @rocket.chat/fuselage@workspace:packages/fuselage, @rocket.chat/fuselage@workspace:~":
+"@riqtit/fuselage@workspace:^, @riqtit/fuselage@workspace:packages/fuselage, @riqtit/fuselage@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/fuselage@workspace:packages/fuselage"
+  resolution: "@riqtit/fuselage@workspace:packages/fuselage"
   dependencies:
     "@react-aria/ssr": "npm:^3.9.7"
-    "@rocket.chat/css-in-js": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/memo": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:~"
-    "@rocket.chat/visual-regression": "workspace:~"
+    "@riqtit/css-in-js": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/fuselage-tokens": "workspace:^"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/memo": "workspace:~"
+    "@riqtit/tsconfig": "workspace:~"
+    "@riqtit/visual-regression": "workspace:~"
     "@storybook/addon-a11y": "npm:~10.6.5"
     "@storybook/addon-docs": "npm:~10.6.5"
     "@storybook/react": "npm:~10.6.5"
@@ -9374,21 +9171,21 @@ __metadata:
     typescript: "npm:~7.0.2"
     vite: "npm:~8.2.2"
   peerDependencies:
-    "@rocket.chat/fuselage-hooks": 0.44.1
-    "@rocket.chat/icons": 0.53.0
+    "@riqtit/fuselage-hooks": 0.44.1
+    "@riqtit/icons": 0.53.0
     react: "*"
     react-dom: "*"
     react-virtuoso: "*"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/gazzodown-alt@workspace:^, @rocket.chat/gazzodown-alt@workspace:packages/gazzodown-alt":
+"@riqtit/gazzodown-alt@workspace:^, @riqtit/gazzodown-alt@workspace:packages/gazzodown-alt":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/gazzodown-alt@workspace:packages/gazzodown-alt"
+  resolution: "@riqtit/gazzodown-alt@workspace:packages/gazzodown-alt"
   dependencies:
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/message-parser": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/message-parser": "workspace:^"
+    "@riqtit/tsconfig": "workspace:*"
     "@types/react": "npm:~19.2.18"
     "@types/react-dom": "npm:~19.2.7"
     fast-check: "npm:~4.6.0"
@@ -9397,30 +9194,30 @@ __metadata:
     react-dom: "npm:~19.2.8"
     typescript: "npm:~7.0.2"
   peerDependencies:
-    "@rocket.chat/message-parser": "workspace:^"
+    "@riqtit/message-parser": "workspace:^"
     react: "*"
     react-dom: "*"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/gazzodown@workspace:^, @rocket.chat/gazzodown@workspace:packages/gazzodown":
+"@riqtit/gazzodown@workspace:^, @riqtit/gazzodown@workspace:packages/gazzodown":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/gazzodown@workspace:packages/gazzodown"
+  resolution: "@riqtit/gazzodown@workspace:packages/gazzodown"
   dependencies:
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/css-in-js": "workspace:~"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/message-parser": "workspace:^"
-    "@rocket.chat/storybook-config": "workspace:~"
-    "@rocket.chat/styled": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/css-in-js": "workspace:~"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/fuselage-tokens": "workspace:^"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/message-parser": "workspace:^"
+    "@riqtit/storybook-config": "workspace:~"
+    "@riqtit/styled": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
     "@storybook/addon-links": "npm:~10.6.5"
     "@storybook/react": "npm:~10.6.5"
     "@storybook/react-webpack5": "npm:~10.6.5"
@@ -9447,29 +9244,29 @@ __metadata:
     typescript: "npm:~7.0.2"
     webpack: "npm:~5.104.1"
   peerDependencies:
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/css-in-js": "workspace:^"
-    "@rocket.chat/fuselage": 2.0.0
-    "@rocket.chat/fuselage-tokens": 0.37.0
-    "@rocket.chat/message-parser": "workspace:^"
-    "@rocket.chat/styled": 0.35.0
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/css-in-js": "workspace:^"
+    "@riqtit/fuselage": 2.0.0
+    "@riqtit/fuselage-tokens": 0.37.0
+    "@riqtit/message-parser": "workspace:^"
+    "@riqtit/styled": 0.35.0
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
     katex: "*"
     react: "*"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/http-router@workspace:^, @rocket.chat/http-router@workspace:packages/http-router":
+"@riqtit/http-router@workspace:^, @riqtit/http-router@workspace:packages/http-router":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/http-router@workspace:packages/http-router"
+  resolution: "@riqtit/http-router@workspace:packages/http-router"
   dependencies:
     "@hono/node-server": "npm:2.1.5"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:^"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/rest-typings": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/jest-presets": "workspace:^"
+    "@riqtit/logger": "workspace:^"
+    "@riqtit/rest-typings": "workspace:^"
+    "@riqtit/tsconfig": "workspace:*"
     "@types/supertest": "npm:~6.0.3"
     ajv: "npm:^8.20.0"
     hono: "npm:4.13.13"
@@ -9480,25 +9277,25 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/i18n@workspace:^, @rocket.chat/i18n@workspace:packages/i18n, @rocket.chat/i18n@workspace:~":
+"@riqtit/i18n@workspace:^, @riqtit/i18n@workspace:packages/i18n, @riqtit/i18n@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/i18n@workspace:packages/i18n"
+  resolution: "@riqtit/i18n@workspace:packages/i18n"
   dependencies:
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/tools": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/tools": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
     i18next: "npm:~26.4.2"
     jest: "npm:~30.5.2"
     typescript: "npm:~7.0.2"
   peerDependencies:
-    "@rocket.chat/tools": "workspace:~"
+    "@riqtit/tools": "workspace:~"
     i18next: "*"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/icons@workspace:packages/icons, @rocket.chat/icons@workspace:~":
+"@riqtit/icons@workspace:packages/icons, @riqtit/icons@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/icons@workspace:packages/icons"
+  resolution: "@riqtit/icons@workspace:packages/icons"
   dependencies:
     svg2ttf: "npm:~6.1.0"
     svgicons2svgfont: "npm:~16.0.0"
@@ -9510,21 +9307,21 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/instance-status@workspace:^, @rocket.chat/instance-status@workspace:packages/instance-status":
+"@riqtit/instance-status@workspace:^, @riqtit/instance-status@workspace:packages/instance-status":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/instance-status@workspace:packages/instance-status"
+  resolution: "@riqtit/instance-status@workspace:packages/instance-status"
   dependencies:
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/tracing": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/models": "workspace:^"
+    "@riqtit/tracing": "workspace:^"
+    "@riqtit/tsconfig": "workspace:*"
     mongodb: "npm:6.16.0"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/jest-presets@workspace:*, @rocket.chat/jest-presets@workspace:^, @rocket.chat/jest-presets@workspace:packages/jest-presets, @rocket.chat/jest-presets@workspace:~":
+"@riqtit/jest-presets@workspace:^, @riqtit/jest-presets@workspace:packages/jest-presets, @riqtit/jest-presets@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/jest-presets@workspace:packages/jest-presets"
+  resolution: "@riqtit/jest-presets@workspace:packages/jest-presets"
   dependencies:
     "@swc/core": "npm:1.15.47"
     "@swc/jest": "npm:~0.2.39"
@@ -9544,30 +9341,30 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/jwt@workspace:^, @rocket.chat/jwt@workspace:packages/jwt":
+"@riqtit/jwt@workspace:^, @riqtit/jwt@workspace:packages/jwt":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/jwt@workspace:packages/jwt"
+  resolution: "@riqtit/jwt@workspace:packages/jwt"
   dependencies:
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
     jest: "npm:~30.5.2"
     jose: "npm:^4.15.9"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/layout@workspace:packages/layout, @rocket.chat/layout@workspace:~":
+"@riqtit/layout@workspace:packages/layout, @riqtit/layout@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/layout@workspace:packages/layout"
+  resolution: "@riqtit/layout@workspace:packages/layout"
   dependencies:
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/logo": "workspace:~"
-    "@rocket.chat/storybook-config": "workspace:~"
-    "@rocket.chat/styled": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:~"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/fuselage-tokens": "workspace:^"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/logo": "workspace:~"
+    "@riqtit/storybook-config": "workspace:~"
+    "@riqtit/styled": "workspace:~"
+    "@riqtit/tsconfig": "workspace:~"
     "@testing-library/dom": "npm:~10.4.2"
     "@testing-library/react": "npm:~16.3.3"
     "@types/react": "npm:~19.2.18"
@@ -9580,34 +9377,16 @@ __metadata:
     storybook: "npm:~10.6.5"
     typescript: "npm:~7.0.2"
   peerDependencies:
-    "@rocket.chat/fuselage": 2.0.0
+    "@riqtit/fuselage": 2.0.0
     react: ">=19"
     react-dom: ">=19"
     react-i18next: "*"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/license@workspace:^, @rocket.chat/license@workspace:ee/packages/license":
+"@riqtit/lint-config@workspace:packages/lint-config, @riqtit/lint-config@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/license@workspace:ee/packages/license"
-  dependencies:
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/jwt": "workspace:^"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@types/bcrypt": "npm:^6.0.0"
-    "@types/ws": "npm:^8.18.2"
-    bcrypt: "npm:^6.0.0"
-    jest: "npm:~30.5.2"
-    jest-websocket-mock: "npm:~2.5.0"
-    typescript: "npm:~7.0.2"
-  languageName: unknown
-  linkType: soft
-
-"@rocket.chat/lint-config@workspace:packages/lint-config, @rocket.chat/lint-config@workspace:~":
-  version: 0.0.0-use.local
-  resolution: "@rocket.chat/lint-config@workspace:packages/lint-config"
+  resolution: "@riqtit/lint-config@workspace:packages/lint-config"
   dependencies:
     eslint: "npm:~10.12.0"
     eslint-plugin-anti-trojan-source: "npm:~1.1.7"
@@ -9624,27 +9403,27 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/livechat@workspace:^, @rocket.chat/livechat@workspace:packages/livechat":
+"@riqtit/livechat@workspace:^, @riqtit/livechat@workspace:packages/livechat":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/livechat@workspace:packages/livechat"
+  resolution: "@riqtit/livechat@workspace:packages/livechat"
   dependencies:
     "@babel/core": "npm:~7.29.7"
     "@babel/preset-env": "npm:~7.29.7"
     "@babel/preset-react": "npm:~7.28.5"
     "@babel/preset-typescript": "npm:~7.28.5"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/ddp-client": "workspace:^"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/gazzodown": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/logo": "workspace:~"
-    "@rocket.chat/message-parser": "workspace:^"
-    "@rocket.chat/random": "workspace:~"
-    "@rocket.chat/storybook-config": "workspace:~"
-    "@rocket.chat/ui-contexts": "workspace:^"
-    "@rocket.chat/ui-kit": "workspace:~"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/ddp-client": "workspace:^"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/fuselage-tokens": "workspace:^"
+    "@riqtit/gazzodown": "workspace:^"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/logo": "workspace:~"
+    "@riqtit/message-parser": "workspace:^"
+    "@riqtit/random": "workspace:~"
+    "@riqtit/storybook-config": "workspace:~"
+    "@riqtit/ui-contexts": "workspace:^"
+    "@riqtit/ui-kit": "workspace:~"
     "@storybook/addon-docs": "npm:~10.6.5"
     "@storybook/preact": "npm:~10.6.5"
     "@storybook/preact-vite": "npm:~10.6.5"
@@ -9697,29 +9476,29 @@ __metadata:
     webpack: "npm:~5.104.1"
     whatwg-fetch: "npm:^3.6.20"
   peerDependencies:
-    "@rocket.chat/fuselage-tokens": 0.37.0
-    "@rocket.chat/logo": 0.33.4
+    "@riqtit/fuselage-tokens": 0.37.0
+    "@riqtit/logo": 0.33.4
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/logger@workspace:^, @rocket.chat/logger@workspace:packages/logger":
+"@riqtit/logger@workspace:^, @riqtit/logger@workspace:packages/logger":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/logger@workspace:packages/logger"
+  resolution: "@riqtit/logger@workspace:packages/logger"
   dependencies:
-    "@rocket.chat/emitter": "workspace:~"
+    "@riqtit/emitter": "workspace:~"
     pino: "npm:10.3.1"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/logo@workspace:packages/logo, @rocket.chat/logo@workspace:~":
+"@riqtit/logo@workspace:packages/logo, @riqtit/logo@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/logo@workspace:packages/logo"
+  resolution: "@riqtit/logo@workspace:packages/logo"
   dependencies:
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/styled": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:~"
+    "@riqtit/fuselage-tokens": "workspace:^"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/styled": "workspace:~"
+    "@riqtit/tsconfig": "workspace:~"
     "@testing-library/dom": "npm:~10.4.2"
     "@testing-library/react": "npm:~16.3.3"
     "@types/react": "npm:~19.2.18"
@@ -9736,53 +9515,36 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/media-calls@workspace:^, @rocket.chat/media-calls@workspace:ee/packages/media-calls":
+"@riqtit/media-signaling@workspace:^, @riqtit/media-signaling@workspace:packages/media-signaling, @riqtit/media-signaling@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/media-calls@workspace:ee/packages/media-calls"
+  resolution: "@riqtit/media-signaling@workspace:packages/media-signaling"
   dependencies:
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/media-signaling": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
-    drachtio-srf: "patch:drachtio-srf@npm%3A5.0.12#~/.yarn/patches/drachtio-srf-npm-5.0.12-b0b1afaad6.patch"
-    jest: "npm:~30.5.2"
-    typescript: "npm:~7.0.2"
-  languageName: unknown
-  linkType: soft
-
-"@rocket.chat/media-signaling@workspace:^, @rocket.chat/media-signaling@workspace:packages/media-signaling, @rocket.chat/media-signaling@workspace:~":
-  version: 0.0.0-use.local
-  resolution: "@rocket.chat/media-signaling@workspace:packages/media-signaling"
-  dependencies:
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
     ajv: "npm:^8.20.0"
     jest: "npm:~30.5.2"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/memo@workspace:packages/memo, @rocket.chat/memo@workspace:~":
+"@riqtit/memo@workspace:packages/memo, @riqtit/memo@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/memo@workspace:packages/memo"
+  resolution: "@riqtit/memo@workspace:packages/memo"
   dependencies:
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/tsconfig": "workspace:~"
     jest: "npm:~30.5.2"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/message-parser@workspace:^, @rocket.chat/message-parser@workspace:packages/message-parser, @rocket.chat/message-parser@workspace:~":
+"@riqtit/message-parser@workspace:^, @riqtit/message-parser@workspace:packages/message-parser":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/message-parser@workspace:packages/message-parser"
+  resolution: "@riqtit/message-parser@workspace:packages/message-parser"
   dependencies:
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/peggy-loader": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/peggy-loader": "workspace:~"
     "@types/node": "npm:~24.13.6"
     fast-check: "npm:^4.6.0"
     jest: "npm:~30.5.2"
@@ -9798,11 +9560,11 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/message-types@workspace:packages/message-types, @rocket.chat/message-types@workspace:~":
+"@riqtit/message-types@workspace:packages/message-types, @riqtit/message-types@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/message-types@workspace:packages/message-types"
+  resolution: "@riqtit/message-types@workspace:packages/message-types"
   dependencies:
-    "@rocket.chat/core-typings": "workspace:~"
+    "@riqtit/core-typings": "workspace:~"
     date-fns: "npm:~4.1.0"
     i18next: "npm:~26.4.2"
     jest: "npm:~30.5.2"
@@ -9814,9 +9576,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/meteor@workspace:apps/meteor":
+"@riqtit/meteor@workspace:apps/meteor":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/meteor@workspace:apps/meteor"
+  resolution: "@riqtit/meteor@workspace:apps/meteor"
   dependencies:
     "@aws-sdk/client-s3": "npm:^3.862.0"
     "@aws-sdk/lib-storage": "npm:^3.862.0"
@@ -9849,97 +9611,87 @@ __metadata:
     "@playwright/test": "npm:~1.52.0"
     "@react-aria/toolbar": "npm:^3.0.0-nightly.5042"
     "@react-pdf/renderer": "npm:~4.5.1"
-    "@rocket.chat/abac": "workspace:^"
-    "@rocket.chat/account-utils": "workspace:^"
-    "@rocket.chat/agenda": "workspace:^"
-    "@rocket.chat/ai-search": "workspace:^"
-    "@rocket.chat/api-client": "workspace:^"
-    "@rocket.chat/apps": "workspace:^"
-    "@rocket.chat/apps-engine": "workspace:^"
-    "@rocket.chat/authorization": "workspace:^"
-    "@rocket.chat/base64": "workspace:^"
-    "@rocket.chat/cas-validate": "workspace:^"
-    "@rocket.chat/core-services": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/cron": "workspace:^"
-    "@rocket.chat/css-in-js": "workspace:~"
-    "@rocket.chat/css-supports": "workspace:~"
-    "@rocket.chat/ddp-client": "workspace:^"
-    "@rocket.chat/ddp-server": "workspace:^"
-    "@rocket.chat/desktop-api": "workspace:~"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/exchange": "workspace:^"
-    "@rocket.chat/favicon": "workspace:^"
-    "@rocket.chat/federation-matrix": "workspace:^"
-    "@rocket.chat/federation-sdk": "npm:0.10.0"
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-forms": "workspace:^"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/fuselage-toastbar": "workspace:^"
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/fuselage-ui-kit": "workspace:^"
-    "@rocket.chat/gazzodown": "workspace:^"
-    "@rocket.chat/gazzodown-alt": "workspace:^"
-    "@rocket.chat/http-router": "workspace:^"
-    "@rocket.chat/i18n": "workspace:^"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/instance-status": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/jwt": "workspace:^"
-    "@rocket.chat/layout": "workspace:~"
-    "@rocket.chat/license": "workspace:^"
-    "@rocket.chat/livechat": "workspace:^"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/logo": "workspace:~"
-    "@rocket.chat/media-calls": "workspace:^"
-    "@rocket.chat/media-signaling": "workspace:^"
-    "@rocket.chat/memo": "workspace:~"
-    "@rocket.chat/message-parser": "workspace:^"
-    "@rocket.chat/message-types": "workspace:~"
-    "@rocket.chat/mock-providers": "workspace:^"
-    "@rocket.chat/model-typings": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/mongo-adapter": "workspace:^"
-    "@rocket.chat/mp3-encoder": "workspace:~"
-    "@rocket.chat/network-broker": "workspace:^"
-    "@rocket.chat/ntlm": "workspace:^"
-    "@rocket.chat/omni-core": "workspace:^"
-    "@rocket.chat/omni-core-ee": "workspace:^"
-    "@rocket.chat/omnichannel-services": "workspace:^"
-    "@rocket.chat/onboarding-ui": "workspace:^"
-    "@rocket.chat/password-policies": "workspace:^"
-    "@rocket.chat/patch-injection": "workspace:^"
-    "@rocket.chat/pdf-worker": "workspace:^"
-    "@rocket.chat/poplib": "workspace:^"
-    "@rocket.chat/presence": "workspace:^"
-    "@rocket.chat/random": "workspace:^"
-    "@rocket.chat/rest-typings": "workspace:^"
-    "@rocket.chat/server-cloud-communication": "workspace:^"
-    "@rocket.chat/server-fetch": "workspace:^"
-    "@rocket.chat/sha256": "workspace:^"
-    "@rocket.chat/storybook-config": "workspace:~"
-    "@rocket.chat/streamer": "workspace:^"
-    "@rocket.chat/styled": "workspace:~"
-    "@rocket.chat/stylis-logical-props-middleware": "workspace:~"
-    "@rocket.chat/tools": "workspace:^"
-    "@rocket.chat/tracing": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@rocket.chat/ui-account": "workspace:^"
-    "@rocket.chat/ui-avatar": "workspace:^"
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-composer": "workspace:^"
-    "@rocket.chat/ui-conference": "workspace:^"
-    "@rocket.chat/ui-contacts": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
-    "@rocket.chat/ui-emoji-picker": "workspace:^"
-    "@rocket.chat/ui-kit": "workspace:~"
-    "@rocket.chat/ui-livekit": "workspace:^"
-    "@rocket.chat/ui-media": "workspace:^"
-    "@rocket.chat/ui-registration": "workspace:^"
-    "@rocket.chat/ui-setup-wizard": "workspace:^"
-    "@rocket.chat/ui-video-conf": "workspace:^"
-    "@rocket.chat/ui-voip": "workspace:^"
-    "@rocket.chat/xmpp-server": "workspace:^"
+    "@riqtit/account-utils": "workspace:^"
+    "@riqtit/agenda": "workspace:^"
+    "@riqtit/ai-search": "workspace:^"
+    "@riqtit/api-client": "workspace:^"
+    "@riqtit/apps": "workspace:^"
+    "@riqtit/apps-engine": "workspace:^"
+    "@riqtit/authorization": "workspace:^"
+    "@riqtit/base64": "workspace:^"
+    "@riqtit/cas-validate": "workspace:^"
+    "@riqtit/core-services": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/cron": "workspace:^"
+    "@riqtit/css-in-js": "workspace:~"
+    "@riqtit/css-supports": "workspace:~"
+    "@riqtit/ddp-client": "workspace:^"
+    "@riqtit/ddp-server": "workspace:^"
+    "@riqtit/desktop-api": "workspace:~"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/exchange": "workspace:^"
+    "@riqtit/favicon": "workspace:^"
+    "@riqtit/federation-sdk": "workspace:~"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-forms": "workspace:^"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/fuselage-toastbar": "workspace:^"
+    "@riqtit/fuselage-tokens": "workspace:^"
+    "@riqtit/fuselage-ui-kit": "workspace:^"
+    "@riqtit/gazzodown": "workspace:^"
+    "@riqtit/gazzodown-alt": "workspace:^"
+    "@riqtit/http-router": "workspace:^"
+    "@riqtit/i18n": "workspace:^"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/instance-status": "workspace:^"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/jwt": "workspace:^"
+    "@riqtit/layout": "workspace:~"
+    "@riqtit/livechat": "workspace:^"
+    "@riqtit/logger": "workspace:^"
+    "@riqtit/logo": "workspace:~"
+    "@riqtit/media-signaling": "workspace:^"
+    "@riqtit/memo": "workspace:~"
+    "@riqtit/message-parser": "workspace:^"
+    "@riqtit/message-types": "workspace:~"
+    "@riqtit/mock-providers": "workspace:^"
+    "@riqtit/model-typings": "workspace:^"
+    "@riqtit/models": "workspace:^"
+    "@riqtit/mongo-adapter": "workspace:^"
+    "@riqtit/mp3-encoder": "workspace:~"
+    "@riqtit/ntlm": "workspace:^"
+    "@riqtit/omni-core": "workspace:^"
+    "@riqtit/onboarding-ui": "workspace:^"
+    "@riqtit/password-policies": "workspace:^"
+    "@riqtit/patch-injection": "workspace:^"
+    "@riqtit/poplib": "workspace:^"
+    "@riqtit/random": "workspace:^"
+    "@riqtit/rest-typings": "workspace:^"
+    "@riqtit/server-cloud-communication": "workspace:^"
+    "@riqtit/server-fetch": "workspace:^"
+    "@riqtit/sha256": "workspace:^"
+    "@riqtit/storybook-config": "workspace:~"
+    "@riqtit/streamer": "workspace:^"
+    "@riqtit/styled": "workspace:~"
+    "@riqtit/stylis-logical-props-middleware": "workspace:~"
+    "@riqtit/tools": "workspace:^"
+    "@riqtit/tracing": "workspace:^"
+    "@riqtit/tsconfig": "workspace:*"
+    "@riqtit/ui-account": "workspace:^"
+    "@riqtit/ui-avatar": "workspace:^"
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-composer": "workspace:^"
+    "@riqtit/ui-conference": "workspace:^"
+    "@riqtit/ui-contacts": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
+    "@riqtit/ui-emoji-picker": "workspace:^"
+    "@riqtit/ui-kit": "workspace:~"
+    "@riqtit/ui-livekit": "workspace:^"
+    "@riqtit/ui-media": "workspace:^"
+    "@riqtit/ui-registration": "workspace:^"
+    "@riqtit/ui-setup-wizard": "workspace:^"
+    "@riqtit/ui-video-conf": "workspace:^"
+    "@riqtit/ui-voip": "workspace:^"
     "@sapphi-red/web-noise-suppressor": "npm:^0.4.0"
     "@slack/bolt": "npm:^3.22.0"
     "@slack/rtm-api": "npm:~7.0.4"
@@ -10233,18 +9985,18 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/mock-providers@workspace:^, @rocket.chat/mock-providers@workspace:packages/mock-providers, @rocket.chat/mock-providers@workspace:~":
+"@riqtit/mock-providers@workspace:^, @riqtit/mock-providers@workspace:packages/mock-providers, @riqtit/mock-providers@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/mock-providers@workspace:packages/mock-providers"
+  resolution: "@riqtit/mock-providers@workspace:packages/mock-providers"
   dependencies:
     "@faker-js/faker": "npm:~10.5.0"
-    "@rocket.chat/ddp-client": "workspace:~"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/i18n": "workspace:~"
-    "@rocket.chat/mongo-adapter": "workspace:~"
-    "@rocket.chat/tools": "workspace:~"
-    "@rocket.chat/ui-contexts": "workspace:^"
-    "@rocket.chat/ui-video-conf": "workspace:*"
+    "@riqtit/ddp-client": "workspace:~"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/i18n": "workspace:~"
+    "@riqtit/mongo-adapter": "workspace:~"
+    "@riqtit/tools": "workspace:~"
+    "@riqtit/ui-contexts": "workspace:^"
+    "@riqtit/ui-video-conf": "workspace:*"
     "@storybook/react": "npm:~10.6.5"
     "@tanstack/react-query": "npm:~5.65.1"
     "@testing-library/dom": "npm:~10.4.2"
@@ -10266,30 +10018,30 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/model-typings@workspace:^, @rocket.chat/model-typings@workspace:packages/model-typings, @rocket.chat/model-typings@workspace:~":
+"@riqtit/model-typings@workspace:^, @riqtit/model-typings@workspace:packages/model-typings, @riqtit/model-typings@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/model-typings@workspace:packages/model-typings"
+  resolution: "@riqtit/model-typings@workspace:packages/model-typings"
   dependencies:
-    "@rocket.chat/core-typings": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
     "@types/node-rsa": "npm:^1.1.4"
     mongodb: "npm:6.16.0"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/models@workspace:^, @rocket.chat/models@workspace:packages/models, @rocket.chat/models@workspace:~":
+"@riqtit/models@workspace:^, @riqtit/models@workspace:packages/models, @riqtit/models@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/models@workspace:packages/models"
+  resolution: "@riqtit/models@workspace:packages/models"
   dependencies:
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/model-typings": "workspace:~"
-    "@rocket.chat/random": "workspace:^"
-    "@rocket.chat/rest-typings": "workspace:^"
-    "@rocket.chat/sha256": "workspace:^"
-    "@rocket.chat/tools": "workspace:~"
-    "@rocket.chat/tracing": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/model-typings": "workspace:~"
+    "@riqtit/random": "workspace:^"
+    "@riqtit/rest-typings": "workspace:^"
+    "@riqtit/sha256": "workspace:^"
+    "@riqtit/tools": "workspace:~"
+    "@riqtit/tracing": "workspace:^"
+    "@riqtit/tsconfig": "workspace:*"
     "@types/node-rsa": "npm:^1.1.4"
     date-fns: "npm:~4.1.0"
     jest: "npm:~30.5.2"
@@ -10298,11 +10050,11 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/mongo-adapter@workspace:^, @rocket.chat/mongo-adapter@workspace:packages/mongo-adapter, @rocket.chat/mongo-adapter@workspace:~":
+"@riqtit/mongo-adapter@workspace:^, @riqtit/mongo-adapter@workspace:packages/mongo-adapter, @riqtit/mongo-adapter@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/mongo-adapter@workspace:packages/mongo-adapter"
+  resolution: "@riqtit/mongo-adapter@workspace:packages/mongo-adapter"
   dependencies:
-    "@rocket.chat/jest-presets": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
     jest: "npm:~30.5.2"
     mongodb: "npm:6.16.0"
     typescript: "npm:~7.0.2"
@@ -10311,12 +10063,12 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/mp3-encoder@workspace:packages/mp3-encoder, @rocket.chat/mp3-encoder@workspace:~":
+"@riqtit/mp3-encoder@workspace:packages/mp3-encoder, @riqtit/mp3-encoder@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/mp3-encoder@workspace:packages/mp3-encoder"
+  resolution: "@riqtit/mp3-encoder@workspace:packages/mp3-encoder"
   dependencies:
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/tsconfig": "workspace:~"
     "@rollup/plugin-commonjs": "npm:~29.0.3"
     "@rollup/plugin-node-resolve": "npm:~16.0.3"
     "@rollup/plugin-typescript": "npm:~12.3.0"
@@ -10326,159 +10078,47 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/network-broker@workspace:^, @rocket.chat/network-broker@workspace:ee/packages/network-broker":
+"@riqtit/ntlm@workspace:^, @riqtit/ntlm@workspace:packages/ntlm":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/network-broker@workspace:ee/packages/network-broker"
+  resolution: "@riqtit/ntlm@workspace:packages/ntlm"
   dependencies:
-    "@rocket.chat/core-services": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@types/chai": "npm:~4.3.20"
-    "@types/ejson": "npm:^2.2.2"
-    "@types/node": "npm:~24.13.6"
-    "@types/sinon": "npm:^10.0.20"
-    chai: "npm:^4.5.0"
-    ejson: "npm:^2.2.3"
-    jest: "npm:~30.5.2"
-    moleculer: "npm:^0.14.36"
-    pino: "npm:10.3.1"
-    sinon: "npm:^19.0.5"
-    typescript: "npm:~7.0.2"
-  languageName: unknown
-  linkType: soft
-
-"@rocket.chat/ntlm@workspace:^, @rocket.chat/ntlm@workspace:packages/ntlm":
-  version: 0.0.0-use.local
-  resolution: "@rocket.chat/ntlm@workspace:packages/ntlm"
-  dependencies:
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
     jest: "npm:~30.5.2"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/omni-core-ee@workspace:^, @rocket.chat/omni-core-ee@workspace:ee/packages/omni-core-ee":
+"@riqtit/omni-core@workspace:^, @riqtit/omni-core@workspace:packages/omni-core":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/omni-core-ee@workspace:ee/packages/omni-core-ee"
+  resolution: "@riqtit/omni-core@workspace:packages/omni-core"
   dependencies:
-    "@rocket.chat/core-services": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/omni-core": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
-    jest: "npm:~30.5.2"
-    mem: "npm:^8.1.1"
-    mongodb: "npm:6.16.0"
-    typescript: "npm:~7.0.2"
-  languageName: unknown
-  linkType: soft
-
-"@rocket.chat/omni-core@workspace:^, @rocket.chat/omni-core@workspace:packages/omni-core":
-  version: 0.0.0-use.local
-  resolution: "@rocket.chat/omni-core@workspace:packages/omni-core"
-  dependencies:
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/patch-injection": "workspace:^"
-    "@rocket.chat/tools": "workspace:*"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/models": "workspace:^"
+    "@riqtit/patch-injection": "workspace:^"
+    "@riqtit/tools": "workspace:*"
+    "@riqtit/tsconfig": "workspace:*"
     jest: "npm:~30.5.2"
     mongodb: "npm:6.16.0"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/omnichannel-services@workspace:^, @rocket.chat/omnichannel-services@workspace:ee/packages/omnichannel-services":
+"@riqtit/onboarding-ui@workspace:^, @riqtit/onboarding-ui@workspace:packages/onboarding-ui":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/omnichannel-services@workspace:ee/packages/omnichannel-services"
+  resolution: "@riqtit/onboarding-ui@workspace:packages/onboarding-ui"
   dependencies:
-    "@rocket.chat/core-services": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/i18n": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/message-types": "workspace:~"
-    "@rocket.chat/model-typings": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/pdf-worker": "workspace:^"
-    "@rocket.chat/rest-typings": "workspace:^"
-    "@rocket.chat/tools": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@types/node": "npm:~24.13.6"
-    date-fns: "npm:~4.1.0"
-    ejson: "npm:^2.2.3"
-    eventemitter3: "npm:^5.0.4"
-    i18next: "npm:~26.4.2"
-    jest: "npm:~30.5.2"
-    mem: "npm:^8.1.1"
-    moment-timezone: "npm:^0.5.48"
-    mongo-message-queue: "npm:^1.1.0"
-    mongodb: "npm:6.16.0"
-    pino: "npm:10.3.1"
-    typescript: "npm:~7.0.2"
-  languageName: unknown
-  linkType: soft
-
-"@rocket.chat/omnichannel-transcript@workspace:ee/apps/omnichannel-transcript":
-  version: 0.0.0-use.local
-  resolution: "@rocket.chat/omnichannel-transcript@workspace:ee/apps/omnichannel-transcript"
-  dependencies:
-    "@react-pdf/renderer": "npm:~4.5.1"
-    "@rocket.chat/core-services": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/i18n": "workspace:^"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/model-typings": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/network-broker": "workspace:^"
-    "@rocket.chat/omnichannel-services": "workspace:^"
-    "@rocket.chat/pdf-worker": "workspace:^"
-    "@rocket.chat/tools": "workspace:^"
-    "@rocket.chat/tracing": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@types/i18next-sprintf-postprocessor": "npm:^0.2.3"
-    "@types/node": "npm:~24.13.6"
-    "@types/polka": "npm:^0.5.8"
-    "@types/prometheus-gc-stats": "npm:^0.6.4"
-    "@types/react": "npm:~19.2.18"
-    ejson: "npm:^2.2.3"
-    eventemitter3: "npm:^5.0.4"
-    i18next: "npm:~26.4.2"
-    i18next-sprintf-postprocessor: "npm:^0.2.2"
-    mem: "npm:^8.1.1"
-    moleculer: "npm:^0.14.36"
-    moment-timezone: "npm:^0.5.48"
-    mongo-message-queue: "npm:^1.1.0"
-    mongodb: "npm:6.16.0"
-    nats: "npm:^2.28.2"
-    pino: "npm:10.3.1"
-    polka: "npm:^0.5.2"
-    prom-client: "npm:^14.2.0"
-    prometheus-gc-stats: "npm:^1.1.0"
-    react: "npm:~19.2.8"
-    ts-node: "npm:^10.9.2"
-    typescript: "npm:~7.0.2"
-  languageName: unknown
-  linkType: soft
-
-"@rocket.chat/onboarding-ui@workspace:^, @rocket.chat/onboarding-ui@workspace:packages/onboarding-ui":
-  version: 0.0.0-use.local
-  resolution: "@rocket.chat/onboarding-ui@workspace:packages/onboarding-ui"
-  dependencies:
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/layout": "workspace:~"
-    "@rocket.chat/logo": "workspace:~"
-    "@rocket.chat/mock-providers": "workspace:~"
-    "@rocket.chat/storybook-config": "workspace:~"
-    "@rocket.chat/styled": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:~"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/fuselage-tokens": "workspace:^"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/layout": "workspace:~"
+    "@riqtit/logo": "workspace:~"
+    "@riqtit/mock-providers": "workspace:~"
+    "@riqtit/storybook-config": "workspace:~"
+    "@riqtit/styled": "workspace:~"
+    "@riqtit/tsconfig": "workspace:~"
     "@testing-library/dom": "npm:~10.4.2"
     "@testing-library/react": "npm:~16.3.3"
     "@types/react": "npm:~19.2.18"
@@ -10493,76 +10133,43 @@ __metadata:
     storybook: "npm:~10.6.5"
     typescript: "npm:~7.0.2"
   peerDependencies:
-    "@rocket.chat/fuselage": 2.0.0
-    "@rocket.chat/fuselage-hooks": 0.44.1
-    "@rocket.chat/icons": 0.53.0
-    "@rocket.chat/layout": 2.0.0
-    "@rocket.chat/logo": 0.33.4
-    "@rocket.chat/styled": 0.35.0
+    "@riqtit/fuselage": 2.0.0
+    "@riqtit/fuselage-hooks": 0.44.1
+    "@riqtit/icons": 0.53.0
+    "@riqtit/layout": 2.0.0
+    "@riqtit/logo": 0.33.4
+    "@riqtit/styled": 0.35.0
     react: "*"
     react-dom: "*"
     react-i18next: "*"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/password-policies@workspace:^, @rocket.chat/password-policies@workspace:packages/password-policies":
+"@riqtit/password-policies@workspace:^, @riqtit/password-policies@workspace:packages/password-policies":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/password-policies@workspace:packages/password-policies"
+  resolution: "@riqtit/password-policies@workspace:packages/password-policies"
   dependencies:
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
     jest: "npm:~30.5.2"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/patch-injection@workspace:^, @rocket.chat/patch-injection@workspace:packages/patch-injection":
+"@riqtit/patch-injection@workspace:^, @riqtit/patch-injection@workspace:packages/patch-injection":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/patch-injection@workspace:packages/patch-injection"
+  resolution: "@riqtit/patch-injection@workspace:packages/patch-injection"
   dependencies:
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
     jest: "npm:~30.5.2"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/pdf-worker@workspace:^, @rocket.chat/pdf-worker@workspace:ee/packages/pdf-worker":
+"@riqtit/peggy-loader@workspace:packages/peggy-loader, @riqtit/peggy-loader@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/pdf-worker@workspace:ee/packages/pdf-worker"
-  dependencies:
-    "@react-pdf/renderer": "npm:~4.5.1"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/message-parser": "workspace:~"
-    "@rocket.chat/storybook-config": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@storybook/react": "npm:~10.6.5"
-    "@storybook/react-webpack5": "npm:~10.6.5"
-    "@testing-library/dom": "npm:~10.4.2"
-    "@testing-library/react": "npm:~16.3.3"
-    "@types/react": "npm:~19.2.18"
-    "@types/react-dom": "npm:~19.2.7"
-    buffer: "npm:~6.0.3"
-    emojibase: "npm:^17.0.0"
-    emojibase-data: "npm:^17.0.0"
-    i18next: "npm:~26.4.2"
-    jest: "npm:~30.5.2"
-    moment: "npm:^2.31.0"
-    moment-timezone: "npm:^0.5.48"
-    path-browserify: "npm:^1.0.1"
-    react: "npm:~19.2.8"
-    react-dom: "npm:~19.2.8"
-    react-i18next: "npm:~17.0.16"
-    storybook: "npm:~10.6.5"
-    typescript: "npm:~7.0.2"
-  languageName: unknown
-  linkType: soft
-
-"@rocket.chat/peggy-loader@workspace:packages/peggy-loader, @rocket.chat/peggy-loader@workspace:~":
-  version: 0.0.0-use.local
-  resolution: "@rocket.chat/peggy-loader@workspace:packages/peggy-loader"
+  resolution: "@riqtit/peggy-loader@workspace:packages/peggy-loader"
   dependencies:
     "@types/node": "npm:~24.13.6"
     peggy: "npm:4.1.1"
@@ -10574,113 +10181,28 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/poplib@workspace:^, @rocket.chat/poplib@workspace:packages/node-poplib":
+"@riqtit/poplib@workspace:^, @riqtit/poplib@workspace:packages/node-poplib":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/poplib@workspace:packages/node-poplib"
+  resolution: "@riqtit/poplib@workspace:packages/node-poplib"
   dependencies:
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/presence-service@workspace:ee/apps/presence-service":
+"@riqtit/random@workspace:^, @riqtit/random@workspace:packages/random, @riqtit/random@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/presence-service@workspace:ee/apps/presence-service"
+  resolution: "@riqtit/random@workspace:packages/random"
   dependencies:
-    "@rocket.chat/core-services": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/cron": "workspace:^"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/model-typings": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/network-broker": "workspace:^"
-    "@rocket.chat/presence": "workspace:^"
-    "@rocket.chat/tracing": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@types/node": "npm:~24.13.6"
-    "@types/polka": "npm:^0.5.8"
-    "@types/prometheus-gc-stats": "npm:^0.6.4"
-    ejson: "npm:^2.2.3"
-    eventemitter3: "npm:^5.0.4"
-    mem: "npm:^8.1.1"
-    moleculer: "npm:^0.14.36"
-    mongodb: "npm:6.16.0"
-    nats: "npm:^2.28.2"
-    pino: "npm:10.3.1"
-    polka: "npm:^0.5.2"
-    prom-client: "npm:^14.2.0"
-    prometheus-gc-stats: "npm:^1.1.0"
-    ts-node: "npm:^10.9.2"
-    typescript: "npm:~7.0.2"
-  languageName: unknown
-  linkType: soft
-
-"@rocket.chat/presence@workspace:^, @rocket.chat/presence@workspace:ee/packages/presence":
-  version: 0.0.0-use.local
-  resolution: "@rocket.chat/presence@workspace:ee/packages/presence"
-  dependencies:
-    "@rocket.chat/apps-engine": "workspace:^"
-    "@rocket.chat/core-services": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/cron": "workspace:^"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/rest-typings": "workspace:^"
-    "@types/node": "npm:~24.13.6"
-    jest: "npm:~30.5.2"
-    mongodb: "npm:6.16.0"
-    typescript: "npm:~7.0.2"
-  languageName: unknown
-  linkType: soft
-
-"@rocket.chat/queue-worker@workspace:ee/apps/queue-worker":
-  version: 0.0.0-use.local
-  resolution: "@rocket.chat/queue-worker@workspace:ee/apps/queue-worker"
-  dependencies:
-    "@rocket.chat/core-services": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/model-typings": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/network-broker": "workspace:^"
-    "@rocket.chat/omnichannel-services": "workspace:^"
-    "@rocket.chat/tracing": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@types/node": "npm:~24.13.6"
-    "@types/polka": "npm:^0.5.8"
-    "@types/prometheus-gc-stats": "npm:^0.6.4"
-    ejson: "npm:^2.2.3"
-    eventemitter3: "npm:^5.0.4"
-    mem: "npm:^8.1.1"
-    moleculer: "npm:^0.14.36"
-    moment-timezone: "npm:^0.5.48"
-    mongo-message-queue: "npm:^1.1.0"
-    mongodb: "npm:6.16.0"
-    nats: "npm:^2.28.2"
-    pino: "npm:10.3.1"
-    polka: "npm:^0.5.2"
-    prom-client: "npm:^14.2.0"
-    prometheus-gc-stats: "npm:^1.1.0"
-    ts-node: "npm:^10.9.2"
-    typescript: "npm:~7.0.2"
-  languageName: unknown
-  linkType: soft
-
-"@rocket.chat/random@workspace:^, @rocket.chat/random@workspace:packages/random, @rocket.chat/random@workspace:~":
-  version: 0.0.0-use.local
-  resolution: "@rocket.chat/random@workspace:packages/random"
-  dependencies:
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
     jest: "npm:~30.5.2"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/release-action@workspace:packages/release-action":
+"@riqtit/release-action@workspace:packages/release-action":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/release-action@workspace:packages/release-action"
+  resolution: "@riqtit/release-action@workspace:packages/release-action"
   dependencies:
     "@actions/core": "npm:^3.0.1"
     "@actions/exec": "npm:^3.0.0"
@@ -10698,9 +10220,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/release-changelog@workspace:packages/release-changelog":
+"@riqtit/release-changelog@workspace:packages/release-changelog":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/release-changelog@workspace:packages/release-changelog"
+  resolution: "@riqtit/release-changelog@workspace:packages/release-changelog"
   dependencies:
     "@changesets/types": "npm:^6.0.0"
     "@types/node": "npm:~24.13.6"
@@ -10710,14 +10232,14 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/rest-typings@workspace:^, @rocket.chat/rest-typings@workspace:packages/rest-typings, @rocket.chat/rest-typings@workspace:~":
+"@riqtit/rest-typings@workspace:^, @riqtit/rest-typings@workspace:packages/rest-typings, @riqtit/rest-typings@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/rest-typings@workspace:packages/rest-typings"
+  resolution: "@riqtit/rest-typings@workspace:packages/rest-typings"
   dependencies:
-    "@rocket.chat/apps-engine": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/message-parser": "workspace:^"
-    "@rocket.chat/ui-kit": "workspace:~"
+    "@riqtit/apps-engine": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/message-parser": "workspace:^"
+    "@riqtit/ui-kit": "workspace:~"
     ajv: "npm:^8.20.0"
     ajv-formats: "npm:^3.0.1"
     mongodb: "npm:6.16.0"
@@ -10726,23 +10248,22 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/server-cloud-communication@workspace:^, @rocket.chat/server-cloud-communication@workspace:packages/server-cloud-communication":
+"@riqtit/server-cloud-communication@workspace:^, @riqtit/server-cloud-communication@workspace:packages/server-cloud-communication":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/server-cloud-communication@workspace:packages/server-cloud-communication"
+  resolution: "@riqtit/server-cloud-communication@workspace:packages/server-cloud-communication"
   dependencies:
-    "@rocket.chat/license": "workspace:^"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/server-fetch@workspace:^, @rocket.chat/server-fetch@workspace:packages/server-fetch":
+"@riqtit/server-fetch@workspace:^, @riqtit/server-fetch@workspace:packages/server-fetch":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/server-fetch@workspace:packages/server-fetch"
+  resolution: "@riqtit/server-fetch@workspace:packages/server-fetch"
   dependencies:
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/tools": "workspace:^"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/logger": "workspace:^"
+    "@riqtit/models": "workspace:^"
+    "@riqtit/tools": "workspace:^"
     "@types/node-fetch": "npm:~2.6.13"
     "@types/proxy-from-env": "npm:^1.0.4"
     abort-controller: "npm:^3.0.0"
@@ -10755,28 +10276,28 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/sha256@workspace:^, @rocket.chat/sha256@workspace:packages/sha256":
+"@riqtit/sha256@workspace:^, @riqtit/sha256@workspace:packages/sha256":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/sha256@workspace:packages/sha256"
+  resolution: "@riqtit/sha256@workspace:packages/sha256"
   dependencies:
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
     jest: "npm:~30.5.2"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/storybook-config@workspace:packages/storybook-config, @rocket.chat/storybook-config@workspace:~":
+"@riqtit/storybook-config@workspace:packages/storybook-config, @riqtit/storybook-config@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/storybook-config@workspace:packages/storybook-config"
+  resolution: "@riqtit/storybook-config@workspace:packages/storybook-config"
   dependencies:
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/i18n": "workspace:~"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/fuselage-tokens": "workspace:^"
+    "@riqtit/i18n": "workspace:~"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
     "@storybook/addon-a11y": "npm:~10.6.5"
     "@storybook/addon-docs": "npm:~10.6.5"
     "@storybook/addon-styling-webpack": "npm:~3.0.2"
@@ -10790,27 +10311,27 @@ __metadata:
     typescript: "npm:~7.0.2"
     webpack: "npm:~5.104.1"
   peerDependencies:
-    "@rocket.chat/fuselage": 2.0.0
-    "@rocket.chat/icons": 0.53.0
+    "@riqtit/fuselage": 2.0.0
+    "@riqtit/icons": 0.53.0
     "@storybook/react": "*"
     react: "*"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/streamer@workspace:^, @rocket.chat/streamer@workspace:packages/streamer":
+"@riqtit/streamer@workspace:^, @riqtit/streamer@workspace:packages/streamer":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/streamer@workspace:packages/streamer"
+  resolution: "@riqtit/streamer@workspace:packages/streamer"
   dependencies:
-    "@rocket.chat/apps-engine": "workspace:^"
-    "@rocket.chat/core-services": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/ddp-client": "workspace:^"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/media-signaling": "workspace:^"
-    "@rocket.chat/message-parser": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
+    "@riqtit/apps-engine": "workspace:^"
+    "@riqtit/core-services": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/ddp-client": "workspace:^"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/logger": "workspace:^"
+    "@riqtit/media-signaling": "workspace:^"
+    "@riqtit/message-parser": "workspace:^"
+    "@riqtit/models": "workspace:^"
     "@types/node": "npm:~24.13.6"
     eventemitter3: "npm:^5.0.4"
     jest: "npm:~30.5.2"
@@ -10819,13 +10340,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/styled@workspace:packages/styled, @rocket.chat/styled@workspace:~":
+"@riqtit/styled@workspace:packages/styled, @riqtit/styled@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/styled@workspace:packages/styled"
+  resolution: "@riqtit/styled@workspace:packages/styled"
   dependencies:
-    "@rocket.chat/css-in-js": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:~"
+    "@riqtit/css-in-js": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/tsconfig": "workspace:~"
     "@rollup/plugin-commonjs": "npm:~29.0.3"
     "@rollup/plugin-json": "npm:~6.1.0"
     "@rollup/plugin-node-resolve": "npm:~16.0.3"
@@ -10845,13 +10366,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/stylis-logical-props-middleware@workspace:packages/stylis-logical-props-middleware, @rocket.chat/stylis-logical-props-middleware@workspace:~":
+"@riqtit/stylis-logical-props-middleware@workspace:packages/stylis-logical-props-middleware, @riqtit/stylis-logical-props-middleware@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/stylis-logical-props-middleware@workspace:packages/stylis-logical-props-middleware"
+  resolution: "@riqtit/stylis-logical-props-middleware@workspace:packages/stylis-logical-props-middleware"
   dependencies:
-    "@rocket.chat/css-supports": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:~"
+    "@riqtit/css-supports": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/tsconfig": "workspace:~"
     "@types/stylis": "npm:^4.2.7"
     jest: "npm:~30.5.2"
     stylis: "npm:~4.4.0"
@@ -10861,20 +10382,20 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/tools@workspace:*, @rocket.chat/tools@workspace:^, @rocket.chat/tools@workspace:packages/tools, @rocket.chat/tools@workspace:~":
+"@riqtit/tools@workspace:*, @riqtit/tools@workspace:^, @riqtit/tools@workspace:packages/tools, @riqtit/tools@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/tools@workspace:packages/tools"
+  resolution: "@riqtit/tools@workspace:packages/tools"
   dependencies:
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
     jest: "npm:~30.5.2"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/tracing@workspace:^, @rocket.chat/tracing@workspace:packages/tracing":
+"@riqtit/tracing@workspace:^, @riqtit/tracing@workspace:packages/tracing":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/tracing@workspace:packages/tracing"
+  resolution: "@riqtit/tracing@workspace:packages/tracing"
   dependencies:
     "@opentelemetry/api": "npm:^1.9.1"
     "@opentelemetry/exporter-trace-otlp-grpc": "npm:^0.220.0"
@@ -10884,30 +10405,30 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/tsconfig@workspace:*, @rocket.chat/tsconfig@workspace:packages/tsconfig, @rocket.chat/tsconfig@workspace:~":
+"@riqtit/tsconfig@workspace:*, @riqtit/tsconfig@workspace:packages/tsconfig, @riqtit/tsconfig@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/tsconfig@workspace:packages/tsconfig"
+  resolution: "@riqtit/tsconfig@workspace:packages/tsconfig"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ui-account@workspace:^, @rocket.chat/ui-account@workspace:packages/ui-account":
+"@riqtit/ui-account@workspace:^, @riqtit/ui-account@workspace:packages/ui-account":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ui-account@workspace:packages/ui-account"
+  resolution: "@riqtit/ui-account@workspace:packages/ui-account"
   dependencies:
     "@react-aria/visually-hidden": "npm:^3.8.27"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/css-in-js": "workspace:~"
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-forms": "workspace:^"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/mock-providers": "workspace:~"
-    "@rocket.chat/rest-typings": "workspace:^"
-    "@rocket.chat/storybook-config": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/css-in-js": "workspace:~"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-forms": "workspace:^"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/mock-providers": "workspace:~"
+    "@riqtit/rest-typings": "workspace:^"
+    "@riqtit/storybook-config": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
     "@storybook/react": "npm:~10.6.5"
     "@tanstack/react-query": "npm:~5.65.1"
     "@testing-library/react": "npm:~16.3.3"
@@ -10927,30 +10448,30 @@ __metadata:
     typescript: "npm:~7.0.2"
   peerDependencies:
     "@react-aria/visually-hidden": "*"
-    "@rocket.chat/css-in-js": "workspace:^"
-    "@rocket.chat/fuselage": 2.0.0
-    "@rocket.chat/fuselage-forms": 3.0.0
-    "@rocket.chat/fuselage-hooks": 0.44.1
-    "@rocket.chat/rest-typings": "workspace:^"
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
+    "@riqtit/css-in-js": "workspace:^"
+    "@riqtit/fuselage": 2.0.0
+    "@riqtit/fuselage-forms": 3.0.0
+    "@riqtit/fuselage-hooks": 0.44.1
+    "@riqtit/rest-typings": "workspace:^"
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
     react: "*"
     react-dom: "*"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ui-avatar@workspace:^, @rocket.chat/ui-avatar@workspace:packages/ui-avatar, @rocket.chat/ui-avatar@workspace:~":
+"@riqtit/ui-avatar@workspace:^, @riqtit/ui-avatar@workspace:packages/ui-avatar, @riqtit/ui-avatar@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ui-avatar@workspace:packages/ui-avatar"
+  resolution: "@riqtit/ui-avatar@workspace:packages/ui-avatar"
   dependencies:
-    "@rocket.chat/core-typings": "workspace:~"
-    "@rocket.chat/css-in-js": "workspace:~"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/ui-contexts": "workspace:^"
+    "@riqtit/core-typings": "workspace:~"
+    "@riqtit/css-in-js": "workspace:~"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/fuselage-tokens": "workspace:^"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/ui-contexts": "workspace:^"
     "@types/react": "npm:~19.2.18"
     "@types/react-dom": "npm:~19.2.7"
     react: "npm:~19.2.8"
@@ -10958,36 +10479,36 @@ __metadata:
     react-virtuoso: "npm:~4.18.16"
     typescript: "npm:~7.0.2"
   peerDependencies:
-    "@rocket.chat/fuselage": 2.0.0
-    "@rocket.chat/ui-contexts": "workspace:^"
+    "@riqtit/fuselage": 2.0.0
+    "@riqtit/ui-contexts": "workspace:^"
     react: "*"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ui-client@workspace:^, @rocket.chat/ui-client@workspace:packages/ui-client, @rocket.chat/ui-client@workspace:~":
+"@riqtit/ui-client@workspace:^, @riqtit/ui-client@workspace:packages/ui-client, @riqtit/ui-client@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ui-client@workspace:packages/ui-client"
+  resolution: "@riqtit/ui-client@workspace:packages/ui-client"
   dependencies:
     "@react-aria/dialog": "npm:^3.5.21"
     "@react-aria/overlays": "npm:^3.25.0"
     "@react-aria/toolbar": "npm:^3.0.0-nightly.5042"
-    "@rocket.chat/core-typings": "workspace:~"
-    "@rocket.chat/css-in-js": "workspace:~"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/logo": "workspace:~"
-    "@rocket.chat/mock-providers": "workspace:^"
-    "@rocket.chat/models": "workspace:~"
-    "@rocket.chat/rest-typings": "workspace:~"
-    "@rocket.chat/storybook-config": "workspace:~"
-    "@rocket.chat/styled": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@rocket.chat/ui-avatar": "workspace:~"
-    "@rocket.chat/ui-contexts": "workspace:~"
+    "@riqtit/core-typings": "workspace:~"
+    "@riqtit/css-in-js": "workspace:~"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/fuselage-tokens": "workspace:^"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/logo": "workspace:~"
+    "@riqtit/mock-providers": "workspace:^"
+    "@riqtit/models": "workspace:~"
+    "@riqtit/rest-typings": "workspace:~"
+    "@riqtit/storybook-config": "workspace:~"
+    "@riqtit/styled": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
+    "@riqtit/ui-avatar": "workspace:~"
+    "@riqtit/ui-contexts": "workspace:~"
     "@storybook/react": "npm:~10.6.5"
     "@tanstack/react-query": "npm:~5.65.1"
     "@testing-library/dom": "npm:~10.4.2"
@@ -11009,13 +10530,13 @@ __metadata:
     typescript: "npm:~7.0.2"
   peerDependencies:
     "@react-aria/toolbar": "*"
-    "@rocket.chat/css-in-js": "workspace:^"
-    "@rocket.chat/fuselage": 2.0.0
-    "@rocket.chat/fuselage-hooks": 0.44.1
-    "@rocket.chat/icons": 0.53.0
-    "@rocket.chat/rest-typings": "workspace:^"
-    "@rocket.chat/ui-avatar": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
+    "@riqtit/css-in-js": "workspace:^"
+    "@riqtit/fuselage": 2.0.0
+    "@riqtit/fuselage-hooks": 0.44.1
+    "@riqtit/icons": 0.53.0
+    "@riqtit/rest-typings": "workspace:^"
+    "@riqtit/ui-avatar": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
     "@tanstack/react-query": "*"
     i18next: "*"
     overlayscrollbars: "*"
@@ -11026,22 +10547,22 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ui-composer@workspace:^, @rocket.chat/ui-composer@workspace:packages/ui-composer":
+"@riqtit/ui-composer@workspace:^, @riqtit/ui-composer@workspace:packages/ui-composer":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ui-composer@workspace:packages/ui-composer"
+  resolution: "@riqtit/ui-composer@workspace:packages/ui-composer"
   dependencies:
     "@react-aria/toolbar": "npm:^3.0.0-nightly.5042"
-    "@rocket.chat/css-in-js": "workspace:~"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/mock-providers": "workspace:~"
-    "@rocket.chat/storybook-config": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@rocket.chat/ui-client": "workspace:~"
+    "@riqtit/css-in-js": "workspace:~"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/fuselage-tokens": "workspace:^"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/mock-providers": "workspace:~"
+    "@riqtit/storybook-config": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
+    "@riqtit/ui-client": "workspace:~"
     "@storybook/react": "npm:~10.6.5"
     "@testing-library/dom": "npm:~10.4.2"
     "@testing-library/react": "npm:~16.3.3"
@@ -11057,38 +10578,38 @@ __metadata:
     webpack: "npm:~5.104.1"
   peerDependencies:
     "@react-aria/toolbar": "*"
-    "@rocket.chat/fuselage": 2.0.0
-    "@rocket.chat/icons": 0.53.0
-    "@rocket.chat/ui-client": "workspace:^"
+    "@riqtit/fuselage": 2.0.0
+    "@riqtit/icons": 0.53.0
+    "@riqtit/ui-client": "workspace:^"
     react: "*"
     react-dom: "*"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ui-conference@workspace:^, @rocket.chat/ui-conference@workspace:packages/ui-conference":
+"@riqtit/ui-conference@workspace:^, @riqtit/ui-conference@workspace:packages/ui-conference":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ui-conference@workspace:packages/ui-conference"
+  resolution: "@riqtit/ui-conference@workspace:packages/ui-conference"
   dependencies:
     "@react-aria/focus": "npm:^3.21.1"
     "@react-aria/visually-hidden": "npm:^3.8.27"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/css-in-js": "workspace:^"
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-forms": "workspace:^"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/i18n": "workspace:^"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/mock-providers": "workspace:^"
-    "@rocket.chat/storybook-config": "workspace:~"
-    "@rocket.chat/styled": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@rocket.chat/ui-avatar": "workspace:^"
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
-    "@rocket.chat/ui-media": "workspace:^"
-    "@rocket.chat/ui-video-conf": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/css-in-js": "workspace:^"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-forms": "workspace:^"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/fuselage-tokens": "workspace:^"
+    "@riqtit/i18n": "workspace:^"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/mock-providers": "workspace:^"
+    "@riqtit/storybook-config": "workspace:~"
+    "@riqtit/styled": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
+    "@riqtit/ui-avatar": "workspace:^"
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
+    "@riqtit/ui-media": "workspace:^"
+    "@riqtit/ui-video-conf": "workspace:^"
     "@storybook/react": "npm:~10.6.5"
     "@testing-library/dom": "npm:~10.4.2"
     "@testing-library/react": "npm:~16.3.3"
@@ -11108,18 +10629,18 @@ __metadata:
   peerDependencies:
     "@react-aria/focus": "*"
     "@react-aria/visually-hidden": "*"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/css-in-js": "workspace:^"
-    "@rocket.chat/fuselage": 2.0.0
-    "@rocket.chat/fuselage-forms": 3.0.0
-    "@rocket.chat/fuselage-hooks": 0.44.1
-    "@rocket.chat/icons": 0.53.0
-    "@rocket.chat/styled": 0.35.0
-    "@rocket.chat/ui-avatar": "workspace:^"
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
-    "@rocket.chat/ui-media": "workspace:^"
-    "@rocket.chat/ui-video-conf": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/css-in-js": "workspace:^"
+    "@riqtit/fuselage": 2.0.0
+    "@riqtit/fuselage-forms": 3.0.0
+    "@riqtit/fuselage-hooks": 0.44.1
+    "@riqtit/icons": 0.53.0
+    "@riqtit/styled": 0.35.0
+    "@riqtit/ui-avatar": "workspace:^"
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
+    "@riqtit/ui-media": "workspace:^"
+    "@riqtit/ui-video-conf": "workspace:^"
     react: "*"
     react-dom: "*"
     react-hook-form: "*"
@@ -11127,24 +10648,24 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ui-contacts@workspace:^, @rocket.chat/ui-contacts@workspace:packages/ui-contacts":
+"@riqtit/ui-contacts@workspace:^, @riqtit/ui-contacts@workspace:packages/ui-contacts":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ui-contacts@workspace:packages/ui-contacts"
+  resolution: "@riqtit/ui-contacts@workspace:packages/ui-contacts"
   dependencies:
     "@react-aria/focus": "npm:^3.21.1"
     "@react-aria/interactions": "npm:^3.23.0"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-forms": "workspace:^"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/mock-providers": "workspace:~"
-    "@rocket.chat/rest-typings": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@rocket.chat/ui-avatar": "workspace:^"
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
-    "@rocket.chat/ui-voip": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-forms": "workspace:^"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/mock-providers": "workspace:~"
+    "@riqtit/rest-typings": "workspace:^"
+    "@riqtit/tsconfig": "workspace:*"
+    "@riqtit/ui-avatar": "workspace:^"
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
+    "@riqtit/ui-voip": "workspace:^"
     "@tanstack/react-query": "npm:~5.65.1"
     "@testing-library/react": "npm:~16.3.3"
     "@testing-library/user-event": "npm:~14.6.7"
@@ -11160,36 +10681,36 @@ __metadata:
   peerDependencies:
     "@react-aria/focus": "*"
     "@react-aria/interactions": "*"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/fuselage": 2.0.0
-    "@rocket.chat/fuselage-forms": 3.0.0
-    "@rocket.chat/fuselage-hooks": 0.44.1
-    "@rocket.chat/rest-typings": "workspace:^"
-    "@rocket.chat/ui-avatar": "workspace:^"
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
-    "@rocket.chat/ui-voip": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/fuselage": 2.0.0
+    "@riqtit/fuselage-forms": 3.0.0
+    "@riqtit/fuselage-hooks": 0.44.1
+    "@riqtit/rest-typings": "workspace:^"
+    "@riqtit/ui-avatar": "workspace:^"
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
+    "@riqtit/ui-voip": "workspace:^"
     react: "*"
     react-dom: "*"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ui-contexts@workspace:^, @rocket.chat/ui-contexts@workspace:packages/ui-contexts, @rocket.chat/ui-contexts@workspace:~":
+"@riqtit/ui-contexts@workspace:^, @riqtit/ui-contexts@workspace:packages/ui-contexts, @riqtit/ui-contexts@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ui-contexts@workspace:packages/ui-contexts"
+  resolution: "@riqtit/ui-contexts@workspace:packages/ui-contexts"
   dependencies:
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/ddp-client": "workspace:~"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/i18n": "workspace:~"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/password-policies": "workspace:^"
-    "@rocket.chat/rest-typings": "workspace:^"
-    "@rocket.chat/tools": "workspace:~"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/ddp-client": "workspace:~"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/fuselage-tokens": "workspace:^"
+    "@riqtit/i18n": "workspace:~"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/password-policies": "workspace:^"
+    "@riqtit/rest-typings": "workspace:^"
+    "@riqtit/tools": "workspace:~"
     "@types/react": "npm:~19.2.18"
     "@types/react-dom": "npm:~19.2.7"
     i18next: "npm:~26.4.2"
@@ -11200,32 +10721,32 @@ __metadata:
     react-virtuoso: "npm:~4.18.16"
     typescript: "npm:~7.0.2"
   peerDependencies:
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/ddp-client": "workspace:^"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/fuselage-hooks": 0.44.1
-    "@rocket.chat/i18n": "workspace:~"
-    "@rocket.chat/rest-typings": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/ddp-client": "workspace:^"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/fuselage-hooks": 0.44.1
+    "@riqtit/i18n": "workspace:~"
+    "@riqtit/rest-typings": "workspace:^"
     react: "*"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ui-emoji-picker@workspace:^, @rocket.chat/ui-emoji-picker@workspace:packages/ui-emoji-picker":
+"@riqtit/ui-emoji-picker@workspace:^, @riqtit/ui-emoji-picker@workspace:packages/ui-emoji-picker":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ui-emoji-picker@workspace:packages/ui-emoji-picker"
+  resolution: "@riqtit/ui-emoji-picker@workspace:packages/ui-emoji-picker"
   dependencies:
-    "@rocket.chat/css-in-js": "workspace:~"
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/i18n": "workspace:^"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/mock-providers": "workspace:^"
-    "@rocket.chat/storybook-config": "workspace:~"
-    "@rocket.chat/tools": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
+    "@riqtit/css-in-js": "workspace:~"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/i18n": "workspace:^"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/mock-providers": "workspace:^"
+    "@riqtit/storybook-config": "workspace:~"
+    "@riqtit/tools": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
     "@storybook/react": "npm:~10.6.5"
     "@testing-library/dom": "npm:~10.4.2"
     "@testing-library/react": "npm:~16.3.3"
@@ -11243,24 +10764,24 @@ __metadata:
     storybook: "npm:~10.6.5"
     typescript: "npm:~7.0.2"
   peerDependencies:
-    "@rocket.chat/css-in-js": "workspace:^"
-    "@rocket.chat/fuselage": 2.0.0
-    "@rocket.chat/fuselage-hooks": 0.44.1
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
+    "@riqtit/css-in-js": "workspace:^"
+    "@riqtit/fuselage": 2.0.0
+    "@riqtit/fuselage-hooks": 0.44.1
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
     react: "*"
     react-i18next: "*"
     react-virtuoso: "*"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ui-kit@workspace:^, @rocket.chat/ui-kit@workspace:packages/ui-kit, @rocket.chat/ui-kit@workspace:~":
+"@riqtit/ui-kit@workspace:^, @riqtit/ui-kit@workspace:packages/ui-kit, @riqtit/ui-kit@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ui-kit@workspace:packages/ui-kit"
+  resolution: "@riqtit/ui-kit@workspace:packages/ui-kit"
   dependencies:
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
     "@typescript/native-preview": "npm:7.0.0-dev.20260707.2"
     jest: "npm:~30.5.2"
     npm-run-all: "npm:~4.1.5"
@@ -11269,23 +10790,23 @@ __metadata:
     typescript: "npm:~5.9.3"
     typia: "npm:13.0.2"
   peerDependencies:
-    "@rocket.chat/icons": 0.53.0
+    "@riqtit/icons": 0.53.0
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ui-livekit@workspace:^, @rocket.chat/ui-livekit@workspace:packages/ui-livekit":
+"@riqtit/ui-livekit@workspace:^, @riqtit/ui-livekit@workspace:packages/ui-livekit":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ui-livekit@workspace:packages/ui-livekit"
+  resolution: "@riqtit/ui-livekit@workspace:packages/ui-livekit"
   dependencies:
     "@livekit/components-react": "npm:2.9.23"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-conference": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
-    "@rocket.chat/ui-media": "workspace:^"
-    "@rocket.chat/ui-video-conf": "workspace:^"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-conference": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
+    "@riqtit/ui-media": "workspace:^"
+    "@riqtit/ui-video-conf": "workspace:^"
     "@sapphi-red/web-noise-suppressor": "npm:^0.4.0"
     "@tanstack/react-query": "npm:~5.65.1"
     "@testing-library/dom": "npm:~10.4.2"
@@ -11301,12 +10822,12 @@ __metadata:
     react-i18next: "npm:~17.0.16"
     typescript: "npm:~7.0.2"
   peerDependencies:
-    "@rocket.chat/fuselage-hooks": 0.44.1
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-conference": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
-    "@rocket.chat/ui-media": "workspace:^"
-    "@rocket.chat/ui-video-conf": "workspace:^"
+    "@riqtit/fuselage-hooks": 0.44.1
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-conference": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
+    "@riqtit/ui-media": "workspace:^"
+    "@riqtit/ui-video-conf": "workspace:^"
     "@sapphi-red/web-noise-suppressor": "*"
     "@tanstack/react-query": "*"
     react: "*"
@@ -11315,21 +10836,21 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ui-media@workspace:^, @rocket.chat/ui-media@workspace:packages/ui-media":
+"@riqtit/ui-media@workspace:^, @riqtit/ui-media@workspace:packages/ui-media":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ui-media@workspace:packages/ui-media"
+  resolution: "@riqtit/ui-media@workspace:packages/ui-media"
   dependencies:
-    "@rocket.chat/css-in-js": "workspace:^"
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/mock-providers": "workspace:^"
-    "@rocket.chat/rest-typings": "workspace:~"
-    "@rocket.chat/storybook-config": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
+    "@riqtit/css-in-js": "workspace:^"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/mock-providers": "workspace:^"
+    "@riqtit/rest-typings": "workspace:~"
+    "@riqtit/storybook-config": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
     "@storybook/react": "npm:~10.6.5"
     "@tanstack/react-query": "npm:~5.65.1"
     "@testing-library/react": "npm:~16.3.3"
@@ -11347,49 +10868,49 @@ __metadata:
     storybook: "npm:~10.6.5"
     typescript: "npm:~7.0.2"
   peerDependencies:
-    "@rocket.chat/css-in-js": "workspace:^"
-    "@rocket.chat/fuselage": 2.0.0
-    "@rocket.chat/fuselage-hooks": 0.44.1
-    "@rocket.chat/icons": 0.53.0
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
+    "@riqtit/css-in-js": "workspace:^"
+    "@riqtit/fuselage": 2.0.0
+    "@riqtit/fuselage-hooks": 0.44.1
+    "@riqtit/icons": 0.53.0
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
     "@tanstack/react-query": ~5.65.1
     react: "*"
     react-i18next: "*"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ui-preview@workspace:packages/ui-preview":
+"@riqtit/ui-preview@workspace:packages/ui-preview":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ui-preview@workspace:packages/ui-preview"
+  resolution: "@riqtit/ui-preview@workspace:packages/ui-preview"
   dependencies:
     vite: "npm:~8.2.2"
   bin:
-    rocketchat-ui-preview: ./bin/ui-preview.mjs
+    riqtit-ui-preview: ./bin/ui-preview.mjs
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ui-registration@workspace:^, @rocket.chat/ui-registration@workspace:packages/ui-registration":
+"@riqtit/ui-registration@workspace:^, @riqtit/ui-registration@workspace:packages/ui-registration":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ui-registration@workspace:packages/ui-registration"
+  resolution: "@riqtit/ui-registration@workspace:packages/ui-registration"
   dependencies:
-    "@rocket.chat/core-typings": "workspace:~"
-    "@rocket.chat/css-in-js": "workspace:~"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/i18n": "workspace:~"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/layout": "workspace:~"
-    "@rocket.chat/logo": "workspace:~"
-    "@rocket.chat/mock-providers": "workspace:~"
-    "@rocket.chat/rest-typings": "workspace:~"
-    "@rocket.chat/storybook-config": "workspace:~"
-    "@rocket.chat/tools": "workspace:~"
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
+    "@riqtit/core-typings": "workspace:~"
+    "@riqtit/css-in-js": "workspace:~"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/fuselage-tokens": "workspace:^"
+    "@riqtit/i18n": "workspace:~"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/layout": "workspace:~"
+    "@riqtit/logo": "workspace:~"
+    "@riqtit/mock-providers": "workspace:~"
+    "@riqtit/rest-typings": "workspace:~"
+    "@riqtit/storybook-config": "workspace:~"
+    "@riqtit/tools": "workspace:~"
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
     "@storybook/react": "npm:~10.6.5"
     "@tanstack/react-query": "npm:~5.65.1"
     "@testing-library/dom": "npm:~10.4.2"
@@ -11407,9 +10928,9 @@ __metadata:
     storybook: "npm:~10.6.5"
     typescript: "npm:~7.0.2"
   peerDependencies:
-    "@rocket.chat/layout": 2.0.0
-    "@rocket.chat/tools": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
+    "@riqtit/layout": 2.0.0
+    "@riqtit/tools": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
     "@tanstack/react-query": "*"
     react: "*"
     react-hook-form: "*"
@@ -11417,25 +10938,25 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ui-setup-wizard@workspace:^, @rocket.chat/ui-setup-wizard@workspace:packages/ui-setup-wizard":
+"@riqtit/ui-setup-wizard@workspace:^, @riqtit/ui-setup-wizard@workspace:packages/ui-setup-wizard":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ui-setup-wizard@workspace:packages/ui-setup-wizard"
+  resolution: "@riqtit/ui-setup-wizard@workspace:packages/ui-setup-wizard"
   dependencies:
-    "@rocket.chat/core-typings": "workspace:~"
-    "@rocket.chat/css-in-js": "workspace:~"
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/i18n": "workspace:^"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/layout": "workspace:~"
-    "@rocket.chat/mock-providers": "workspace:^"
-    "@rocket.chat/onboarding-ui": "workspace:^"
-    "@rocket.chat/storybook-config": "workspace:~"
-    "@rocket.chat/tools": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
+    "@riqtit/core-typings": "workspace:~"
+    "@riqtit/css-in-js": "workspace:~"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/i18n": "workspace:^"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/layout": "workspace:~"
+    "@riqtit/mock-providers": "workspace:^"
+    "@riqtit/onboarding-ui": "workspace:^"
+    "@riqtit/storybook-config": "workspace:~"
+    "@riqtit/tools": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
     "@storybook/react": "npm:~10.6.5"
     "@tanstack/react-query": "npm:~5.65.1"
     "@testing-library/react": "npm:~16.3.3"
@@ -11450,35 +10971,35 @@ __metadata:
     storybook: "npm:~10.6.5"
     typescript: "npm:~7.0.2"
   peerDependencies:
-    "@rocket.chat/css-in-js": "workspace:^"
-    "@rocket.chat/fuselage": 2.0.0
-    "@rocket.chat/fuselage-hooks": 0.44.1
-    "@rocket.chat/layout": 2.0.0
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
+    "@riqtit/css-in-js": "workspace:^"
+    "@riqtit/fuselage": 2.0.0
+    "@riqtit/fuselage-hooks": 0.44.1
+    "@riqtit/layout": 2.0.0
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
     "@tanstack/react-query": ~5.65.1
     react: "*"
     react-i18next: "*"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ui-video-conf@workspace:*, @rocket.chat/ui-video-conf@workspace:^, @rocket.chat/ui-video-conf@workspace:packages/ui-video-conf":
+"@riqtit/ui-video-conf@workspace:*, @riqtit/ui-video-conf@workspace:^, @riqtit/ui-video-conf@workspace:packages/ui-video-conf":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ui-video-conf@workspace:packages/ui-video-conf"
+  resolution: "@riqtit/ui-video-conf@workspace:packages/ui-video-conf"
   dependencies:
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/css-in-js": "workspace:~"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/storybook-config": "workspace:~"
-    "@rocket.chat/styled": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@rocket.chat/ui-avatar": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/css-in-js": "workspace:~"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/fuselage-tokens": "workspace:^"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/storybook-config": "workspace:~"
+    "@riqtit/styled": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
+    "@riqtit/ui-avatar": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
     "@storybook/react": "npm:~10.6.5"
     "@tanstack/react-query": "npm:~5.65.1"
     "@types/jest-axe": "npm:~3.5.9"
@@ -11493,44 +11014,44 @@ __metadata:
     typescript: "npm:~7.0.2"
     webpack: "npm:~5.104.1"
   peerDependencies:
-    "@rocket.chat/css-in-js": "workspace:^"
-    "@rocket.chat/fuselage": 2.0.0
-    "@rocket.chat/fuselage-hooks": 0.44.1
-    "@rocket.chat/icons": 0.53.0
-    "@rocket.chat/styled": 0.35.0
-    "@rocket.chat/ui-avatar": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
+    "@riqtit/css-in-js": "workspace:^"
+    "@riqtit/fuselage": 2.0.0
+    "@riqtit/fuselage-hooks": 0.44.1
+    "@riqtit/icons": 0.53.0
+    "@riqtit/styled": 0.35.0
+    "@riqtit/ui-avatar": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
     "@tanstack/react-query": "*"
     react: "*"
     react-dom: "*"
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/ui-voip@workspace:^, @rocket.chat/ui-voip@workspace:packages/ui-voip":
+"@riqtit/ui-voip@workspace:^, @riqtit/ui-voip@workspace:packages/ui-voip":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/ui-voip@workspace:packages/ui-voip"
+  resolution: "@riqtit/ui-voip@workspace:packages/ui-voip"
   dependencies:
     "@playwright/test": "npm:~1.52.0"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/css-in-js": "workspace:~"
-    "@rocket.chat/desktop-api": "workspace:^"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/fuselage-ui-kit": "workspace:^"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:~"
-    "@rocket.chat/media-signaling": "workspace:~"
-    "@rocket.chat/mock-providers": "workspace:~"
-    "@rocket.chat/storybook-config": "workspace:~"
-    "@rocket.chat/styled": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@rocket.chat/ui-avatar": "workspace:^"
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
-    "@rocket.chat/ui-kit": "workspace:^"
-    "@rocket.chat/ui-media": "workspace:^"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/css-in-js": "workspace:~"
+    "@riqtit/desktop-api": "workspace:^"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/fuselage-tokens": "workspace:^"
+    "@riqtit/fuselage-ui-kit": "workspace:^"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/jest-presets": "workspace:~"
+    "@riqtit/media-signaling": "workspace:~"
+    "@riqtit/mock-providers": "workspace:~"
+    "@riqtit/storybook-config": "workspace:~"
+    "@riqtit/styled": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
+    "@riqtit/ui-avatar": "workspace:^"
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
+    "@riqtit/ui-kit": "workspace:^"
+    "@riqtit/ui-media": "workspace:^"
     "@storybook/react": "npm:~10.6.5"
     "@storybook/test-runner": "npm:~0.26.0"
     "@tanstack/react-query": "npm:~5.65.1"
@@ -11553,16 +11074,16 @@ __metadata:
     storybook: "npm:~10.6.5"
     typescript: "npm:~7.0.2"
   peerDependencies:
-    "@rocket.chat/css-in-js": "workspace:^"
-    "@rocket.chat/fuselage": 2.0.0
-    "@rocket.chat/fuselage-hooks": 0.44.1
-    "@rocket.chat/fuselage-ui-kit": "workspace:^"
-    "@rocket.chat/icons": 0.53.0
-    "@rocket.chat/styled": 0.35.0
-    "@rocket.chat/ui-avatar": "workspace:^"
-    "@rocket.chat/ui-client": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:^"
-    "@rocket.chat/ui-media": "workspace:^"
+    "@riqtit/css-in-js": "workspace:^"
+    "@riqtit/fuselage": 2.0.0
+    "@riqtit/fuselage-hooks": 0.44.1
+    "@riqtit/fuselage-ui-kit": "workspace:^"
+    "@riqtit/icons": 0.53.0
+    "@riqtit/styled": 0.35.0
+    "@riqtit/ui-avatar": "workspace:^"
+    "@riqtit/ui-client": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:^"
+    "@riqtit/ui-media": "workspace:^"
     date-fns: "*"
     react: "*"
     react-aria: "*"
@@ -11570,28 +11091,28 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/uikit-playground@workspace:apps/uikit-playground":
+"@riqtit/uikit-playground@workspace:apps/uikit-playground":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/uikit-playground@workspace:apps/uikit-playground"
+  resolution: "@riqtit/uikit-playground@workspace:apps/uikit-playground"
   dependencies:
     "@codemirror/lang-javascript": "npm:^6.2.5"
     "@codemirror/lang-json": "npm:^6.0.2"
     "@hello-pangea/dnd": "npm:^17.0.0"
     "@lezer/highlight": "npm:^1.2.5"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/css-in-js": "workspace:~"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/fuselage": "workspace:~"
-    "@rocket.chat/fuselage-hooks": "workspace:^"
-    "@rocket.chat/fuselage-toastbar": "workspace:^"
-    "@rocket.chat/fuselage-tokens": "workspace:^"
-    "@rocket.chat/fuselage-ui-kit": "workspace:~"
-    "@rocket.chat/icons": "workspace:~"
-    "@rocket.chat/logo": "workspace:~"
-    "@rocket.chat/styled": "workspace:~"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@rocket.chat/ui-avatar": "workspace:^"
-    "@rocket.chat/ui-contexts": "workspace:~"
+    "@riqtit/core-typings": "workspace:^"
+    "@riqtit/css-in-js": "workspace:~"
+    "@riqtit/emitter": "workspace:~"
+    "@riqtit/fuselage": "workspace:~"
+    "@riqtit/fuselage-hooks": "workspace:^"
+    "@riqtit/fuselage-toastbar": "workspace:^"
+    "@riqtit/fuselage-tokens": "workspace:^"
+    "@riqtit/fuselage-ui-kit": "workspace:~"
+    "@riqtit/icons": "workspace:~"
+    "@riqtit/logo": "workspace:~"
+    "@riqtit/styled": "workspace:~"
+    "@riqtit/tsconfig": "workspace:*"
+    "@riqtit/ui-avatar": "workspace:^"
+    "@riqtit/ui-contexts": "workspace:~"
     "@tanstack/react-query": "npm:~5.65.1"
     "@types/lodash": "npm:~4.17.25"
     "@types/react": "npm:~19.2.18"
@@ -11611,63 +11132,16 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@rocket.chat/visual-regression@workspace:packages/visual-regression, @rocket.chat/visual-regression@workspace:~":
+"@riqtit/visual-regression@workspace:packages/visual-regression, @riqtit/visual-regression@workspace:~":
   version: 0.0.0-use.local
-  resolution: "@rocket.chat/visual-regression@workspace:packages/visual-regression"
+  resolution: "@riqtit/visual-regression@workspace:packages/visual-regression"
   dependencies:
     "@playwright/test": "npm:~1.52.0"
-    "@rocket.chat/tsconfig": "workspace:*"
+    "@riqtit/tsconfig": "workspace:*"
     "@types/node": "npm:~24.13.6"
     typescript: "npm:~7.0.2"
   bin:
     visual-regression: ./bin/index.js
-  languageName: unknown
-  linkType: soft
-
-"@rocket.chat/xmpp-server-service@workspace:ee/apps/xmpp-server-service":
-  version: 0.0.0-use.local
-  resolution: "@rocket.chat/xmpp-server-service@workspace:ee/apps/xmpp-server-service"
-  dependencies:
-    "@rocket.chat/core-services": "workspace:^"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/network-broker": "workspace:^"
-    "@rocket.chat/tracing": "workspace:^"
-    "@rocket.chat/tsconfig": "workspace:*"
-    "@rocket.chat/xmpp-server": "workspace:^"
-    "@types/node": "npm:~24.13.6"
-    "@types/polka": "npm:^0.5.8"
-    moleculer: "npm:^0.14.36"
-    mongodb: "npm:6.16.0"
-    nats: "npm:^2.28.2"
-    pino: "npm:10.3.1"
-    polka: "npm:^0.5.2"
-    prom-client: "npm:^14.2.0"
-    ts-node: "npm:^10.9.2"
-    typescript: "npm:~7.0.2"
-  languageName: unknown
-  linkType: soft
-
-"@rocket.chat/xmpp-server@workspace:^, @rocket.chat/xmpp-server@workspace:ee/packages/xmpp-server":
-  version: 0.0.0-use.local
-  resolution: "@rocket.chat/xmpp-server@workspace:ee/packages/xmpp-server"
-  dependencies:
-    "@rocket.chat/core-services": "workspace:^"
-    "@rocket.chat/core-typings": "workspace:^"
-    "@rocket.chat/emitter": "workspace:~"
-    "@rocket.chat/jest-presets": "workspace:^"
-    "@rocket.chat/logger": "workspace:^"
-    "@rocket.chat/models": "workspace:^"
-    "@rocket.chat/random": "workspace:^"
-    "@types/node": "npm:~24.13.6"
-    "@types/xmpp__client": "npm:^0"
-    "@xmpp/client": "npm:~0.14.0"
-    "@xmpp/jid": "npm:~0.13.1"
-    jest: "npm:~30.5.2"
-    ltx: "npm:^2.10.0"
-    pino: "npm:10.3.1"
-    tsx: "npm:~4.22.5"
-    typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
 
@@ -13907,7 +13381,7 @@ __metadata:
 
 "@tamagui/static@patch:@tamagui/static@npm%3A3.0.18#~/.yarn/patches/@tamagui-static-npm-3.0.18-189ad8b0b3.patch":
   version: 3.0.18
-  resolution: "@tamagui/static@patch:@tamagui/static@npm%3A3.0.18#~/.yarn/patches/@tamagui-static-npm-3.0.18-189ad8b0b3.patch::version=3.0.18&hash=21bc56"
+  resolution: "@tamagui/static@patch:@tamagui/static@npm%3A3.0.18#~/.yarn/patches/@tamagui-static-npm-3.0.18-189ad8b0b3.patch::version=3.0.18&hash=86da25"
   dependencies:
     "@tamagui/animation-helpers": "npm:3.0.18"
     "@tamagui/cli-color": "npm:3.0.18"
@@ -13937,7 +13411,7 @@ __metadata:
     react-native-web: "npm:~0.21.0"
   peerDependencies:
     react: ">=19"
-  checksum: 10/3168523ca8c79e88a0624d2495a0fd4e4eb05e7dae03d424eda83a83bb1b817c05ff03cfc8aa8079c3edd663aec6d710ea894306ea5d871ea8c2559dac098cfc
+  checksum: 10/aee1fee5fabb5e00fddf0024b8328a890b47f7768b1cfde62181dc35120d8af5d449265433e6c43baa247a27ff16036254d1f4d4ae34d39f7701a9016db1b843
   languageName: node
   linkType: hard
 
@@ -14078,7 +13552,7 @@ __metadata:
 
 "@tamagui/web@patch:@tamagui/web@npm%3A3.0.18#~/.yarn/patches/@tamagui-web-npm-3.0.18-f8fb3ca22a.patch":
   version: 3.0.18
-  resolution: "@tamagui/web@patch:@tamagui/web@npm%3A3.0.18#~/.yarn/patches/@tamagui-web-npm-3.0.18-f8fb3ca22a.patch::version=3.0.18&hash=5b83ae"
+  resolution: "@tamagui/web@patch:@tamagui/web@npm%3A3.0.18#~/.yarn/patches/@tamagui-web-npm-3.0.18-f8fb3ca22a.patch::version=3.0.18&hash=035cab"
   dependencies:
     "@tamagui/animation-helpers": "npm:3.0.18"
     "@tamagui/compose-refs": "npm:3.0.18"
@@ -14097,7 +13571,7 @@ __metadata:
   peerDependencies:
     react: ">=19"
     react-dom: "*"
-  checksum: 10/01fc416b70440ad13ac561533f00ed73c0e7337395b8d678130f511882ab114cae41c6b9e8de922dd797d5e82113a14520cdaac32f6350405c94c2421cb06127
+  checksum: 10/b8777ac0869147e6ff465874980c608fcaa9a3469cfc19c9b6c33cb7e938dc78c8cb566911470ea0da7fe87ff29bbb751bf01e1a961618d69db00fa4b5a49bf4
   languageName: node
   linkType: hard
 
@@ -14340,15 +13814,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/accepts@npm:*":
-  version: 1.3.7
-  resolution: "@types/accepts@npm:1.3.7"
-  dependencies:
-    "@types/node": "npm:*"
-  checksum: 10/7678cf74976e16093aff6e6f9755826faf069ac1e30179276158ce46ea246348ff22ca6bdd46cef08428881337d9ceefbf00bab08a7731646eb9fc9449d6a1e7
-  languageName: node
-  linkType: hard
-
 "@types/archiver@npm:~6.0.4":
   version: 6.0.4
   resolution: "@types/archiver@npm:6.0.4"
@@ -14535,13 +14000,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/content-disposition@npm:*":
-  version: 0.5.9
-  resolution: "@types/content-disposition@npm:0.5.9"
-  checksum: 10/d895703c0027ca6c4c0c1ede363909dbb590deec3b206a84b88a49c8b2840bcbd31b4ddeb2e1e6caa1af00801cc79c5b69a5c75a8152f2959810b10fe75a4e1f
-  languageName: node
-  linkType: hard
-
 "@types/cookie-parser@npm:^1.4.10":
   version: 1.4.10
   resolution: "@types/cookie-parser@npm:1.4.10"
@@ -14555,18 +14013,6 @@ __metadata:
   version: 2.1.5
   resolution: "@types/cookiejar@npm:2.1.5"
   checksum: 10/04d5990e87b6387532d15a87d9ec9b2eb783039291193863751dcfd7fc723a3b3aa30ce4c06b03975cba58632e933772f1ff031af23eaa3ac7f94e71afa6e073
-  languageName: node
-  linkType: hard
-
-"@types/cookies@npm:*":
-  version: 0.9.2
-  resolution: "@types/cookies@npm:0.9.2"
-  dependencies:
-    "@types/connect": "npm:*"
-    "@types/express": "npm:*"
-    "@types/keygrip": "npm:*"
-    "@types/node": "npm:*"
-  checksum: 10/9af618670680cf0d9b77867aa5c7cf73dcfd8987c6fae6896217927b99690f8ad989795ee14b6dc83e96a8e10d54a18c1255691b5f6bd90fc7add135c4d6aa6a
   languageName: node
   linkType: hard
 
@@ -14973,13 +14419,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/events@npm:*, @types/events@npm:^3.0.0":
-  version: 3.0.3
-  resolution: "@types/events@npm:3.0.3"
-  checksum: 10/50af9312fab001fd6bd4bb3ff65830f940877e6778de140a92481a0d9bf5f4853d44ec758a8800ef60e0598ac43ed1b5688116a3c65906ae54e989278d6c7c82
-  languageName: node
-  linkType: hard
-
 "@types/express-rate-limit@npm:^5.1.3":
   version: 5.1.3
   resolution: "@types/express-rate-limit@npm:5.1.3"
@@ -14989,7 +14428,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/express-serve-static-core@npm:*, @types/express-serve-static-core@npm:^4.17.33":
+"@types/express-serve-static-core@npm:^4.17.33":
   version: 4.19.6
   resolution: "@types/express-serve-static-core@npm:4.19.6"
   dependencies:
@@ -15066,14 +14505,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/http-assert@npm:*":
-  version: 1.5.6
-  resolution: "@types/http-assert@npm:1.5.6"
-  checksum: 10/dfe1010164ba633859d90a50c4c53e69a38a16972061ef614acc1b0bdb7e53a1c923a11b4169a4a7eedc20b2303962d761727a212ae099717327cf4f38293817
-  languageName: node
-  linkType: hard
-
-"@types/http-errors@npm:*, @types/http-errors@npm:^2":
+"@types/http-errors@npm:*":
   version: 2.0.5
   resolution: "@types/http-errors@npm:2.0.5"
   checksum: 10/a88da669366bc483e8f3b3eb3d34ada5f8d13eeeef851b1204d77e2ba6fc42aba4566d877cca5c095204a3f4349b87fe397e3e21288837bdd945dd514120755b
@@ -15232,38 +14664,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/keygrip@npm:*":
-  version: 1.0.6
-  resolution: "@types/keygrip@npm:1.0.6"
-  checksum: 10/d157f60bf920492347791d2b26d530d5069ce05796549fbacd4c24d66ffbebbcb0ab67b21e7a1b80a593b9fd4b67dc4843dec04c12bbc2e0fddfb8577a826c41
-  languageName: node
-  linkType: hard
-
-"@types/koa-compose@npm:*":
-  version: 3.2.9
-  resolution: "@types/koa-compose@npm:3.2.9"
-  dependencies:
-    "@types/koa": "npm:*"
-  checksum: 10/0f86016fc8055c1ed945630718ab74dac3e301c944ae1ab35762ff1bc393728b5867ec33896054c22ee161d9c2aa94b5915a122e595232b371fb41494e4473ef
-  languageName: node
-  linkType: hard
-
-"@types/koa@npm:*":
-  version: 3.0.3
-  resolution: "@types/koa@npm:3.0.3"
-  dependencies:
-    "@types/accepts": "npm:*"
-    "@types/content-disposition": "npm:*"
-    "@types/cookies": "npm:*"
-    "@types/http-assert": "npm:*"
-    "@types/http-errors": "npm:^2"
-    "@types/keygrip": "npm:*"
-    "@types/koa-compose": "npm:*"
-    "@types/node": "npm:*"
-  checksum: 10/0ad2edb8e958f9eaf6c4a448e43d687e0f84f167aa6ce79e0f14bc0708732a8b62390ceff383b7391469ed4b003e1053e1699520ec89117c88e89499773767db
-  languageName: node
-  linkType: hard
-
 "@types/later@npm:^1.2.9":
   version: 1.2.9
   resolution: "@types/later@npm:1.2.9"
@@ -15327,15 +14727,6 @@ __metadata:
   version: 4.17.25
   resolution: "@types/lodash@npm:4.17.25"
   checksum: 10/f786e05664439cc8d327fd97c62c060d81b3c4ed52127d01fbc926139e1a669c1554bf3cd0dbb43f8fcc7d9b5c6c23c543cc36de8dc815c9f289ea852b26ebd6
-  languageName: node
-  linkType: hard
-
-"@types/ltx@npm:*":
-  version: 3.1.1
-  resolution: "@types/ltx@npm:3.1.1"
-  dependencies:
-    "@types/events": "npm:*"
-  checksum: 10/d062c4b0702d61a22d04901d1bfc083cc87f0cb167be4581f4387e5f20d95a5e7bbf828dbd350e6b8048fa367a090d292a85cf0a38029c080731f8a9b267570a
   languageName: node
   linkType: hard
 
@@ -15591,18 +14982,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/polka@npm:^0.5.8":
-  version: 0.5.8
-  resolution: "@types/polka@npm:0.5.8"
-  dependencies:
-    "@types/express": "npm:*"
-    "@types/express-serve-static-core": "npm:*"
-    "@types/node": "npm:*"
-    "@types/trouter": "npm:*"
-  checksum: 10/022d90435c7b11d48cc3e8db982500a2c904ac461dfab2ae2c10f053ef32a38e03a7b99bb960061f22be0f5590caa5cdfaa675941d6f8c0535e2893333c22416
-  languageName: node
-  linkType: hard
-
 "@types/prometheus-gc-stats@npm:^0.6.4":
   version: 0.6.4
   resolution: "@types/prometheus-gc-stats@npm:0.6.4"
@@ -15736,13 +15115,6 @@ __metadata:
   dependencies:
     htmlparser2: "npm:^12.0"
   checksum: 10/49ce36e749db428c99e9638996529245567bbea9803e0eeb4aed44fc70196e88ed0b4907eb23334a4deca11d36b3bcdb2cbd39d90c94d76ec7f48b911a2c1200
-  languageName: node
-  linkType: hard
-
-"@types/saslmechanisms@npm:*":
-  version: 0.1.3
-  resolution: "@types/saslmechanisms@npm:0.1.3"
-  checksum: 10/8dc3be41d6f84aec04320e48e2274959d174e63003674943b5a388971cb9cb0732c38ca83578dee74c295effb34254562aa232b58b9d885e2e21d02a86f17df9
   languageName: node
   linkType: hard
 
@@ -15914,13 +15286,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/trouter@npm:*":
-  version: 3.1.1
-  resolution: "@types/trouter@npm:3.1.1"
-  checksum: 10/773417a0ba388e4e95529a576a921d14be1656eb8f79f7be85ce6b4537733b98ac40edb6de53e0fe11a341e4354a2336698336421badb454c99718a90b9fdc03
-  languageName: node
-  linkType: hard
-
 "@types/trusted-types@npm:^2.0.7":
   version: 2.0.7
   resolution: "@types/trusted-types@npm:2.0.7"
@@ -16019,181 +15384,6 @@ __metadata:
   dependencies:
     "@types/node": "npm:*"
   checksum: 10/1ef957dfb47cf55b12e114755e271a2343f73eb4c59ab6c68b0b7d1b8111d7e1bd8d2bfe0601d2aea09be83c66355bc77fc59f9b71aeff9bb9e15371bcfef5d3
-  languageName: node
-  linkType: hard
-
-"@types/xmpp__client-core@npm:*":
-  version: 0.14.1
-  resolution: "@types/xmpp__client-core@npm:0.14.1"
-  dependencies:
-    "@types/xmpp__connection": "npm:*"
-    "@types/xmpp__jid": "npm:*"
-    "@types/xmpp__sasl2": "npm:*"
-    "@types/xmpp__xml": "npm:*"
-  checksum: 10/c6b0eb2bc3ad3a466042c98866755bb97021923e27989531ddbf4057a0a85dbf10f5877ce5efc6aa512424309c8fe8e95dcde3a5443c3938a7cb2dd5dd982d9b
-  languageName: node
-  linkType: hard
-
-"@types/xmpp__client@npm:^0":
-  version: 0.14.1
-  resolution: "@types/xmpp__client@npm:0.14.1"
-  dependencies:
-    "@types/koa-compose": "npm:*"
-    "@types/xmpp__client-core": "npm:*"
-    "@types/xmpp__connection": "npm:*"
-    "@types/xmpp__iq": "npm:*"
-    "@types/xmpp__middleware": "npm:*"
-    "@types/xmpp__reconnect": "npm:*"
-    "@types/xmpp__resource-binding": "npm:*"
-    "@types/xmpp__sasl": "npm:*"
-    "@types/xmpp__sasl2": "npm:*"
-    "@types/xmpp__stream-features": "npm:*"
-    "@types/xmpp__stream-management": "npm:*"
-  checksum: 10/e6f3ce68f938cba568fab0fa16d0b56bbdb2531a14f619206201540cd1dd2a089be6f46490c05879e800d902795f2c103aa565a2f6d0fb540aa4bd97d0fed5f4
-  languageName: node
-  linkType: hard
-
-"@types/xmpp__connection@npm:*":
-  version: 0.14.0
-  resolution: "@types/xmpp__connection@npm:0.14.0"
-  dependencies:
-    "@types/xmpp__error": "npm:*"
-    "@types/xmpp__events": "npm:*"
-    "@types/xmpp__jid": "npm:*"
-    "@types/xmpp__xml": "npm:*"
-  checksum: 10/38be60723c0356775270a09c4f31329e059e178dc1759704e075dcb7ffeeec787df8ba1df4a3c02c2a1ae048a8356bb536433e4f5d0880f5bf189f40fbf3c977
-  languageName: node
-  linkType: hard
-
-"@types/xmpp__error@npm:*":
-  version: 0.14.0
-  resolution: "@types/xmpp__error@npm:0.14.0"
-  dependencies:
-    "@types/xmpp__xml": "npm:*"
-  checksum: 10/4aa6ef92ff7ece681ba196987dc0b950f94f42be790bd3112b1f857a2d48f976c57e9361c4b9245eaf0a06f3686403d5bbe777a12218e686e99157f39767a8ac
-  languageName: node
-  linkType: hard
-
-"@types/xmpp__events@npm:*":
-  version: 0.14.0
-  resolution: "@types/xmpp__events@npm:0.14.0"
-  dependencies:
-    "@types/node": "npm:*"
-    "@types/xmpp__connection": "npm:*"
-    "@types/xmpp__xml": "npm:*"
-  checksum: 10/28cfd565f570cd3d2ac0b816a8cc9499d826663c301fbec39001d4f1dbb8309590cfb38a5541ce2cd7c6454930ad536bd2e4408321e8ae6e35c602d63900d4cb
-  languageName: node
-  linkType: hard
-
-"@types/xmpp__iq@npm:*":
-  version: 0.14.0
-  resolution: "@types/xmpp__iq@npm:0.14.0"
-  dependencies:
-    "@types/koa-compose": "npm:*"
-    "@types/xmpp__events": "npm:*"
-    "@types/xmpp__middleware": "npm:*"
-    "@types/xmpp__xml": "npm:*"
-  checksum: 10/d9d5ea24b40678db1386d090938b7eef483863957e60087f9a93b503db783ae13868a973e1f5766fad7cbe1ace805d4b74a9a7cc67ad5202cf51f36c5047fc92
-  languageName: node
-  linkType: hard
-
-"@types/xmpp__jid@npm:*":
-  version: 1.3.5
-  resolution: "@types/xmpp__jid@npm:1.3.5"
-  checksum: 10/f44df05539a94f02f94b8d530762aed0cbc282804e4b76b0c556515c26c540acd999780b67230e67228322dade9c6383fff4ed32a15571098aad1a50fa274e4a
-  languageName: node
-  linkType: hard
-
-"@types/xmpp__middleware@npm:*":
-  version: 0.14.0
-  resolution: "@types/xmpp__middleware@npm:0.14.0"
-  dependencies:
-    "@types/koa-compose": "npm:*"
-    "@types/xmpp__connection": "npm:*"
-    "@types/xmpp__error": "npm:*"
-    "@types/xmpp__jid": "npm:*"
-    "@types/xmpp__xml": "npm:*"
-  checksum: 10/1105236dc2fc4237b0d65da3e71002da6958d9f38612d2f45164511bc15c9ac0004c617f8c3dcd7c955859dd22dc723cb2884ede8636af4377a1d243ce692cdf
-  languageName: node
-  linkType: hard
-
-"@types/xmpp__reconnect@npm:*":
-  version: 0.14.0
-  resolution: "@types/xmpp__reconnect@npm:0.14.0"
-  dependencies:
-    "@types/xmpp__connection": "npm:*"
-    "@types/xmpp__events": "npm:*"
-  checksum: 10/da0082c601f03985b6ce89e1c0370f003ef19471c45f17fad27544a58c7a00438feba5051e5b5f3ebbfa5b8446d9073898e51cb3e9a6ce5c1ca1d8aa6e756ac2
-  languageName: node
-  linkType: hard
-
-"@types/xmpp__resource-binding@npm:*":
-  version: 0.14.0
-  resolution: "@types/xmpp__resource-binding@npm:0.14.0"
-  dependencies:
-    "@types/xmpp__iq": "npm:*"
-    "@types/xmpp__middleware": "npm:*"
-    "@types/xmpp__stream-features": "npm:*"
-    "@types/xmpp__xml": "npm:*"
-  checksum: 10/6fcb7e89d7f26c99c17e08b849dff6f37f4bf39e041b2d91bdaf249ad58e4cb4c171f50f8305737fd1cf06af0c4f7bf15e9fcb4aeb4c6ffa77c4950509a6b5e9
-  languageName: node
-  linkType: hard
-
-"@types/xmpp__sasl2@npm:*":
-  version: 0.14.1
-  resolution: "@types/xmpp__sasl2@npm:0.14.1"
-  dependencies:
-    "@types/saslmechanisms": "npm:*"
-    "@types/xmpp__client-core": "npm:*"
-    "@types/xmpp__middleware": "npm:*"
-    "@types/xmpp__stream-features": "npm:*"
-    "@types/xmpp__xml": "npm:*"
-  checksum: 10/c408720c03479115d3074d2be7b58f307d066ff5ffb45620d98bb6fbda29bd087386a6589cccd288f907114972ff2546ef5dd07f6fc3c1b924d1d63ba477ad15
-  languageName: node
-  linkType: hard
-
-"@types/xmpp__sasl@npm:*":
-  version: 0.14.1
-  resolution: "@types/xmpp__sasl@npm:0.14.1"
-  dependencies:
-    "@types/saslmechanisms": "npm:*"
-    "@types/xmpp__error": "npm:*"
-    "@types/xmpp__middleware": "npm:*"
-    "@types/xmpp__stream-features": "npm:*"
-    "@types/xmpp__xml": "npm:*"
-  checksum: 10/6bb89c0b2ac40687bd155d6c523d00b302542cc7349bfbaa1c9e7e31778ad726905b82d290be02f8236efefc17f97ac8bd404c0973cc82a573a690cf772aabb7
-  languageName: node
-  linkType: hard
-
-"@types/xmpp__stream-features@npm:*":
-  version: 0.14.0
-  resolution: "@types/xmpp__stream-features@npm:0.14.0"
-  dependencies:
-    "@types/koa": "npm:*"
-    "@types/koa-compose": "npm:*"
-    "@types/xmpp__middleware": "npm:*"
-    "@types/xmpp__xml": "npm:*"
-  checksum: 10/43994dd244fa100e7973d42141d5f173cb5c1c566831c16860d5f34746d5604f5a6c438ccbb85111ab085cb037e7da814a101147e23a30f71d99eda261948ed0
-  languageName: node
-  linkType: hard
-
-"@types/xmpp__stream-management@npm:*":
-  version: 0.14.0
-  resolution: "@types/xmpp__stream-management@npm:0.14.0"
-  dependencies:
-    "@types/xmpp__middleware": "npm:*"
-    "@types/xmpp__stream-features": "npm:*"
-    "@types/xmpp__xml": "npm:*"
-  checksum: 10/9113e52a42d01bada38165750ee3c7182c6c121f3ab8e083684f0dd6ee4f32ae4ea2de8dd46d9b5ad15208f3e4ec0e13529b7f441c8f171ab82e71f52ffdc6a7
-  languageName: node
-  linkType: hard
-
-"@types/xmpp__xml@npm:*":
-  version: 0.14.0
-  resolution: "@types/xmpp__xml@npm:0.14.0"
-  dependencies:
-    "@types/ltx": "npm:*"
-  checksum: 10/54ad286fcfecc249dd88645d9bce24e44ea992004f07f47b23508f3236660102efabfb911ea51b66a7395262b869bcd11165bfc8b87fcc7aca5c9a59f2c61104
   languageName: node
   linkType: hard
 
@@ -17027,300 +16217,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@xmpp/base64@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/base64@npm:0.14.0"
-  checksum: 10/c8a52817747f80146e16ef5eb2029b972d72deb66bd5d2a4778d6c594203ce4113147cabcdad056930a84b0a20795bca86b515902cd4d88e0632c37255dca7bb
-  languageName: node
-  linkType: hard
-
-"@xmpp/client-core@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/client-core@npm:0.14.0"
-  dependencies:
-    "@xmpp/connection": "npm:^0.14.0"
-    "@xmpp/events": "npm:^0.14.0"
-    "@xmpp/jid": "npm:^0.14.0"
-    "@xmpp/sasl": "npm:^0.14.0"
-    "@xmpp/xml": "npm:^0.14.0"
-    saslmechanisms: "npm:^0.1.1"
-  checksum: 10/fb8b70d93bd83451576991faef123f66c735b5aacf5a6fd793cc132b513f5b13a1ea829fdc20a03520517f56feabf6d9cc59d07292d3f8451507c49c6d68cbfd
-  languageName: node
-  linkType: hard
-
-"@xmpp/client@npm:~0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/client@npm:0.14.0"
-  dependencies:
-    "@xmpp/client-core": "npm:^0.14.0"
-    "@xmpp/iq": "npm:^0.14.0"
-    "@xmpp/middleware": "npm:^0.14.0"
-    "@xmpp/reconnect": "npm:^0.14.0"
-    "@xmpp/resolve": "npm:^0.14.0"
-    "@xmpp/resource-binding": "npm:^0.14.0"
-    "@xmpp/sasl": "npm:^0.14.0"
-    "@xmpp/sasl-anonymous": "npm:^0.14.0"
-    "@xmpp/sasl-ht-sha-256-none": "npm:^0.14.0"
-    "@xmpp/sasl-plain": "npm:^0.14.0"
-    "@xmpp/sasl-scram-sha-1": "npm:^0.14.0"
-    "@xmpp/sasl2": "npm:^0.14.0"
-    "@xmpp/starttls": "npm:^0.14.0"
-    "@xmpp/stream-features": "npm:^0.14.0"
-    "@xmpp/stream-management": "npm:^0.14.0"
-    "@xmpp/tcp": "npm:^0.14.0"
-    "@xmpp/tls": "npm:^0.14.0"
-    "@xmpp/websocket": "npm:^0.14.0"
-    saslmechanisms: "npm:^0.1.1"
-  checksum: 10/adddc8684dcfa5baad9e2d9b1e2f4d0ebeb3c48dc3238f088cc07b789f6788c51a88ce63886a88387eb5abfd3edf1c34c8b22f3cc3121a73f31301e6293d1a51
-  languageName: node
-  linkType: hard
-
-"@xmpp/connection-tcp@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/connection-tcp@npm:0.14.0"
-  dependencies:
-    "@xmpp/connection": "npm:^0.14.0"
-    "@xmpp/xml": "npm:^0.14.0"
-  checksum: 10/3eef6b2cdbfd5761d26908b09a844c8177980e85d8e8e5cceff30695b4ae2914f568f91482e7c8b5c37e4cc792d291f1986fde8007a629f764c6752ce9f11352
-  languageName: node
-  linkType: hard
-
-"@xmpp/connection@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/connection@npm:0.14.0"
-  dependencies:
-    "@xmpp/error": "npm:^0.14.0"
-    "@xmpp/events": "npm:^0.14.0"
-    "@xmpp/jid": "npm:^0.14.0"
-    "@xmpp/xml": "npm:^0.14.0"
-  checksum: 10/a9a016615407b45a329b47ba9e65055b39ece7ec96ad1676fc3962eb20d444561e45d8ee825f4b8ab3d19782bf0bdf7e0327624d965582d7af9ef22bed383935
-  languageName: node
-  linkType: hard
-
-"@xmpp/error@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/error@npm:0.14.0"
-  checksum: 10/93f677e22cde26a121637680655552272a75e3aeec958b624f9782af799e67a9a23fa7b00edb38fec438b619e9757154834a4c21cb77dfd4122285cb12757166
-  languageName: node
-  linkType: hard
-
-"@xmpp/events@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/events@npm:0.14.0"
-  dependencies:
-    events: "npm:^3.3.0"
-  checksum: 10/2a8082a15dfc69d9424d333ebdd9a122417ac794459b559ced527ffab2134b70f95c7ef869171b8bbbfc07f823e37d38d2d1213bf0256c5399f5dd2db7cfca90
-  languageName: node
-  linkType: hard
-
-"@xmpp/id@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/id@npm:0.14.0"
-  checksum: 10/9834174d5d1d4ae831e99a91206432606b05ca1e491259ec2833ab40276e4d84a796421d57b15a0b8ab92c4b5e100004ad1bdfc4203e90c75729228abb38569f
-  languageName: node
-  linkType: hard
-
-"@xmpp/iq@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/iq@npm:0.14.0"
-  dependencies:
-    "@xmpp/events": "npm:^0.14.0"
-    "@xmpp/id": "npm:^0.14.0"
-    "@xmpp/middleware": "npm:^0.14.0"
-    "@xmpp/xml": "npm:^0.14.0"
-  checksum: 10/152925d9fd1fad3bff62dc2b614b5406a3b9622e636f1428cc458d3006c773767da60eb501453bbed008eb6303d06bdc16f50cb51855a4bfc2ce7a10e6457498
-  languageName: node
-  linkType: hard
-
-"@xmpp/jid@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/jid@npm:0.14.0"
-  checksum: 10/53bc85eb1f389fef5974dcef09249d7e6f49b2a4a1f521654306d4e5074cc714e2fd6164f6bf77bf88ae75e43a3d3c5dac9be2b098f3b09f042f7f780c2c0165
-  languageName: node
-  linkType: hard
-
 "@xmpp/jid@npm:~0.13.1":
   version: 0.13.2
   resolution: "@xmpp/jid@npm:0.13.2"
   checksum: 10/0ab93c130142568ea6970f664d86d4b8f722f7202aa0ebdac2079752f87648109e26b5824b545b49b4611bbf38ffb42646c0cb98e2fd785c88632f190742f37a
-  languageName: node
-  linkType: hard
-
-"@xmpp/middleware@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/middleware@npm:0.14.0"
-  dependencies:
-    "@xmpp/error": "npm:^0.14.0"
-    "@xmpp/jid": "npm:^0.14.0"
-    "@xmpp/xml": "npm:^0.14.0"
-    koa-compose: "npm:^4.1.0"
-  checksum: 10/1d3693276c5187243ae619de9d6e7cd96093238d4d607f64b3eb494535c1480d9180db2465c48b18c4e1d0af7d0ee1b210f19e635abf29a19564517a71682ff1
-  languageName: node
-  linkType: hard
-
-"@xmpp/reconnect@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/reconnect@npm:0.14.0"
-  dependencies:
-    "@xmpp/events": "npm:^0.14.0"
-  checksum: 10/5e9bde8d04862a7b0b23e51ec87a0a686ff5f851ec2921ac3a8be32c784cfdf094c641074c01c151d8e142df22a4315af5ea5f10344b6af07d71ed4d9cab9615
-  languageName: node
-  linkType: hard
-
-"@xmpp/resolve@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/resolve@npm:0.14.0"
-  dependencies:
-    "@xmpp/events": "npm:^0.14.0"
-    "@xmpp/xml": "npm:^0.14.0"
-  checksum: 10/bd510073b43bc5806961e2a3634a257c9d46a45048279f2c07d5a8d5409731c40af88d687228c3d6ee64c46daf5b3d4c208b73ce1353cfa1e58c8d91fe9682cb
-  languageName: node
-  linkType: hard
-
-"@xmpp/resource-binding@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/resource-binding@npm:0.14.0"
-  dependencies:
-    "@xmpp/xml": "npm:^0.14.0"
-  checksum: 10/26b0bcdd145aa4f0e2cddb5f79ad735e9df5bca5277f3ef1289c96d618f16ddf6cf6b3b0c3c9d539d4e130b2b5f24fdda0befa3ede6736e06941aad17bee387a
-  languageName: node
-  linkType: hard
-
-"@xmpp/sasl-anonymous@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/sasl-anonymous@npm:0.14.0"
-  dependencies:
-    sasl-anonymous: "npm:^0.1.0"
-  checksum: 10/b0887f741471ee841eccd8f1891b3142d5aefcb03a40a415bef6e6d97be71ffb4c05b920b46a7c22e51feea82c26e8b6e5e7cf68f71473906d1e693247016036
-  languageName: node
-  linkType: hard
-
-"@xmpp/sasl-ht-sha-256-none@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/sasl-ht-sha-256-none@npm:0.14.0"
-  checksum: 10/0918be1a9dfa338fd862b7dc9e2d407c8b3c53353d657ffe92527a9518d2cfc612afb902890404d2bfaee83266e7eb89127d4937723d294adaf72a77b1e82a39
-  languageName: node
-  linkType: hard
-
-"@xmpp/sasl-plain@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/sasl-plain@npm:0.14.0"
-  dependencies:
-    sasl-plain: "npm:^0.1.0"
-  checksum: 10/b38dfe9660622a570ed643c33b1b9ce9f305321969712668ee63095bb2fdf97a0107844a9899af013ade90c53e8a77bc1b8683eadd27e1c7fc6cb2e4ba69a443
-  languageName: node
-  linkType: hard
-
-"@xmpp/sasl-scram-sha-1@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/sasl-scram-sha-1@npm:0.14.0"
-  dependencies:
-    sasl-scram-sha-1: "npm:^1.3.0"
-  checksum: 10/dfd6eb94696318fd10693601b626f1104110fc12927cb40308cbb07efa0aba54aa23ce90209726f383f2d2545942f919bd1d790156af5ee6039a863718cf8f6c
-  languageName: node
-  linkType: hard
-
-"@xmpp/sasl2@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/sasl2@npm:0.14.0"
-  dependencies:
-    "@xmpp/base64": "npm:^0.14.0"
-    "@xmpp/error": "npm:^0.14.0"
-    "@xmpp/events": "npm:^0.14.0"
-    "@xmpp/jid": "npm:^0.14.0"
-    "@xmpp/sasl": "npm:^0.14.0"
-    "@xmpp/xml": "npm:^0.14.0"
-  checksum: 10/cf0f75ade5d6044502a583795dc0616495c508a548a45a571a68b3ced0462fd44c4e234b29e1c2db1a5d4768899e9a8eaa13ed6ddae992b89d4609c713edb960
-  languageName: node
-  linkType: hard
-
-"@xmpp/sasl@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/sasl@npm:0.14.0"
-  dependencies:
-    "@xmpp/base64": "npm:^0.14.0"
-    "@xmpp/error": "npm:^0.14.0"
-    "@xmpp/events": "npm:^0.14.0"
-    "@xmpp/xml": "npm:^0.14.0"
-  checksum: 10/45aaec0dabdec709199a8fb0cbfebacabb186ab87e2d77a91ab26f25150cef0ecd77c9562d6e9085e8aab5b68788f5f70239d264b4cb945e424bb21c69349570
-  languageName: node
-  linkType: hard
-
-"@xmpp/starttls@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/starttls@npm:0.14.0"
-  dependencies:
-    "@xmpp/events": "npm:^0.14.0"
-    "@xmpp/tls": "npm:^0.14.0"
-    "@xmpp/xml": "npm:^0.14.0"
-  checksum: 10/3e35fe0c99749f517d6609e0e13e2f9cdbd588113283d4853c9b66ab76d72b9109b978f7cfb2be4ba9c27c9316b378761a4be64784b77c46ef2ff7ae86dbaa85
-  languageName: node
-  linkType: hard
-
-"@xmpp/stream-features@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/stream-features@npm:0.14.0"
-  checksum: 10/dc01976db7684fbb6398856f05631085fe27dc6603115157f7a606143e76a9ba3b998d48cc1c15a02d8c7862d3181db2a4670c11dc7298fc7486f759514087db
-  languageName: node
-  linkType: hard
-
-"@xmpp/stream-management@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/stream-management@npm:0.14.0"
-  dependencies:
-    "@xmpp/error": "npm:^0.14.0"
-    "@xmpp/events": "npm:^0.14.0"
-    "@xmpp/time": "npm:^0.14.0"
-    "@xmpp/xml": "npm:^0.14.0"
-  checksum: 10/a2b35f260a0ed7bf6930cd6069210584c30585383c017b2b274e15ba2d09890d2e8b73c0f7746467b75b5e390132bfcdc0e540c9f2dadf79b2ed9435e6729dd1
-  languageName: node
-  linkType: hard
-
-"@xmpp/tcp@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/tcp@npm:0.14.0"
-  dependencies:
-    "@xmpp/connection-tcp": "npm:^0.14.0"
-  checksum: 10/84c995423a2976f0b22e046349681eaf558bb55d602e62241619982d0697ed33b17726fb3372944460e87009b4bbc5d77df11ff2d9fb407007d358c9f2a7d2be
-  languageName: node
-  linkType: hard
-
-"@xmpp/time@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/time@npm:0.14.0"
-  checksum: 10/df2b4130d4417169bd66efc6738ec4d0e9943941e81bc989f294a7458d3e907f7291642bac6627da1fb997e83876ecb1ff26c9c8a5c77996381f469eb120f5f9
-  languageName: node
-  linkType: hard
-
-"@xmpp/tls@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/tls@npm:0.14.0"
-  dependencies:
-    "@xmpp/connection": "npm:^0.14.0"
-    "@xmpp/connection-tcp": "npm:^0.14.0"
-    "@xmpp/events": "npm:^0.14.0"
-  checksum: 10/a4b517f4776a4ad6da4da5178e3ccd2b2eab08ddc5e4a1c7a10fb4db7474a3a1dd5d7f1016417feb2767c1db2d5584c9c141db1b553c1cfc414fe335d02ebc49
-  languageName: node
-  linkType: hard
-
-"@xmpp/websocket@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/websocket@npm:0.14.0"
-  dependencies:
-    "@xmpp/connection": "npm:^0.14.0"
-    "@xmpp/events": "npm:^0.14.0"
-    "@xmpp/xml": "npm:^0.14.0"
-  checksum: 10/48eb4e754a720ee65aa32013c7eed280eb8b4af87ab48adc2a65a17b89e86e63970a169c483d6bc538c006bbc9e90574b3a8cc0656e7bb24ee9eb88beac49dcc
-  languageName: node
-  linkType: hard
-
-"@xmpp/xml@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@xmpp/xml@npm:0.14.0"
-  dependencies:
-    "@xmpp/events": "npm:^0.14.0"
-    ltx: "npm:^3.1.2"
-  checksum: 10/a1c104863780e1595f19400b9ed9a4ad24bbac3b926507d4a33f07114ae39560bf0db651439d1351a52d12da2540d62b44628577a38ca090f82bbe6b360a687b
   languageName: node
   linkType: hard
 
@@ -17641,20 +16541,6 @@ __metadata:
     json-schema-traverse: "npm:^1.0.0"
     require-from-string: "npm:^2.0.2"
   checksum: 10/5ce59c0537f4c2aca9a758b412659ec70acb4d5dde971c10ecf21d2e3d799f99acdb4a08e1f5fb2e067c8542930398aae793bb996bb07d3feb81dae22fe2ada9
-  languageName: node
-  linkType: hard
-
-"another-json@npm:^0.2.0":
-  version: 0.2.0
-  resolution: "another-json@npm:0.2.0"
-  checksum: 10/2b1ad49eaea26d89baf2b3a1d9bd882bd38d44ba7520412698708cb5307b724e792210109dd6dd41a4d1512d99034ce160c2f99aeb668177da1638981ddce97f
-  languageName: node
-  linkType: hard
-
-"ansi-color@npm:^0.2.1":
-  version: 0.2.1
-  resolution: "ansi-color@npm:0.2.1"
-  checksum: 10/5e08767ae19f6e5b5717b800e3cba259600b913f04678076718abe5dccad25f66639aa3c6872a08365b18675b18c1f6d781638137d03da3f9da6a5394869c71c
   languageName: node
   linkType: hard
 
@@ -18142,7 +17028,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"async-mutex@npm:^0.5.0, async-mutex@npm:~0.5.0":
+"async-mutex@npm:~0.5.0":
   version: 0.5.0
   resolution: "async-mutex@npm:0.5.0"
   dependencies:
@@ -18574,13 +17460,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"base-x@npm:^5.0.0":
-  version: 5.0.1
-  resolution: "base-x@npm:5.0.1"
-  checksum: 10/6e4f847ef842e0a71c6b6020a6ec482a2a5e727f5a98534dbfd5d5a4e8afbc0d1bdf1fd57174b3f0455d107f10a932c3c7710bec07e2878f80178607f8f605c8
-  languageName: node
-  linkType: hard
-
 "base32.js@npm:0.0.1":
   version: 0.0.1
   resolution: "base32.js@npm:0.0.1"
@@ -18829,15 +17708,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"bs58@npm:^6.0.0":
-  version: 6.0.0
-  resolution: "bs58@npm:6.0.0"
-  dependencies:
-    base-x: "npm:^5.0.0"
-  checksum: 10/7c9bb2b2d93d997a8c652de3510d89772007ac64ee913dc4e16ba7ff47624caad3128dcc7f360763eb6308760c300b3e9fd91b8bcbd489acd1a13278e7949c4e
-  languageName: node
-  linkType: hard
-
 "bser@npm:2.1.1":
   version: 2.1.1
   resolution: "bser@npm:2.1.1"
@@ -18858,13 +17728,6 @@ __metadata:
   version: 1.0.0
   resolution: "buffer-crc32@npm:1.0.0"
   checksum: 10/ef3b7c07622435085c04300c9a51e850ec34a27b2445f758eef69b859c7827848c2282f3840ca6c1eef3829145a1580ce540cab03ccf4433827a2b95d3b09ca7
-  languageName: node
-  linkType: hard
-
-"buffer-crc32@npm:~0.2.3":
-  version: 0.2.13
-  resolution: "buffer-crc32@npm:0.2.13"
-  checksum: 10/06252347ae6daca3453b94e4b2f1d3754a3b146a111d81c68924c22d91889a40623264e95e67955b1cb4a68cbedf317abeabb5140a9766ed248973096db5ce1c
   languageName: node
   linkType: hard
 
@@ -18902,7 +17765,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"buffer@npm:^6.0.3, buffer@npm:~6.0.3":
+"buffer@npm:^6.0.3":
   version: 6.0.3
   resolution: "buffer@npm:6.0.3"
   dependencies:
@@ -18919,18 +17782,6 @@ __metadata:
     readable-stream: "npm:^3.4.0"
     yerror: "npm:^8.0.0"
   checksum: 10/070769d6dd29993676610a6e3524fa11b17cfd212924d95dadf2d4d6b2bbab4ab2c94c35c0af2d3d10a6c1e5ba8039bad56a6cf33427fbecd501ecb745678016
-  languageName: node
-  linkType: hard
-
-"bufrw@npm:^1.3.0":
-  version: 1.3.0
-  resolution: "bufrw@npm:1.3.0"
-  dependencies:
-    ansi-color: "npm:^0.2.1"
-    error: "npm:^7.0.0"
-    hexer: "npm:^1.5.0"
-    xtend: "npm:^4.0.0"
-  checksum: 10/3fb8c0e349585615dd64b31e3dd1395296e66ed7e99dccdb20f7d2fcc4914920e051e5e94e608782c8b6d90aff0d9de8871e6c72e29b51053a108032ff31404b
   languageName: node
   linkType: hard
 
@@ -19897,7 +18748,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"content-type@npm:^1.0.4, content-type@npm:^1.0.5, content-type@npm:~1.0.4, content-type@npm:~1.0.5":
+"content-type@npm:^1.0.5, content-type@npm:~1.0.4, content-type@npm:~1.0.5":
   version: 1.0.5
   resolution: "content-type@npm:1.0.5"
   checksum: 10/585847d98dc7fb8035c02ae2cb76c7a9bd7b25f84c447e5ed55c45c2175e83617c8813871b4ee22f368126af6b2b167df655829007b21aa10302873ea9c62662
@@ -21828,25 +20679,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"error@npm:7.0.2":
-  version: 7.0.2
-  resolution: "error@npm:7.0.2"
-  dependencies:
-    string-template: "npm:~0.2.1"
-    xtend: "npm:~4.0.0"
-  checksum: 10/407ff5faa73f5da3424a81d0160a1d3c6b5144e87cb1266334e7a4c2c7a69ae653e1b544032d7dbd8b210006858eea909ea0f46694b0484cd7555ba3086be0a8
-  languageName: node
-  linkType: hard
-
-"error@npm:^7.0.0":
-  version: 7.2.1
-  resolution: "error@npm:7.2.1"
-  dependencies:
-    string-template: "npm:~0.2.1"
-  checksum: 10/9c790d20a386947acfeabb0d1c39173efe8e5a38cb732b5f06c11a25c23ce8ac4dafbb7aa240565e034580a49aba0703e743d0274c6228500ddf947a1b998568
-  languageName: node
-  linkType: hard
-
 "es-abstract@npm:^1.17.5, es-abstract@npm:^1.19.1, es-abstract@npm:^1.22.1, es-abstract@npm:^1.23.2, es-abstract@npm:^1.23.3, es-abstract@npm:^1.23.5, es-abstract@npm:^1.23.6, es-abstract@npm:^1.23.9, es-abstract@npm:^1.24.1":
   version: 1.24.1
   resolution: "es-abstract@npm:1.24.1"
@@ -23215,7 +22047,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"find-cache-dir@npm:^3.2.0, find-cache-dir@npm:^3.3.1, find-cache-dir@npm:^3.3.2":
+"find-cache-dir@npm:^3.2.0, find-cache-dir@npm:^3.3.1":
   version: 3.3.2
   resolution: "find-cache-dir@npm:3.3.2"
   dependencies:
@@ -24235,20 +23067,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hexer@npm:^1.5.0":
-  version: 1.5.0
-  resolution: "hexer@npm:1.5.0"
-  dependencies:
-    ansi-color: "npm:^0.2.1"
-    minimist: "npm:^1.1.0"
-    process: "npm:^0.10.0"
-    xtend: "npm:^4.0.0"
-  bin:
-    hexer: ./cli.js
-  checksum: 10/0c91e98ba53c469932f0abeb6ef9ebe40241c6f4024fccc8724357adfff682f0ed19d3b60e1240b7ac4368169241feaa527b4cbbaec226d5b75f690775604735
-  languageName: node
-  linkType: hard
-
 "highlight.js@npm:11.8.0":
   version: 11.8.0
   resolution: "highlight.js@npm:11.8.0"
@@ -25185,13 +24003,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"is-network-error@npm:^1.1.0":
-  version: 1.3.0
-  resolution: "is-network-error@npm:1.3.0"
-  checksum: 10/56dc0b8ed9c0bb72202058f172ad0c3121cf68772e8cbba343d3775f6e2ec7877d423cbcea45f4cedcd345de8693de1b52dfe0c6fc15d652c4aa98c2abf0185a
-  languageName: node
-  linkType: hard
-
 "is-number-object@npm:^1.1.1":
   version: 1.1.1
   resolution: "is-number-object@npm:1.1.1"
@@ -25667,19 +24478,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jaeger-client@npm:^3.19.0":
-  version: 3.19.0
-  resolution: "jaeger-client@npm:3.19.0"
-  dependencies:
-    node-int64: "npm:^0.4.0"
-    opentracing: "npm:^0.14.4"
-    thriftrw: "npm:^3.5.0"
-    uuid: "npm:^8.3.2"
-    xorshift: "npm:^1.1.1"
-  checksum: 10/411d5657ec2d3f4ba9175260f0586c125edbd76c283ceabe0baa78efe2a04698f029be8d79ad199105f10c0428c7cd9f8cfed5f5c8393eeb2cb3ceb974c43279
-  languageName: node
-  linkType: hard
-
 "jay-peg@npm:^1.1.1":
   version: 1.1.1
   resolution: "jay-peg@npm:1.1.1"
@@ -26024,20 +24822,6 @@ __metadata:
     tree-kill: "npm:^1.2.2"
     wait-on: "npm:^7.0.0"
   checksum: 10/5d69465a497d1ba0afe7a8241c4819a6f88dfbc22355b89d8ca0a6a39fbe8c4f57dbfff5697f1875f05b117276261e2eb8cc3bbf3395e911646199dae46cdb31
-  languageName: node
-  linkType: hard
-
-"jest-qase-reporter@npm:^2.6.0":
-  version: 2.6.0
-  resolution: "jest-qase-reporter@npm:2.6.0"
-  dependencies:
-    lodash.get: "npm:^4.4.2"
-    lodash.has: "npm:^4.5.2"
-    qase-javascript-commons: "npm:~2.9.0"
-    uuid: "npm:11.1.1"
-  peerDependencies:
-    jest: ">=28.0.0"
-  checksum: 10/2e58fa6c74f59f6d7d6bb7f8a228e1128ddfe7e2e0afbe5d88c1db03ce618e90d386c38b0981958a95791a713cc360d21cefe5e409ae13e2d406b65ce1087798
   languageName: node
   linkType: hard
 
@@ -26620,13 +25404,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jwt-decode@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "jwt-decode@npm:4.0.0"
-  checksum: 10/87b569e4a9a0067fb0d592bcf3b2ac3e638e49beee28620eeb07bef1b4470f4077dea68c15d191dd68e076846c3af8394be3bcaecffedc6e97433b221fdbbcf3
-  languageName: node
-  linkType: hard
-
 "katex@npm:~0.18.11":
   version: 0.18.11
   resolution: "katex@npm:0.18.11"
@@ -26695,13 +25472,6 @@ __metadata:
   version: 0.37.0
   resolution: "known-css-properties@npm:0.37.0"
   checksum: 10/9bddf2eb980f707567e3fbf8f2daaca27f5d544f4a49eab26d696ae33f54410f82f0a3032097b083d9e889e285586696c7b4324e6393103e7d71a46ca4438bfd
-  languageName: node
-  linkType: hard
-
-"koa-compose@npm:^4.1.0":
-  version: 4.1.0
-  resolution: "koa-compose@npm:4.1.0"
-  checksum: 10/46cb16792d96425e977c2ae4e5cb04930280740e907242ec9c25e3fb8b4a1d7b54451d7432bc24f40ec62255edea71894d2ceeb8238501842b4e48014f2e83db
   languageName: node
   linkType: hard
 
@@ -27162,13 +25932,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lodash.has@npm:^4.5.2":
-  version: 4.5.2
-  resolution: "lodash.has@npm:4.5.2"
-  checksum: 10/35c0862e715bc22528dd3cd34f1e66d25d58f0ecef9a43aa409fb7ddebaf6495cb357ae242f141e4b2325258f4a6bafdd8928255d51f1c0a741ae9b93951c743
-  languageName: node
-  linkType: hard
-
 "lodash.includes@npm:^4.3.0":
   version: 4.3.0
   resolution: "lodash.includes@npm:4.3.0"
@@ -27291,13 +26054,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"long@npm:^2.4.0":
-  version: 2.4.0
-  resolution: "long@npm:2.4.0"
-  checksum: 10/64184debca70b0ddcc1742c4254e58926468d1a04329428115afee8ef4491b22a68127bb4349106141dd2d697d5c785bce648712f00340721ace2e78908412d5
-  languageName: node
-  linkType: hard
-
 "long@npm:^5.0.0, long@npm:^5.3.2":
   version: 5.3.2
   resolution: "long@npm:5.3.2"
@@ -27397,13 +26153,6 @@ __metadata:
   dependencies:
     inherits: "npm:^2.0.4"
   checksum: 10/af76d5fc7054a77151f8c272e92dbba70838a383a21d4c009aaee9c4ad06d706a3a8d6565c333da05d2417d7ecce6a32732e4ccc3b0cea648508edf868f4340e
-  languageName: node
-  linkType: hard
-
-"ltx@npm:^3.1.2":
-  version: 3.1.2
-  resolution: "ltx@npm:3.1.2"
-  checksum: 10/c0b07180f0fba48391fef2581080575f9d3297cb837e8626a004431dc8ce77fd678f94f72f5d6cc8ef4548ce86deceb6945ee8834b0a4dbbf11234cfcf974a4b
   languageName: node
   linkType: hard
 
@@ -27559,30 +26308,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"marked@npm:^16.1.2":
-  version: 16.1.2
-  resolution: "marked@npm:16.1.2"
-  bin:
-    marked: bin/marked.js
-  checksum: 10/190d9b206f05d87a7acac3b50ab19505878297971a0c5652a9d4fa2b022407f22d2b79e1aa1e9f23a32c0158b1f5852ad33da2e83cc12100116a8fc0afc2b17e
-  languageName: node
-  linkType: hard
-
 "marked@npm:^4.3.0":
   version: 4.3.0
   resolution: "marked@npm:4.3.0"
   bin:
     marked: bin/marked.js
   checksum: 10/c830bb4cb3705b754ca342b656e8a582d7428706b2678c898b856f6030c134ce2d1e19136efa3e6a1841f7330efbd24963d6bdeddc57d2938e906250f99895d0
-  languageName: node
-  linkType: hard
-
-"matchit@npm:^1.0.0":
-  version: 1.1.0
-  resolution: "matchit@npm:1.1.0"
-  dependencies:
-    "@arr/every": "npm:^1.0.0"
-  checksum: 10/14617343d9f77a5f2a2e9e5213b1d6c1c7b3efda10758d1502e632edf63bf77f260e3f1aa2afdc97dd7e259fae7845a1b07719cd4680d2f1d23b2aa45a393934
   languageName: node
   linkType: hard
 
@@ -27604,45 +26335,6 @@ __metadata:
   version: 4.0.0
   resolution: "mathml-tag-names@npm:4.0.0"
   checksum: 10/811f2555a8058d747b39a0c948668fc1dd609281b93d15f6211162a800f7fa51742743028140ea115dde73e27ade24bfdf3dc4fedb10f45ecdf28064bcea8b72
-  languageName: node
-  linkType: hard
-
-"matrix-events-sdk@npm:0.0.1":
-  version: 0.0.1
-  resolution: "matrix-events-sdk@npm:0.0.1"
-  checksum: 10/967fd059278e7d7299436829bd66cc8d7d49ddc48d42a6d49a6cc16ba9e429c8ac6388d8d5e3629fd01161732910591773780e7278dd3154931d266a3478ff9c
-  languageName: node
-  linkType: hard
-
-"matrix-js-sdk@npm:^38.4.0":
-  version: 38.4.0
-  resolution: "matrix-js-sdk@npm:38.4.0"
-  dependencies:
-    "@babel/runtime": "npm:^7.12.5"
-    "@matrix-org/matrix-sdk-crypto-wasm": "npm:^15.3.0"
-    another-json: "npm:^0.2.0"
-    bs58: "npm:^6.0.0"
-    content-type: "npm:^1.0.4"
-    jwt-decode: "npm:^4.0.0"
-    loglevel: "npm:^1.9.2"
-    matrix-events-sdk: "npm:0.0.1"
-    matrix-widget-api: "npm:^1.10.0"
-    oidc-client-ts: "npm:^3.0.1"
-    p-retry: "npm:7"
-    sdp-transform: "npm:^2.14.1"
-    unhomoglyph: "npm:^1.0.6"
-    uuid: "npm:13"
-  checksum: 10/b0b64e496ab32a5a7d659a6ff7effa66aaa4ced71c8974ba1ffd1a03d33f181c949e7ad5913b64c298434abbe061e1dbd40369cb381fa1be9d3677aa90b15db3
-  languageName: node
-  linkType: hard
-
-"matrix-widget-api@npm:^1.10.0":
-  version: 1.15.0
-  resolution: "matrix-widget-api@npm:1.15.0"
-  dependencies:
-    "@types/events": "npm:^3.0.0"
-    events: "npm:^3.2.0"
-  checksum: 10/f9f63c629394ec31346ea1ff37bcb40624dc33503a38147ebea013dba6d032aab1c6b6f857f38bda7641443a340f489bfeebfe6c9bf213708a2f8766cbb54b53
   languageName: node
   linkType: hard
 
@@ -28298,36 +26990,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mongodb-memory-server-core@npm:10.4.3":
-  version: 10.4.3
-  resolution: "mongodb-memory-server-core@npm:10.4.3"
-  dependencies:
-    async-mutex: "npm:^0.5.0"
-    camelcase: "npm:^6.3.0"
-    debug: "npm:^4.4.3"
-    find-cache-dir: "npm:^3.3.2"
-    follow-redirects: "npm:^1.15.11"
-    https-proxy-agent: "npm:^7.0.6"
-    mongodb: "npm:^6.9.0"
-    new-find-package-json: "npm:^2.0.0"
-    semver: "npm:^7.7.3"
-    tar-stream: "npm:^3.1.7"
-    tslib: "npm:^2.8.1"
-    yauzl: "npm:^3.2.0"
-  checksum: 10/23f918435779bd042d25959bee52519b20d7b59063c9d2304864690b9bd595575e4ab1432411144fb6f3e919821699f264ae471aba545739d2e7bed4ababd530
-  languageName: node
-  linkType: hard
-
-"mongodb-memory-server@npm:^10.2.3":
-  version: 10.4.3
-  resolution: "mongodb-memory-server@npm:10.4.3"
-  dependencies:
-    mongodb-memory-server-core: "npm:10.4.3"
-    tslib: "npm:^2.8.1"
-  checksum: 10/6c21bc36485233fa9d0fcd0b8f083c8f379f298822de89fff35d5c5a556db07d9cf85bc095990ad4454eb2b60db1c701198cb64550b4a1f52f25a0e8c4d55203
-  languageName: node
-  linkType: hard
-
 "mongodb@npm:6.16.0":
   version: 6.16.0
   resolution: "mongodb@npm:6.16.0"
@@ -28471,15 +27133,6 @@ __metadata:
   version: 2.6.2
   resolution: "neo-async@npm:2.6.2"
   checksum: 10/1a7948fea86f2b33ec766bc899c88796a51ba76a4afc9026764aedc6e7cde692a09067031e4a1bf6db4f978ccd99e7f5b6c03fe47ad9865c3d4f99050d67e002
-  languageName: node
-  linkType: hard
-
-"new-find-package-json@npm:^2.0.0":
-  version: 2.0.0
-  resolution: "new-find-package-json@npm:2.0.0"
-  dependencies:
-    debug: "npm:^4.3.4"
-  checksum: 10/5488ead794bd506894ddd8f3ac6240615e625ce56241ed6ff41a5ff46bdf495a81881bef6d25a3aa16d25f742e86e5629c2d052cd2f60530db3a85b2b1bd146c
   languageName: node
   linkType: hard
 
@@ -29001,15 +27654,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"oidc-client-ts@npm:^3.0.1":
-  version: 3.4.0
-  resolution: "oidc-client-ts@npm:3.4.0"
-  dependencies:
-    jwt-decode: "npm:^4.0.0"
-  checksum: 10/d6e4dd5e2f4cd7da0ede9cf1bca131ea9811f030706d5322409b476047746e3c8f2d117804eb488187cc3c2253f986f8a1e053ae2c943b525c6e4d2a1c1b8094
-  languageName: node
-  linkType: hard
-
 "on-exit-leak-free@npm:^2.1.0":
   version: 2.1.0
   resolution: "on-exit-leak-free@npm:2.1.0"
@@ -29076,13 +27720,6 @@ __metadata:
     is-inside-container: "npm:^1.0.0"
     wsl-utils: "npm:^0.1.0"
   checksum: 10/e6ad9474734eac3549dcc7d85e952394856ccaee48107c453bd6a725b82e3b8ed5f427658935df27efa76b411aeef62888edea8a9e347e8e7c82632ec966b30e
-  languageName: node
-  linkType: hard
-
-"opentracing@npm:^0.14.4":
-  version: 0.14.7
-  resolution: "opentracing@npm:0.14.7"
-  checksum: 10/0159a5a2a40bef0722cd6e0607808355e0e22909fe54f3441fbce3c78183fed0a12f834ca43eff0c93abddb8b1ab89548162b05cd9b340678dfa3b5cb9eb04b8
   languageName: node
   linkType: hard
 
@@ -29444,21 +28081,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"p-limit@npm:3.1.0, p-limit@npm:^3.0.1, p-limit@npm:^3.0.2, p-limit@npm:^3.1.0":
-  version: 3.1.0
-  resolution: "p-limit@npm:3.1.0"
-  dependencies:
-    yocto-queue: "npm:^0.1.0"
-  checksum: 10/7c3690c4dbf62ef625671e20b7bdf1cbc9534e83352a2780f165b0d3ceba21907e77ad63401708145ca4e25bfc51636588d89a8c0aeb715e6c37d1c066430360
-  languageName: node
-  linkType: hard
-
 "p-limit@npm:^2.0.0, p-limit@npm:^2.2.0":
   version: 2.3.0
   resolution: "p-limit@npm:2.3.0"
   dependencies:
     p-try: "npm:^2.0.0"
   checksum: 10/84ff17f1a38126c3314e91ecfe56aecbf36430940e2873dadaa773ffe072dc23b7af8e46d4b6485d302a11673fe94c6b67ca2cfbb60c989848b02100d0594ac1
+  languageName: node
+  linkType: hard
+
+"p-limit@npm:^3.0.1, p-limit@npm:^3.0.2, p-limit@npm:^3.1.0":
+  version: 3.1.0
+  resolution: "p-limit@npm:3.1.0"
+  dependencies:
+    yocto-queue: "npm:^0.1.0"
+  checksum: 10/7c3690c4dbf62ef625671e20b7bdf1cbc9534e83352a2780f165b0d3ceba21907e77ad63401708145ca4e25bfc51636588d89a8c0aeb715e6c37d1c066430360
   languageName: node
   linkType: hard
 
@@ -29528,15 +28165,6 @@ __metadata:
     eventemitter3: "npm:^4.0.4"
     p-timeout: "npm:^3.2.0"
   checksum: 10/60fe227ffce59fbc5b1b081305b61a2f283ff145005853702b7d4d3f99a0176bd21bb126c99a962e51fe1e01cb8aa10f0488b7bbe73b5dc2e84b5cc650b8ffd2
-  languageName: node
-  linkType: hard
-
-"p-retry@npm:7":
-  version: 7.1.0
-  resolution: "p-retry@npm:7.1.0"
-  dependencies:
-    is-network-error: "npm:^1.1.0"
-  checksum: 10/25d0c47fb7d8989efa422e3cb44bcd4006323bdee89ae75995d8617eefe732e2524c40cf9b3c4ee703d0af88a1e88b44865d4548727b1c29d6b74617d5a8f571
   languageName: node
   linkType: hard
 
@@ -29812,13 +28440,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-browserify@npm:^1.0.1":
-  version: 1.0.1
-  resolution: "path-browserify@npm:1.0.1"
-  checksum: 10/7e7368a5207e7c6b9051ef045711d0dc3c2b6203e96057e408e6e74d09f383061010d2be95cb8593fe6258a767c3e9fc6b2bfc7ce8d48ae8c3d9f6994cca9ad8
-  languageName: node
-  linkType: hard
-
 "path-case@npm:^3.0.4":
   version: 3.0.4
   resolution: "path-case@npm:3.0.4"
@@ -30008,13 +28629,6 @@ __metadata:
   bin:
     peggy: bin/peggy.js
   checksum: 10/a2531d6a2448addd7a38640c5f73ba1a762f5974caa33f44c8f0dff735d7a701c4befe630ad2b0ed8e46ffda1f3ea503c3844e477cb7e55b62759918a365585f
-  languageName: node
-  linkType: hard
-
-"pend@npm:~1.2.0":
-  version: 1.2.0
-  resolution: "pend@npm:1.2.0"
-  checksum: 10/6c72f5243303d9c60bd98e6446ba7d30ae29e3d56fdb6fae8767e8ba6386f33ee284c97efe3230a0d0217e2b1723b8ab490b1bbf34fcbb2180dbc8a9de47850d
   languageName: node
   linkType: hard
 
@@ -30237,16 +28851,6 @@ __metadata:
   dependencies:
     fflate: "npm:^0.8.2"
   checksum: 10/33f19a521cdd9362fd5d46d0f7477e683dc4f50f8c0d030b3998fa4d1b67dfbb34c8f64e92e6f3cf68d542eeffb14bd1e3d225b5731e906e1981c4e52be63ffb
-  languageName: node
-  linkType: hard
-
-"polka@npm:^0.5.2":
-  version: 0.5.2
-  resolution: "polka@npm:0.5.2"
-  dependencies:
-    "@polka/url": "npm:^0.5.0"
-    trouter: "npm:^2.0.1"
-  checksum: 10/0ad1431969a9c6e51c201944317a6723bc8f07ca75f4faa45b5717d522bc21e7b7f96f62bf515889586c213f9713d8976324d2273445fc1fb354f603ace32f00
   languageName: node
   linkType: hard
 
@@ -31384,13 +29988,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"process@npm:^0.10.0":
-  version: 0.10.1
-  resolution: "process@npm:0.10.1"
-  checksum: 10/bdaaa28a8edf96d5daa0f5c1faf4adfedce512ebca829a82e846d991492780c34eb934decf4fa5b311c698881d07a8d4592b4d7ea53ec03d51580a2f364d3e30
-  languageName: node
-  linkType: hard
-
 "process@npm:^0.11.1, process@npm:^0.11.10":
   version: 0.11.10
   resolution: "process@npm:0.11.10"
@@ -31594,7 +30191,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"qase-api-v2-client@npm:~1.0.10, qase-api-v2-client@npm:~1.0.9":
+"qase-api-v2-client@npm:~1.0.9":
   version: 1.0.12
   resolution: "qase-api-v2-client@npm:1.0.12"
   dependencies:
@@ -31621,26 +30218,6 @@ __metadata:
     strip-ansi: "npm:^6.0.1"
     uuid: "npm:11.1.1"
   checksum: 10/0b7f242c9c6194753c14e9a11ed240c54202982429db63911723cf6ddb4793e355254a31ad8b02cc4b5c472f59858d998e0dc00140e344ef3e11bc7de83ef5a3
-  languageName: node
-  linkType: hard
-
-"qase-javascript-commons@npm:~2.9.0":
-  version: 2.9.3
-  resolution: "qase-javascript-commons@npm:2.9.3"
-  dependencies:
-    ajv: "npm:^8.18.0"
-    async-mutex: "npm:~0.5.0"
-    chalk: "npm:^4.1.2"
-    env-schema: "npm:^5.2.1"
-    form-data: "npm:^4.0.6"
-    lodash.merge: "npm:^4.6.2"
-    lodash.mergewith: "npm:^4.6.2"
-    mime-types: "npm:^2.1.35"
-    qase-api-client: "npm:~1.1.9"
-    qase-api-v2-client: "npm:~1.0.10"
-    strip-ansi: "npm:^6.0.1"
-    uuid: "npm:11.1.1"
-  checksum: 10/d294ce6edce81c0ca4badcdcf1e8b74b490aaa44cdea7a5a40165c3b76fceabe58f4fc7f75d61ab4ac01bf6ca1f61fe3a125887c87cd3f26181e20927079f6c4
   languageName: node
   linkType: hard
 
@@ -32841,19 +31418,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"robust-predicates@npm:^3.0.2":
-  version: 3.0.2
-  resolution: "robust-predicates@npm:3.0.2"
-  checksum: 10/88bd7d45a6b89e88da2631d4c111aaaf0443de4d7078e9ab7f732245790a3645cf79bf91882a9740dbc959cf56ba75d5dced5bf2259410f8b6de19fd240cd08c
-  languageName: node
-  linkType: hard
-
-"rocket.chat@workspace:.":
+"riqtit@workspace:.":
   version: 0.0.0-use.local
-  resolution: "rocket.chat@workspace:."
+  resolution: "riqtit@workspace:."
   dependencies:
     "@changesets/cli": "npm:^2.27.12"
-    "@rocket.chat/lint-config": "workspace:~"
+    "@riqtit/lint-config": "workspace:~"
     "@types/chart.js": "npm:^2.9.41"
     "@types/js-yaml": "npm:^4.0.9"
     "@types/node": "npm:~24.13.6"
@@ -32868,6 +31438,13 @@ __metadata:
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
+
+"robust-predicates@npm:^3.0.2":
+  version: 3.0.2
+  resolution: "robust-predicates@npm:3.0.2"
+  checksum: 10/88bd7d45a6b89e88da2631d4c111aaaf0443de4d7078e9ab7f732245790a3645cf79bf91882a9740dbc959cf56ba75d5dced5bf2259410f8b6de19fd240cd08c
+  languageName: node
+  linkType: hard
 
 "rolldown@npm:~1.2.4":
   version: 1.2.14
@@ -33135,34 +31712,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sasl-anonymous@npm:^0.1.0":
-  version: 0.1.0
-  resolution: "sasl-anonymous@npm:0.1.0"
-  checksum: 10/9b60a6268e10d095ad63af468f45ad40ef014101d464206bfdcc7366ebe9e0bab37c85f4d26e39b000386b1c133bbf2da2b04952d97a7f896e9e259ad97bdc5e
-  languageName: node
-  linkType: hard
-
-"sasl-plain@npm:^0.1.0":
-  version: 0.1.0
-  resolution: "sasl-plain@npm:0.1.0"
-  checksum: 10/93c0be9535124459f6e4dbac2c013863cd3156b858a4f3dd0dbea23712849186cecc710e90429e692a75b53a48a6be91a765a4a8892add677e8e6baedfa7dcdb
-  languageName: node
-  linkType: hard
-
-"sasl-scram-sha-1@npm:^1.3.0":
-  version: 1.4.0
-  resolution: "sasl-scram-sha-1@npm:1.4.0"
-  checksum: 10/6c124442973c4b608faab09f9ba14be1d6d8234600520946e7eb1672b882b5c7c99e5dd6884419613008acf10b9836cf307e0c6bb6266e5df4bb4c8a4b439a2c
-  languageName: node
-  linkType: hard
-
-"saslmechanisms@npm:^0.1.1":
-  version: 0.1.1
-  resolution: "saslmechanisms@npm:0.1.1"
-  checksum: 10/b8b2fa6aea06aa32b557e91029dc16caf653517e9dc5d8e2ec4a2db1ec794464031cfa8567bfc119fe2f8dee3a41f907f034d2eb7d0a546e2940ae2e064dc153
-  languageName: node
-  linkType: hard
-
 "sass-loader@npm:~16.0.8":
   version: 16.0.8
   resolution: "sass-loader@npm:16.0.8"
@@ -33294,7 +31843,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sdp-transform@npm:^2.14.1, sdp-transform@npm:^2.15.0":
+"sdp-transform@npm:^2.15.0":
   version: 2.15.0
   resolution: "sdp-transform@npm:2.15.0"
   bin:
@@ -34207,13 +32756,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"string-template@npm:~0.2.1":
-  version: 0.2.1
-  resolution: "string-template@npm:0.2.1"
-  checksum: 10/042cdcf4d4832378f12fbf45b42f479990f330cc409e6dc184838801efbc8352ccf9428fe169f8f8cfff2b864879d4ba1ef8b5f41d63d1d71844c48005a1683f
-  languageName: node
-  linkType: hard
-
 "string-width-cjs@npm:string-width@^4.2.0, string-width@npm:^1.0.2 || 2 || 3 || 4, string-width@npm:^4.1.0, string-width@npm:^4.2.0, string-width@npm:^4.2.3":
   version: 4.2.3
   resolution: "string-width@npm:4.2.3"
@@ -35010,7 +33552,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar-stream@npm:^3.0.0, tar-stream@npm:^3.1.5, tar-stream@npm:^3.1.7":
+"tar-stream@npm:^3.0.0, tar-stream@npm:^3.1.5":
   version: 3.1.7
   resolution: "tar-stream@npm:3.1.7"
   dependencies:
@@ -35192,19 +33734,6 @@ __metadata:
   dependencies:
     real-require: "npm:^0.2.0"
   checksum: 10/698ac8bd104c6cf91dda8421c30790979b867d7b6c878f914ddef18f1b1bc846f8776976d9f0113ed0ee90043f2e9e6554b96f4c1154ff84cd199da657f214fa
-  languageName: node
-  linkType: hard
-
-"thriftrw@npm:^3.5.0":
-  version: 3.12.0
-  resolution: "thriftrw@npm:3.12.0"
-  dependencies:
-    bufrw: "npm:^1.3.0"
-    error: "npm:7.0.2"
-    long: "npm:^2.4.0"
-  bin:
-    thrift2json: ./thrift2json.js
-  checksum: 10/f22f865f1d580a20f27452628482d3da82eb10cd37d5bbb40fe8f5e111114a4620058ca6589d90363bbcf225b5f4018718e4b59d53209e9fe20b3924228359ae
   languageName: node
   linkType: hard
 
@@ -35441,15 +33970,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"trouter@npm:^2.0.1":
-  version: 2.0.1
-  resolution: "trouter@npm:2.0.1"
-  dependencies:
-    matchit: "npm:^1.0.0"
-  checksum: 10/9049b4dc8d5ed2ab2a1de6bed031764389494b7f106fb2cbe634ff9d0598b2a3b87dbcdecd677b9ef52e45081fde35eef594ca7e225df49e787db1e73ce4d99c
-  languageName: node
-  linkType: hard
-
 "ts-api-utils@npm:^2.5.0":
   version: 2.5.0
   resolution: "ts-api-utils@npm:2.5.0"
@@ -35538,7 +34058,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tslib@npm:2.8.1, tslib@npm:^2.0.0, tslib@npm:^2.0.1, tslib@npm:^2.0.3, tslib@npm:^2.1.0, tslib@npm:^2.2.0, tslib@npm:^2.4.0, tslib@npm:^2.6.2, tslib@npm:^2.8.1":
+"tslib@npm:2.8.1, tslib@npm:^2.0.0, tslib@npm:^2.0.1, tslib@npm:^2.0.3, tslib@npm:^2.1.0, tslib@npm:^2.2.0, tslib@npm:^2.4.0, tslib@npm:^2.6.2":
   version: 2.8.1
   resolution: "tslib@npm:2.8.1"
   checksum: 10/3e2e043d5c2316461cb54e5c7fe02c30ef6dccb3384717ca22ae5c6b5bc95232a6241df19c622d9c73b809bea33b187f6dbc73030963e29950c2141bc32a79f7
@@ -36173,13 +34693,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"unhomoglyph@npm:^1.0.6":
-  version: 1.0.6
-  resolution: "unhomoglyph@npm:1.0.6"
-  checksum: 10/96442934bd16b62e6261fbd9381d9baaa910e2720006ef6b6a270e810b3c867226436353f024e85e5d5270acf9cf9e51d2f7982a4b7c12392a5143bd5d798640
-  languageName: node
-  linkType: hard
-
 "unicode-canonical-property-names-ecmascript@npm:^2.0.0":
   version: 2.0.0
   resolution: "unicode-canonical-property-names-ecmascript@npm:2.0.0"
@@ -36575,15 +35088,6 @@ __metadata:
   bin:
     uuid: dist/esm/bin/uuid
   checksum: 10/16411d3dc12a08d6691616c09a75e66a7f900ba1beef6628a76fe0602f82fae2ee537b564d0b7bc95c24f58d059ca9b58c75a1e806118efb50e17822ff00ddd2
-  languageName: node
-  linkType: hard
-
-"uuid@npm:13.0.1":
-  version: 13.0.1
-  resolution: "uuid@npm:13.0.1"
-  bin:
-    uuid: dist-node/bin/uuid
-  checksum: 10/da190a58eb699dfde38013c9ae8e2469eb62cc6c0774bb7d58b818a4fd1f0b269f11465d5153f88cfcf21e8b8187f35e016b2b033a53a6e06a22103ccce7a5fe
   languageName: node
   linkType: hard
 
@@ -37384,13 +35888,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"xorshift@npm:^1.1.1":
-  version: 1.2.0
-  resolution: "xorshift@npm:1.2.0"
-  checksum: 10/8d7f6bf1d343cbd9d1a6f20aca290b084ee589f39e31b051c6c918d1fead800b9614364baddc51869468316328d9d3654cb88a2b4949c46c9fb0c606a52636bf
-  languageName: node
-  linkType: hard
-
 "xpath@npm:0.0.32":
   version: 0.0.32
   resolution: "xpath@npm:0.0.32"
@@ -37412,7 +35909,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"xtend@npm:^4.0.0, xtend@npm:~4.0.0":
+"xtend@npm:^4.0.0":
   version: 4.0.2
   resolution: "xtend@npm:4.0.2"
   checksum: 10/ac5dfa738b21f6e7f0dd6e65e1b3155036d68104e67e5d5d1bde74892e327d7e5636a076f625599dc394330a731861e87343ff184b0047fef1360a7ec0a5a36a
@@ -37556,16 +36053,6 @@ __metadata:
     y18n: "npm:^5.0.5"
     yargs-parser: "npm:^21.1.1"
   checksum: 10/abb3e37678d6e38ea85485ed86ebe0d1e3464c640d7d9069805ea0da12f69d5a32df8e5625e370f9c96dd1c2dc088ab2d0a4dd32af18222ef3c4224a19471576
-  languageName: node
-  linkType: hard
-
-"yauzl@npm:^3.2.1":
-  version: 3.3.0
-  resolution: "yauzl@npm:3.3.0"
-  dependencies:
-    buffer-crc32: "npm:~0.2.3"
-    pend: "npm:~1.2.0"
-  checksum: 10/ac8ae5276a3fb89b80464fc828aadcb5f888af7306a7920e699b9de05aead0490ac6698bc71952ea867c3f2a2c73ed8df91f18f5b6a67ce3231065327817c08f
   languageName: node
   linkType: hard
 

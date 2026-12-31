@@ -1,5 +1,5 @@
-import type { IMessage, IUser } from '@rocket.chat/core-typings';
-import { escapeRegExp } from '@rocket.chat/tools';
+import type { IMessage, IUser } from '@riqtit/core-typings';
+import { escapeRegExp } from '@riqtit/tools';
 import type { Filter, FindOptions } from 'mongodb';
 
 class MessageSearchQueryParser {
@@ -315,7 +315,7 @@ class MessageSearchQueryParser {
  * @returns The MongoDB query and options
  * @private
  * @example
- * const { query, options } = parseMessageSearchQuery('from:rocket.cat', {
+ * const { query, options } = parseMessageSearchQuery('from:riqtit.bot', {
  * 	user: await Meteor.userAsync(),
  * 	offset: 0,
  * 	limit: 20,

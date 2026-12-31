@@ -1,7 +1,7 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useGoToDirectMessage } from '@rocket.chat/ui-client';
-import { useRouter, useUserAvatarPath } from '@rocket.chat/ui-contexts';
-import { useWidgetExternalControls, usePeekMediaSessionState, type CallHistoryInternalContact } from '@rocket.chat/ui-voip';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useGoToDirectMessage } from '@riqtit/ui-client';
+import { useRouter, useUserAvatarPath } from '@riqtit/ui-contexts';
+import { useWidgetExternalControls, usePeekMediaSessionState, type CallHistoryInternalContact } from '@riqtit/ui-voip';
 import { useMemo } from 'react';
 
 type UseMediaCallInternalHistoryActionsBaseOptions = {

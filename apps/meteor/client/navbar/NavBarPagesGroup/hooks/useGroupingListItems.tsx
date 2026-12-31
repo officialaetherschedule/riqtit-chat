@@ -1,6 +1,6 @@
-import { CheckBox } from '@rocket.chat/fuselage';
-import { useFeaturePreview, type GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { useEndpoint, useUserPreference } from '@rocket.chat/ui-contexts';
+import { CheckBox } from '@riqtit/fuselage';
+import { useFeaturePreview, type GenericMenuItemProps } from '@riqtit/ui-client';
+import { useEndpoint, useUserPreference } from '@riqtit/ui-contexts';
 import { useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 

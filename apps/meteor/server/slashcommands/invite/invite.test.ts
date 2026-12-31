@@ -1,8 +1,8 @@
 import { beforeEach, describe, it } from 'node:test';
 
-import { ClientSafeError, isClientSafeError } from '@rocket.chat/core-services';
-import { isBannedSubscription } from '@rocket.chat/core-typings';
-import { mockModel } from '@rocket.chat/models/testing';
+import { ClientSafeError, isClientSafeError } from '@riqtit/core-services';
+import { isBannedSubscription } from '@riqtit/core-typings';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import sinon from 'sinon';
 
@@ -44,12 +44,12 @@ describe('/invite', () => {
 		mockModel('Users', { findByUsernames: findUsers, findOneById: findActor });
 		mockModel('Subscriptions', { findOneByRoomIdAndUserId: subscription });
 		slashCommand = loadSlashCommand('invite/server', {
-			'@rocket.chat/core-services': {
+			'@riqtit/core-services': {
 				api: { broadcast },
 				FederationMatrix: { ensureFederatedUsersExistLocally: ensureFederatedUsers },
 				isClientSafeError,
 			},
-			'@rocket.chat/core-typings': { isBannedSubscription },
+			'@riqtit/core-typings': { isBannedSubscription },
 			'../../ee-stubs/federation-matrix': { validateFederatedUsername: (username: string) => username === external.username },
 			'../../meteor-methods/rooms/addUsersToRoom': { addUsersToRoomMethod: addUsers, sanitizeUsername: sanitize },
 			'../../services/room/hooks/BeforeFederationActions': { FederationActions: { shouldPerformFederationAction: shouldFederate } },

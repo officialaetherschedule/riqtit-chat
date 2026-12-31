@@ -1,6 +1,6 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { Box, Margins } from '@rocket.chat/fuselage';
-import { GenericModal } from '@rocket.chat/ui-client';
+import type { IRoom } from '@riqtit/core-typings';
+import { Box, Margins } from '@riqtit/fuselage';
+import { GenericModal } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import TeamAutocomplete from '../../../../teams/contextualBar/TeamAutocomplete';

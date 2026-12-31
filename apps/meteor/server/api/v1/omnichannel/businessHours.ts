@@ -1,4 +1,4 @@
-import type { ILivechatBusinessHour } from '@rocket.chat/core-typings';
+import type { ILivechatBusinessHour } from '@riqtit/core-typings';
 import {
 	isGETBusinessHourParams,
 	isPOSTLivechatBusinessHoursSaveParams,
@@ -7,7 +7,7 @@ import {
 	POSTLivechatBusinessHoursSaveSuccessResponse,
 	validateBadRequestErrorResponse,
 	validateUnauthorizedErrorResponse,
-} from '@rocket.chat/rest-typings';
+} from '@riqtit/rest-typings';
 
 import { API } from '../..';
 import { businessHourManager } from '../../../lib/omnichannel/business-hour';
@@ -71,7 +71,7 @@ const livechatBusinessHoursEndpoints = API.v1
 
 type LivechatBusinessHoursEndpoints = ExtractRoutesFromAPI<typeof livechatBusinessHoursEndpoints>;
 
-declare module '@rocket.chat/rest-typings' {
+declare module '@riqtit/rest-typings' {
 	// oxlint-disable-next-line @typescript-eslint/no-empty-interface
 	interface Endpoints extends LivechatBusinessHoursEndpoints {}
 }

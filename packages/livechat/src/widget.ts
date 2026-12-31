@@ -1,6 +1,6 @@
-import type { UserStatus } from '@rocket.chat/core-typings';
-import type { LivechatRoomEvents } from '@rocket.chat/ddp-client';
-import { Emitter } from '@rocket.chat/emitter';
+import type { UserStatus } from '@riqtit/core-typings';
+import type { LivechatRoomEvents } from '@riqtit/ddp-client';
+import { Emitter } from '@riqtit/emitter';
 
 import { isDefined } from './helpers/isDefined';
 import type { HooksWidgetAPI, PopoutState } from './lib/hooks';
@@ -51,7 +51,7 @@ const WIDGET_MINIMIZED_WIDTH = 54;
 const WIDGET_MINIMIZED_HEIGHT = 54;
 const WIDGET_MARGIN = 16;
 
-window.RocketChat = window.RocketChat || { _: [] };
+window.Riqtit = window.Riqtit || { _: [] };
 let widgetUrl: URL;
 let widget: HTMLDivElement | null;
 let iframe: HTMLIFrameElement | null;
@@ -105,7 +105,7 @@ function clearAllCallbacks() {
 }
 
 const formatMessage = (action: keyof HooksWidgetAPI, ...params: Parameters<HooksWidgetAPI[keyof HooksWidgetAPI]>) => ({
-	src: 'rocketchat',
+	src: 'riqtit',
 	fn: action,
 	args: params,
 });
@@ -178,7 +178,7 @@ const updateWidgetStyle = (isOpened: boolean) => {
 
 const createWidget = (url: string) => {
 	widget = document.createElement('div');
-	widget.className = 'rocketchat-widget';
+	widget.className = 'riqtit-widget';
 	widget.style.position = 'fixed';
 	widget.style.width = `${WIDGET_MARGIN + WIDGET_MINIMIZED_WIDTH + WIDGET_MARGIN}px`;
 	widget.style.height = `${WIDGET_MARGIN + WIDGET_MINIMIZED_HEIGHT + WIDGET_MARGIN}px`;
@@ -189,12 +189,12 @@ const createWidget = (url: string) => {
 	widget.dataset.state = 'closed';
 
 	const container = document.createElement('div');
-	container.className = 'rocketchat-container';
+	container.className = 'riqtit-container';
 	container.style.width = '100%';
 	container.style.height = '100%';
 
 	iframe = document.createElement('iframe');
-	iframe.id = 'rocketchat-iframe';
+	iframe.id = 'riqtit-iframe';
 	iframe.src = url;
 	iframe.style.width = '100%';
 	iframe.style.height = '100%';
@@ -633,7 +633,7 @@ function onNewMessage(event: MessageEvent<LivechatMessageEventData<InternalWidge
 		return;
 	}
 
-	if (event.data?.src !== 'rocketchat') {
+	if (event.data?.src !== 'riqtit') {
 		return;
 	}
 
@@ -686,27 +686,27 @@ const init = (url: string) => {
 	trackNavigation();
 };
 
-if (typeof window.initRocket !== 'undefined') {
-	console.warn('initRocket is now deprecated. Please update the livechat code.');
-	init(window.initRocket[0]);
+if (typeof window.initRiqtit !== 'undefined') {
+	console.warn('initRiqtit is now deprecated. Please update the livechat code.');
+	init(window.initRiqtit[0]);
 }
 
-if (typeof window.RocketChat.url !== 'undefined') {
-	init(window.RocketChat.url);
+if (typeof window.Riqtit.url !== 'undefined') {
+	init(window.Riqtit.url);
 }
 
-const queue: (() => void)[] = window.RocketChat._;
+const queue: (() => void)[] = window.Riqtit._;
 
-window.RocketChat._.push = function (c: () => void) {
-	c.call(window.RocketChat.livechat);
+window.Riqtit._.push = function (c: () => void) {
+	c.call(window.Riqtit.livechat);
 };
 
-window.RocketChat = window.RocketChat._.push;
+window.Riqtit = window.Riqtit._.push;
 
 // exports
-window.RocketChat.livechat = livechatWidgetAPI;
+window.Riqtit.livechat = livechatWidgetAPI;
 
 // proccess queue
 queue.forEach((c: () => void) => {
-	c.call(window.RocketChat.livechat);
+	c.call(window.Riqtit.livechat);
 });

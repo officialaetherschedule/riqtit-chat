@@ -1,4 +1,4 @@
-import type * as UiKit from '@rocket.chat/ui-kit';
+import type * as UiKit from '@riqtit/ui-kit';
 
 export const inputWithMultilinePlainTextInput: readonly UiKit.LayoutBlock[] = [
 	{
@@ -261,7 +261,7 @@ export const inputWithExternalSelect: readonly UiKit.LayoutBlock[] = [
 			type: 'external_select',
 			actionId: 'input-0',
 			placeholder: { type: 'plain_text', text: 'Type at least 3 characters' },
-			initial_option: { text: { type: 'plain_text', text: 'Rocket.Chat' }, value: 'rocketchat' },
+			initial_option: { text: { type: 'plain_text', text: 'Riqtit' }, value: 'riqtit' },
 		},
 		label: { type: 'plain_text', text: 'Project', emoji: true },
 	},

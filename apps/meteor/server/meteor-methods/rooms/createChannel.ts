@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { ITeam } from '@rocket.chat/core-typings';
-import { Users, Team } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { ITeam } from '@riqtit/core-typings';
+import { Users, Team } from '@riqtit/models';
 
 import { hasPermissionAsync } from '../../lib/authorization/hasPermission';
 import { createRoom } from '../../lib/rooms/createRoom';

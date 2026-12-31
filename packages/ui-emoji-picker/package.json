@@ -1,5 +1,5 @@
 {
-	"name": "@rocket.chat/ui-emoji-picker",
+	"name": "@riqtit/ui-emoji-picker",
 	"version": "1.0.0",
 	"private": true,
 	"main": "./dist/index.js",
@@ -18,21 +18,21 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
-		"@rocket.chat/tools": "workspace:~",
+		"@riqtit/tools": "workspace:~",
 		"dompurify": "~3.4.17"
 	},
 	"devDependencies": {
-		"@rocket.chat/css-in-js": "workspace:~",
-		"@rocket.chat/fuselage": "workspace:~",
-		"@rocket.chat/fuselage-hooks": "workspace:^",
-		"@rocket.chat/i18n": "workspace:^",
-		"@rocket.chat/icons": "workspace:~",
-		"@rocket.chat/jest-presets": "workspace:~",
-		"@rocket.chat/mock-providers": "workspace:^",
-		"@rocket.chat/storybook-config": "workspace:~",
-		"@rocket.chat/tsconfig": "workspace:*",
-		"@rocket.chat/ui-client": "workspace:^",
-		"@rocket.chat/ui-contexts": "workspace:^",
+		"@riqtit/css-in-js": "workspace:~",
+		"@riqtit/fuselage": "workspace:~",
+		"@riqtit/fuselage-hooks": "workspace:^",
+		"@riqtit/i18n": "workspace:^",
+		"@riqtit/icons": "workspace:~",
+		"@riqtit/jest-presets": "workspace:~",
+		"@riqtit/mock-providers": "workspace:^",
+		"@riqtit/storybook-config": "workspace:~",
+		"@riqtit/tsconfig": "workspace:*",
+		"@riqtit/ui-client": "workspace:^",
+		"@riqtit/ui-contexts": "workspace:^",
 		"@storybook/react": "~10.6.5",
 		"@testing-library/dom": "~10.4.2",
 		"@testing-library/react": "~16.3.3",
@@ -50,11 +50,11 @@
 		"typescript": "~7.0.2"
 	},
 	"peerDependencies": {
-		"@rocket.chat/css-in-js": "workspace:^",
-		"@rocket.chat/fuselage": "2.0.0",
-		"@rocket.chat/fuselage-hooks": "0.44.1",
-		"@rocket.chat/ui-client": "workspace:^",
-		"@rocket.chat/ui-contexts": "workspace:^",
+		"@riqtit/css-in-js": "workspace:^",
+		"@riqtit/fuselage": "2.0.0",
+		"@riqtit/fuselage-hooks": "0.44.1",
+		"@riqtit/ui-client": "workspace:^",
+		"@riqtit/ui-contexts": "workspace:^",
 		"react": "*",
 		"react-i18next": "*",
 		"react-virtuoso": "*"

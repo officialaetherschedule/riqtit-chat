@@ -5,7 +5,7 @@ const refreshBusyPresence = jest.fn();
 const setupNextNotification = jest.fn();
 const setupNextStatusChange = jest.fn();
 
-jest.mock('@rocket.chat/core-services', () => ({
+jest.mock('@riqtit/core-services', () => ({
 	Calendar: {
 		refreshBusyPresence: (...args: unknown[]) => refreshBusyPresence(...args),
 		setupNextNotification: () => setupNextNotification(),

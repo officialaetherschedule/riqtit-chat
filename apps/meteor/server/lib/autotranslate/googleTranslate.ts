@@ -2,8 +2,8 @@
  * @author Vigneshwaran Odayappan <vickyokrm@gmail.com>
  */
 
-import type { IMessage, IProviderMetadata, ISupportedLanguage, ITranslationResult, MessageAttachment } from '@rocket.chat/core-typings';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
+import type { IMessage, IProviderMetadata, ISupportedLanguage, ITranslationResult, MessageAttachment } from '@riqtit/core-typings';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
 import _ from 'underscore';
 
 import { AutoTranslate, TranslationProviderRegistry } from './autotranslate';

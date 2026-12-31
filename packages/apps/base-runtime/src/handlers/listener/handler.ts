@@ -1,7 +1,7 @@
-import type { App } from '@rocket.chat/apps-engine/definition/App';
-import { AppsEngineException } from '@rocket.chat/apps-engine/definition/exceptions/AppsEngineException';
-import type { IMessage } from '@rocket.chat/apps-engine/definition/messages/IMessage';
-import type { IRoom } from '@rocket.chat/apps-engine/definition/rooms/IRoom';
+import type { App } from '@riqtit/apps-engine/definition/App';
+import { AppsEngineException } from '@riqtit/apps-engine/definition/exceptions/AppsEngineException';
+import type { IMessage } from '@riqtit/apps-engine/definition/messages/IMessage';
+import type { IRoom } from '@riqtit/apps-engine/definition/rooms/IRoom';
 
 import { AppObjectRegistry } from '../../AppObjectRegistry';
 import { MessageBuilder } from '../../lib/accessors/builders/MessageBuilder';

@@ -1,4 +1,4 @@
-import { Field, FieldHint, FieldLabel, FieldRow, PasswordInput } from '@rocket.chat/fuselage';
+import { Field, FieldHint, FieldLabel, FieldRow, PasswordInput } from '@riqtit/fuselage';
 import type { ChangeEventHandler } from 'react';
 
 import ResetSettingButton from '../ResetSettingButton';

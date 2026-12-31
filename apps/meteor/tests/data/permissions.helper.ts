@@ -1,4 +1,4 @@
-import type { ISetting } from '@rocket.chat/core-typings';
+import type { ISetting } from '@riqtit/core-typings';
 
 import { api, credentials, request } from './api-data';
 import { omnichannelEEPermissions } from '../../server/ee-stubs/server/lib/omnichannel/permissions';

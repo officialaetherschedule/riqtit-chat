@@ -1,5 +1,5 @@
-import type { IVideoConfProvider } from '@rocket.chat/apps-engine/definition/videoConfProviders';
-import type { VideoConference, AppVideoConference } from '@rocket.chat/apps-engine/definition/videoConferences';
+import type { IVideoConfProvider } from '@riqtit/apps-engine/definition/videoConfProviders';
+import type { VideoConference, AppVideoConference } from '@riqtit/apps-engine/definition/videoConferences';
 
 import { VideoConferenceBridge } from '../../../src/server/bridges';
 

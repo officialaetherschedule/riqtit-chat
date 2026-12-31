@@ -1,5 +1,5 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { ModalContext, useModal } from '@rocket.chat/ui-contexts';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { ModalContext, useModal } from '@riqtit/ui-contexts';
 import { lazy, Suspense, useContext, useSyncExternalStore } from 'react';
 
 import ModalBackdrop from './ModalBackdrop';

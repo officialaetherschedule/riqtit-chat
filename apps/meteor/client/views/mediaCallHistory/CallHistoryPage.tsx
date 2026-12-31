@@ -1,10 +1,10 @@
-import type { CallHistoryItem, Serialized } from '@rocket.chat/core-typings';
-import { Pagination } from '@rocket.chat/fuselage';
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
-import { useSort, usePagination, usePaginatedQuery, GenericTableLoadingRow, GenericNoResults } from '@rocket.chat/ui-client';
-import { useEndpoint, useRouteParameter, useRouter } from '@rocket.chat/ui-contexts';
-import { MediaCallHistoryTable, isCallHistoryUnknownContact, isCallHistoryInternalContact } from '@rocket.chat/ui-voip';
-import type { CallHistoryContact } from '@rocket.chat/ui-voip';
+import type { CallHistoryItem, Serialized } from '@riqtit/core-typings';
+import { Pagination } from '@riqtit/fuselage';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
+import { useSort, usePagination, usePaginatedQuery, GenericTableLoadingRow, GenericNoResults } from '@riqtit/ui-client';
+import { useEndpoint, useRouteParameter, useRouter } from '@riqtit/ui-contexts';
+import { MediaCallHistoryTable, isCallHistoryUnknownContact, isCallHistoryInternalContact } from '@riqtit/ui-voip';
+import type { CallHistoryContact } from '@riqtit/ui-voip';
 import { useCallback, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 

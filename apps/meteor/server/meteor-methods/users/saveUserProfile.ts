@@ -1,8 +1,8 @@
-import { hashPassword } from '@rocket.chat/account-utils';
-import { Apps, AppEvents } from '@rocket.chat/apps';
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IUserPhoneNumber, UserStatus, IUser } from '@rocket.chat/core-typings';
-import { Users } from '@rocket.chat/models';
+import { hashPassword } from '@riqtit/account-utils';
+import { Apps, AppEvents } from '@riqtit/apps';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IUserPhoneNumber, UserStatus, IUser } from '@riqtit/core-typings';
+import { Users } from '@riqtit/models';
 import type { UpdateFilter } from 'mongodb';
 
 import { setEmailFunction } from './setEmail';
@@ -211,7 +211,7 @@ const saveUserProfileWithTwoFactor = twoFactorRequired(saveUserProfile, {
 	requireSecondFactor: true,
 });
 
-declare module '@rocket.chat/ddp-client' {
+declare module '@riqtit/ddp-client' {
 	interface ServerMethods {
 		saveUserProfile(
 			settings: {

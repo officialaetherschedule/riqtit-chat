@@ -1,13 +1,13 @@
-import type { Serialized, DeviceManagementPopulatedSession } from '@rocket.chat/core-typings';
-import { Box, States, StatesIcon, StatesTitle, StatesSubtitle } from '@rocket.chat/fuselage';
+import type { Serialized, DeviceManagementPopulatedSession } from '@riqtit/core-typings';
+import { Box, States, StatesIcon, StatesTitle, StatesSubtitle } from '@riqtit/fuselage';
 import {
 	ContextualbarHeader,
 	ContextualbarClose,
 	ContextualbarContent,
 	ContextualbarTitle,
 	ContextualbarSkeletonBody,
-} from '@rocket.chat/ui-client';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 

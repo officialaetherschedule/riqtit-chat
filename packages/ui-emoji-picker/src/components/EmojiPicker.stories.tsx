@@ -1,7 +1,7 @@
-import { Button } from '@rocket.chat/fuselage';
-import { extractTranslationNamespaces } from '@rocket.chat/i18n';
-import en from '@rocket.chat/i18n/dist/resources/en.i18n.json';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { Button } from '@riqtit/fuselage';
+import { extractTranslationNamespaces } from '@riqtit/i18n';
+import en from '@riqtit/i18n/dist/resources/en.i18n.json';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import type { Meta, StoryObj } from '@storybook/react';
 import type { ContextType, ReactNode } from 'react';
 import { useMemo, useState } from 'react';
@@ -34,7 +34,7 @@ const nativeEmojis: Record<string, Record<string, string>> = {
 	nature: { dog: '🐶', cat: '🐱', fox: '🦊', panda_face: '🐼', sunflower: '🌻', evergreen_tree: '🌲' },
 	food: { apple: '🍎', pizza: '🍕', coffee: '☕', cake: '🍰' },
 	activity: { soccer: '⚽', basketball: '🏀', guitar: '🎸', trophy: '🏆' },
-	travel: { airplane: '✈️', rocket: '🚀', beach_umbrella: '🏖️', mountain: '⛰️' },
+	travel: { airplane: '✈️', riqtit: '🚀', beach_umbrella: '🏖️', mountain: '⛰️' },
 	objects: { bulb: '💡', books: '📚', gift: '🎁', key: '🔑' },
 	symbols: { heart: '❤️', star: '⭐', sparkles: '✨', white_check_mark: '✅' },
 	flags: { checkered_flag: '🏁', rainbow_flag: '🏳️‍🌈', pirate_flag: '🏴‍☠️', triangular_flag_on_post: '🚩' },
@@ -74,13 +74,13 @@ const createRegistry = (): EmojiPackages => {
 		}
 	}
 
-	registry.list[':party_rocket:'] = listEntry('party_rocket', 'rocket', 'emojiCustom');
+	registry.list[':party_riqtit:'] = listEntry('party_riqtit', 'riqtit', 'emojiCustom');
 
 	registry.packages = {
 		base: {
 			emojiCategories: [{ key: 'recent', i18n: 'Frequently_Used' }],
 			categoryIndex: 0,
-			emojisByCategory: { recent: ['thumbsup', 'joy', 'party_rocket'] },
+			emojisByCategory: { recent: ['thumbsup', 'joy', 'party_riqtit'] },
 			toneList: {},
 			render: (message) => message,
 			renderPicker: (emojiToRender) => registry.packages[registry.list[emojiToRender]?.emojiPackage]?.renderPicker(emojiToRender),
@@ -105,8 +105,8 @@ const createRegistry = (): EmojiPackages => {
 			},
 		},
 		emojiCustom: {
-			emojiCategories: [{ key: 'rocket', i18n: 'Custom' }],
-			emojisByCategory: { rocket: ['party_rocket'] },
+			emojiCategories: [{ key: 'riqtit', i18n: 'Custom' }],
+			emojisByCategory: { riqtit: ['party_riqtit'] },
 			toneList: {},
 			render: (message) => message,
 			renderPicker: () => renderEmoji('🚀'),

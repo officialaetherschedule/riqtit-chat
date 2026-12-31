@@ -1,4 +1,4 @@
-import { uiKitModal } from '@rocket.chat/ui-kit';
+import { uiKitModal } from '@riqtit/ui-kit';
 import type { ComponentChild } from 'preact';
 import { useCallback, useState } from 'preact/hooks';
 import { useTranslation } from 'react-i18next';

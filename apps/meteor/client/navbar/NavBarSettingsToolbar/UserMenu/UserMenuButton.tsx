@@ -1,7 +1,7 @@
 import { VisuallyHidden } from '@react-aria/visually-hidden';
-import { Box, IconButton } from '@rocket.chat/fuselage';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
-import { useSetting, useUser } from '@rocket.chat/ui-contexts';
+import { Box, IconButton } from '@riqtit/fuselage';
+import { UserAvatar } from '@riqtit/ui-avatar';
+import { useSetting, useUser } from '@riqtit/ui-contexts';
 import type { ComponentPropsWithoutRef, ForwardedRef } from 'react';
 import { forwardRef, useEffect, useId, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';

@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import { StreamVideo } from '@rocket.chat/ui-media';
+import { Box } from '@riqtit/fuselage';
+import { StreamVideo } from '@riqtit/ui-media';
 import type { ReactNode } from 'react';
 
 import { mainStreamStyles, ownBadgeStyles } from './stageStyles';

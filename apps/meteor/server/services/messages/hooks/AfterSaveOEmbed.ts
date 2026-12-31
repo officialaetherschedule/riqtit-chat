@@ -5,19 +5,19 @@ import type {
 	OEmbedMeta,
 	IMessage,
 	OEmbedUrlContent,
-} from '@rocket.chat/core-typings';
-import { isOEmbedUrlWithMetadata } from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
-import { OEmbedCache, Messages } from '@rocket.chat/models';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
-import { isAbsoluteURL } from '@rocket.chat/tools';
+} from '@riqtit/core-typings';
+import { isOEmbedUrlWithMetadata } from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
+import { OEmbedCache, Messages } from '@riqtit/models';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
+import { isAbsoluteURL } from '@riqtit/tools';
 import he from 'he';
 import iconv from 'iconv-lite';
 import ipRangeCheck from 'ip-range-check';
 import jschardet from 'jschardet';
 import { camelCase } from 'lodash';
 
-import { Info } from '../../../../rocketchat.info';
+import { Info } from '../../../../riqtit.info';
 import { settings } from '../../../settings';
 import { afterParseUrlContent, beforeGetUrlContent } from '../lib/oembed/providers';
 
@@ -143,7 +143,7 @@ const getUrlContent = async (urlObj: URL, redirectCount = 5): Promise<OEmbedUrlC
 			compress: true,
 			follow: redirectCount,
 			headers: {
-				'User-Agent': `${settings.get('API_Embed_UserAgent')} Rocket.Chat/${Info.version}`,
+				'User-Agent': `${settings.get('API_Embed_UserAgent')} Riqtit/${Info.version}`,
 				'Accept-Language': settings.get('Language') || 'en',
 				...data.headerOverrides,
 			},
@@ -329,7 +329,7 @@ const getRelevantMetaTags = function (metaObj: OEmbedMeta): Record<string, strin
 const insertMaxWidthInOembedHtml = (oembedHtml?: string): string | undefined =>
 	oembedHtml?.replace('iframe', 'iframe style="max-width: 100%;width:400px;height:225px"');
 
-const rocketUrlParser = async function (message: IMessage): Promise<IMessage> {
+const riqtitUrlParser = async function (message: IMessage): Promise<IMessage> {
 	log.debug({ msg: 'Parsing message URLs' });
 
 	if (!settings.get('API_Embed')) {
@@ -371,9 +371,9 @@ const rocketUrlParser = async function (message: IMessage): Promise<IMessage> {
 };
 
 export const OEmbed: {
-	rocketUrlParser: (message: IMessage) => Promise<IMessage>;
+	riqtitUrlParser: (message: IMessage) => Promise<IMessage>;
 	parseUrl: (url: string) => Promise<{ urlPreview: MessageUrl; foundMeta: boolean }>;
 } = {
-	rocketUrlParser,
+	riqtitUrlParser,
 	parseUrl,
 };

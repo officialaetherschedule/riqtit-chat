@@ -1,5 +1,5 @@
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { useFeaturePreview } from '@rocket.chat/ui-client';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { useFeaturePreview } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import { useGroupingListItems } from './useGroupingListItems';

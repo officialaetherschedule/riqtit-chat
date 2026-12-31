@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { Logger } from '@rocket.chat/logger';
-import { maxBlocksPerMessage, maxBlocksPerView, maxChartsPerMessage, validateLayoutBlocks } from '@rocket.chat/ui-kit/validateLayoutBlocks';
+import { ClientSafeError } from '@riqtit/core-services';
+import { Logger } from '@riqtit/logger';
+import { maxBlocksPerMessage, maxBlocksPerView, maxChartsPerMessage, validateLayoutBlocks } from '@riqtit/ui-kit/validateLayoutBlocks';
 
 import { settings } from '../../settings';
 

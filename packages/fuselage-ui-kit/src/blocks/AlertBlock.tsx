@@ -1,5 +1,5 @@
-import { Callout } from '@rocket.chat/fuselage';
-import * as UiKit from '@rocket.chat/ui-kit';
+import { Callout } from '@riqtit/fuselage';
+import * as UiKit from '@riqtit/ui-kit';
 
 import type { BlockProps } from '../utils/BlockProps';
 

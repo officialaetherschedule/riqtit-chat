@@ -1,4 +1,4 @@
-import { Box, Tag } from '@rocket.chat/fuselage';
+import { Box, Tag } from '@riqtit/fuselage';
 import type { ComponentPropsWithoutRef } from 'react';
 
 export type HeaderTagProps = ComponentPropsWithoutRef<typeof Tag>;

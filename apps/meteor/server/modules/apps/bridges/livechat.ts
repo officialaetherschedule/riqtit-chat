@@ -1,6 +1,6 @@
-import type { IAppServerOrchestrator, IAppsLivechatMessage } from '@rocket.chat/apps';
-import { LivechatBridge } from '@rocket.chat/apps/dist/server/bridges/LivechatBridge';
-import type { IExtraRoomParams } from '@rocket.chat/apps-engine/definition/accessors/ILivechatCreator';
+import type { IAppServerOrchestrator, IAppsLivechatMessage } from '@riqtit/apps';
+import { LivechatBridge } from '@riqtit/apps/dist/server/bridges/LivechatBridge';
+import type { IExtraRoomParams } from '@riqtit/apps-engine/definition/accessors/ILivechatCreator';
 import type {
 	IVisitorExternalIdentifier,
 	IVisitor,
@@ -8,13 +8,13 @@ import type {
 	ILivechatTransferData,
 	IDepartment,
 	ResolveVisitorContactData,
-} from '@rocket.chat/apps-engine/definition/livechat';
-import type { IMessage as IAppsEngineMessage } from '@rocket.chat/apps-engine/definition/messages';
-import type { IUser } from '@rocket.chat/apps-engine/definition/users';
-import type { ILivechatDepartment, IOmnichannelRoom, SelectedAgent, ILivechatVisitor } from '@rocket.chat/core-typings';
-import { OmnichannelSourceType } from '@rocket.chat/core-typings';
-import { LivechatVisitors, LivechatRooms, LivechatDepartment, Users } from '@rocket.chat/models';
-import { registerGuest } from '@rocket.chat/omni-core';
+} from '@riqtit/apps-engine/definition/livechat';
+import type { IMessage as IAppsEngineMessage } from '@riqtit/apps-engine/definition/messages';
+import type { IUser } from '@riqtit/apps-engine/definition/users';
+import type { ILivechatDepartment, IOmnichannelRoom, SelectedAgent, ILivechatVisitor } from '@riqtit/core-typings';
+import { OmnichannelSourceType } from '@riqtit/core-typings';
+import { LivechatVisitors, LivechatRooms, LivechatDepartment, Users } from '@riqtit/models';
+import { registerGuest } from '@riqtit/omni-core';
 
 import { deasyncPromise } from '../../../deasync/deasync';
 import { callbacks } from '../../../lib/callbacks';
@@ -29,7 +29,7 @@ import { online } from '../../../lib/omnichannel/service-status';
 import { transfer } from '../../../lib/omnichannel/transfer';
 import { settings } from '../../../settings';
 
-declare module '@rocket.chat/apps-engine/definition/accessors/ILivechatCreator' {
+declare module '@riqtit/apps-engine/definition/accessors/ILivechatCreator' {
 	interface IExtraRoomParams {
 		customFields?: Record<string, unknown>;
 	}
@@ -142,7 +142,7 @@ export class AppLivechatBridge extends LivechatBridge {
 	protected async closeRoom(room: ILivechatRoom, comment: string, closer: IUser | undefined, appId: string): Promise<boolean> {
 		this.orch.debugLog(`The App ${appId} is closing a livechat room.`);
 
-		const user = closer && this.orch.getConverters()?.get('users').convertToRocketChat(closer);
+		const user = closer && this.orch.getConverters()?.get('users').convertToRiqtit(closer);
 		const visitor = this.orch.getConverters()?.get('visitors').convertAppVisitor(room.visitor);
 
 		const closeData: any = {

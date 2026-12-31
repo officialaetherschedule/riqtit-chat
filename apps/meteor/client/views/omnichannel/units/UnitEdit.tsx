@@ -4,9 +4,9 @@ import type {
 	Serialized,
 	IOmnichannelBusinessUnit,
 	OmnichannelBusinessUnitPayload,
-} from '@rocket.chat/core-typings';
-import type { SelectOption } from '@rocket.chat/fuselage';
-import { FieldError, Field, TextInput, Button, Select, ButtonGroup, FieldGroup, Box, FieldLabel, FieldRow } from '@rocket.chat/fuselage';
+} from '@riqtit/core-typings';
+import type { SelectOption } from '@riqtit/fuselage';
+import { FieldError, Field, TextInput, Button, Select, ButtonGroup, FieldGroup, Box, FieldLabel, FieldRow } from '@riqtit/fuselage';
 import {
 	ContextualbarScrollableContent,
 	ContextualbarFooter,
@@ -14,8 +14,8 @@ import {
 	ContextualbarHeader,
 	ContextualbarClose,
 	useFormSubmitWithDirtyCheck,
-} from '@rocket.chat/ui-client';
-import { useToastMessageDispatch, useEndpoint } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useToastMessageDispatch, useEndpoint } from '@riqtit/ui-contexts';
 import { useQueryClient } from '@tanstack/react-query';
 import { useId, useMemo } from 'react';
 import { useForm, Controller } from 'react-hook-form';

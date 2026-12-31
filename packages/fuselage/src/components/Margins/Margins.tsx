@@ -1,4 +1,4 @@
-import { css } from '@rocket.chat/css-in-js';
+import { css } from '@riqtit/css-in-js';
 import type { PropsWithChildren } from 'react';
 import { useCallback } from 'react';
 

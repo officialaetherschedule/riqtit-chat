@@ -1,7 +1,7 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { isPrivateRoom, isPublicRoom, isTeamRoom } from '@rocket.chat/core-typings';
-import { Box } from '@rocket.chat/fuselage';
-import { useRouter } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import { isPrivateRoom, isPublicRoom, isTeamRoom } from '@riqtit/core-typings';
+import { Box } from '@riqtit/fuselage';
+import { useRouter } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import MarkdownText from '../../../components/MarkdownText';

@@ -1,6 +1,6 @@
-import type { Serialized } from '@rocket.chat/core-typings';
-import type { ILivechatContactWithManagerData } from '@rocket.chat/rest-typings';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import type { Serialized } from '@riqtit/core-typings';
+import type { ILivechatContactWithManagerData } from '@riqtit/rest-typings';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useInfiniteQuery } from '@tanstack/react-query';
 
 import { omnichannelQueryKeys } from '../../../../lib/queryKeys';

@@ -1,6 +1,6 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import type { AuthenticationContextValue, SessionContextValue } from '@rocket.chat/ui-contexts';
-import { AuthenticationContext, SessionContext, UserContext } from '@rocket.chat/ui-contexts';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import type { AuthenticationContextValue, SessionContextValue } from '@riqtit/ui-contexts';
+import { AuthenticationContext, SessionContext, UserContext } from '@riqtit/ui-contexts';
 import { act, render, screen } from '@testing-library/react';
 import type { ReactNode } from 'react';
 import { useContext } from 'react';

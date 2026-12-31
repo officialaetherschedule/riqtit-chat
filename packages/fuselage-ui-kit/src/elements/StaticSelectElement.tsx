@@ -1,5 +1,5 @@
-import { SelectFiltered } from '@rocket.chat/fuselage';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { SelectFiltered } from '@riqtit/fuselage';
+import type * as UiKit from '@riqtit/ui-kit';
 import { memo, useCallback, useMemo } from 'react';
 
 import { useStringFromTextObject } from '../hooks/useStringFromTextObject';

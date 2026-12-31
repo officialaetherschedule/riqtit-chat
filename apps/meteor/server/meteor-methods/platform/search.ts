@@ -1,15 +1,15 @@
-import type { IMessageSearchProvider, IRoom, IUser } from '@rocket.chat/core-typings';
-import type { ServerMethods } from '@rocket.chat/ddp-client';
+import type { IMessageSearchProvider, IRoom, IUser } from '@riqtit/core-typings';
+import type { ServerMethods } from '@riqtit/ddp-client';
 import { Meteor } from 'meteor/meteor';
 
 import { SearchLogger } from '../../lib/search/logger/logger';
 import type { IRawSearchResult, ISearchResult } from '../../lib/search/model/ISearchResult';
 import { searchProviderService, validationService } from '../../lib/search/service';
 
-declare module '@rocket.chat/ddp-client' {
+declare module '@riqtit/ddp-client' {
 	interface ServerMethods {
-		'rocketchatSearch.getProvider'(): IMessageSearchProvider | undefined;
-		'rocketchatSearch.search'(text: string, context: { uid?: IUser['_id']; rid: IRoom['_id'] }, payload: unknown): Promise<ISearchResult>;
+		'riqtitSearch.getProvider'(): IMessageSearchProvider | undefined;
+		'riqtitSearch.search'(text: string, context: { uid?: IUser['_id']; rid: IRoom['_id'] }, payload: unknown): Promise<ISearchResult>;
 	}
 }
 
@@ -17,7 +17,7 @@ Meteor.methods<ServerMethods>({
 	/**
 	 * Get the current provider with key, description, resultTemplate, suggestionItemTemplate and settings (as Map)
 	 */
-	'rocketchatSearch.getProvider'() {
+	'riqtitSearch.getProvider'() {
 		const provider = searchProviderService.activeProvider;
 		if (!provider) {
 			return undefined;
@@ -40,7 +40,7 @@ Meteor.methods<ServerMethods>({
 	 * @param context the context (uid, rid)
 	 * @param payload custom payload (e.g. for paging)
 	 */
-	async 'rocketchatSearch.search'(text, context, payload) {
+	async 'riqtitSearch.search'(text, context, payload) {
 		payload = payload !== null ? payload : undefined; // TODO is this cleanup necessary?
 
 		if (!searchProviderService.activeProvider) {

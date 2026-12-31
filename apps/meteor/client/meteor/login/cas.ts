@@ -1,4 +1,4 @@
-import { Random } from '@rocket.chat/random';
+import { Random } from '@riqtit/random';
 
 import { callLoginMethod, registerLoginWithMethod } from '../accounts';
 

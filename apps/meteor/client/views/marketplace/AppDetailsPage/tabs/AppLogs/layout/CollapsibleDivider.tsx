@@ -1,4 +1,4 @@
-import { Box, Divider } from '@rocket.chat/fuselage';
+import { Box, Divider } from '@riqtit/fuselage';
 
 /**
  * The rule that closes an entry of a collapsible panel.

@@ -1,7 +1,7 @@
-import type { ILivechatContact, Serialized } from '@rocket.chat/core-typings';
-import { Box, ButtonGroup, Button, IconButton, Divider, Stack } from '@rocket.chat/fuselage';
-import { Field, FieldLabel, FieldRow, FieldError, TextInput } from '@rocket.chat/fuselage-forms';
-import { validateEmail } from '@rocket.chat/tools';
+import type { ILivechatContact, Serialized } from '@riqtit/core-typings';
+import { Box, ButtonGroup, Button, IconButton, Divider, Stack } from '@riqtit/fuselage';
+import { Field, FieldLabel, FieldRow, FieldError, TextInput } from '@riqtit/fuselage-forms';
+import { validateEmail } from '@riqtit/tools';
 import {
 	CustomFieldsForm,
 	ContextualbarScrollableContent,
@@ -14,8 +14,8 @@ import {
 	ContextualbarSkeleton,
 	useHasLicenseModule,
 	useFormSubmitWithDirtyCheck,
-} from '@rocket.chat/ui-client';
-import { useEndpoint, useSetModal } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useEndpoint, useSetModal } from '@riqtit/ui-contexts';
 import { useQueryClient } from '@tanstack/react-query';
 import { Fragment, useId } from 'react';
 import { Controller, useFieldArray, useForm } from 'react-hook-form';

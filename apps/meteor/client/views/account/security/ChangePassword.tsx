@@ -1,6 +1,6 @@
-import { Field, FieldError, FieldGroup, FieldHint, FieldLabel, FieldRow, PasswordInput } from '@rocket.chat/fuselage';
-import { PasswordVerifier, useValidatePassword } from '@rocket.chat/ui-client';
-import { useEndpoint, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import { Field, FieldError, FieldGroup, FieldHint, FieldLabel, FieldRow, PasswordInput } from '@riqtit/fuselage';
+import { PasswordVerifier, useValidatePassword } from '@riqtit/ui-client';
+import { useEndpoint, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import type { AllHTMLAttributes } from 'react';
 import { useId } from 'react';
 import { Controller, useFormContext } from 'react-hook-form';

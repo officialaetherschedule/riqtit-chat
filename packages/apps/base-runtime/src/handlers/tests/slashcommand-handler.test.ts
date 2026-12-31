@@ -1,8 +1,8 @@
 import * as assert from 'node:assert';
 import { beforeEach, describe, it, mock } from 'node:test';
 
-import type { IRead, IModify, IHttp, IPersistence } from '@rocket.chat/apps-engine/definition/accessors';
-import type { ISlashCommand, SlashCommandContext } from '@rocket.chat/apps-engine/definition/slashcommands';
+import type { IRead, IModify, IHttp, IPersistence } from '@riqtit/apps-engine/definition/accessors';
+import type { ISlashCommand, SlashCommandContext } from '@riqtit/apps-engine/definition/slashcommands';
 
 import { AppObjectRegistry } from '../../AppObjectRegistry';
 import { createMockRequest } from './helpers/mod';

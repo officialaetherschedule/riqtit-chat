@@ -1,5 +1,5 @@
-import type { LivechatPriorityWeight } from '@rocket.chat/core-typings';
-import { Icon, Tag } from '@rocket.chat/fuselage';
+import type { LivechatPriorityWeight } from '@riqtit/core-typings';
+import { Icon, Tag } from '@riqtit/fuselage';
 
 import { useOmnichannelPrioritiesConfig } from '../../../../omnichannel/hooks/useOmnichannelPrioritiesConfig';
 

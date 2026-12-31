@@ -1,12 +1,12 @@
-import { EmojiCustom } from '@rocket.chat/models';
+import { EmojiCustom } from '@riqtit/models';
 import { WebApp } from 'meteor/webapp';
 import _ from 'underscore';
 
 import { settings } from '../../../../settings';
 import { SystemLogger } from '../../../logger/system';
-import { RocketChatFile } from '../../file';
+import { RiqtitFile } from '../../file';
 
-export let RocketChatFileEmojiCustomInstance;
+export let RiqtitFileEmojiCustomInstance;
 
 const writeSvgFallback = (res, req) => {
 	res.setHeader('Content-Type', 'image/svg+xml');
@@ -44,10 +44,10 @@ const initializeEmojiCustomStorage = () => {
 		storeType = settings.get('EmojiUpload_Storage_Type');
 	}
 
-	const RocketChatStore = RocketChatFile[storeType];
+	const RiqtitStore = RiqtitFile[storeType];
 
-	if (RocketChatStore == null) {
-		throw new Error(`Invalid RocketChatStore type [${storeType}]`);
+	if (RiqtitStore == null) {
+		throw new Error(`Invalid RiqtitStore type [${storeType}]`);
 	}
 
 	SystemLogger.info({
@@ -62,7 +62,7 @@ const initializeEmojiCustomStorage = () => {
 		}
 	}
 
-	RocketChatFileEmojiCustomInstance = new RocketChatStore({
+	RiqtitFileEmojiCustomInstance = new RiqtitStore({
 		name: 'custom_emoji',
 		absolutePath: path,
 	});
@@ -86,7 +86,7 @@ WebApp.connectHandlers.use('/emoji-custom/', async (req, res /* , next*/) => {
 		return writeSvgFallback(res, req);
 	}
 
-	const file = await RocketChatFileEmojiCustomInstance.getFileWithReadStream(encodeURIComponent(params.emoji));
+	const file = await RiqtitFileEmojiCustomInstance.getFileWithReadStream(encodeURIComponent(params.emoji));
 
 	if (!file) {
 		// use code from username initials renderer until file upload is complete

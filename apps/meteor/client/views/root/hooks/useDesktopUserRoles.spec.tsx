@@ -1,6 +1,6 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { UserContext } from '@rocket.chat/ui-contexts';
+import type { IUser } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { UserContext } from '@riqtit/ui-contexts';
 import { renderHook } from '@testing-library/react';
 import type { ReactNode } from 'react';
 import { useContext } from 'react';
@@ -42,11 +42,11 @@ describe('useDesktopUserRoles', () => {
 	const setUserRoles = jest.fn();
 
 	beforeEach(() => {
-		Object.assign(window, { RocketChatDesktop: { setUserRoles } });
+		Object.assign(window, { RiqtitDesktop: { setUserRoles } });
 	});
 
 	afterEach(() => {
-		delete (window as { RocketChatDesktop?: unknown }).RocketChatDesktop;
+		delete (window as { RiqtitDesktop?: unknown }).RiqtitDesktop;
 		setUserRoles.mockClear();
 	});
 

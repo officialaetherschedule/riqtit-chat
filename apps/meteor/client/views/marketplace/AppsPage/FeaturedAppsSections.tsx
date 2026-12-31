@@ -1,4 +1,4 @@
-import type { App } from '@rocket.chat/core-typings';
+import type { App } from '@riqtit/core-typings';
 import { useTranslation } from 'react-i18next';
 
 import AppsList from '../AppsList';

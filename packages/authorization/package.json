@@ -1,8 +1,8 @@
 {
-	"name": "@rocket.chat/authorization",
+	"name": "@riqtit/authorization",
 	"version": "0.0.4",
 	"private": true,
-	"description": "Rocket.Chat Authorization service",
+	"description": "Riqtit Authorization service",
 	"main": "./dist/Authorization.js",
 	"types": "./dist/Authorization.d.ts",
 	"files": [
@@ -18,15 +18,15 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
-		"@rocket.chat/core-services": "workspace:^",
-		"@rocket.chat/core-typings": "workspace:^",
-		"@rocket.chat/models": "workspace:^",
+		"@riqtit/core-services": "workspace:^",
+		"@riqtit/core-typings": "workspace:^",
+		"@riqtit/models": "workspace:^",
 		"mem": "^8.1.1",
 		"mongodb": "6.16.0"
 	},
 	"devDependencies": {
-		"@rocket.chat/jest-presets": "workspace:~",
-		"@rocket.chat/tsconfig": "workspace:*",
+		"@riqtit/jest-presets": "workspace:~",
+		"@riqtit/tsconfig": "workspace:*",
 		"@types/node": "~24.13.6",
 		"jest": "~30.5.2",
 		"typescript": "~7.0.2"

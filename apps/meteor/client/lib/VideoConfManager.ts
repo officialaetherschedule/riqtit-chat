@@ -1,5 +1,5 @@
-import type { CallPreferences, DirectCallData, DirectCallParams, IRoom, IUser, ProviderCapabilities } from '@rocket.chat/core-typings';
-import { Emitter } from '@rocket.chat/emitter';
+import type { CallPreferences, DirectCallData, DirectCallParams, IRoom, IUser, ProviderCapabilities } from '@riqtit/core-typings';
+import { Emitter } from '@riqtit/emitter';
 
 import { sdk } from './SDKClient';
 import { getConfig } from './utils/getConfig';

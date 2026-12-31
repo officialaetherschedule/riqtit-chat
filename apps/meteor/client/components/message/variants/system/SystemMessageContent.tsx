@@ -1,6 +1,6 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { MessageSystemBlock } from '@rocket.chat/fuselage';
-import type { TranslationKey } from '@rocket.chat/ui-contexts';
+import type { IMessage } from '@riqtit/core-typings';
+import { MessageSystemBlock } from '@riqtit/fuselage';
+import type { TranslationKey } from '@riqtit/ui-contexts';
 
 import Attachments from '../../content/Attachments';
 import MessageActions from '../../content/MessageActions';

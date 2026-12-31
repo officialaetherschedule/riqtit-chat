@@ -1,6 +1,6 @@
-import type { AudioAttachmentProps } from '@rocket.chat/core-typings';
-import { AudioPlayerControls, Box } from '@rocket.chat/fuselage';
-import { useMediaUrl } from '@rocket.chat/ui-contexts';
+import type { AudioAttachmentProps } from '@riqtit/core-typings';
+import { AudioPlayerControls, Box } from '@riqtit/fuselage';
+import { useMediaUrl } from '@riqtit/ui-contexts';
 import { useMemo, useState } from 'react';
 
 import { useMediaPlayer } from '../../../../../providers/MediaPlayerProvider';

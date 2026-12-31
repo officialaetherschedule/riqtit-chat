@@ -1,7 +1,7 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IUserEmail } from '@rocket.chat/core-typings';
-import { isUserFederated, isDirectMessageRoom } from '@rocket.chat/core-typings';
-import { Rooms, Users, Subscriptions, OAuthAccessTokens, OAuthRefreshTokens, OAuthAuthCodes } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IUserEmail } from '@riqtit/core-typings';
+import { isUserFederated, isDirectMessageRoom } from '@riqtit/core-typings';
+import { Rooms, Users, Subscriptions, OAuthAccessTokens, OAuthRefreshTokens, OAuthAuthCodes } from '@riqtit/models';
 import { Accounts } from 'meteor/accounts-base';
 
 import { getUserSingleOwnedRooms } from './getUserSingleOwnedRooms';

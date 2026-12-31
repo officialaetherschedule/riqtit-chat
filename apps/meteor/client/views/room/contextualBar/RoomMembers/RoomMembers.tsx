@@ -1,7 +1,7 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import type { SelectOption } from '@rocket.chat/fuselage';
-import { Box, Select, Throbber, ButtonGroup, Button, Callout, Stack, Text } from '@rocket.chat/fuselage';
-import { useAutoFocus, useDebouncedCallback } from '@rocket.chat/fuselage-hooks';
+import type { IRoom } from '@riqtit/core-typings';
+import type { SelectOption } from '@riqtit/fuselage';
+import { Box, Select, Throbber, ButtonGroup, Button, Callout, Stack, Text } from '@riqtit/fuselage';
+import { useAutoFocus, useDebouncedCallback } from '@riqtit/fuselage-hooks';
 import {
 	VirtualizedScrollbars,
 	ContextualbarHeader,
@@ -13,8 +13,8 @@ import {
 	ContextualbarEmptyContent,
 	ContextualbarSection,
 	ContextualbarDialog,
-} from '@rocket.chat/ui-client';
-import { useSetting } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useSetting } from '@riqtit/ui-contexts';
 import type { ChangeEventHandler, ComponentProps, MouseEvent, ElementType } from 'react';
 import { useId, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';

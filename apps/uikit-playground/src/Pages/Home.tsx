@@ -1,4 +1,4 @@
-import { Box, Scrollable } from '@rocket.chat/fuselage';
+import { Box, Scrollable } from '@riqtit/fuselage';
 
 import HomeContainer from '../Components/HomeContainer/HomeContainer';
 

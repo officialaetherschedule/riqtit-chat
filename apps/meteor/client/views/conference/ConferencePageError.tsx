@@ -1,6 +1,6 @@
-import { States, StatesIcon, StatesTitle, StatesSubtitle, StatesActions, StatesAction } from '@rocket.chat/fuselage';
-import { Page, PageHeader, PageContent } from '@rocket.chat/ui-client';
-import { useUser, useRoute } from '@rocket.chat/ui-contexts';
+import { States, StatesIcon, StatesTitle, StatesSubtitle, StatesActions, StatesAction } from '@riqtit/fuselage';
+import { Page, PageHeader, PageContent } from '@riqtit/ui-client';
+import { useUser, useRoute } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 const ConferencePageError = () => {

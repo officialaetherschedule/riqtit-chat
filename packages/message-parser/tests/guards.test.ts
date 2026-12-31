@@ -33,7 +33,7 @@ describe('isNodeOfType', () => {
 	});
 
 	it('narrows image nodes from parser output', () => {
-		const paragraph: unknown = parse('![logo](https://rocket.chat/logo.png)')[0];
+		const paragraph: unknown = parse('![logo](https://github.com/officialaetherschedule/riqtit-chat/logo.png)')[0];
 
 		expect(isNodeOfType(paragraph, 'PARAGRAPH')).toBe(true);
 
@@ -50,8 +50,8 @@ describe('isNodeOfType', () => {
 		}
 
 		const narrowed: Image = imageNode;
-		expect(imageNode.value.src.value).toBe('https://rocket.chat/logo.png');
-		expect(narrowed.value.src.value).toBe('https://rocket.chat/logo.png');
+		expect(imageNode.value.src.value).toBe('https://github.com/officialaetherschedule/riqtit-chat/logo.png');
+		expect(narrowed.value.src.value).toBe('https://github.com/officialaetherschedule/riqtit-chat/logo.png');
 	});
 
 	it('returns false for mismatched types', () => {

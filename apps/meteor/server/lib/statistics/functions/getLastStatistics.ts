@@ -1,5 +1,5 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { Statistics } from '@rocket.chat/models';
+import type { IUser } from '@riqtit/core-typings';
+import { Statistics } from '@riqtit/models';
 
 import { hasPermissionAsync } from '../../authorization/hasPermission';
 import { statistics } from '../lib/statistics';

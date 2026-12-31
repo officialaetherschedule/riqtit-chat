@@ -1,4 +1,4 @@
-import type { IMessage } from '@rocket.chat/core-typings';
+import type { IMessage } from '@riqtit/core-typings';
 import {
 	Message,
 	MessageLeftContainer,
@@ -10,9 +10,9 @@ import {
 	MessageContainerFixed,
 	MessageStatusIndicatorItem,
 	Box,
-} from '@rocket.chat/fuselage';
-import { MessageAvatar } from '@rocket.chat/ui-avatar';
-import { useTimeAgo } from '@rocket.chat/ui-client';
+} from '@riqtit/fuselage';
+import { MessageAvatar } from '@riqtit/ui-avatar';
+import { useTimeAgo } from '@riqtit/ui-client';
 import type { ComponentProps, ReactNode } from 'react';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';

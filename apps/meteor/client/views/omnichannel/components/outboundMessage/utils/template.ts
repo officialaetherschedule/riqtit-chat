@@ -1,5 +1,5 @@
-import type { IOutboundProviderTemplate } from '@rocket.chat/core-typings';
-import { capitalize } from '@rocket.chat/tools';
+import type { IOutboundProviderTemplate } from '@riqtit/core-typings';
+import { capitalize } from '@riqtit/tools';
 
 import type { ComponentType, TemplateParameterMetadata, TemplateParameter } from '../types/template';
 

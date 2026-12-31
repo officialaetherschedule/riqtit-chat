@@ -1,4 +1,4 @@
-import { Box } from '@rocket.chat/fuselage';
+import { Box } from '@riqtit/fuselage';
 import type { ComponentPropsWithoutRef } from 'react';
 
 export type ExternalLinkProps = {

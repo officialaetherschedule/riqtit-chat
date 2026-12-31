@@ -1,4 +1,4 @@
-import { PushToken } from '@rocket.chat/models';
+import { PushToken } from '@riqtit/models';
 
 import { addMigration } from '../../lib/migrations';
 

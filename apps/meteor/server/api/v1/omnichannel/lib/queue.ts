@@ -1,5 +1,5 @@
-import { LivechatRooms } from '@rocket.chat/models';
-import type { PaginatedResult } from '@rocket.chat/rest-typings';
+import { LivechatRooms } from '@riqtit/models';
+import type { PaginatedResult } from '@riqtit/rest-typings';
 
 export async function findQueueMetrics({
 	agentId,

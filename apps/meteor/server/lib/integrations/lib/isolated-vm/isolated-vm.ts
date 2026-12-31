@@ -1,5 +1,5 @@
-import type { IIntegration, ValueOf } from '@rocket.chat/core-typings';
-import { pick } from '@rocket.chat/tools';
+import type { IIntegration, ValueOf } from '@riqtit/core-typings';
+import { pick } from '@riqtit/tools';
 import ivm, { type Reference } from 'isolated-vm';
 
 import { IntegrationScriptEngine } from '../ScriptEngine';

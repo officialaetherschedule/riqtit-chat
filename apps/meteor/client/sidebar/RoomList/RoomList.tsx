@@ -1,6 +1,6 @@
-import { Box } from '@rocket.chat/fuselage';
-import { GenericNoResults, useMergedRefsV2, useShortTimeAgo } from '@rocket.chat/ui-client';
-import { useUserPreference, useUserId } from '@rocket.chat/ui-contexts';
+import { Box } from '@riqtit/fuselage';
+import { GenericNoResults, useMergedRefsV2, useShortTimeAgo } from '@riqtit/ui-client';
+import { useUserPreference, useUserId } from '@riqtit/ui-contexts';
 import { useMemo, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import type { VirtualizerHandle } from 'virtua';

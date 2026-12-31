@@ -2,11 +2,11 @@ import crypto from 'crypto';
 import { after, afterEach, before, beforeEach, describe, it } from 'node:test';
 import { isDeepStrictEqual } from 'node:util';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import type { IRoom, ISubscription, ITeam, IUser } from '@rocket.chat/core-typings';
-import { UserStatus } from '@rocket.chat/core-typings';
-import { Random } from '@rocket.chat/random';
-import type { IGetRoomRoles, PaginatedResult, DefaultUserInfo } from '@rocket.chat/rest-typings';
+import type { Credentials } from '@riqtit/api-client';
+import type { IRoom, ISubscription, ITeam, IUser } from '@riqtit/core-typings';
+import { UserStatus } from '@riqtit/core-typings';
+import { Random } from '@riqtit/random';
+import type { IGetRoomRoles, PaginatedResult, DefaultUserInfo } from '@riqtit/rest-typings';
 import { assert, expect } from 'chai';
 import { MongoClient } from 'mongodb';
 import speakeasy from 'speakeasy';
@@ -166,7 +166,7 @@ const registerUser = async (
 	overrideCredentials: Credentials | null = credentials,
 ) => {
 	const username = userData.username || `user.test.${Date.now()}`;
-	const email = userData.email || `${username}@rocket.chat`;
+	const email = userData.email || `${username}@riqtit`;
 
 	const req = request.post(api('users.register'));
 
@@ -620,7 +620,7 @@ describe('[Users]', () => {
 					.post(api('users.create'))
 					.set(credentials)
 					.send({
-						email: 'success_extension_user@rocket.chat',
+						email: 'success_extension_user@riqtit.chat',
 						name: 'success_extension_user',
 						username: 'success_extension_user',
 						password,
@@ -650,7 +650,7 @@ describe('[Users]', () => {
 					.post(api('users.create'))
 					.set(credentials)
 					.send({
-						email: 'fail_extension_in_use@rocket.chat',
+						email: 'fail_extension_in_use@riqtit.chat',
 						name: 'fail_extension_in_use',
 						username: 'fail_extension_in_use',
 						password,
@@ -676,7 +676,7 @@ describe('[Users]', () => {
 					.post(api('users.create'))
 					.set(credentials)
 					.send({
-						email: 'fail_voip_disabled@rocket.chat',
+						email: 'fail_voip_disabled@riqtit.chat',
 						name: 'fail_voip_disabled',
 						username: 'fail_voip_disabled',
 						password,
@@ -711,7 +711,7 @@ describe('[Users]', () => {
 			});
 
 			const dummyUser = {
-				email: 'email2fa_auto_opt_in@rocket.chat',
+				email: 'email2fa_auto_opt_in@riqtit.chat',
 				name: 'email2fa_auto_opt_in',
 				username: 'email2fa_auto_opt_in',
 				password,
@@ -1086,7 +1086,7 @@ describe('[Users]', () => {
 				await updateSetting('Accounts_RegistrationForm', 'Disabled');
 
 				const username = `disabledRegistration_${Date.now()}`;
-				const email = `${username}@rocket.chat`;
+				const email = `${username}@riqtit`;
 
 				await request
 					.post(api('users.register'))
@@ -1133,7 +1133,7 @@ describe('[Users]', () => {
 
 			it('should reject registration without a secret when registration is limited to a secret URL', async () => {
 				const username = `missingSecret_${Date.now()}`;
-				const email = `${username}@rocket.chat`;
+				const email = `${username}@riqtit`;
 
 				await request
 					.post(api('users.register'))
@@ -1156,7 +1156,7 @@ describe('[Users]', () => {
 
 			it('should reject registration with an invalid secret when registration is limited to a secret URL', async () => {
 				const username = `invalidSecret_${Date.now()}`;
-				const email = `${username}@rocket.chat`;
+				const email = `${username}@riqtit`;
 
 				await request
 					.post(api('users.register'))
@@ -1180,7 +1180,7 @@ describe('[Users]', () => {
 
 			it('should register a user with a valid secret when registration is limited to a secret URL', async () => {
 				const username = `validSecret_${Date.now()}`;
-				const email = `${username}@rocket.chat`;
+				const email = `${username}@riqtit`;
 
 				await request
 					.post(api('users.register'))
@@ -1216,7 +1216,7 @@ describe('[Users]', () => {
 				await updateSetting('Accounts_ManuallyApproveNewUsers', true);
 
 				const username = `manualApproval_${Date.now()}`;
-				const email = `${username}@rocket.chat`;
+				const email = `${username}@riqtit`;
 				const reason = 'I need access to the workspace';
 
 				await request
@@ -1254,7 +1254,7 @@ describe('[Users]', () => {
 			});
 
 			it('should reject registration when the email domain is not allowed', async () => {
-				await updateSetting('Accounts_AllowedDomainsList', 'rocket.chat');
+				await updateSetting('Accounts_AllowedDomainsList', 'riqtit');
 
 				const username = `invalidDomain_${Date.now()}`;
 				const email = `${username}@example.com`;
@@ -1279,10 +1279,10 @@ describe('[Users]', () => {
 			});
 
 			it('should register a user when the email domain is allowed', async () => {
-				await updateSetting('Accounts_AllowedDomainsList', 'rocket.chat');
+				await updateSetting('Accounts_AllowedDomainsList', 'riqtit');
 
 				const username = `validDomain_${Date.now()}`;
-				const email = `${username}@rocket.chat`;
+				const email = `${username}@riqtit`;
 
 				await request
 					.post(api('users.register'))
@@ -1316,7 +1316,7 @@ describe('[Users]', () => {
 
 			it('should reject registration when a required custom field is empty', async () => {
 				const username = `missingCustomField_${Date.now()}`;
-				const email = `${username}@rocket.chat`;
+				const email = `${username}@riqtit`;
 
 				await request
 					.post(api('users.register'))
@@ -1344,7 +1344,7 @@ describe('[Users]', () => {
 
 			it('should save valid custom fields when registering a user', async () => {
 				const username = `validCustomField_${Date.now()}`;
-				const email = `${username}@rocket.chat`;
+				const email = `${username}@riqtit`;
 
 				await request
 					.post(api('users.register'))
@@ -1483,7 +1483,7 @@ describe('[Users]', () => {
 
 		it('should return phones information for a user with multiple phone numbers', async () => {
 			const username = `phones_info_${Date.now()}`;
-			const email = `${username}@rocket.chat`;
+			const email = `${username}@riqtit`;
 
 			const createResponse = await request
 				.post(api('users.create'))
@@ -1923,7 +1923,7 @@ describe('[Users]', () => {
 				expect(res.body).to.have.property('success', true);
 				expect(res.body).to.have.property('full', true);
 
-				const user = (res.body.users as IUser[]).find((user) => user.username === 'rocket.cat');
+				const user = (res.body.users as IUser[]).find((user) => user.username === 'riqtit.bot');
 
 				expect(user).to.have.all.keys('_id', 'avatarETag', 'username', 'name', 'status', 'utcOffset');
 			});
@@ -1944,7 +1944,7 @@ describe('[Users]', () => {
 			it('should return presence for a single id', async () => {
 				const res = await request
 					.get(api('users.presence'))
-					.query({ ids: 'rocket.cat' })
+					.query({ ids: 'riqtit.bot' })
 					.set(credentials)
 					.expect('Content-Type', 'application/json')
 					.expect(200);
@@ -1952,35 +1952,35 @@ describe('[Users]', () => {
 				expect(res.body).to.have.property('success', true);
 				expect(res.body).to.have.property('full', false);
 				expect(res.body).to.have.property('users').that.is.an('array').with.lengthOf(1);
-				expect(res.body.users[0]).to.have.property('_id', 'rocket.cat');
+				expect(res.body.users[0]).to.have.property('_id', 'riqtit.bot');
 			});
 
 			it('should correctly parse comma-separated ids and not return an empty result', async () => {
 				const res = await request
 					.get(api('users.presence'))
-					.query({ ids: `rocket.cat,${credentials['X-User-Id']}` })
+					.query({ ids: `riqtit.bot,${credentials['X-User-Id']}` })
 					.set(credentials)
 					.expect('Content-Type', 'application/json')
 					.expect(200);
 
 				expect(res.body).to.have.property('success', true);
 				expect(res.body).to.have.property('full', false);
-				// only rocket.cat is guaranteed to be online; admin may be offline
-				expect(res.body.users.map((u: IUser) => u._id)).to.include('rocket.cat');
+				// only riqtit.bot is guaranteed to be online; admin may be offline
+				expect(res.body.users.map((u: IUser) => u._id)).to.include('riqtit.bot');
 			});
 
 			it('should return presence for repeated ids params', async () => {
 				const res = await request
 					.get(api('users.presence'))
-					.query(`ids=rocket.cat&ids=${credentials['X-User-Id']}`)
+					.query(`ids=riqtit.bot&ids=${credentials['X-User-Id']}`)
 					.set(credentials)
 					.expect('Content-Type', 'application/json')
 					.expect(200);
 
 				expect(res.body).to.have.property('success', true);
 				expect(res.body).to.have.property('full', false);
-				// only rocket.cat is guaranteed to be online; admin may be offline
-				expect(res.body.users.map((u: IUser) => u._id)).to.include('rocket.cat');
+				// only riqtit.bot is guaranteed to be online; admin may be offline
+				expect(res.body.users.map((u: IUser) => u._id)).to.include('riqtit.bot');
 			});
 
 			it('should return full list of online users for more than 10 minutes in the past', (_t, done) => {
@@ -1997,7 +1997,7 @@ describe('[Users]', () => {
 						expect(res.body).to.have.property('success', true);
 						expect(res.body).to.have.property('full', true);
 
-						const user = (res.body.users as IUser[]).find((user) => user.username === 'rocket.cat');
+						const user = (res.body.users as IUser[]).find((user) => user.username === 'riqtit.bot');
 
 						expect(user).to.have.all.keys('_id', 'avatarETag', 'username', 'name', 'status', 'utcOffset');
 					})
@@ -3120,8 +3120,8 @@ describe('[Users]', () => {
 				.post(api('users.update'))
 				.set(credentials)
 				.send({
-					userId: 'rocket.cat',
-					data: { email: 'nouser@rocket.cat' },
+					userId: 'riqtit.bot',
+					data: { email: 'nouser@riqtit.bot' },
 				})
 				.expect('Content-Type', 'application/json')
 				.expect(200);
@@ -3202,7 +3202,7 @@ describe('[Users]', () => {
 			await retry('wait for the user.changed audit event', async () => {
 				const event = await withDatabase((db) =>
 					db
-						.collection('rocketchat_server_events')
+						.collection('riqtit_server_events')
 						.findOne({ t: 'user.changed', data: { $elemMatch: { 'key': 'operation', 'value.$set.username': username } } }),
 				);
 				expect(event).to.not.be.null;
@@ -4537,7 +4537,7 @@ describe('[Users]', () => {
 
 		it('should return an error when the user try to update info of another user and does not have the necessary permission', (_t, done) => {
 			const userPreferences = {
-				userId: 'rocket.cat',
+				userId: 'riqtit.bot',
 				data: {
 					...preferences.data,
 				},
@@ -4584,7 +4584,7 @@ describe('[Users]', () => {
 		});
 		it('should set some preferences of another user successfully', (_t, done) => {
 			const userPreferences = {
-				userId: 'rocket.cat',
+				userId: 'riqtit.bot',
 				data: {
 					...preferences.data,
 				},
@@ -4599,7 +4599,7 @@ describe('[Users]', () => {
 					.expect((res) => {
 						expect(res.body.user).to.have.property('settings');
 						expect(res.body.user.settings).to.have.property('preferences');
-						expect(res.body.user._id).to.be.equal('rocket.cat');
+						expect(res.body.user._id).to.be.equal('riqtit.bot');
 						expect(res.body).to.have.property('success', true);
 					})
 					.end(done);
@@ -6314,13 +6314,13 @@ describe('[Users]', () => {
 		it('should return other user status', async () => {
 			const res = await request
 				.get(api('users.getStatus'))
-				.query({ userId: 'rocket.cat' })
+				.query({ userId: 'riqtit.bot' })
 				.set(credentials)
 				.expect('Content-Type', 'application/json')
 				.expect(200);
 
 			expect(res.body).to.have.property('success', true);
-			expect(res.body).to.have.property('_id', 'rocket.cat');
+			expect(res.body).to.have.property('_id', 'riqtit.bot');
 			expect(res.body).to.have.property('status');
 		});
 
@@ -7087,7 +7087,7 @@ describe('[Users]', () => {
 			await request
 				.post(api('users.sendWelcomeEmail'))
 				.set(credentials)
-				.send({ email: 'fake_user32132131231@rocket.chat' })
+				.send({ email: 'fake_user32132131231@riqtit.chat' })
 				.expect('Content-Type', 'application/json')
 				.expect(400)
 				.expect((res) => {
@@ -7392,7 +7392,7 @@ describe('[Users]', () => {
 		const insertChallenge = async (challenge: Record<string, unknown>) => {
 			const challengeId = `send-${Date.now()}-${Math.random()}`;
 			await withDatabase((db) =>
-				db.collection('rocketchat_two_factor_challenges').insertOne({
+				db.collection('riqtit_two_factor_challenges').insertOne({
 					_id: challengeId,
 					userId: user._id,
 					method: 'email',
@@ -7447,7 +7447,7 @@ describe('[Users]', () => {
 	describe('[/twoFactorChallenges.verifyChallenge]', () => {
 		const insertChallenge = (challenge: Record<string, unknown>) =>
 			withDatabase((db) =>
-				db.collection('rocketchat_two_factor_challenges').insertOne({
+				db.collection('riqtit_two_factor_challenges').insertOne({
 					userId: credentials['X-User-Id'],
 					method: 'email',
 					createdAt: new Date(),
@@ -7500,7 +7500,7 @@ describe('[Users]', () => {
 
 		describe('when a valid token is provided', () => {
 			let user: TestUser<IUser>;
-			const email = `verify.email.${Date.now()}@rocket.chat`;
+			const email = `verify.email.${Date.now()}@riqtit`;
 			const token = `valid-verification-token-${Date.now()}`;
 
 			before(async () => {

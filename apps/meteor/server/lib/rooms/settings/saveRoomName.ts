@@ -1,7 +1,7 @@
-import { Message, Room, ClientSafeError } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import { isRoomNativeFederated } from '@rocket.chat/core-typings';
-import { Integrations, Rooms, Subscriptions } from '@rocket.chat/models';
+import { Message, Room, ClientSafeError } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import { isRoomNativeFederated } from '@riqtit/core-typings';
+import { Integrations, Rooms, Subscriptions } from '@riqtit/models';
 import type { Document, UpdateResult } from 'mongodb';
 
 import { callbacks } from '../../callbacks';
@@ -24,7 +24,7 @@ const updateRoomName = async (rid: string, displayName: string, slugifiedRoomNam
 	// Check if the name is available
 	if (!(await checkUsernameAvailability(slugifiedRoomName, 'room'))) {
 		throw new ClientSafeError('error-duplicate-handle', `A room, team or user with name '${slugifiedRoomName}' already exists`, {
-			function: 'RocketChat.updateRoomName',
+			function: 'Riqtit.updateRoomName',
 			handle: slugifiedRoomName,
 		});
 	}
@@ -50,13 +50,13 @@ export async function saveRoomName(
 	const room = await Rooms.findOneById(rid);
 	if (!room) {
 		throw new ClientSafeError('error-invalid-room', 'Invalid room', {
-			function: 'RocketChat.saveRoomdisplayName',
+			function: 'Riqtit.saveRoomdisplayName',
 		});
 	}
 
 	if (roomCoordinator.getRoomDirectives(room.t).preventRenaming()) {
 		throw new ClientSafeError('error-not-allowed', 'Not allowed', {
-			function: 'RocketChat.saveRoomdisplayName',
+			function: 'Riqtit.saveRoomdisplayName',
 		});
 	}
 

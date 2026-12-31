@@ -1,5 +1,5 @@
-import type { IRole, IRoom, IUser } from '@rocket.chat/core-typings';
-import { Subscriptions, Users } from '@rocket.chat/models';
+import type { IRole, IRoom, IUser } from '@riqtit/core-typings';
+import { Subscriptions, Users } from '@riqtit/models';
 
 import { calculateRoomRolePriorityFromRoles } from '../../../lib/roles/calculateRoomRolePriorityFromRoles';
 

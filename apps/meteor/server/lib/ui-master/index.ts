@@ -1,6 +1,6 @@
-import type { ISettingColor } from '@rocket.chat/core-typings';
-import { Settings } from '@rocket.chat/models';
-import { escapeHTML } from '@rocket.chat/tools';
+import type { ISettingColor } from '@riqtit/core-typings';
+import { Settings } from '@riqtit/models';
+import { escapeHTML } from '@riqtit/tools';
 
 import { injectIntoBody, injectIntoHead } from './inject';
 import { getMessageMaxParseLength } from '../../../lib/getMessageMaxParseLength';
@@ -120,7 +120,7 @@ const escapedMessageMaxParseLength = escapeHTML(String(getMessageMaxParseLength(
 injectIntoHead('MESSAGE_MAX_PARSE_LENGTH', `<meta name="rc-message-parser-max-length" content="${escapedMessageMaxParseLength}" />`);
 
 const renderDynamicCssList = withDebouncing({ wait: 500 })(async () => {
-	// const variables = RocketChat.models.Settings.findOne({_id:'theme-custom-variables'}, {fields: { value: 1}});
+	// const variables = Riqtit.models.Settings.findOne({_id:'theme-custom-variables'}, {fields: { value: 1}});
 	const colors = await Settings.find({ _id: /theme-color-rc/i }, { projection: { value: 1, editor: 1 } }).toArray();
 	const css = colors
 		.filter((color): color is ISettingColor => !!color?.value)

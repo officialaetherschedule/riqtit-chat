@@ -1,6 +1,6 @@
-import { api, Authorization, ClientSafeError } from '@rocket.chat/core-services';
-import type { IRole, IUserInRole, RocketChatRecordDeleted } from '@rocket.chat/core-typings';
-import { Roles, Users } from '@rocket.chat/models';
+import { api, Authorization, ClientSafeError } from '@riqtit/core-services';
+import type { IRole, IUserInRole, RiqtitRecordDeleted } from '@riqtit/core-typings';
+import { Roles, Users } from '@riqtit/models';
 import {
 	ajv,
 	ajvQuery,
@@ -11,7 +11,7 @@ import {
 	validateBadRequestErrorResponse,
 	validateForbiddenErrorResponse,
 	validateUnauthorizedErrorResponse,
-} from '@rocket.chat/rest-typings';
+} from '@riqtit/rest-typings';
 
 import { getUsersInRolePaginated } from '../../lib/authorization/getUsersInRole';
 import { hasPermissionAsync } from '../../lib/authorization/hasPermission';
@@ -75,7 +75,7 @@ const rolesRoutes = API.v1
 			authRequired: true,
 			query: rolesSyncQuerySchema,
 			response: {
-				200: ajv.compile<{ roles: { update: IRole[]; remove: RocketChatRecordDeleted<IRole>[] } }>({
+				200: ajv.compile<{ roles: { update: IRole[]; remove: RiqtitRecordDeleted<IRole>[] } }>({
 					type: 'object',
 					properties: {
 						roles: {
@@ -363,7 +363,7 @@ const rolesRoutes = API.v1
 
 type RolesEndpoints = ExtractRoutesFromAPI<typeof rolesRoutes>;
 
-declare module '@rocket.chat/rest-typings' {
+declare module '@riqtit/rest-typings' {
 	// oxlint-disable-next-line @typescript-eslint/no-empty-interface
 	interface Endpoints extends RolesEndpoints {}
 }

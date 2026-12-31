@@ -1,9 +1,9 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { Emitter } from '@rocket.chat/emitter';
-import { useLocalStorage } from '@rocket.chat/fuselage-hooks';
-import { createPredicateFromFilter } from '@rocket.chat/mongo-adapter';
-import type { FindOptions, SubscriptionWithRoom } from '@rocket.chat/ui-contexts';
-import { UserContext, useRouteParameter, useSearchParameter } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import { Emitter } from '@riqtit/emitter';
+import { useLocalStorage } from '@riqtit/fuselage-hooks';
+import { createPredicateFromFilter } from '@riqtit/mongo-adapter';
+import type { FindOptions, SubscriptionWithRoom } from '@riqtit/ui-contexts';
+import { UserContext, useRouteParameter, useSearchParameter } from '@riqtit/ui-contexts';
 import { useQueryClient } from '@tanstack/react-query';
 import type { Filter, ObjectId } from 'mongodb';
 import type { ContextType, ReactNode } from 'react';

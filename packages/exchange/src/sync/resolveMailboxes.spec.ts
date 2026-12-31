@@ -2,7 +2,7 @@ import { iterateMailboxCandidates, resolveMailbox } from './resolveMailboxes';
 
 const findActive = jest.fn();
 
-jest.mock('@rocket.chat/models', () => ({ Users: { findActive: (...args: unknown[]) => findActive(...args) } }));
+jest.mock('@riqtit/models', () => ({ Users: { findActive: (...args: unknown[]) => findActive(...args) } }));
 
 describe('resolveMailbox', () => {
 	it('takes the first verified email', () => {

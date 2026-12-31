@@ -1,6 +1,6 @@
-import type { ILivechatBusinessHour, RocketChatRecordDeleted } from '@rocket.chat/core-typings';
-import { LivechatBusinessHourTypes } from '@rocket.chat/core-typings';
-import type { ILivechatBusinessHoursModel, DocumentWithProjection, FindOptionsWithProjection } from '@rocket.chat/model-typings';
+import type { ILivechatBusinessHour, RiqtitRecordDeleted } from '@riqtit/core-typings';
+import { LivechatBusinessHourTypes } from '@riqtit/core-typings';
+import type { ILivechatBusinessHoursModel, DocumentWithProjection, FindOptionsWithProjection } from '@riqtit/model-typings';
 import type { Collection, Db, Document } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';
@@ -16,7 +16,7 @@ export interface IWorkHoursCronJobsWrapper {
 }
 
 export class LivechatBusinessHoursRaw extends BaseRaw<ILivechatBusinessHour> implements ILivechatBusinessHoursModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<ILivechatBusinessHour>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<ILivechatBusinessHour>>) {
 		super(db, 'livechat_business_hours', trash);
 	}
 

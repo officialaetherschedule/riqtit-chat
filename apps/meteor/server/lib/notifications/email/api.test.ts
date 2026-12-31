@@ -1,6 +1,6 @@
 import { afterEach, before, beforeEach, describe, it } from 'node:test';
 
-import { mockModel } from '@rocket.chat/models/testing';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
@@ -8,7 +8,7 @@ import sinon from 'sinon';
 import { replaceVariables } from './replaceVariables';
 
 const initialSettings: Record<string, unknown> = {
-	Site_Name: 'Rocket Team',
+	Site_Name: 'Riqtit Team',
 	Site_Url: 'https://chat.example.com',
 	Email_Header: '<header>[Site_Name]</header>',
 	Email_Footer: '<footer>bye</footer>',
@@ -43,7 +43,7 @@ const Mailer = proxyquire.noCallThru().load('./api', {
 	'../../../settings': { settings: settingsMock },
 	'../../i18n': { i18n: { t: (key: string) => `t:${key}` } },
 	'./transport': { sendMail },
-	'@rocket.chat/apps': { 'Apps': { self: { triggerEvent } }, '@noCallThru': false },
+	'@riqtit/apps': { 'Apps': { self: { triggerEvent } }, '@noCallThru': false },
 });
 
 const deliveredEmail = async () => {
@@ -116,7 +116,7 @@ describe('Mailer-API', () => {
 });
 
 describe('Mailer API', () => {
-	const email = { to: 'ana@example.com', from: 'rocket@example.com', subject: 'Hello' };
+	const email = { to: 'ana@example.com', from: 'riqtit@example.com', subject: 'Hello' };
 
 	before(() => {
 		mockModel('Settings', { incrementValueById });
@@ -150,7 +150,7 @@ describe('Mailer API', () => {
 		const sent = await deliveredEmail();
 		expect(sent.subject).to.equal('t:Welcome Ana');
 		expect(sent.html).to.include('<p>Lee at https://chat.example.com</p>');
-		expect(sent.text).to.equal('Ana Lee at Rocket Team');
+		expect(sent.text).to.equal('Ana Lee at Riqtit Team');
 	});
 
 	it('should escape the substituted values in the HTML and keep the room path', async () => {
@@ -199,7 +199,7 @@ describe('Mailer API', () => {
 	it('should wrap the HTML with the header and footer', async () => {
 		await Mailer.send({ ...email, html: '<p>Body</p>' });
 
-		expect((await deliveredEmail()).html).to.match(/<header>Rocket Team<\/header>.*<p>Body<\/p>.*<footer>bye<\/footer>/s);
+		expect((await deliveredEmail()).html).to.match(/<header>Riqtit Team<\/header>.*<p>Body<\/p>.*<footer>bye<\/footer>/s);
 	});
 
 	it('should rewrap a template with the new header once Email_Header changes', async (t) => {
@@ -214,7 +214,7 @@ describe('Mailer API', () => {
 		const first = nextWrap();
 		Mailer.getTemplateWrapped('Test_Template', (html: string) => deliver(html));
 		expect(await first)
-			.to.include('<header>Rocket Team</header>')
+			.to.include('<header>Riqtit Team</header>')
 			.and.include('<p>Join us</p>');
 
 		const second = nextWrap();
@@ -252,6 +252,6 @@ describe('Mailer API', () => {
 
 	it('should throw the defined error for an invalid sender address', () => {
 		expect(() => Mailer.checkAddressFormatAndThrow('not-an-address', 'sendTest')).to.throw('Invalid from address');
-		expect(() => Mailer.checkAddressFormatAndThrow('rocket@example.com', 'sendTest')).to.not.throw();
+		expect(() => Mailer.checkAddressFormatAndThrow('riqtit@example.com', 'sendTest')).to.not.throw();
 	});
 });

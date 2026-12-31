@@ -1,5 +1,5 @@
-import { Users } from '@rocket.chat/models';
-import { isLivechatAnalyticsAgentOverviewProps, isLivechatAnalyticsOverviewProps } from '@rocket.chat/rest-typings';
+import { Users } from '@riqtit/models';
+import { isLivechatAnalyticsAgentOverviewProps, isLivechatAnalyticsOverviewProps } from '@riqtit/rest-typings';
 
 import { API } from '../..';
 import { getAgentOverviewDataCached, getAnalyticsOverviewDataCached } from '../../../lib/omnichannel/AnalyticsTyped';

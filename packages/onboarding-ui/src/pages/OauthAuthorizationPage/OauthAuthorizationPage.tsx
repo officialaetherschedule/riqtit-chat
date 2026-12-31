@@ -1,6 +1,6 @@
-import { Box, Button } from '@rocket.chat/fuselage';
-import colors from '@rocket.chat/fuselage-tokens/dist/colors.json';
-import { VerticalWizardLayout, VerticalWizardLayoutTitle, VerticalWizardLayoutForm } from '@rocket.chat/layout';
+import { Box, Button } from '@riqtit/fuselage';
+import colors from '@riqtit/fuselage-tokens/dist/colors.json';
+import { VerticalWizardLayout, VerticalWizardLayoutTitle, VerticalWizardLayoutForm } from '@riqtit/layout';
 import { Trans, useTranslation } from 'react-i18next';
 
 export type OauthAuthorizationPageProps = {
@@ -37,7 +37,7 @@ const OauthAuthorizationPage = ({ clientName, onClickAuthorizeOAuth, error }: Oa
 							<Trans i18nKey='page.oauthAuthorizationPage.allowLogin' values={{ name: clientName }}>
 								Do you wish to allow
 								<strong>{clientName}</strong>
-								to login with your Rocket.Chat Cloud Account?
+								to login with your Riqtit Cloud Account?
 							</Trans>
 
 							<Box marginBlockStart={24}>

@@ -8,7 +8,7 @@ import {
 	ModalContent,
 	ModalFooter,
 	ModalFooterControllers,
-} from '@rocket.chat/fuselage';
+} from '@riqtit/fuselage';
 import {
 	TextInput,
 	TextAreaInput,
@@ -18,7 +18,7 @@ import {
 	FieldLabel,
 	FieldGroup,
 	FieldDescription,
-} from '@rocket.chat/fuselage-forms';
+} from '@riqtit/fuselage-forms';
 import { memo, useCallback, useId } from 'react';
 import { Controller, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

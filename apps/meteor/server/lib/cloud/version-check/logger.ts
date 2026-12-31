@@ -1,3 +1,3 @@
-import { Logger } from '@rocket.chat/logger';
+import { Logger } from '@riqtit/logger';
 
 export default new Logger('VersionCheck');

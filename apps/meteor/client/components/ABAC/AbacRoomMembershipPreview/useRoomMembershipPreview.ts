@@ -1,5 +1,5 @@
-import type { AbacMembershipGroup } from '@rocket.chat/core-typings';
-import { useUserId } from '@rocket.chat/ui-contexts';
+import type { AbacMembershipGroup } from '@riqtit/core-typings';
+import { useUserId } from '@riqtit/ui-contexts';
 import { useEffect, useMemo } from 'react';
 
 import { useRoomMembershipPreviewPages } from './useRoomMembershipPreviewPages';

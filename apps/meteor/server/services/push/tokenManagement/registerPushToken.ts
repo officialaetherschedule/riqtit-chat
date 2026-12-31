@@ -1,5 +1,5 @@
-import type { IPushToken, Optional } from '@rocket.chat/core-typings';
-import { PushToken } from '@rocket.chat/models';
+import type { IPushToken, Optional } from '@riqtit/core-typings';
+import { PushToken } from '@riqtit/models';
 
 import { findDocumentToUpdate } from './findDocumentToUpdate';
 import { logger } from '../logger';

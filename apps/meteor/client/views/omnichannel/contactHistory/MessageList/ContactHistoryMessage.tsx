@@ -1,4 +1,4 @@
-import { isQuoteAttachment, type IMessage, type MessageAttachment } from '@rocket.chat/core-typings';
+import { isQuoteAttachment, type IMessage, type MessageAttachment } from '@riqtit/core-typings';
 import {
 	Message as MessageTemplate,
 	MessageLeftContainer,
@@ -15,10 +15,10 @@ import {
 	MessageSystemBody,
 	MessageSystemTimestamp,
 	Bubble,
-} from '@rocket.chat/fuselage';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
-import { useFormatTime, useUserDisplayName } from '@rocket.chat/ui-client';
-import { useUserCard } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { UserAvatar } from '@riqtit/ui-avatar';
+import { useFormatTime, useUserDisplayName } from '@riqtit/ui-client';
+import { useUserCard } from '@riqtit/ui-contexts';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';
 

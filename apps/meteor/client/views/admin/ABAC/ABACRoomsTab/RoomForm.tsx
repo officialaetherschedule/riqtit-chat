@@ -1,5 +1,5 @@
-import { Callout, Field, FieldLabel, FieldRow, FieldError, ButtonGroup, Button } from '@rocket.chat/fuselage';
-import { ContextualbarFooter, ContextualbarScrollableContent } from '@rocket.chat/ui-client';
+import { Callout, Field, FieldLabel, FieldRow, FieldError, ButtonGroup, Button } from '@riqtit/fuselage';
+import { ContextualbarFooter, ContextualbarScrollableContent } from '@riqtit/ui-client';
 import type { Dispatch, SetStateAction } from 'react';
 import { useId } from 'react';
 import { Controller, useFieldArray, useFormContext } from 'react-hook-form';

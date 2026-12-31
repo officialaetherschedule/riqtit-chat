@@ -2,7 +2,7 @@ import { viewSubmitAnswer, withDefaultCloseTarget } from './interactionResponses
 
 const mockFindOneByIdForUser = jest.fn();
 
-jest.mock('@rocket.chat/models', () => ({
+jest.mock('@riqtit/models', () => ({
 	UiKitViews: { findOneByIdForUser: (...args: unknown[]) => mockFindOneByIdForUser(...args) },
 }));
 

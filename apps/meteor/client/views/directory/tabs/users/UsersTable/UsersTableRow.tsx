@@ -1,7 +1,7 @@
-import type { IDirectoryUserResult, IUser, Serialized } from '@rocket.chat/core-typings';
-import { Box, FlexContainer, FlexItem, Text } from '@rocket.chat/fuselage';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
-import { GenericTableRow, GenericTableCell } from '@rocket.chat/ui-client';
+import type { IDirectoryUserResult, IUser, Serialized } from '@riqtit/core-typings';
+import { Box, FlexContainer, FlexItem, Text } from '@riqtit/fuselage';
+import { UserAvatar } from '@riqtit/ui-avatar';
+import { GenericTableRow, GenericTableCell } from '@riqtit/ui-client';
 import type { KeyboardEvent, MouseEvent } from 'react';
 
 import MarkdownText from '../../../../../components/MarkdownText';

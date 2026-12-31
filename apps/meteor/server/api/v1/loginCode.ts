@@ -1,5 +1,5 @@
-import { LoginCodes } from '@rocket.chat/models';
-import { ajv, validateBadRequestErrorResponse, validateUnauthorizedErrorResponse } from '@rocket.chat/rest-typings';
+import { LoginCodes } from '@riqtit/models';
+import { ajv, validateBadRequestErrorResponse, validateUnauthorizedErrorResponse } from '@riqtit/rest-typings';
 import type { JSONSchemaType } from 'ajv';
 
 import { issueLoginToken } from '../../lib/auth/issueLoginToken';
@@ -64,7 +64,7 @@ const loginCodeEndpoints = API.v1.post(
 
 type LoginCodeEndpoints = ExtractRoutesFromAPI<typeof loginCodeEndpoints>;
 
-declare module '@rocket.chat/rest-typings' {
+declare module '@riqtit/rest-typings' {
 	// oxlint-disable-next-line @typescript-eslint/no-empty-interface
 	interface Endpoints extends LoginCodeEndpoints {}
 }

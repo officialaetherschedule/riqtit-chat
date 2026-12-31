@@ -1,8 +1,8 @@
-import type { IMessage as IAppsMessage } from '@rocket.chat/apps-engine/definition/messages';
-import type { AppInterface } from '@rocket.chat/apps-engine/definition/metadata';
-import type { IRoom as IAppsRoom } from '@rocket.chat/apps-engine/definition/rooms';
-import type { UIKitIncomingInteraction } from '@rocket.chat/apps-engine/definition/uikit';
-import type { ILivechatDepartment, ILivechatVisitor, IMessage, IOmnichannelRoom, IRoom, IUser } from '@rocket.chat/core-typings';
+import type { IMessage as IAppsMessage } from '@riqtit/apps-engine/definition/messages';
+import type { AppInterface } from '@riqtit/apps-engine/definition/metadata';
+import type { IRoom as IAppsRoom } from '@riqtit/apps-engine/definition/rooms';
+import type { UIKitIncomingInteraction } from '@riqtit/apps-engine/definition/uikit';
+import type { ILivechatDepartment, ILivechatVisitor, IMessage, IOmnichannelRoom, IRoom, IUser } from '@riqtit/core-typings';
 
 import type { AppEvents } from '../../AppsEngine';
 

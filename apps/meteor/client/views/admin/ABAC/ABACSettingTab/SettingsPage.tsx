@@ -1,6 +1,6 @@
-import { Accordion, AccordionItem, Box, Callout, FieldGroup } from '@rocket.chat/fuselage';
-import { ExternalLink, links, useHasLicenseModule } from '@rocket.chat/ui-client';
-import { useSetting } from '@rocket.chat/ui-contexts';
+import { Accordion, AccordionItem, Box, Callout, FieldGroup } from '@riqtit/fuselage';
+import { ExternalLink, links, useHasLicenseModule } from '@riqtit/ui-client';
+import { useSetting } from '@riqtit/ui-contexts';
 import { useTranslation, Trans } from 'react-i18next';
 
 import AbacEnabledToggle from './AbacEnabledToggle';

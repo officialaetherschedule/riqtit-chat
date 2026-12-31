@@ -4,9 +4,9 @@ const mockSaveView = jest.fn();
 const mockFindOneByIdForUser = jest.fn();
 const mockFindOneByExternalIdForUser = jest.fn();
 
-jest.mock('@rocket.chat/logger', () => ({ Logger: jest.fn(() => ({ debug: jest.fn(), error: jest.fn(), warn: jest.fn() })) }));
-jest.mock('@rocket.chat/random', () => ({ Random: { id: () => 'new-hash' } }));
-jest.mock('@rocket.chat/models', () => ({
+jest.mock('@riqtit/logger', () => ({ Logger: jest.fn(() => ({ debug: jest.fn(), error: jest.fn(), warn: jest.fn() })) }));
+jest.mock('@riqtit/random', () => ({ Random: { id: () => 'new-hash' } }));
+jest.mock('@riqtit/models', () => ({
 	UiKitViews: {
 		saveView: (...args: unknown[]) => mockSaveView(...args),
 		findOneByIdForUser: (...args: unknown[]) => mockFindOneByIdForUser(...args),

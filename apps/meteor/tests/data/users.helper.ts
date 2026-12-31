@@ -1,6 +1,6 @@
-import type { Credentials } from '@rocket.chat/api-client';
-import type { IUser } from '@rocket.chat/core-typings';
-import { UserStatus } from '@rocket.chat/core-typings';
+import type { Credentials } from '@riqtit/api-client';
+import type { IUser } from '@riqtit/core-typings';
+import { UserStatus } from '@riqtit/core-typings';
 import supertest from 'supertest';
 import type { Response } from 'supertest';
 
@@ -25,9 +25,9 @@ export interface IRequestConfig {
  *
  * Sets up a new request instance and authenticates with the specified
  * domain, user, and password. This is essential for federation testing
- * where multiple Rocket.Chat instances need to be accessed.
+ * where multiple Riqtit instances need to be accessed.
  *
- * @param domain - The base URL of the Rocket.Chat instance
+ * @param domain - The base URL of the Riqtit instance
  * @param user - The username for authentication
  * @param password - The password for authentication
  * @returns Promise resolving to request configuration with credentials
@@ -61,7 +61,7 @@ export const createUser = <TUser extends IUser>(
 ) =>
 	new Promise<TestUser<TUser>>((resolve, reject) => {
 		const username = userData.username || `user.test.${Date.now()}.${Math.random()}`;
-		const email = userData.email || `${username}@rocket.chat`;
+		const email = userData.email || `${username}@riqtit`;
 		const requestInstance = config?.request || request;
 		const credentialsInstance = config?.credentials || credentials;
 

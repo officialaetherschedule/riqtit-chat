@@ -1,4 +1,4 @@
-import { LivechatRooms, Messages } from '@rocket.chat/models';
+import { LivechatRooms, Messages } from '@riqtit/models';
 
 import { settings } from '../../../settings';
 

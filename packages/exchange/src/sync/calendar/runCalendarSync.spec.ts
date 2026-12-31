@@ -15,7 +15,7 @@ const acquireLease = jest.fn();
 const releaseLease = jest.fn();
 const findOneUserById = jest.fn();
 
-jest.mock('@rocket.chat/models', () => ({
+jest.mock('@riqtit/models', () => ({
 	ExchangeSyncLease: {
 		acquireLease: (...args: unknown[]) => acquireLease(...args),
 		releaseLease: (...args: unknown[]) => releaseLease(...args),

@@ -1,7 +1,7 @@
-import type { IRole, IRoom, IUserInRole } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { GenericModal } from '@rocket.chat/ui-client';
-import { useSetModal, useToastMessageDispatch, useEndpoint } from '@rocket.chat/ui-contexts';
+import type { IRole, IRoom, IUserInRole } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { GenericModal } from '@riqtit/ui-client';
+import { useSetModal, useToastMessageDispatch, useEndpoint } from '@riqtit/ui-contexts';
 import { useQueryClient } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 

@@ -1,4 +1,4 @@
-import type { IImportRecord } from '@rocket.chat/core-typings';
+import type { IImportRecord } from '@riqtit/core-typings';
 
 export type ImporterBeforeImportCallback = {
 	(data: IImportRecord): Promise<boolean>;

@@ -1,4 +1,4 @@
-import { FieldHint as FieldHintComponent } from '@rocket.chat/fuselage';
+import { FieldHint as FieldHintComponent } from '@riqtit/fuselage';
 import type { ReactNode, ComponentProps } from 'react';
 
 import { useFieldDescriptorId } from './FieldContext';

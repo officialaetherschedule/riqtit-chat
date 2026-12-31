@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IMessage, IUser, AtLeast } from '@rocket.chat/core-typings';
-import { Messages, Users } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IMessage, IUser, AtLeast } from '@riqtit/core-typings';
+import { Messages, Users } from '@riqtit/models';
 import moment from 'moment';
 
 import { canSendMessageAsync } from '../../lib/authorization/canSendMessage';

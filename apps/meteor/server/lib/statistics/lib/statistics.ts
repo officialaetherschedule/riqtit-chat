@@ -2,9 +2,9 @@ import { log } from 'console';
 import crypto from 'node:crypto';
 import os from 'node:os';
 
-import { Analytics, Team, VideoConf, Presence } from '@rocket.chat/core-services';
-import type { IStats, ISetting } from '@rocket.chat/core-typings';
-import { UserStatus } from '@rocket.chat/core-typings';
+import { Analytics, Team, VideoConf, Presence } from '@riqtit/core-services';
+import type { IStats, ISetting } from '@riqtit/core-typings';
+import { UserStatus } from '@riqtit/core-typings';
 import { License } from '../../../ee-stubs/license';
 import {
 	NotificationQueue,
@@ -28,7 +28,7 @@ import {
 	Users,
 	LivechatRooms,
 	AbacAttributes,
-} from '@rocket.chat/models';
+} from '@riqtit/models';
 import moment from 'moment';
 
 import { getAppsStatistics } from './getAppsStatistics';
@@ -36,10 +36,10 @@ import { getContactVerificationStatistics } from './getContactVerificationStatis
 import { getStatistics as getEnterpriseStatistics } from './getEEStatistics';
 import { getImporterStatistics } from './getImporterStatistics';
 import { getServicesStatistics } from './getServicesStatistics';
-import { Info } from '../../../../rocketchat.info';
+import { Info } from '../../../../riqtit.info';
 import { readSecondaryPreferred } from '../../../database/readSecondaryPreferred';
 import { db } from '../../../database/utils';
-import { getMatrixFederationStatistics } from '../../../services/federation/infrastructure/rocket-chat/adapters/Statistics';
+import { getMatrixFederationStatistics } from '../../../services/federation/infrastructure/riqtit/adapters/Statistics';
 import { settings } from '../../../settings';
 import { isRunningMs } from '../../isRunningMs';
 import { getControl } from '../../migrations';

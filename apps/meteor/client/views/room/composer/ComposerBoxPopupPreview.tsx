@@ -1,7 +1,7 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box, Item, ItemContent, ItemGroupHeader, ItemGroupTitle, ItemTitle, PopoverSurface, Skeleton } from '@rocket.chat/fuselage';
-import { Random } from '@rocket.chat/random';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import { css } from '@riqtit/css-in-js';
+import { Box, Item, ItemContent, ItemGroupHeader, ItemGroupTitle, ItemTitle, PopoverSurface, Skeleton } from '@riqtit/fuselage';
+import { Random } from '@riqtit/random';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import type { ForwardedRef, ReactNode } from 'react';
 import { forwardRef, useId, useImperativeHandle } from 'react';
 import { useTranslation } from 'react-i18next';

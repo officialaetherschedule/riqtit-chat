@@ -1,8 +1,8 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import type { Updater } from '@rocket.chat/models';
-import { Users } from '@rocket.chat/models';
-import { escapeHTML } from '@rocket.chat/tools';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import type { Updater } from '@riqtit/models';
+import { Users } from '@riqtit/models';
+import { escapeHTML } from '@riqtit/tools';
 import type { ClientSession } from 'mongodb';
 
 import { checkEmailAvailability } from './checkEmailAvailability';

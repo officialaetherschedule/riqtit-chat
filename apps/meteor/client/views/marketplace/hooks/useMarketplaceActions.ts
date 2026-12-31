@@ -1,4 +1,4 @@
-import type { App, AppPermission } from '@rocket.chat/core-typings';
+import type { App, AppPermission } from '@riqtit/core-typings';
 import { useMutation } from '@tanstack/react-query';
 
 import { useAppsOrchestration } from './useAppsOrchestration';

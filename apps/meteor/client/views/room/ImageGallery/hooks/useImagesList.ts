@@ -1,9 +1,9 @@
-import { Base64 } from '@rocket.chat/base64';
-import type { IRoom } from '@rocket.chat/core-typings';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import { Base64 } from '@riqtit/base64';
+import type { IRoom } from '@riqtit/core-typings';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useInfiniteQuery } from '@tanstack/react-query';
 
-import { e2e } from '../../../../lib/e2ee/rocketchat.e2e';
+import { e2e } from '../../../../lib/e2ee/riqtit.e2e';
 import { roomsQueryKeys } from '../../../../lib/queryKeys';
 
 export const useImagesList = ({ roomId, startingFromId }: { roomId: IRoom['_id']; startingFromId?: string }) => {

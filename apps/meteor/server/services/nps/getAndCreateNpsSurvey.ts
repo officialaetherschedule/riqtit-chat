@@ -1,7 +1,7 @@
-import { Banner } from '@rocket.chat/core-services';
-import type { IBanner, BannerPlatform } from '@rocket.chat/core-typings';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { Banner } from '@riqtit/core-services';
+import type { IBanner, BannerPlatform } from '@riqtit/core-typings';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
+import type * as UiKit from '@riqtit/ui-kit';
 
 import { getWorkspaceAccessToken } from '../../lib/cloud';
 import { SystemLogger } from '../../lib/logger/system';
@@ -53,11 +53,11 @@ export const getAndCreateNpsSurvey = async function getNpsSurvey(npsId: string) 
 			createdAt: new Date(surveyData.createdAt),
 			expireAt: new Date(surveyData.expireAt),
 			startAt: new Date(surveyData.startAt),
-			_updatedAt: new Date(), // Needed by the IRocketChatRecord interface
+			_updatedAt: new Date(), // Needed by the IRiqtitRecord interface
 			roles: surveyData.roles,
 			createdBy: {
-				_id: 'rocket.cat',
-				username: 'rocket.cat',
+				_id: 'riqtit.bot',
+				username: 'riqtit.bot',
 			},
 			view: surveyData.survey,
 			surface: 'banner',

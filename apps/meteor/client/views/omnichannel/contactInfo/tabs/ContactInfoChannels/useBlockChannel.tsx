@@ -1,6 +1,6 @@
-import type { ILivechatContactVisitorAssociation } from '@rocket.chat/core-typings';
-import { useHasLicenseModule } from '@rocket.chat/ui-client';
-import { useEndpoint, useSetModal, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import type { ILivechatContactVisitorAssociation } from '@riqtit/core-typings';
+import { useHasLicenseModule } from '@riqtit/ui-client';
+import { useEndpoint, useSetModal, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useQueryClient } from '@tanstack/react-query';
 import { useCallback } from 'react';
 import { useTranslation } from 'react-i18next';

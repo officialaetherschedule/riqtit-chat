@@ -1,4 +1,4 @@
-import { Button, ButtonGroup, Field, FieldLabel, FieldRow, InputBox, Select, TextInput } from '@rocket.chat/fuselage';
+import { Button, ButtonGroup, Field, FieldLabel, FieldRow, InputBox, Select, TextInput } from '@riqtit/fuselage';
 import {
 	ContextualbarHeader,
 	ContextualbarIcon,
@@ -8,8 +8,8 @@ import {
 	ContextualbarFooter,
 	ContextualbarDialog,
 	useHasLicenseModule,
-} from '@rocket.chat/ui-client';
-import { usePermission } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { usePermission } from '@riqtit/ui-contexts';
 import { format } from 'date-fns/format';
 import { useId } from 'react';
 import { Controller, useForm } from 'react-hook-form';

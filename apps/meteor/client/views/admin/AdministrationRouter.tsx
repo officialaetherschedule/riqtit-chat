@@ -1,5 +1,5 @@
-import { PageSkeleton } from '@rocket.chat/ui-client';
-import { useRouter } from '@rocket.chat/ui-contexts';
+import { PageSkeleton } from '@riqtit/ui-client';
+import { useRouter } from '@riqtit/ui-contexts';
 import type { ReactNode } from 'react';
 import { Suspense, useEffect } from 'react';
 
@@ -7,7 +7,7 @@ import AdministrationLayout from './AdministrationLayout';
 import { getAdminSidebarItems } from './sidebarItems';
 import { useExternalLink } from '../../hooks/useExternalLink';
 import type { Item, SidebarDivider, SidebarItem } from '../../lib/createSidebarItems';
-import { isGoRocketChatLink } from '../../lib/createSidebarItems';
+import { isGoRiqtitLink } from '../../lib/createSidebarItems';
 import SettingsProvider from '../../providers/SettingsProvider';
 
 const isSidebarDivider = (sidebarItem: SidebarItem): sidebarItem is SidebarDivider => {
@@ -39,7 +39,7 @@ const AdministrationRouter = ({ children }: AdministrationRouterProps) => {
 
 				const defaultRoutePath = getAdminSidebarItems().find(firstSidebarPage)?.href ?? '/admin/workspace';
 
-				if (isGoRocketChatLink(defaultRoutePath)) {
+				if (isGoRiqtitLink(defaultRoutePath)) {
 					openExternalLink(defaultRoutePath);
 					return;
 				}

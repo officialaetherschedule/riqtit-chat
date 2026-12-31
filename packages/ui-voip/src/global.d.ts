@@ -1,7 +1,7 @@
-import type { IRocketChatDesktop } from '@rocket.chat/desktop-api';
+import type { IRiqtitDesktop } from '@riqtit/desktop-api';
 
 declare global {
 	interface Window {
-		RocketChatDesktop?: IRocketChatDesktop;
+		RiqtitDesktop?: IRiqtitDesktop;
 	}
 }

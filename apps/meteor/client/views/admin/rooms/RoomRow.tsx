@@ -1,10 +1,10 @@
-import { isDiscussion } from '@rocket.chat/core-typings';
-import type { IRoom, RoomAdminFieldsType, Serialized } from '@rocket.chat/core-typings';
-import { Box, Icon, Text } from '@rocket.chat/fuselage';
-import { useMediaQuery } from '@rocket.chat/fuselage-hooks';
-import { RoomAvatar } from '@rocket.chat/ui-avatar';
-import { GenericTableCell, GenericTableRow } from '@rocket.chat/ui-client';
-import { useRouter } from '@rocket.chat/ui-contexts';
+import { isDiscussion } from '@riqtit/core-typings';
+import type { IRoom, RoomAdminFieldsType, Serialized } from '@riqtit/core-typings';
+import { Box, Icon, Text } from '@riqtit/fuselage';
+import { useMediaQuery } from '@riqtit/fuselage-hooks';
+import { RoomAvatar } from '@riqtit/ui-avatar';
+import { GenericTableCell, GenericTableRow } from '@riqtit/ui-client';
+import { useRouter } from '@riqtit/ui-contexts';
 import { useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 

@@ -1,8 +1,8 @@
-import { AppClientManager } from '@rocket.chat/apps/dist/client/AppClientManager';
-import type { AppsEngineUIHost } from '@rocket.chat/apps/dist/client/AppsEngineUIHost';
-import type { IPermission } from '@rocket.chat/apps-engine/definition/permissions/IPermission';
-import type { ISetting } from '@rocket.chat/apps-engine/definition/settings';
-import type { Serialized } from '@rocket.chat/core-typings';
+import { AppClientManager } from '@riqtit/apps/dist/client/AppClientManager';
+import type { AppsEngineUIHost } from '@riqtit/apps/dist/client/AppsEngineUIHost';
+import type { IPermission } from '@riqtit/apps-engine/definition/permissions/IPermission';
+import type { ISetting } from '@riqtit/apps-engine/definition/settings';
+import type { Serialized } from '@riqtit/core-typings';
 
 import { RealAppsEngineUIHost } from './RealAppsEngineUIHost';
 import type { IAppExternalURL } from '../../definitions/IAppExternalURL';

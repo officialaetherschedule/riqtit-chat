@@ -1,1 +1,1 @@
-import './RocketChat.ErrorHandler';
+import './Riqtit.ErrorHandler';

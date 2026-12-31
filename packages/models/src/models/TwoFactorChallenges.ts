@@ -1,7 +1,7 @@
 import { randomBytes } from 'crypto';
 
-import type { ITwoFactorChallenge } from '@rocket.chat/core-typings';
-import type { ITwoFactorChallengesModel, DocumentWithProjection, FindOptionsWithProjection } from '@rocket.chat/model-typings';
+import type { ITwoFactorChallenge } from '@riqtit/core-typings';
+import type { ITwoFactorChallengesModel, DocumentWithProjection, FindOptionsWithProjection } from '@riqtit/model-typings';
 import type { Db, IndexDescription, Document } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';

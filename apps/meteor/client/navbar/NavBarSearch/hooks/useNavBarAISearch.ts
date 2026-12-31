@@ -1,8 +1,8 @@
 import type { OverlayTriggerState } from '@react-stately/overlays';
-import { AI_LICENSE_MODULE, getAISearchButtonTooltip } from '@rocket.chat/ai-search';
-import type { NavBarSearchFormValues } from '@rocket.chat/ai-search';
-import { useHasLicenseModule } from '@rocket.chat/ui-client';
-import { useSetting } from '@rocket.chat/ui-contexts';
+import { AI_LICENSE_MODULE, getAISearchButtonTooltip } from '@riqtit/ai-search';
+import type { NavBarSearchFormValues } from '@riqtit/ai-search';
+import { useHasLicenseModule } from '@riqtit/ui-client';
+import { useSetting } from '@riqtit/ui-contexts';
 import { useCallback, useEffect, useState } from 'react';
 import type { UseFormSetFocus } from 'react-hook-form';
 import type { useTranslation } from 'react-i18next';

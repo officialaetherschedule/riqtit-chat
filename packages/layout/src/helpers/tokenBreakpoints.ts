@@ -1,4 +1,4 @@
-import breakpoints from '@rocket.chat/fuselage-tokens/dist/breakpoints.json';
+import breakpoints from '@riqtit/fuselage-tokens/dist/breakpoints.json';
 
 type BreakpointName = keyof typeof breakpoints;
 

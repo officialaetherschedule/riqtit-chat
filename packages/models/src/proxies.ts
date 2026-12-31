@@ -84,7 +84,7 @@ import type {
 	IAbacAttributesModel,
 	ITwoFactorChallengesModel,
 	ISamlUsedAssertionsModel,
-} from '@rocket.chat/model-typings';
+} from '@riqtit/model-typings';
 
 import { proxify } from './proxify';
 

@@ -1,4 +1,4 @@
-// Runs the Rocket.Chat server and the Vite client together. The browser only
+// Runs the Riqtit server and the Vite client together. The browser only
 // talks to Vite (PORT, default 3000), which serves the page Meteor renders with
 // its own client in it and proxies server routes to Meteor (METEOR_PORT, default 3100).
 // With RC_SERVER_URL set, only Vite starts and it proxies to that server instead.
@@ -40,7 +40,7 @@ const stopTree = (child) => {
 // dist are built; the local Meteor server still loads every package from dist.
 const buildFilters = remoteServerUrl
 	? [...distOnlyWorkspacePackages, ...publicAssetWorkspacePackages].map((name) => `--filter=${name}...`)
-	: ['--filter=@rocket.chat/meteor^...'];
+	: ['--filter=@riqtit/meteor^...'];
 const build = spawnSync('yarn', ['turbo', 'run', 'build', ...buildFilters], { cwd: workspaceRoot, stdio: 'inherit', shell: isWindows });
 if (build.status !== 0) {
 	process.exit(build.status ?? 1);

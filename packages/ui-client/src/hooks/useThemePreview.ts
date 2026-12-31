@@ -1,5 +1,5 @@
-import type { ThemePreference } from '@rocket.chat/core-typings';
-import { Emitter } from '@rocket.chat/emitter';
+import type { ThemePreference } from '@riqtit/core-typings';
+import { Emitter } from '@riqtit/emitter';
 import { useCallback, useEffect, useSyncExternalStore } from 'react';
 
 const ee = new Emitter<{ change: void }>();

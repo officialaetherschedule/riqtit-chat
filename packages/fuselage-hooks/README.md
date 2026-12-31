@@ -1,17 +1,17 @@
-# `@rocket.chat/fuselage-hooks`
+# `@riqtit/fuselage-hooks`
 
-> React hooks for Fuselage, Rocket.Chat's design system.
+> React hooks for Fuselage, Riqtit's design system.
 
-[![npm](https://img.shields.io/npm/v/@rocket.chat/fuselage-hooks?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/fuselage-hooks) [![downloads](https://img.shields.io/npm/dw/@rocket.chat/fuselage-hooks?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/fuselage-hooks)
+[![npm](https://img.shields.io/npm/v/@riqtit/fuselage-hooks?style=flat-square)](https://www.npmjs.com/package/@riqtit/fuselage-hooks) [![downloads](https://img.shields.io/npm/dw/@riqtit/fuselage-hooks?style=flat-square)](https://www.npmjs.com/package/@riqtit/fuselage-hooks)
 
-A collection of general-purpose React hooks used by [`@rocket.chat/fuselage`](https://www.npmjs.com/package/@rocket.chat/fuselage) and the Rocket.Chat web client. They cover debouncing, stable callbacks and refs, media queries and breakpoints, element size and visibility, web storage, clipboard access and anchored positioning.
+A collection of general-purpose React hooks used by [`@riqtit/fuselage`](https://www.npmjs.com/package/@riqtit/fuselage) and the Riqtit web client. They cover debouncing, stable callbacks and refs, media queries and breakpoints, element size and visibility, web storage, clipboard access and anchored positioning.
 
 The hooks do not depend on Fuselage components, so you can use them in any React app.
 
 ## Installation
 
 ```sh
-npm install @rocket.chat/fuselage-hooks react
+npm install @riqtit/fuselage-hooks react
 ```
 
 `react` is a peer dependency; the hooks need React 18 or later. The package ships CommonJS and ES module builds with TypeScript declarations.
@@ -21,7 +21,7 @@ npm install @rocket.chat/fuselage-hooks react
 ### Debounce a value
 
 ```tsx
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
 import { useEffect, useState } from 'react';
 
 function UserSearch({ onSearch }: { onSearch: (text: string) => void }) {
@@ -41,7 +41,7 @@ function UserSearch({ onSearch }: { onSearch: (text: string) => void }) {
 `useStableCallback` returns a function whose identity never changes but which always calls the latest version of `fn`. Use it for handlers that effects or memoized children depend on.
 
 ```tsx
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
 import { useEffect } from 'react';
 
 function useEscapeKey(onEscape: () => void) {
@@ -60,7 +60,7 @@ function useEscapeKey(onEscape: () => void) {
 ### Respond to the viewport
 
 ```tsx
-import { useBreakpoints, useMediaQuery, usePrefersReducedMotion } from '@rocket.chat/fuselage-hooks';
+import { useBreakpoints, useMediaQuery, usePrefersReducedMotion } from '@riqtit/fuselage-hooks';
 
 function useLayoutMode() {
 	const breakpoints = useBreakpoints(); // e.g. ['xs', 'sm', 'md']
@@ -75,12 +75,12 @@ function useLayoutMode() {
 }
 ```
 
-`useBreakpoints` reads the breakpoint names and widths from `@rocket.chat/fuselage-tokens` (`xs`, `sm`, `md`, `lg`, `xl`, `xxl`, `xxxl`) and returns the ones that currently match.
+`useBreakpoints` reads the breakpoint names and widths from `@riqtit/fuselage-tokens` (`xs`, `sm`, `md`, `lg`, `xl`, `xxl`, `xxxl`) and returns the ones that currently match.
 
 ### Merge refs
 
 ```tsx
-import { useMergedRefs } from '@rocket.chat/fuselage-hooks';
+import { useMergedRefs } from '@riqtit/fuselage-hooks';
 import { forwardRef, useRef, type ComponentProps } from 'react';
 
 const Input = forwardRef<HTMLInputElement, ComponentProps<'input'>>(function Input(props, ref) {
@@ -96,7 +96,7 @@ On React 19 you can drop `forwardRef` and read `ref` from the props instead.
 ### Persist state in web storage
 
 ```tsx
-import { useLocalStorage } from '@rocket.chat/fuselage-hooks';
+import { useLocalStorage } from '@riqtit/fuselage-hooks';
 
 function SidebarToggle() {
 	const [collapsed, setCollapsed] = useLocalStorage('sidebar-collapsed', false);
@@ -110,7 +110,7 @@ Values are stored as JSON under a prefixed key (`fuselage-localStorage-sidebar-c
 ### Copy to the clipboard
 
 ```tsx
-import { useClipboard } from '@rocket.chat/fuselage-hooks';
+import { useClipboard } from '@riqtit/fuselage-hooks';
 
 function CopyLink({ url }: { url: string }) {
 	const { copy, hasCopied } = useClipboard(url);
@@ -173,16 +173,16 @@ The package also exports the types used by these hooks, such as `UseClipboardPar
 
 ## Development
 
-This package lives in the [Rocket.Chat monorepo](https://github.com/RocketChat/Rocket.Chat/tree/develop/packages/fuselage-hooks). From the repository root:
+This package lives in the [Riqtit monorepo](https://github.com/officialaetherschedule/riqtit-chat/tree/develop/packages/fuselage-hooks). From the repository root:
 
 ```sh
-yarn workspace @rocket.chat/fuselage-hooks build
-yarn workspace @rocket.chat/fuselage-hooks testunit
-yarn workspace @rocket.chat/fuselage-hooks typecheck
-yarn workspace @rocket.chat/fuselage-hooks lint
-yarn workspace @rocket.chat/fuselage-hooks lint:fix
+yarn workspace @riqtit/fuselage-hooks build
+yarn workspace @riqtit/fuselage-hooks testunit
+yarn workspace @riqtit/fuselage-hooks typecheck
+yarn workspace @riqtit/fuselage-hooks lint
+yarn workspace @riqtit/fuselage-hooks lint:fix
 ```
 
 ## License
 
-MIT — see [LICENSE](https://github.com/RocketChat/Rocket.Chat/blob/develop/LICENSE).
+MIT — see [LICENSE](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/LICENSE).

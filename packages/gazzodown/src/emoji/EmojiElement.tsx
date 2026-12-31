@@ -1,4 +1,4 @@
-import type * as MessageParser from '@rocket.chat/message-parser';
+import type * as MessageParser from '@riqtit/message-parser';
 import { memo } from 'react';
 
 import Emoji from './Emoji';

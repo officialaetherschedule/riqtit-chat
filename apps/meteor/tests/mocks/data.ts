@@ -1,14 +1,14 @@
 import { faker } from '@faker-js/faker';
-import type { IExternalComponentRoomInfo } from '@rocket.chat/apps/dist/client/definition/IExternalComponentRoomInfo';
-import type { IExternalComponentUserInfo } from '@rocket.chat/apps/dist/client/definition/IExternalComponentUserInfo';
-import type { ILivechatContact } from '@rocket.chat/apps-engine/definition/livechat';
+import type { IExternalComponentRoomInfo } from '@riqtit/apps/dist/client/definition/IExternalComponentRoomInfo';
+import type { IExternalComponentUserInfo } from '@riqtit/apps/dist/client/definition/IExternalComponentUserInfo';
+import type { ILivechatContact } from '@riqtit/apps-engine/definition/livechat';
 import {
 	AppSubscriptionStatus,
 	ILivechatAgentStatus,
 	LivechatPriorityWeight,
 	OmnichannelSourceType,
 	UserStatus,
-} from '@rocket.chat/core-typings';
+} from '@riqtit/core-typings';
 import type {
 	LicenseInfo,
 	App,
@@ -23,10 +23,10 @@ import type {
 	ILivechatDepartment,
 	ILivechatMonitor,
 	IOmnichannelRoom,
-} from '@rocket.chat/core-typings';
-import { parse } from '@rocket.chat/message-parser';
-import type { ILivechatContactWithManagerData } from '@rocket.chat/rest-typings';
-import type { SubscriptionWithRoom } from '@rocket.chat/ui-contexts';
+} from '@riqtit/core-typings';
+import { parse } from '@riqtit/message-parser';
+import type { ILivechatContactWithManagerData } from '@riqtit/rest-typings';
+import type { SubscriptionWithRoom } from '@riqtit/ui-contexts';
 
 import type { MessageWithMdEnforced } from '../../client/lib/parseMessageTextToAstMarkdown';
 

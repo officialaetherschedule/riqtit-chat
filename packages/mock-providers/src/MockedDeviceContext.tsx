@@ -1,5 +1,5 @@
-import type { DeviceContextValue } from '@rocket.chat/ui-contexts';
-import { DeviceContext } from '@rocket.chat/ui-contexts';
+import type { DeviceContextValue } from '@riqtit/ui-contexts';
+import { DeviceContext } from '@riqtit/ui-contexts';
 import type { ReactNode } from 'react';
 
 const mockPermissionStatus: PermissionStatus = {

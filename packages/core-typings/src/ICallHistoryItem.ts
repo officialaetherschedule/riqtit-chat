@@ -1,6 +1,6 @@
 import type { IContact } from './IContact';
 import type { IMessage } from './IMessage/IMessage';
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 import type { IRoom } from './IRoom';
 import type { IUser } from './IUser';
 
@@ -18,7 +18,7 @@ export type CallHistoryItemState =
 	/** An app refused the call before anyone's device rang */
 	| 'prevented';
 
-interface ICallHistoryItem extends IRocketChatRecord {
+interface ICallHistoryItem extends IRiqtitRecord {
 	uid: IUser['_id'];
 	ts: Date;
 

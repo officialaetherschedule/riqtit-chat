@@ -1,8 +1,8 @@
-import type { INotificationDesktop } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { Random } from '@rocket.chat/random';
-import { useRouter, useUserPreference } from '@rocket.chat/ui-contexts';
-import { useVideoConfJoinCall } from '@rocket.chat/ui-video-conf';
+import type { INotificationDesktop } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { Random } from '@riqtit/random';
+import { useRouter, useUserPreference } from '@riqtit/ui-contexts';
+import { useVideoConfJoinCall } from '@riqtit/ui-video-conf';
 
 import { useNotificationAllowed } from './useNotificationAllowed';
 import { stripTags } from '../../../lib/utils/stringUtils';
@@ -63,7 +63,7 @@ export const useNotification = () => {
 			canReply: true,
 			silent: true,
 			requireInteraction,
-			...(window.RocketChatDesktop && notification.actions?.length ? { actions: notification.actions } : {}),
+			...(window.RiqtitDesktop && notification.actions?.length ? { actions: notification.actions } : {}),
 		} as NotificationOptions & {
 			canReply?: boolean;
 		});

@@ -1,5 +1,5 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box, Palette, borderRadius } from '@rocket.chat/fuselage';
+import { css } from '@riqtit/css-in-js';
+import { Box, Palette, borderRadius } from '@riqtit/fuselage';
 
 import { REACTION_VISIBLE_MS } from './lib/reactions';
 

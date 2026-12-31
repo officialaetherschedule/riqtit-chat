@@ -1,12 +1,12 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { ServerMethods } from '@rocket.chat/ddp-client';
-import { Rooms } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { ServerMethods } from '@riqtit/ddp-client';
+import { Rooms } from '@riqtit/models';
 import { Meteor } from 'meteor/meteor';
 
 import { hasPermissionAsync } from '../../lib/authorization/hasPermission';
 import { settings } from '../../settings';
 
-declare module '@rocket.chat/ddp-client' {
+declare module '@riqtit/ddp-client' {
 	interface ServerMethods {
 		removeSlackBridgeChannelLinks(): { message: string; params: unknown[] };
 	}

@@ -1,6 +1,6 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useEndpoint, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useEndpoint, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 type useToggleNotificationActionProps = {

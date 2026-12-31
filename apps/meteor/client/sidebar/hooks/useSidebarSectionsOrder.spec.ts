@@ -1,10 +1,10 @@
-import { SIDEBAR_SYSTEM_GROUP_KEYS } from '@rocket.chat/core-typings';
-import { useUserPreference } from '@rocket.chat/ui-contexts';
+import { SIDEBAR_SYSTEM_GROUP_KEYS } from '@riqtit/core-typings';
+import { useUserPreference } from '@riqtit/ui-contexts';
 import { renderHook } from '@testing-library/react';
 
 import { useSidebarSectionsOrder } from './useSidebarSectionsOrder';
 
-jest.mock('@rocket.chat/ui-contexts', () => ({
+jest.mock('@riqtit/ui-contexts', () => ({
 	useUserPreference: jest.fn(),
 }));
 

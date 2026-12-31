@@ -1,4 +1,4 @@
-import type { OffCallbackHandler } from '@rocket.chat/emitter';
+import type { OffCallbackHandler } from '@riqtit/emitter';
 import { useContext } from 'react';
 
 import { UserContext } from '../UserContext';

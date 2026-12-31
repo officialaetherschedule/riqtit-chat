@@ -1,7 +1,7 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { Box } from '@rocket.chat/fuselage';
-import { Random } from '@rocket.chat/random';
-import { GenericModal } from '@rocket.chat/ui-client';
+import type { IUser } from '@riqtit/core-typings';
+import { Box } from '@riqtit/fuselage';
+import { Random } from '@riqtit/random';
+import { GenericModal } from '@riqtit/ui-client';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 

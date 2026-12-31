@@ -1,6 +1,6 @@
-import { Icon } from '@rocket.chat/fuselage';
-import { useIsEnterprise } from '@rocket.chat/ui-client';
-import { useSetting } from '@rocket.chat/ui-contexts';
+import { Icon } from '@riqtit/fuselage';
+import { useIsEnterprise } from '@riqtit/ui-client';
+import { useSetting } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

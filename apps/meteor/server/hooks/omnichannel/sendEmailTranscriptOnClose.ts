@@ -1,6 +1,6 @@
-import type { IOmnichannelRoom } from '@rocket.chat/core-typings';
-import { isOmnichannelRoom } from '@rocket.chat/core-typings';
-import { LivechatRooms } from '@rocket.chat/models';
+import type { IOmnichannelRoom } from '@riqtit/core-typings';
+import { isOmnichannelRoom } from '@riqtit/core-typings';
+import { LivechatRooms } from '@riqtit/models';
 
 import { callbacks } from '../../lib/callbacks';
 import type { CloseRoomParams } from '../../lib/omnichannel/localTypes';

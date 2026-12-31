@@ -1,5 +1,5 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box, Icon, Item, ItemContent, ItemLink, ItemMedia, ItemTitle } from '@rocket.chat/fuselage';
+import { css } from '@riqtit/css-in-js';
+import { Box, Icon, Item, ItemContent, ItemLink, ItemMedia, ItemTitle } from '@riqtit/fuselage';
 import type { ComponentProps, ReactNode } from 'react';
 
 const srOnly = css`

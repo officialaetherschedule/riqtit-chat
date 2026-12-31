@@ -1,4 +1,4 @@
-import type { SubscriptionWithRoom } from '@rocket.chat/ui-contexts';
+import type { SubscriptionWithRoom } from '@riqtit/ui-contexts';
 
 import { buildUnreadInfo, emptyUnreadInfo, isUnreadRoom } from './unreadRooms';
 

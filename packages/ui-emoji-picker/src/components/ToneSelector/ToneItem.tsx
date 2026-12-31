@@ -1,4 +1,4 @@
-import { Box } from '@rocket.chat/fuselage';
+import { Box } from '@riqtit/fuselage';
 
 const TONE_EMOJIS: Record<number, string> = {
 	1: '✋🏻',

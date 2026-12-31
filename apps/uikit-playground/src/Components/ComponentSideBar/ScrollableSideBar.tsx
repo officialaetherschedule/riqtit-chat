@@ -1,5 +1,5 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Scrollable, Box } from '@rocket.chat/fuselage';
+import { css } from '@riqtit/css-in-js';
+import { Scrollable, Box } from '@riqtit/fuselage';
 
 import BlocksTree from '../../Payload/actionBlock/BlocksTree';
 import DropDown from '../DropDown';

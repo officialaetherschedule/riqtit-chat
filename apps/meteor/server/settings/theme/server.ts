@@ -1,7 +1,7 @@
 import crypto from 'node:crypto';
 
-import { nodeHandler } from '@rocket.chat/http-router';
-import { Settings } from '@rocket.chat/models';
+import { nodeHandler } from '@riqtit/http-router';
+import { Settings } from '@riqtit/models';
 
 import { settings } from '..';
 import { nodeLoggerMiddleware } from '../../api/v1/middlewares/logger';

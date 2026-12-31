@@ -1,6 +1,6 @@
-import { Box } from '@rocket.chat/fuselage';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { GenericTable, GenericTableBody } from '@rocket.chat/ui-client';
+import { Box } from '@riqtit/fuselage';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { GenericTable, GenericTableBody } from '@riqtit/ui-client';
 import type { Meta, StoryObj } from '@storybook/react';
 
 import DeviceManagementAccountRow from './DeviceManagementAccountRow';
@@ -44,5 +44,5 @@ export const Current: Story = {
 };
 
 export const LongDeviceName: Story = {
-	args: { deviceName: 'Rocket.Chat Desktop on a very long device name that does not fit' },
+	args: { deviceName: 'Riqtit Desktop on a very long device name that does not fit' },
 };

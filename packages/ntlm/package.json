@@ -1,5 +1,5 @@
 {
-	"name": "@rocket.chat/ntlm",
+	"name": "@riqtit/ntlm",
 	"version": "0.1.0",
 	"private": true,
 	"description": "NTLMv2 with channel binding for Extended Protection; no NTLM client on npm reaches the binding field",
@@ -15,8 +15,8 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"devDependencies": {
-		"@rocket.chat/jest-presets": "workspace:~",
-		"@rocket.chat/tsconfig": "workspace:*",
+		"@riqtit/jest-presets": "workspace:~",
+		"@riqtit/tsconfig": "workspace:*",
 		"jest": "~30.5.2",
 		"typescript": "~7.0.2"
 	},

@@ -1,13 +1,13 @@
-import { Settings } from '@rocket.chat/models';
+import { Settings } from '@riqtit/models';
 import {
 	ajv,
 	isAssetsUnsetAssetProps,
 	validateUnauthorizedErrorResponse,
 	validateForbiddenErrorResponse,
 	validateBadRequestErrorResponse,
-} from '@rocket.chat/rest-typings';
+} from '@riqtit/rest-typings';
 
-import { RocketChatAssets, refreshClients } from '../../lib/media/assets';
+import { RiqtitAssets, refreshClients } from '../../lib/media/assets';
 import { notifyOnSettingChangedById } from '../../lib/notifyListener';
 import { settings } from '../../settings';
 import { updateAuditedByUser } from '../../settings/lib/auditedSettingUpdates';
@@ -46,14 +46,14 @@ API.v1.post(
 		const { refreshAllClients, assetName: customName } = fields;
 
 		const assetName = customName || filename;
-		const assetsKeys = Object.keys(RocketChatAssets.assets);
+		const assetsKeys = Object.keys(RiqtitAssets.assets);
 
 		const isValidAsset = assetsKeys.includes(assetName);
 		if (!isValidAsset) {
 			throw new Error('Invalid asset');
 		}
 
-		const { key, value } = await RocketChatAssets.setAssetWithBuffer(fileBuffer, mimetype, assetName);
+		const { key, value } = await RiqtitAssets.setAssetWithBuffer(fileBuffer, mimetype, assetName);
 
 		const { modifiedCount } = await updateAuditedByUser({
 			_id: this.userId,
@@ -89,12 +89,12 @@ API.v1.post(
 	},
 	async function action() {
 		const { assetName, refreshAllClients } = this.bodyParams;
-		const isValidAsset = Object.keys(RocketChatAssets.assets).includes(assetName);
+		const isValidAsset = Object.keys(RiqtitAssets.assets).includes(assetName);
 		if (!isValidAsset) {
 			throw Error('Invalid asset');
 		}
 
-		const { key, value } = await RocketChatAssets.unsetAsset(assetName);
+		const { key, value } = await RiqtitAssets.unsetAsset(assetName);
 
 		const { modifiedCount } = await updateAuditedByUser({
 			_id: this.userId,

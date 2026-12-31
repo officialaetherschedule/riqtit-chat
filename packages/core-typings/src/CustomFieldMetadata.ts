@@ -1,4 +1,4 @@
-import type { SelectOption } from '@rocket.chat/fuselage';
+import type { SelectOption } from '@riqtit/fuselage';
 
 export type CustomFieldMetadata = {
 	name: string;

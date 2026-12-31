@@ -1,6 +1,6 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box, Bubble } from '@rocket.chat/fuselage';
-import { isTruthy } from '@rocket.chat/tools';
+import { css } from '@riqtit/css-in-js';
+import { Box, Bubble } from '@riqtit/fuselage';
+import { isTruthy } from '@riqtit/tools';
 
 export type JumpToRecentMessageButtonProps = {
 	visible: boolean;

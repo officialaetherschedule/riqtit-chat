@@ -1,5 +1,5 @@
-import type { AppSubscriptionStatus } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import type { AppSubscriptionStatus } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import type { StoryObj, Meta } from '@storybook/react';
 
 import { AppInfoField } from './AppInfoField';

@@ -1,8 +1,8 @@
-import { Button, ButtonGroup, States, StatesAction, StatesActions, StatesSubtitle, Stack, StatesTitle, Text } from '@rocket.chat/fuselage';
-import { Field, FieldError, FieldHint, FieldLabel, FieldRow, TextAreaInput } from '@rocket.chat/fuselage-forms';
-import { validateEmail } from '@rocket.chat/tools';
-import { ContextualbarScrollableContent, ContextualbarFooter, ContextualbarContent, FormSkeleton } from '@rocket.chat/ui-client';
-import { useRoute } from '@rocket.chat/ui-contexts';
+import { Button, ButtonGroup, States, StatesAction, StatesActions, StatesSubtitle, Stack, StatesTitle, Text } from '@riqtit/fuselage';
+import { Field, FieldError, FieldHint, FieldLabel, FieldRow, TextAreaInput } from '@riqtit/fuselage-forms';
+import { validateEmail } from '@riqtit/tools';
+import { ContextualbarScrollableContent, ContextualbarFooter, ContextualbarContent, FormSkeleton } from '@riqtit/ui-client';
+import { useRoute } from '@riqtit/ui-contexts';
 import { useId } from 'react';
 import { Controller, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

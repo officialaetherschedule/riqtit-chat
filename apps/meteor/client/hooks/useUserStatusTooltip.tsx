@@ -1,5 +1,5 @@
-import { Skeleton } from '@rocket.chat/fuselage';
-import { UserPresenceContext, useTooltipClose, useTooltipOpen, useUserPresence } from '@rocket.chat/ui-contexts';
+import { Skeleton } from '@riqtit/fuselage';
+import { UserPresenceContext, useTooltipClose, useTooltipOpen, useUserPresence } from '@riqtit/ui-contexts';
 import type { MouseEvent } from 'react';
 import { useCallback, useContext, useMemo } from 'react';
 

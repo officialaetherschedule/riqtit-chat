@@ -1,5 +1,5 @@
-import { PasswordInput, FieldGroup, Field, FieldLabel, FieldRow, FieldError } from '@rocket.chat/fuselage-forms';
-import { GenericModal } from '@rocket.chat/ui-client';
+import { PasswordInput, FieldGroup, Field, FieldLabel, FieldRow, FieldError } from '@riqtit/fuselage-forms';
+import { GenericModal } from '@riqtit/ui-client';
 import { useEffect } from 'react';
 import { useForm, Controller } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

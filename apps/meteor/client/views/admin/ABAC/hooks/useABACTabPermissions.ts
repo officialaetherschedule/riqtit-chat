@@ -1,4 +1,4 @@
-import { usePermission } from '@rocket.chat/ui-contexts';
+import { usePermission } from '@riqtit/ui-contexts';
 
 export type ABACTab = 'settings' | 'room-attributes' | 'rooms' | 'logs';
 

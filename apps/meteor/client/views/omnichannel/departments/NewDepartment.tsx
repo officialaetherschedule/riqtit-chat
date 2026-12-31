@@ -1,6 +1,6 @@
-import { Callout } from '@rocket.chat/fuselage';
-import { PageSkeleton } from '@rocket.chat/ui-client';
-import { useEndpoint, useSetModal } from '@rocket.chat/ui-contexts';
+import { Callout } from '@riqtit/fuselage';
+import { PageSkeleton } from '@riqtit/ui-client';
+import { useEndpoint, useSetModal } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';

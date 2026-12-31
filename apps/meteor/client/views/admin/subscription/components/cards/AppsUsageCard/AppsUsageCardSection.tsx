@@ -1,4 +1,4 @@
-import { ProgressBar, Text } from '@rocket.chat/fuselage';
+import { ProgressBar, Text } from '@riqtit/fuselage';
 import { useId, type ReactNode } from 'react';
 
 import AppsUsageMeter from '../../../layout/AppsUsageMeter';

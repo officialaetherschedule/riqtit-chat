@@ -1,6 +1,6 @@
-import type { IMessage, SlashCommand } from '@rocket.chat/core-typings';
-import { Random } from '@rocket.chat/random';
-import { escapeHTML } from '@rocket.chat/tools';
+import type { IMessage, SlashCommand } from '@riqtit/core-typings';
+import { Random } from '@riqtit/random';
+import { escapeHTML } from '@riqtit/tools';
 
 import { t } from '../../../../lib/i18n';
 import { sdk } from '../../SDKClient';
@@ -34,9 +34,9 @@ const warnUnrecognizedSlashCommand = async (chat: ChatAPI, message: string): Pro
 		ts: new Date(),
 		msg: message,
 		u: {
-			_id: 'rocket.cat',
-			username: 'rocket.cat',
-			name: 'Rocket.Cat',
+			_id: 'riqtit.bot',
+			username: 'riqtit.bot',
+			name: 'Riqtit Bot',
 		},
 		private: true,
 		_updatedAt: new Date(),

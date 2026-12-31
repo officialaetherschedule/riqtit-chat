@@ -1,8 +1,8 @@
-import type { IRole } from '@rocket.chat/core-typings';
-import { Box, Button } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { GenericTableHeaderCell } from '@rocket.chat/ui-client';
-import { useRoute } from '@rocket.chat/ui-contexts';
+import type { IRole } from '@riqtit/core-typings';
+import { Box, Button } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { GenericTableHeaderCell } from '@riqtit/ui-client';
+import { useRoute } from '@riqtit/ui-contexts';
 import { memo } from 'react';
 
 export type RoleHeaderProps = {

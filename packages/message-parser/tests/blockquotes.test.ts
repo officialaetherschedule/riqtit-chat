@@ -4,27 +4,27 @@ import { parse } from '../src/index.js';
 test.each([
 	[
 		`
-As Rocket Cat said:
+As Riqtit Bot said:
 > meowww
 > grr.
 `.trim(),
-		[paragraph([plain('As Rocket Cat said:')]), quote([paragraph([plain('meowww')]), paragraph([plain('grr.')])])],
+		[paragraph([plain('As Riqtit Bot said:')]), quote([paragraph([plain('meowww')]), paragraph([plain('grr.')])])],
 	],
 	[
 		`
-As Rocket Cat said:
+As Riqtit Bot said:
 > *meowww*
 > grr.
 `.trim(),
-		[paragraph([plain('As Rocket Cat said:')]), quote([paragraph([bold([plain('meowww')])]), paragraph([plain('grr.')])])],
+		[paragraph([plain('As Riqtit Bot said:')]), quote([paragraph([bold([plain('meowww')])]), paragraph([plain('grr.')])])],
 	],
 	[
 		`
-As Rocket Cat said:
+As Riqtit Bot said:
 >meowww
 >grr.
 `.trim(),
-		[paragraph([plain('As Rocket Cat said:')]), quote([paragraph([plain('meowww')]), paragraph([plain('grr.')])])],
+		[paragraph([plain('As Riqtit Bot said:')]), quote([paragraph([plain('meowww')]), paragraph([plain('grr.')])])],
 	],
 	[
 		`

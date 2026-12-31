@@ -1,6 +1,6 @@
-import { PaletteStyleTag } from '@rocket.chat/fuselage';
-import { useDarkMode } from '@rocket.chat/fuselage-hooks';
-import { useThemeMode } from '@rocket.chat/ui-client';
+import { PaletteStyleTag } from '@riqtit/fuselage';
+import { useDarkMode } from '@riqtit/fuselage-hooks';
+import { useThemeMode } from '@riqtit/ui-client';
 import type { ReactNode } from 'react';
 import { useEffect } from 'react';
 import { createPortal } from 'react-dom';

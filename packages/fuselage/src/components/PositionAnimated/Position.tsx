@@ -1,5 +1,5 @@
-import type { UsePositionOptions } from '@rocket.chat/fuselage-hooks';
-import { usePosition, usePreventScrollOutside } from '@rocket.chat/fuselage-hooks';
+import type { UsePositionOptions } from '@riqtit/fuselage-hooks';
+import { usePosition, usePreventScrollOutside } from '@riqtit/fuselage-hooks';
 import type { RefObject, ReactElement } from 'react';
 import { useRef, useMemo, cloneElement, useState, useEffect } from 'react';
 import { createPortal } from 'react-dom';

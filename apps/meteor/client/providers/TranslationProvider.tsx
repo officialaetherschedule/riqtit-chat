@@ -1,4 +1,4 @@
-import { useLocalStorage } from '@rocket.chat/fuselage-hooks';
+import { useLocalStorage } from '@riqtit/fuselage-hooks';
 import {
 	addSprinfToI18n,
 	extractTranslationKeys,
@@ -6,12 +6,12 @@ import {
 	availableTranslationNamespaces,
 	defaultTranslationNamespace,
 	extractTranslationNamespaces,
-} from '@rocket.chat/i18n';
-import languages from '@rocket.chat/i18n/dist/languages';
-import en from '@rocket.chat/i18n/dist/resources/en.i18n.json';
-import { capitalize, normalizeLanguage } from '@rocket.chat/tools';
-import type { TranslationContextValue } from '@rocket.chat/ui-contexts';
-import { useSetting, TranslationContext } from '@rocket.chat/ui-contexts';
+} from '@riqtit/i18n';
+import languages from '@riqtit/i18n/dist/languages';
+import en from '@riqtit/i18n/dist/resources/en.i18n.json';
+import { capitalize, normalizeLanguage } from '@riqtit/tools';
+import type { TranslationContextValue } from '@riqtit/ui-contexts';
+import { useSetting, TranslationContext } from '@riqtit/ui-contexts';
 import type i18next from 'i18next';
 import I18NextHttpBackend from 'i18next-http-backend';
 import type { ReactNode } from 'react';
@@ -236,8 +236,8 @@ const TranslationProvider = ({ children }: TranslationProviderProps) => {
 };
 
 /**
- * I was forced to create this component to keep the api useTranslation from rocketchat
- * rocketchat useTranslation invalidates the provider content, triggering all the places that use it
+ * I was forced to create this component to keep the api useTranslation from riqtit
+ * riqtit useTranslation invalidates the provider content, triggering all the places that use it
  * i18next triggers a re-render inside useTranslation, since now we are using 100% of the i18next
  * the only way to invalidate after changing the language in a safe way is using the useTranslation from i8next
  * and invalidating the provider content

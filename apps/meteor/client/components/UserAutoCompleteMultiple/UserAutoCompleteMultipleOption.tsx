@@ -1,6 +1,6 @@
-import { Option, OptionDescription } from '@rocket.chat/fuselage';
-import { ITEM_MEDIA_SIZE, UserAvatar } from '@rocket.chat/ui-avatar';
-import { useSetting } from '@rocket.chat/ui-contexts';
+import { Option, OptionDescription } from '@riqtit/fuselage';
+import { ITEM_MEDIA_SIZE, UserAvatar } from '@riqtit/ui-avatar';
+import { useSetting } from '@riqtit/ui-contexts';
 import type { MouseEventHandler } from 'react';
 import { useTranslation } from 'react-i18next';
 

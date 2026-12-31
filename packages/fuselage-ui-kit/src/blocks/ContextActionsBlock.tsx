@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { Box } from '@riqtit/fuselage';
+import type * as UiKit from '@riqtit/ui-kit';
 import { memo, useMemo } from 'react';
 
 import type { BlockProps } from '../utils/BlockProps';

@@ -1,5 +1,5 @@
 import { FocusScope } from '@react-aria/focus';
-import { Box } from '@rocket.chat/fuselage';
+import { Box } from '@riqtit/fuselage';
 
 import Key from './Key';
 

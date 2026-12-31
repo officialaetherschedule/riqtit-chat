@@ -1,5 +1,5 @@
-import { flattenBlocks } from '@rocket.chat/ui-kit';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { flattenBlocks } from '@riqtit/ui-kit';
+import type * as UiKit from '@riqtit/ui-kit';
 
 import { type Value, getInitialValue } from './getInitialValue';
 import { hasElement } from './hasElement';

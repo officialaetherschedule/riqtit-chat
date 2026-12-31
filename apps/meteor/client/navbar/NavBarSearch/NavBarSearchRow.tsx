@@ -1,5 +1,5 @@
-import { RoomAvatar } from '@rocket.chat/ui-avatar';
-import type { SubscriptionWithRoom } from '@rocket.chat/ui-contexts';
+import { RoomAvatar } from '@riqtit/ui-avatar';
+import type { SubscriptionWithRoom } from '@riqtit/ui-contexts';
 import { memo } from 'react';
 
 import NavBarSearchItemWithData from './NavBarSearchItemWithData';

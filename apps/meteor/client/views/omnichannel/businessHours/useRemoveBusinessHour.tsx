@@ -1,5 +1,5 @@
-import { useConfirmAction } from '@rocket.chat/ui-client';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import { useConfirmAction } from '@riqtit/ui-client';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useQueryClient } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 

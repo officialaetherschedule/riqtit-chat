@@ -9,10 +9,10 @@ import type {
 	DeviceManagementPopulatedSession,
 	OSSessionAggregationResult,
 	IUser,
-	RocketChatRecordDeleted,
-} from '@rocket.chat/core-typings';
-import type { ISessionsModel, DocumentWithProjection, FindOptionsWithProjection } from '@rocket.chat/model-typings';
-import type { PaginatedResult, WithItemCount } from '@rocket.chat/rest-typings';
+	RiqtitRecordDeleted,
+} from '@riqtit/core-typings';
+import type { ISessionsModel, DocumentWithProjection, FindOptionsWithProjection } from '@riqtit/model-typings';
+import type { PaginatedResult, WithItemCount } from '@riqtit/rest-typings';
 import type {
 	AggregationCursor,
 	AnyBulkWriteOperation,
@@ -735,7 +735,7 @@ export const aggregates = {
 export class SessionsRaw extends BaseRaw<ISession> implements ISessionsModel {
 	private secondaryCollection: Collection<ISession>;
 
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<ISession>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<ISession>>) {
 		super(db, 'sessions', trash);
 
 		this.secondaryCollection = db.collection(getCollectionName('sessions'), { readPreference: readSecondaryPreferred(db) });

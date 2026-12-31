@@ -1,4 +1,4 @@
-import styled from '@rocket.chat/styled';
+import styled from '@riqtit/styled';
 import type { CSSProperties } from 'react';
 
 type ListComponentProps = {

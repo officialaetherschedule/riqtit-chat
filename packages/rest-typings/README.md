@@ -1,35 +1,35 @@
-# `@rocket.chat/rest-typings`
+# `@riqtit/rest-typings`
 
-> TypeScript definitions and JSON Schema validators for the Rocket.Chat REST API.
+> TypeScript definitions and JSON Schema validators for the Riqtit REST API.
 
-[![npm](https://img.shields.io/npm/v/@rocket.chat/rest-typings?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/rest-typings) [![downloads](https://img.shields.io/npm/dw/@rocket.chat/rest-typings?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/rest-typings)
+[![npm](https://img.shields.io/npm/v/@riqtit/rest-typings?style=flat-square)](https://www.npmjs.com/package/@riqtit/rest-typings) [![downloads](https://img.shields.io/npm/dw/@riqtit/rest-typings?style=flat-square)](https://www.npmjs.com/package/@riqtit/rest-typings)
 
-This package describes Rocket.Chat's REST endpoints as types: for each path and HTTP method, the parameters it accepts and the result it returns. The entity types it refers to (`IUser`, `IRoom`, `IMessage`, ...) come from [`@rocket.chat/core-typings`](https://www.npmjs.com/package/@rocket.chat/core-typings).
+This package describes Riqtit's REST endpoints as types: for each path and HTTP method, the parameters it accepts and the result it returns. The entity types it refers to (`IUser`, `IRoom`, `IMessage`, ...) come from [`@riqtit/core-typings`](https://www.npmjs.com/package/@riqtit/core-typings).
 
-It is mostly consumed indirectly. [`@rocket.chat/api-client`](https://www.npmjs.com/package/@rocket.chat/api-client) and [`@rocket.chat/ddp-client`](https://www.npmjs.com/package/@rocket.chat/ddp-client) use it to type their REST calls, and the Rocket.Chat server uses its validators to check incoming requests.
+It is mostly consumed indirectly. [`@riqtit/api-client`](https://www.npmjs.com/package/@riqtit/api-client) and [`@riqtit/ddp-client`](https://www.npmjs.com/package/@riqtit/ddp-client) use it to type their REST calls, and the Riqtit server uses its validators to check incoming requests.
 
 It also ships runtime code: [AJV](https://ajv.js.org/) validators for many endpoints' parameters (`isChatSendMessageProps`, `isLoginProps`, ...), the shared `ajv` and `ajvQuery` instances, and validators for standard error responses.
 
 ## Installation
 
 ```sh
-npm install @rocket.chat/rest-typings
+npm install @riqtit/rest-typings
 ```
 
 The package is published as CommonJS with TypeScript declarations.
 
-Not every endpoint is in this package. Endpoints the server defines with its newer route API declare their types inside the Rocket.Chat server code, by augmenting `Endpoints`, and are not published here.
+Not every endpoint is in this package. Endpoints the server defines with its newer route API declare their types inside the Riqtit server code, by augmenting `Endpoints`, and are not published here.
 
 ## Usage
 
 ### Typing a REST call
 
-With [`@rocket.chat/api-client`](https://www.npmjs.com/package/@rocket.chat/api-client), the endpoint path picks the parameter and result types:
+With [`@riqtit/api-client`](https://www.npmjs.com/package/@riqtit/api-client), the endpoint path picks the parameter and result types:
 
 ```ts
-import { RestClient } from '@rocket.chat/api-client';
+import { RestClient } from '@riqtit/api-client';
 
-const client = new RestClient({ baseUrl: 'https://open.rocket.chat' });
+const client = new RestClient({ baseUrl: 'https://github.com/officialaetherschedule/riqtit-chat' });
 
 // params: ChatSendMessage; result: { message: IMessage } (serialized)
 const { message } = await client.post('/v1/chat.sendMessage', {
@@ -42,28 +42,28 @@ const { message } = await client.post('/v1/chat.sendMessage', {
 The helper types work with any HTTP library:
 
 ```ts
-import type { OperationParams, OperationResult, PathPattern } from '@rocket.chat/rest-typings';
+import type { OperationParams, OperationResult, PathPattern } from '@riqtit/rest-typings';
 
 async function get<TPathPattern extends PathPattern>(
 	path: TPathPattern,
 	params: OperationParams<'GET', TPathPattern>,
 ): Promise<OperationResult<'GET', TPathPattern>> {
 	const query = new URLSearchParams(params as Record<string, string>);
-	const response = await fetch(`https://open.rocket.chat/api${path}?${query}`);
+	const response = await fetch(`https://github.com/officialaetherschedule/riqtit-chat/api${path}?${query}`);
 	return response.json();
 }
 
 const { user } = await get('/v1/users.info', { username: 'alice' });
 ```
 
-Results are typed as the server's objects, with `Date` fields. Over JSON those arrive as strings; wrap a result in `Serialized<...>` from `@rocket.chat/core-typings` to type what you actually receive, as `@rocket.chat/api-client` does.
+Results are typed as the server's objects, with `Date` fields. Over JSON those arrive as strings; wrap a result in `Serialized<...>` from `@riqtit/core-typings` to type what you actually receive, as `@riqtit/api-client` does.
 
 ### Validating parameters
 
 Many endpoints come with a compiled AJV validator named `is<Endpoint>Props`. Each one is a type guard and keeps the errors of the last call in `errors`:
 
 ```ts
-import { isChatSendMessageProps } from '@rocket.chat/rest-typings';
+import { isChatSendMessageProps } from '@riqtit/rest-typings';
 
 if (!isChatSendMessageProps(body)) {
 	throw new Error(JSON.stringify(isChatSendMessageProps.errors));
@@ -77,9 +77,9 @@ if (!isChatSendMessageProps(body)) {
 `Endpoints` is an interface, so you can add endpoints through declaration merging, for example for an app's custom endpoints or a route your server version has but this package does not:
 
 ```ts
-import type { PaginatedRequest, PaginatedResult } from '@rocket.chat/rest-typings';
+import type { PaginatedRequest, PaginatedResult } from '@riqtit/rest-typings';
 
-declare module '@rocket.chat/rest-typings' {
+declare module '@riqtit/rest-typings' {
 	interface Endpoints {
 		'/v1/custom.endpoint': {
 			GET: (params: PaginatedRequest<{ query: string }>) => PaginatedResult<{ items: string[] }>;
@@ -94,10 +94,10 @@ The new path is then accepted by every client typed with this package.
 
 Endpoints under `/api/experimental/` are typed by `ExperimentalEndpoints`. They carry no semver promise and may change or disappear in any release.
 
-They are not part of `Endpoints`, and importing `ExperimentalEndpoints` does not add them to it. Clients typed against `Endpoints`, such as `@rocket.chat/api-client` and `@rocket.chat/ddp-client`, keep rejecting these paths. To call one with types, type the call against `ExperimentalEndpoints` yourself:
+They are not part of `Endpoints`, and importing `ExperimentalEndpoints` does not add them to it. Clients typed against `Endpoints`, such as `@riqtit/api-client` and `@riqtit/ddp-client`, keep rejecting these paths. To call one with types, type the call against `ExperimentalEndpoints` yourself:
 
 ```ts
-import type { ExperimentalEndpoints } from '@rocket.chat/rest-typings';
+import type { ExperimentalEndpoints } from '@riqtit/rest-typings';
 
 type SetCategory = ExperimentalEndpoints['/experimental/rooms.setCategory']['POST'];
 
@@ -152,16 +152,16 @@ Both instances know the `basic_email` and `rfc_email` formats and the `isNotEmpt
 
 ## Development
 
-This package lives in the [Rocket.Chat monorepo](https://github.com/RocketChat/Rocket.Chat/tree/develop/packages/rest-typings). From the repository root:
+This package lives in the [Riqtit monorepo](https://github.com/officialaetherschedule/riqtit-chat/tree/develop/packages/rest-typings). From the repository root:
 
 ```sh
-yarn workspace @rocket.chat/rest-typings build
-yarn workspace @rocket.chat/rest-typings dev
-yarn workspace @rocket.chat/rest-typings lint
-yarn workspace @rocket.chat/rest-typings typecheck
+yarn workspace @riqtit/rest-typings build
+yarn workspace @riqtit/rest-typings dev
+yarn workspace @riqtit/rest-typings lint
+yarn workspace @riqtit/rest-typings typecheck
 ```
 
-New server endpoints should use the validated route API, which declares their types next to the route. See [docs/api-endpoint-migration.md](https://github.com/RocketChat/Rocket.Chat/blob/develop/docs/api-endpoint-migration.md). For the choice between `ajv` and `ajvQuery`, see [docs/ajv-instances.md](https://github.com/RocketChat/Rocket.Chat/blob/develop/docs/ajv-instances.md).
+New server endpoints should use the validated route API, which declares their types next to the route. See [docs/api-endpoint-migration.md](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/docs/api-endpoint-migration.md). For the choice between `ajv` and `ajvQuery`, see [docs/ajv-instances.md](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/docs/ajv-instances.md).
 
 ### Writing typings
 
@@ -214,4 +214,4 @@ Compile with the shared instances, not a new `Ajv()`: `ajvQuery` for query-strin
 
 ## License
 
-MIT — see [LICENSE](https://github.com/RocketChat/Rocket.Chat/blob/develop/LICENSE).
+MIT — see [LICENSE](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/LICENSE).

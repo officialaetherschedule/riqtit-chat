@@ -1,7 +1,7 @@
-import { isInVideoConference } from '@rocket.chat/core-typings';
-import { Box, Button, IconButton } from '@rocket.chat/fuselage';
-import { AnnouncementBanner } from '@rocket.chat/ui-client';
-import { useSetModal } from '@rocket.chat/ui-contexts';
+import { isInVideoConference } from '@riqtit/core-typings';
+import { Box, Button, IconButton } from '@riqtit/fuselage';
+import { AnnouncementBanner } from '@riqtit/ui-client';
+import { useSetModal } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import { ConferenceContext, useConference, useConferenceViewer } from '../../context/ConferenceContext';

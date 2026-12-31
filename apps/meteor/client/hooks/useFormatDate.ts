@@ -1,5 +1,5 @@
-import { formatDate } from '@rocket.chat/ui-client';
-import { useSetting } from '@rocket.chat/ui-contexts';
+import { formatDate } from '@riqtit/ui-client';
+import { useSetting } from '@riqtit/ui-contexts';
 import { useCallback } from 'react';
 
 export const useFormatDate = () => {

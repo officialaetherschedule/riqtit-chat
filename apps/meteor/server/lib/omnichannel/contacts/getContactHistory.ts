@@ -1,8 +1,8 @@
-import type { ILivechatContact, IOmnichannelRoom } from '@rocket.chat/core-typings';
-import type { FindPaginated } from '@rocket.chat/model-typings';
-import { LivechatContacts, LivechatRooms } from '@rocket.chat/models';
-import { makeFunction } from '@rocket.chat/patch-injection';
-import type { PaginatedResult, VisitorSearchChatsResult } from '@rocket.chat/rest-typings';
+import type { ILivechatContact, IOmnichannelRoom } from '@riqtit/core-typings';
+import type { FindPaginated } from '@riqtit/model-typings';
+import { LivechatContacts, LivechatRooms } from '@riqtit/models';
+import { makeFunction } from '@riqtit/patch-injection';
+import type { PaginatedResult, VisitorSearchChatsResult } from '@riqtit/rest-typings';
 import type { FindOptions, Sort, FindCursor } from 'mongodb';
 
 export type GetContactHistoryParams = {

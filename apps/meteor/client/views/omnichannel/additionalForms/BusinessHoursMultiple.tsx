@@ -1,5 +1,5 @@
-import { Field, FieldLabel, FieldRow, FieldError, TextInput, ToggleSwitch } from '@rocket.chat/fuselage';
-import { useHasLicenseModule } from '@rocket.chat/ui-client';
+import { Field, FieldLabel, FieldRow, FieldError, TextInput, ToggleSwitch } from '@riqtit/fuselage';
+import { useHasLicenseModule } from '@riqtit/ui-client';
 import { useId } from 'react';
 import type { ComponentProps } from 'react';
 import { Controller, useFormContext } from 'react-hook-form';

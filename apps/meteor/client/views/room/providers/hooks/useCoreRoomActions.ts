@@ -1,5 +1,5 @@
-import { useStableArray } from '@rocket.chat/fuselage-hooks';
-import type { RoomToolboxActionConfig } from '@rocket.chat/ui-contexts';
+import { useStableArray } from '@riqtit/fuselage-hooks';
+import type { RoomToolboxActionConfig } from '@riqtit/ui-contexts';
 
 import { roomActionHooks } from '../../../../ui';
 

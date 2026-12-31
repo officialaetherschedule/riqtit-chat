@@ -1,6 +1,6 @@
-import { Message } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import { Subscriptions } from '@rocket.chat/models';
+import { Message } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import { Subscriptions } from '@riqtit/models';
 
 import { filterDefaultChannelsForUser } from './filterDefaultChannelsForUser';
 import { getDefaultChannels } from './getDefaultChannels';

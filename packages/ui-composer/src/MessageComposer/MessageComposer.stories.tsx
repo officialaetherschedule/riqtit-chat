@@ -1,4 +1,4 @@
-import { Button, IconButton } from '@rocket.chat/fuselage';
+import { Button, IconButton } from '@riqtit/fuselage';
 import type { Meta, StoryObj } from '@storybook/react';
 import { action } from 'storybook/actions';
 

@@ -5,12 +5,12 @@ import { useCallDeviceSwitching } from './useCallDeviceSwitching';
 
 const persist = jest.fn();
 
-jest.mock('@rocket.chat/ui-conference', () => ({
+jest.mock('@riqtit/ui-conference', () => ({
 	callDeviceIdField: { audioinput: 'micId', videoinput: 'camId', audiooutput: 'speakerId' },
 	useUpdateCallPreferences: () => persist,
 }));
 
-jest.mock('@rocket.chat/ui-media', () => ({
+jest.mock('@riqtit/ui-media', () => ({
 	useMediaDevices: () => ({ devices: [], refresh: jest.fn() }),
 }));
 

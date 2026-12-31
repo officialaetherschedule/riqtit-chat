@@ -1,5 +1,5 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { useEndpoint, usePermission, useSetting, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import { useEndpoint, usePermission, useSetting, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { t } from 'i18next';
 
 import { roomCoordinator } from '../../../../../lib/rooms/roomCoordinator';

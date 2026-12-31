@@ -1,6 +1,6 @@
-import type { ILogItem } from '@rocket.chat/core-typings';
-import { Stack, Text } from '@rocket.chat/fuselage';
-import { useFormatDateAndTime } from '@rocket.chat/ui-client';
+import type { ILogItem } from '@riqtit/core-typings';
+import { Stack, Text } from '@riqtit/fuselage';
+import { useFormatDateAndTime } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import AppLogsItemEntry from './AppLogsItemEntry';

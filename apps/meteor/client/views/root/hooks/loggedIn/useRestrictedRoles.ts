@@ -1,5 +1,5 @@
-import { AuthorizationUtils } from '@rocket.chat/authorization/dist/AuthorizationUtils';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import { AuthorizationUtils } from '@riqtit/authorization/dist/AuthorizationUtils';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useEffect } from 'react';
 

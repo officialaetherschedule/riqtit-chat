@@ -1,9 +1,9 @@
-import { LDAP, ClientSafeError } from '@rocket.chat/core-services';
-import type { IUser, OAuthConfiguration } from '@rocket.chat/core-typings';
+import { LDAP, ClientSafeError } from '@riqtit/core-services';
+import type { IUser, OAuthConfiguration } from '@riqtit/core-typings';
 import { License } from '../../../ee-stubs/license';
-import { Logger } from '@rocket.chat/logger';
-import { Users } from '@rocket.chat/models';
-import { capitalize, isAbsoluteURL } from '@rocket.chat/tools';
+import { Logger } from '@riqtit/logger';
+import { Users } from '@riqtit/models';
+import { capitalize, isAbsoluteURL } from '@riqtit/tools';
 import { Accounts } from 'meteor/accounts-base';
 import type { DoneCallback } from 'passport';
 import type { VerifyFunction, StrategyOptions } from 'passport-oauth2';

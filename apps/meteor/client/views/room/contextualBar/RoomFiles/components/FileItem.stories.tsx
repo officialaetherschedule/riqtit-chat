@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import { Contextualbar } from '@rocket.chat/ui-client';
+import { Box } from '@riqtit/fuselage';
+import { Contextualbar } from '@riqtit/ui-client';
 import type { StoryObj, Meta } from '@storybook/react';
 
 import FileItem from './FileItem';
@@ -28,8 +28,8 @@ export const Default: StoryObj<typeof FileItem> = {
 			url: '#',
 			uploadedAt: new Date(),
 			user: {
-				_id: 'rocket.cat',
-				username: 'rocket.cat',
+				_id: 'riqtit.bot',
+				username: 'riqtit.bot',
 			},
 			_updatedAt: new Date(),
 		},

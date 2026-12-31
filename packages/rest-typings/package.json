@@ -1,9 +1,9 @@
 {
-	"name": "@rocket.chat/rest-typings",
+	"name": "@riqtit/rest-typings",
 	"version": "9.1.2",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/RocketChat/Rocket.Chat.git",
+		"url": "git+https://github.com/officialaetherschedule/riqtit-chat.git",
 		"directory": "packages/rest-typings"
 	},
 	"license": "MIT",
@@ -21,14 +21,14 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
-		"@rocket.chat/core-typings": "workspace:^",
-		"@rocket.chat/message-parser": "workspace:^",
-		"@rocket.chat/ui-kit": "workspace:~",
+		"@riqtit/core-typings": "workspace:^",
+		"@riqtit/message-parser": "workspace:^",
+		"@riqtit/ui-kit": "workspace:~",
 		"ajv": "^8.20.0",
 		"ajv-formats": "^3.0.1"
 	},
 	"devDependencies": {
-		"@rocket.chat/apps-engine": "workspace:^",
+		"@riqtit/apps-engine": "workspace:^",
 		"mongodb": "6.16.0",
 		"tsx": "~4.22.5",
 		"typescript": "~7.0.2"

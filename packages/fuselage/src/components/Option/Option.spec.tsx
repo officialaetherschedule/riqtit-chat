@@ -63,11 +63,11 @@ describe('Option', () => {
 	});
 
 	it('should name the icon with `iconLabel` and hide it otherwise', () => {
-		const { rerender, container } = render(<Option label='rocket.cat' icon='globe' iconLabel='Federated' />);
+		const { rerender, container } = render(<Option label='riqtit.bot' icon='globe' iconLabel='Federated' />);
 
 		expect(screen.getByRole('img', { name: 'Federated' })).toBeInTheDocument();
 
-		rerender(<Option label='rocket.cat' icon='globe' />);
+		rerender(<Option label='riqtit.bot' icon='globe' />);
 
 		// oxlint-disable-next-line testing-library/no-container, testing-library/no-node-access -- a hidden icon has no role, label or text to query by
 		expect(container.querySelector('.rcx-option__column')).toHaveAttribute('aria-hidden', 'true');

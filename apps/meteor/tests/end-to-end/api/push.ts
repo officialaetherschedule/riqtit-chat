@@ -1,7 +1,7 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import type { IMessage, IRoom, IUser } from '@rocket.chat/core-typings';
+import type { Credentials } from '@riqtit/api-client';
+import type { IMessage, IRoom, IUser } from '@riqtit/core-typings';
 import { expect } from 'chai';
 
 import { getCredentials, api, request, credentials } from '../../data/api-data';
@@ -22,7 +22,7 @@ describe('[Push]', () => {
 				.send({
 					type: 'gcm',
 					value: 'token',
-					appName: 'com.example.rocketchat',
+					appName: 'com.example.riqtit',
 				})
 				.expect(200)
 				.expect((res) => {
@@ -39,7 +39,7 @@ describe('[Push]', () => {
 				.send({
 					type: 'apn',
 					value: 'token',
-					appName: 'com.example.rocketchat',
+					appName: 'com.example.riqtit',
 				})
 				.expect(200)
 				.expect((res) => {
@@ -56,7 +56,7 @@ describe('[Push]', () => {
 				.send({
 					type: 'gcm',
 					value: 'gcm-device-token',
-					appName: 'com.example.rocketchat',
+					appName: 'com.example.riqtit',
 					voipToken: 'voip-token-rejected-for-gcm',
 				})
 				.expect(200)
@@ -74,7 +74,7 @@ describe('[Push]', () => {
 				.send({
 					type: 'apn',
 					value: 'apn-device-token',
-					appName: 'com.example.rocketchat',
+					appName: 'com.example.riqtit',
 					voipToken: 'voip-token-kept-for-apn',
 				})
 				.expect(200)
@@ -92,7 +92,7 @@ describe('[Push]', () => {
 				.send({
 					type: 'apn',
 					value: 'apn-device-token',
-					appName: 'com.example.rocketchat',
+					appName: 'com.example.riqtit',
 					voipToken: 'voip-token-to-be-dropped',
 				})
 				.expect(200);
@@ -103,7 +103,7 @@ describe('[Push]', () => {
 				.send({
 					type: 'apn',
 					value: 'apn-device-token',
-					appName: 'com.example.rocketchat',
+					appName: 'com.example.riqtit',
 				})
 				.expect(200);
 
@@ -117,7 +117,7 @@ describe('[Push]', () => {
 				.send({
 					type: 'apn',
 					value: 'apn-echo-check',
-					appName: 'com.example.rocketchat',
+					appName: 'com.example.riqtit',
 					voipToken: 'voip-echo-check',
 				})
 				.expect(200)
@@ -132,7 +132,7 @@ describe('[Push]', () => {
 				request
 					.post(api('push.token'))
 					.set(credentials)
-					.send({ type: 'apn', value: 'apn-kept', appName: 'com.example.rocketchat', ...extra })
+					.send({ type: 'apn', value: 'apn-kept', appName: 'com.example.riqtit', ...extra })
 					.expect(200);
 
 			await send({ voipToken: 'voip-dropped-on-rereg' });
@@ -147,7 +147,7 @@ describe('[Push]', () => {
 				request
 					.post(api('push.token'))
 					.set(credentials)
-					.send({ type: 'apn', value: 'apn-twice', appName: 'com.example.rocketchat' })
+					.send({ type: 'apn', value: 'apn-twice', appName: 'com.example.riqtit' })
 					.expect(200);
 
 			await send();
@@ -161,13 +161,13 @@ describe('[Push]', () => {
 			await request
 				.post(api('push.token'))
 				.set(credentials)
-				.send({ type: 'apn', value: 'apn-before-rotation', appName: 'com.example.rocketchat', voipToken: 'voip-across-rotation' })
+				.send({ type: 'apn', value: 'apn-before-rotation', appName: 'com.example.riqtit', voipToken: 'voip-across-rotation' })
 				.expect(200);
 
 			await request
 				.post(api('push.token'))
 				.set(credentials)
-				.send({ type: 'apn', value: 'apn-after-rotation', appName: 'com.example.rocketchat', voipToken: 'voip-across-rotation' })
+				.send({ type: 'apn', value: 'apn-after-rotation', appName: 'com.example.riqtit', voipToken: 'voip-across-rotation' })
 				.expect(200);
 
 			await request.delete(api('push.token')).set(credentials).send({ token: 'apn-before-rotation' }).expect(404);
@@ -181,13 +181,13 @@ describe('[Push]', () => {
 			await request
 				.post(api('push.token'))
 				.set(credentials)
-				.send({ type: 'apn', value: 'apn-handed-over', appName: 'com.example.rocketchat' })
+				.send({ type: 'apn', value: 'apn-handed-over', appName: 'com.example.riqtit' })
 				.expect(200);
 
 			await request
 				.post(api('push.token'))
 				.set(otherCredentials)
-				.send({ type: 'apn', value: 'apn-handed-over', appName: 'com.example.rocketchat' })
+				.send({ type: 'apn', value: 'apn-handed-over', appName: 'com.example.riqtit' })
 				.expect(200);
 
 			await request.delete(api('push.token')).set(credentials).send({ token: 'apn-handed-over' }).expect(404);
@@ -202,7 +202,7 @@ describe('[Push]', () => {
 				.send({
 					type: 'gcm',
 					value: 'token',
-					appName: 'com.example.rocketchat',
+					appName: 'com.example.riqtit',
 				})
 				.expect(401)
 				.expect((res) => {
@@ -217,7 +217,7 @@ describe('[Push]', () => {
 				.set(credentials)
 				.send({
 					value: 'token',
-					appName: 'com.example.rocketchat',
+					appName: 'com.example.riqtit',
 				})
 				.expect(400)
 				.expect((res) => {
@@ -233,7 +233,7 @@ describe('[Push]', () => {
 				.set(credentials)
 				.send({
 					type: 'gcm',
-					appName: 'com.example.rocketchat',
+					appName: 'com.example.riqtit',
 				})
 				.expect(400)
 				.expect((res) => {
@@ -266,7 +266,7 @@ describe('[Push]', () => {
 				.send({
 					type: 'unknownPlatform',
 					value: 'token',
-					appName: 'com.example.rocketchat',
+					appName: 'com.example.riqtit',
 				})
 				.expect(400)
 				.expect((res) => {
@@ -282,7 +282,7 @@ describe('[Push]', () => {
 				.set(credentials)
 				.send({
 					type: 'gcm',
-					appName: 'com.example.rocketchat',
+					appName: 'com.example.riqtit',
 					value: '',
 				})
 				.expect(400)
@@ -356,7 +356,7 @@ describe('[Push]', () => {
 				.send({
 					type: 'apn',
 					value: 'token',
-					appName: 'com.example.rocketchat',
+					appName: 'com.example.riqtit',
 				})
 				.expect(200);
 
@@ -379,7 +379,7 @@ describe('[Push]', () => {
 				.send({
 					type: 'apn',
 					value: 'apn-device-retired',
-					appName: 'com.example.rocketchat',
+					appName: 'com.example.riqtit',
 					voipToken: 'voip-sibling-retired',
 				})
 				.expect(200);
@@ -396,7 +396,7 @@ describe('[Push]', () => {
 				.send({
 					type: 'apn',
 					value: 'apn-device-kept',
-					appName: 'com.example.rocketchat',
+					appName: 'com.example.riqtit',
 					voipToken: 'voip-only-deleted',
 				})
 				.expect(200);
@@ -428,7 +428,7 @@ describe('[Push]', () => {
 			await request
 				.post(api('push.token'))
 				.set(session)
-				.send({ type: 'apn', value: 'apn-session-scoped', appName: 'com.example.rocketchat', voipToken: 'voip-session-scoped' })
+				.send({ type: 'apn', value: 'apn-session-scoped', appName: 'com.example.riqtit', voipToken: 'voip-session-scoped' })
 				.expect(200);
 
 			await request.post(api('logout')).set(session).expect(200);
@@ -468,9 +468,9 @@ describe('[Push]', () => {
 	});
 
 	describe('[/push.info]', () => {
-		before(() => Promise.all([updateSetting('Push_gateway', 'https://random-gateway.rocket.chat')]));
+		before(() => Promise.all([updateSetting('Push_gateway', 'https://random-gateway.riqtit')]));
 
-		after(() => Promise.all([updateSetting('Push_gateway', 'https://gateway.rocket.chat')]));
+		after(() => Promise.all([updateSetting('Push_gateway', 'https://gateway.riqtit')]));
 
 		it('should fail if not logged in', async () => {
 			await request
@@ -494,7 +494,7 @@ describe('[Push]', () => {
 		});
 
 		it('should succesfully retrieve default push notification info', async () => {
-			await updateSetting('Push_gateway', 'https://gateway.rocket.chat');
+			await updateSetting('Push_gateway', 'https://gateway.riqtit');
 			await request
 				.get(api('push.info'))
 				.set(credentials)

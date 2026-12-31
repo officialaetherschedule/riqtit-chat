@@ -1,4 +1,4 @@
-import { MockedServerContext } from '@rocket.chat/mock-providers';
+import { MockedServerContext } from '@riqtit/mock-providers';
 import { render, screen } from '@testing-library/react';
 
 import { messageParser } from '../surfaces';

@@ -1,4 +1,4 @@
-import { memoize } from '@rocket.chat/memo';
+import { memoize } from '@riqtit/memo';
 
 import { createAnimationName, escapeName } from './names.js';
 

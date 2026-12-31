@@ -1,6 +1,6 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { useStream } from '@rocket.chat/ui-contexts';
-import { useVideoConferenceInfo, videoConferenceInfoQueryKey } from '@rocket.chat/ui-video-conf';
+import type { IRoom } from '@riqtit/core-typings';
+import { useStream } from '@riqtit/ui-contexts';
+import { useVideoConferenceInfo, videoConferenceInfoQueryKey } from '@riqtit/ui-video-conf';
 import { useQueryClient } from '@tanstack/react-query';
 import { useEffect } from 'react';
 

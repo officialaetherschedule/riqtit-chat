@@ -1,6 +1,6 @@
-import type { CallPreventionRecord } from '@rocket.chat/core-typings';
-import { Box, Button, ButtonGroup, Icon, MessageBlock } from '@rocket.chat/fuselage';
-import { UiKitComponent, UiKitMessage as UiKitMessageSurfaceRender, UiKitContext } from '@rocket.chat/fuselage-ui-kit';
+import type { CallPreventionRecord } from '@riqtit/core-typings';
+import { Box, Button, ButtonGroup, Icon, MessageBlock } from '@riqtit/fuselage';
+import { UiKitComponent, UiKitMessage as UiKitMessageSurfaceRender, UiKitContext } from '@riqtit/fuselage-ui-kit';
 import {
 	ContextualbarDialog,
 	ContextualbarHeader,
@@ -12,7 +12,7 @@ import {
 	InfoPanelSection,
 	InfoPanelLabel,
 	InfoPanelText,
-} from '@rocket.chat/ui-client';
+} from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import type { HistoryActionCallbacks } from './CallHistoryActions';

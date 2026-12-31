@@ -1,7 +1,7 @@
-import type { AbacMembershipGroup } from '@rocket.chat/core-typings';
-import type { SelectOption } from '@rocket.chat/fuselage';
-import { Box, Button, ButtonGroup, Callout, Icon, Select, TextInput } from '@rocket.chat/fuselage';
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
+import type { AbacMembershipGroup } from '@riqtit/core-typings';
+import type { SelectOption } from '@riqtit/fuselage';
+import { Box, Button, ButtonGroup, Callout, Icon, Select, TextInput } from '@riqtit/fuselage';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
 import {
 	ContextualbarContent,
 	ContextualbarEmptyContent,
@@ -9,9 +9,9 @@ import {
 	ContextualbarSection,
 	GenericModal,
 	VirtualizedScrollbars,
-} from '@rocket.chat/ui-client';
-import type { TranslationKey } from '@rocket.chat/ui-contexts';
-import { useSetModal } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import type { TranslationKey } from '@riqtit/ui-contexts';
+import { useSetModal } from '@riqtit/ui-contexts';
 import type { ChangeEvent } from 'react';
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';

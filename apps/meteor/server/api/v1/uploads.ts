@@ -1,13 +1,13 @@
-import { Upload } from '@rocket.chat/core-services';
-import type { IUpload } from '@rocket.chat/core-typings';
-import { Messages, Uploads, Users } from '@rocket.chat/models';
+import { Upload } from '@riqtit/core-services';
+import type { IUpload } from '@riqtit/core-typings';
+import { Messages, Uploads, Users } from '@riqtit/models';
 import {
 	ajv,
 	validateBadRequestErrorResponse,
 	validateUnauthorizedErrorResponse,
 	validateForbiddenErrorResponse,
 	validateNotFoundErrorResponse,
-} from '@rocket.chat/rest-typings';
+} from '@riqtit/rest-typings';
 
 import type { ExtractRoutesFromAPI } from '../ApiClass';
 import { API } from '../api';
@@ -94,7 +94,7 @@ const uploadsDeleteEndpoint = API.v1.post(
 
 type UploadsEndpoints = ExtractRoutesFromAPI<typeof uploadsDeleteEndpoint>;
 
-declare module '@rocket.chat/rest-typings' {
+declare module '@riqtit/rest-typings' {
 	// oxlint-disable-next-line @typescript-eslint/no-empty-interface
 	interface Endpoints extends UploadsEndpoints {}
 }

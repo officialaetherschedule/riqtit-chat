@@ -1,6 +1,6 @@
-import { useHasLicenseModule } from '@rocket.chat/ui-client';
-import { usePermission } from '@rocket.chat/ui-contexts';
-import { MediaCallProvider as MediaCallProviderBase } from '@rocket.chat/ui-voip';
+import { useHasLicenseModule } from '@riqtit/ui-client';
+import { usePermission } from '@riqtit/ui-contexts';
+import { MediaCallProvider as MediaCallProviderBase } from '@riqtit/ui-voip';
 import type { ReactNode } from 'react';
 
 import VoipSoundsProvider from './VoipSoundsProvider';

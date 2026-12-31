@@ -1,7 +1,7 @@
-import type { IImportRecord, IImportUser, IImportMessage, IImportChannel, IImportContact } from '@rocket.chat/core-typings';
-import type { Logger } from '@rocket.chat/logger';
-import { ImportData } from '@rocket.chat/models';
-import { pick } from '@rocket.chat/tools';
+import type { IImportRecord, IImportUser, IImportMessage, IImportChannel, IImportContact } from '@riqtit/core-typings';
+import type { Logger } from '@riqtit/logger';
+import { ImportData } from '@riqtit/models';
+import { pick } from '@riqtit/tools';
 
 import type { IConversionCallbacks } from '../definitions/IConversionCallbacks';
 import { ContactConverter } from './converters/ContactConverter';

@@ -1,4 +1,4 @@
-import { Page } from '@rocket.chat/ui-client';
+import { Page } from '@riqtit/ui-client';
 
 import AppsPageContent from './AppsPageContent';
 

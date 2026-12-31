@@ -1,7 +1,7 @@
 import * as assert from 'node:assert';
 import { describe, it } from 'node:test';
 
-import { UIKitInteractionResponder } from '@rocket.chat/apps-engine/definition/uikit/UIKitInteractionResponder';
+import { UIKitInteractionResponder } from '@riqtit/apps-engine/definition/uikit/UIKitInteractionResponder';
 
 import { AppObjectRegistry } from '../../AppObjectRegistry';
 import { UIController } from '../accessors/modify/UIController';

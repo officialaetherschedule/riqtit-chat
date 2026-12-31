@@ -10,8 +10,8 @@ const mockRouter: {
 	buildRoutePath: jest.fn((to) => (typeof to === 'string' ? to : (to?.pathname ?? '/'))),
 };
 
-jest.mock('@rocket.chat/ui-contexts', () => ({
-	...jest.requireActual('@rocket.chat/ui-contexts'),
+jest.mock('@riqtit/ui-contexts', () => ({
+	...jest.requireActual('@riqtit/ui-contexts'),
 	useRouter: jest.fn(() => mockRouter),
 }));
 

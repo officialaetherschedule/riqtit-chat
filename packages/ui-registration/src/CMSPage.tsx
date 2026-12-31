@@ -1,12 +1,12 @@
-import { Box, IconButton } from '@rocket.chat/fuselage';
+import { Box, IconButton } from '@riqtit/fuselage';
 import {
 	LayoutLogoImage,
 	VerticalWizardLayout,
 	VerticalWizardLayoutFooter,
 	VerticalWizardLayoutForm,
 	VerticalWizardLayoutTitle,
-} from '@rocket.chat/layout';
-import { useSetting, useAssetWithDarkModePath } from '@rocket.chat/ui-contexts';
+} from '@riqtit/layout';
+import { useSetting, useAssetWithDarkModePath } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

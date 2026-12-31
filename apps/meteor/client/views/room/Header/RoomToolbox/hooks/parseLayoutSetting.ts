@@ -1,5 +1,5 @@
-import type { RoomType } from '@rocket.chat/core-typings';
-import { isRecord } from '@rocket.chat/tools';
+import type { RoomType } from '@riqtit/core-typings';
+import { isRecord } from '@riqtit/tools';
 
 import type { RoomToolboxLayoutConfig } from './processRoomActions';
 

@@ -1,4 +1,4 @@
-import { Omnichannel, isClientSafeError } from '@rocket.chat/core-services';
+import { Omnichannel, isClientSafeError } from '@riqtit/core-services';
 import type {
 	ILivechatAgent,
 	IOmnichannelInquiryExtraData,
@@ -7,9 +7,9 @@ import type {
 	SelectedAgent,
 	TransferByData,
 	TransferData,
-} from '@rocket.chat/core-typings';
-import { isOmnichannelRoom, OmnichannelSourceType } from '@rocket.chat/core-typings';
-import { LivechatVisitors, Users, LivechatRooms } from '@rocket.chat/models';
+} from '@riqtit/core-typings';
+import { isOmnichannelRoom, OmnichannelSourceType } from '@riqtit/core-typings';
+import { LivechatVisitors, Users, LivechatRooms } from '@riqtit/models';
 import {
 	isLiveChatRoomForwardProps,
 	isPOSTLivechatRoomCloseParams,
@@ -27,7 +27,7 @@ import {
 	ajv,
 	isGETLivechatRoomParams,
 	isPOSTLivechatVisitorDepartmentTransferParams,
-} from '@rocket.chat/rest-typings';
+} from '@riqtit/rest-typings';
 
 import { API } from '../..';
 import { findGuest, findRoom, settings, findAgent } from './lib/livechat';
@@ -385,7 +385,7 @@ const livechatVisitorDepartmentTransfer = API.v1.post(
 );
 
 type LivechatAnalyticsEndpoints = ExtractRoutesFromAPI<typeof livechatVisitorDepartmentTransfer>;
-declare module '@rocket.chat/rest-typings' {
+declare module '@riqtit/rest-typings' {
 	// oxlint-disable-next-line @typescript-eslint/no-empty-interface
 	interface Endpoints extends LivechatAnalyticsEndpoints {}
 }
@@ -526,7 +526,7 @@ const livechatRoomsEndpoints = API.v1
 
 type LivechatRoomsEndpoints = ExtractRoutesFromAPI<typeof livechatRoomsEndpoints>;
 
-declare module '@rocket.chat/rest-typings' {
+declare module '@riqtit/rest-typings' {
 	// oxlint-disable-next-line @typescript-eslint/no-empty-interface
 	interface Endpoints extends LivechatRoomsEndpoints {}
 }

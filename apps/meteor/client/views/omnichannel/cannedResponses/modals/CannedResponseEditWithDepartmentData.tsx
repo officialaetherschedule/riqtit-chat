@@ -1,6 +1,6 @@
-import type { IOmnichannelCannedResponse, Serialized } from '@rocket.chat/core-typings';
-import { FormSkeleton } from '@rocket.chat/ui-client';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import type { IOmnichannelCannedResponse, Serialized } from '@riqtit/core-typings';
+import { FormSkeleton } from '@riqtit/ui-client';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useMemo } from 'react';
 

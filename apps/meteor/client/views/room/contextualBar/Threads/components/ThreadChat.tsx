@@ -1,8 +1,8 @@
-import type { IMessage, IThreadMainMessage } from '@rocket.chat/core-typings';
-import { isEditedMessage, isThreadMainMessage } from '@rocket.chat/core-typings';
-import { Box, CheckBox, Field, FieldLabel, FieldRow } from '@rocket.chat/fuselage';
-import { clientCallbacks, ContextualbarContent } from '@rocket.chat/ui-client';
-import { useEndpoint, useUserPreference, useRoomToolbox } from '@rocket.chat/ui-contexts';
+import type { IMessage, IThreadMainMessage } from '@riqtit/core-typings';
+import { isEditedMessage, isThreadMainMessage } from '@riqtit/core-typings';
+import { Box, CheckBox, Field, FieldLabel, FieldRow } from '@riqtit/fuselage';
+import { clientCallbacks, ContextualbarContent } from '@riqtit/ui-client';
+import { useEndpoint, useUserPreference, useRoomToolbox } from '@riqtit/ui-contexts';
 import type { ComponentProps } from 'react';
 import { useState, useEffect, useCallback, useId } from 'react';
 import { useTranslation } from 'react-i18next';

@@ -1,11 +1,11 @@
-import { isRoomFederated } from '@rocket.chat/core-typings';
-import type { IRoom, RoomAdminFieldsType } from '@rocket.chat/core-typings';
-import { css } from '@rocket.chat/css-in-js';
-import { Box, Button, ButtonGroup } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { RoomAvatar } from '@rocket.chat/ui-avatar';
-import { useSingleFileInput } from '@rocket.chat/ui-client';
-import { useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import { isRoomFederated } from '@riqtit/core-typings';
+import type { IRoom, RoomAdminFieldsType } from '@riqtit/core-typings';
+import { css } from '@riqtit/css-in-js';
+import { Box, Button, ButtonGroup } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { RoomAvatar } from '@riqtit/ui-avatar';
+import { useSingleFileInput } from '@riqtit/ui-client';
+import { useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 

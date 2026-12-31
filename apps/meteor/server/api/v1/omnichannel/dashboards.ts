@@ -1,5 +1,5 @@
-import { OmnichannelAnalytics } from '@rocket.chat/core-services';
-import { Users } from '@rocket.chat/models';
+import { OmnichannelAnalytics } from '@riqtit/core-services';
+import { Users } from '@riqtit/models';
 import {
 	isGETDashboardTotalizerParams,
 	isGETDashboardsAgentStatusParams,
@@ -7,7 +7,7 @@ import {
 	validateUnauthorizedErrorResponse,
 	validateForbiddenErrorResponse,
 	GETLivechatAnalyticsDashboardsChartDataSuccessSchema,
-} from '@rocket.chat/rest-typings';
+} from '@riqtit/rest-typings';
 
 import { API } from '../..';
 import {
@@ -290,7 +290,7 @@ const livechatAnalyticsEndpoints = API.v1.get(
 
 type LivechatAnalyticsEndpoints = ExtractRoutesFromAPI<typeof livechatAnalyticsEndpoints>;
 
-declare module '@rocket.chat/rest-typings' {
+declare module '@riqtit/rest-typings' {
 	// oxlint-disable-next-line @typescript-eslint/no-empty-interface
 	interface Endpoints extends LivechatAnalyticsEndpoints {}
 }

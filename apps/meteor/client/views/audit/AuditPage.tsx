@@ -1,6 +1,6 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { Box, Callout, States, StatesIcon, StatesSubtitle, StatesTitle, Text } from '@rocket.chat/fuselage';
-import { ListSkeleton, Page, PageHeader, PageScrollableContentWithShadow } from '@rocket.chat/ui-client';
+import type { IRoom } from '@riqtit/core-typings';
+import { Box, Callout, States, StatesIcon, StatesSubtitle, StatesTitle, Text } from '@riqtit/fuselage';
+import { ListSkeleton, Page, PageHeader, PageScrollableContentWithShadow } from '@riqtit/ui-client';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 

@@ -1,6 +1,6 @@
-import { ItemContent, ItemDescription, ItemIcon, ItemMedia, ItemMeta, ItemTitle } from '@rocket.chat/fuselage';
-import { ITEM_MEDIA_SIZE, UserAvatar } from '@rocket.chat/ui-avatar';
-import { useSetting, useUserPresence } from '@rocket.chat/ui-contexts';
+import { ItemContent, ItemDescription, ItemIcon, ItemMedia, ItemMeta, ItemTitle } from '@riqtit/fuselage';
+import { ITEM_MEDIA_SIZE, UserAvatar } from '@riqtit/ui-avatar';
+import { useSetting, useUserPresence } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import { getUserDisplayNames } from '../../../../lib/getUserDisplayNames';

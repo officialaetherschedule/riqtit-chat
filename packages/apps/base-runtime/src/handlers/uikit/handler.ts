@@ -1,28 +1,28 @@
-import type { App } from '@rocket.chat/apps-engine/definition/App';
+import type { App } from '@riqtit/apps-engine/definition/App';
 import type {
 	IUIKitBlockIncomingInteraction,
 	IUIKitBlockSuggestionIncomingInteraction,
 	IUIKitViewSubmitIncomingInteraction,
 	IUIKitViewCloseIncomingInteraction,
 	IUIKitActionButtonIncomingInteraction,
-} from '@rocket.chat/apps-engine/definition/uikit/UIKitIncomingInteractionTypes';
+} from '@riqtit/apps-engine/definition/uikit/UIKitIncomingInteractionTypes';
 import {
 	UIKitBlockInteractionContext,
 	UIKitBlockSuggestionInteractionContext,
 	UIKitViewSubmitInteractionContext,
 	UIKitViewCloseInteractionContext,
 	UIKitActionButtonInteractionContext,
-} from '@rocket.chat/apps-engine/definition/uikit/UIKitInteractionContext';
+} from '@riqtit/apps-engine/definition/uikit/UIKitInteractionContext';
 import type {
 	IUIKitLivechatBlockIncomingInteraction,
 	IUIKitLivechatViewSubmitIncomingInteraction,
 	IUIKitLivechatViewCloseIncomingInteraction,
-} from '@rocket.chat/apps-engine/definition/uikit/livechat/UIKitLivechatIncomingInteractionType';
+} from '@riqtit/apps-engine/definition/uikit/livechat/UIKitLivechatIncomingInteractionType';
 import {
 	UIKitLivechatBlockInteractionContext,
 	UIKitLivechatViewSubmitInteractionContext,
 	UIKitLivechatViewCloseInteractionContext,
-} from '@rocket.chat/apps-engine/definition/uikit/livechat/UIKitLivechatInteractionContext';
+} from '@riqtit/apps-engine/definition/uikit/livechat/UIKitLivechatInteractionContext';
 
 import { AppObjectRegistry } from '../../AppObjectRegistry';
 import { AppAccessorsInstance } from '../../lib/accessors/mod';

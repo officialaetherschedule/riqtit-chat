@@ -1,4 +1,4 @@
-import { UiKitParserModal, BlockContext } from '@rocket.chat/ui-kit';
+import { UiKitParserModal, BlockContext } from '@riqtit/ui-kit';
 import type { ComponentChild } from 'preact';
 import { useCallback, useState } from 'preact/hooks';
 

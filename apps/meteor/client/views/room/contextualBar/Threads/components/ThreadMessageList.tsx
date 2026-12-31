@@ -1,10 +1,10 @@
-import type { IMessage, IThreadMainMessage } from '@rocket.chat/core-typings';
-import { isEditedMessage } from '@rocket.chat/core-typings';
-import { useDebouncedCallback } from '@rocket.chat/fuselage-hooks';
-import { MessageTypes } from '@rocket.chat/message-types';
-import { isTruthy } from '@rocket.chat/tools';
-import { clientCallbacks, CustomVirtuaScrollbars, useMergedRefsV2 } from '@rocket.chat/ui-client';
-import { useSearchParameter, useSetting, useUserId, useUserPreference } from '@rocket.chat/ui-contexts';
+import type { IMessage, IThreadMainMessage } from '@riqtit/core-typings';
+import { isEditedMessage } from '@riqtit/core-typings';
+import { useDebouncedCallback } from '@riqtit/fuselage-hooks';
+import { MessageTypes } from '@riqtit/message-types';
+import { isTruthy } from '@riqtit/tools';
+import { clientCallbacks, CustomVirtuaScrollbars, useMergedRefsV2 } from '@riqtit/ui-client';
+import { useSearchParameter, useSetting, useUserId, useUserPreference } from '@riqtit/ui-contexts';
 import { differenceInSeconds } from 'date-fns/differenceInSeconds';
 import { Fragment, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';

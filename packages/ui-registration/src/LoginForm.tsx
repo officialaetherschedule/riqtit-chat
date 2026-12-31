@@ -10,10 +10,10 @@ import {
 	ButtonGroup,
 	Button,
 	Callout,
-} from '@rocket.chat/fuselage';
-import { Form, FormContainer, FormFooter, FormHeader, FormTitle, ActionLink } from '@rocket.chat/layout';
-import { useDocumentTitle } from '@rocket.chat/ui-client';
-import { useLoginWithPassword, useRouter, useSearchParameter, useSetting } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { Form, FormContainer, FormFooter, FormHeader, FormTitle, ActionLink } from '@riqtit/layout';
+import { useDocumentTitle } from '@riqtit/ui-client';
+import { useLoginWithPassword, useRouter, useSearchParameter, useSetting } from '@riqtit/ui-contexts';
 import { useMutation } from '@tanstack/react-query';
 import { useEffect, useId, useRef, useState } from 'react';
 import { useForm } from 'react-hook-form';

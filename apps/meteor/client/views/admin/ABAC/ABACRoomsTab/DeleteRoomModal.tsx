@@ -1,7 +1,7 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { Box } from '@rocket.chat/fuselage';
-import { GenericModal, useEndpointMutation } from '@rocket.chat/ui-client';
-import { useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import { Box } from '@riqtit/fuselage';
+import { GenericModal, useEndpointMutation } from '@riqtit/ui-client';
+import { useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useQueryClient } from '@tanstack/react-query';
 import { Trans, useTranslation } from 'react-i18next';
 

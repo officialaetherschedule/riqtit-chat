@@ -1,7 +1,7 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { css } from '@rocket.chat/css-in-js';
-import { Box, Palette } from '@rocket.chat/fuselage';
-import { useUserAvatarPath } from '@rocket.chat/ui-contexts';
+import type { IUser } from '@riqtit/core-typings';
+import { css } from '@riqtit/css-in-js';
+import { Box, Palette } from '@riqtit/fuselage';
+import { useUserAvatarPath } from '@riqtit/ui-contexts';
 import { useContext, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 

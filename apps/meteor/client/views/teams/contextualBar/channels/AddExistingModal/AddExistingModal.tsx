@@ -1,4 +1,4 @@
-import type { IRoom } from '@rocket.chat/core-typings';
+import type { IRoom } from '@riqtit/core-typings';
 import {
 	Box,
 	Button,
@@ -11,9 +11,9 @@ import {
 	ModalFooterControllers,
 	ModalHeader,
 	ModalTitle,
-} from '@rocket.chat/fuselage';
-import { GenericModal } from '@rocket.chat/ui-client';
-import { useToastMessageDispatch, useEndpoint } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { GenericModal } from '@riqtit/ui-client';
+import { useToastMessageDispatch, useEndpoint } from '@riqtit/ui-contexts';
 import { memo, useCallback, useState } from 'react';
 import { useForm, Controller } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

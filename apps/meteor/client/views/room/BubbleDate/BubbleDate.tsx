@@ -1,5 +1,5 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box, Bubble } from '@rocket.chat/fuselage';
+import { css } from '@riqtit/css-in-js';
+import { Box, Bubble } from '@riqtit/fuselage';
 import type { Ref } from 'react';
 import { forwardRef } from 'react';
 

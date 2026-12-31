@@ -1,5 +1,5 @@
-import { ItemMeta, SidebarItem, SidebarItemIcon, SidebarItemTitle, Tag } from '@rocket.chat/fuselage';
-import type { Keys as IconName } from '@rocket.chat/icons';
+import { ItemMeta, SidebarItem, SidebarItemIcon, SidebarItemTitle, Tag } from '@riqtit/fuselage';
+import type { Keys as IconName } from '@riqtit/icons';
 import type { ReactNode } from 'react';
 import { memo } from 'react';
 

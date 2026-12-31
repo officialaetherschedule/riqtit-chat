@@ -1,5 +1,5 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { Users } from '@rocket.chat/models';
+import type { IUser } from '@riqtit/core-typings';
+import { Users } from '@riqtit/models';
 
 import { settings } from '../../settings';
 
@@ -13,8 +13,8 @@ export const findExistingCASUser = async (username: string): Promise<IUser | und
 		return;
 	}
 
-	// If that user was not found, check if there's any Rocket.Chat user with that username
-	// With this, CAS login will continue to work if the user is renamed on both sides and also if the user is renamed only on Rocket.Chat.
+	// If that user was not found, check if there's any Riqtit user with that username
+	// With this, CAS login will continue to work if the user is renamed on both sides and also if the user is renamed only on Riqtit.
 	// It'll also allow non-CAS users to switch to CAS based login
 	// Update the user's external_id to reflect this new username.
 	return (await Users.setCasExternalIdByUsername(username)) ?? undefined;

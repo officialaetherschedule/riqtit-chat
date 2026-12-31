@@ -1,5 +1,5 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { ItemContent, ItemIcon, ItemTitle } from '@rocket.chat/fuselage';
+import type { IRoom } from '@riqtit/core-typings';
+import { ItemContent, ItemIcon, ItemTitle } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 import { RoomIcon } from '../../../components/RoomIcon';

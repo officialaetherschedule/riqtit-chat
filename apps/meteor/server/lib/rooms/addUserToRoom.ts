@@ -1,9 +1,9 @@
 import { AbacContractError } from '../../ee-stubs/abac';
-import { Apps, AppEvents } from '@rocket.chat/apps';
-import { AppsEngineException } from '@rocket.chat/apps-engine/definition/exceptions';
-import { Message, Team, Room, ClientSafeError, isClientSafeError } from '@rocket.chat/core-services';
-import { isBannedSubscription, isRoomNativeFederated, type IRoom, type IUser } from '@rocket.chat/core-typings';
-import { Subscriptions, Users, Rooms } from '@rocket.chat/models';
+import { Apps, AppEvents } from '@riqtit/apps';
+import { AppsEngineException } from '@riqtit/apps-engine/definition/exceptions';
+import { Message, Team, Room, ClientSafeError, isClientSafeError } from '@riqtit/core-services';
+import { isBannedSubscription, isRoomNativeFederated, type IRoom, type IUser } from '@riqtit/core-typings';
+import { Subscriptions, Users, Rooms } from '@riqtit/models';
 
 import { RoomMemberActions } from '../../../definition/IRoomTypeConfig';
 import { callbacks } from '../callbacks';

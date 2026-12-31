@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IRole, IUser, IRoom } from '@rocket.chat/core-typings';
-import { Roles, Subscriptions, Users } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IRole, IUser, IRoom } from '@riqtit/core-typings';
+import { Roles, Subscriptions, Users } from '@riqtit/models';
 
 import { syncRoomRolePriorityForUserAndRoom } from './syncRoomRolePriority';
 import { validateRoleList } from './validateRoleList';

@@ -1,40 +1,40 @@
 import * as os from 'node:os';
 
-import { AppStatus } from '@rocket.chat/apps-engine/definition/AppStatus';
-import type { IHttp, IModify, IPersistence, IRead } from '@rocket.chat/apps-engine/definition/accessors';
-import { HttpStatusCode } from '@rocket.chat/apps-engine/definition/accessors';
-import type { IApi, IApiRequest, IApiResponse } from '@rocket.chat/apps-engine/definition/api';
-import { ApiSecurity, ApiVisibility } from '@rocket.chat/apps-engine/definition/api';
-import type { IApiEndpointInfo } from '@rocket.chat/apps-engine/definition/api/IApiEndpointInfo';
-import type { IMessage, IMessageAttachment, IMessageRaw } from '@rocket.chat/apps-engine/definition/messages';
+import { AppStatus } from '@riqtit/apps-engine/definition/AppStatus';
+import type { IHttp, IModify, IPersistence, IRead } from '@riqtit/apps-engine/definition/accessors';
+import { HttpStatusCode } from '@riqtit/apps-engine/definition/accessors';
+import type { IApi, IApiRequest, IApiResponse } from '@riqtit/apps-engine/definition/api';
+import { ApiSecurity, ApiVisibility } from '@riqtit/apps-engine/definition/api';
+import type { IApiEndpointInfo } from '@riqtit/apps-engine/definition/api/IApiEndpointInfo';
+import type { IMessage, IMessageAttachment, IMessageRaw } from '@riqtit/apps-engine/definition/messages';
 import type {
 	IOutboundEmailMessageProvider,
 	IOutboundMessage,
 	IOutboundPhoneMessageProvider,
 	ProviderMetadata,
-} from '@rocket.chat/apps-engine/definition/outboundCommunication';
-import type { IRoom } from '@rocket.chat/apps-engine/definition/rooms';
-import { RoomType } from '@rocket.chat/apps-engine/definition/rooms';
-import type { ISetting } from '@rocket.chat/apps-engine/definition/settings';
-import { SettingType } from '@rocket.chat/apps-engine/definition/settings';
+} from '@riqtit/apps-engine/definition/outboundCommunication';
+import type { IRoom } from '@riqtit/apps-engine/definition/rooms';
+import { RoomType } from '@riqtit/apps-engine/definition/rooms';
+import type { ISetting } from '@riqtit/apps-engine/definition/settings';
+import { SettingType } from '@riqtit/apps-engine/definition/settings';
 import type {
 	ISlashCommand,
 	ISlashCommandPreview,
 	ISlashCommandPreviewItem,
 	SlashCommandContext,
-} from '@rocket.chat/apps-engine/definition/slashcommands';
-import type { IUser } from '@rocket.chat/apps-engine/definition/users';
-import { UserStatusConnection, UserType } from '@rocket.chat/apps-engine/definition/users';
+} from '@riqtit/apps-engine/definition/slashcommands';
+import type { IUser } from '@riqtit/apps-engine/definition/users';
+import { UserStatusConnection, UserType } from '@riqtit/apps-engine/definition/users';
 import type {
 	IVideoConferenceOptions,
 	IVideoConfProvider,
 	VideoConfData,
 	VideoConfDataExtended,
-} from '@rocket.chat/apps-engine/definition/videoConfProviders';
-import type { AppVideoConference } from '@rocket.chat/apps-engine/definition/videoConferences/AppVideoConference';
-import type { VideoConference } from '@rocket.chat/apps-engine/definition/videoConferences/IVideoConference';
-import { VideoConferenceStatus } from '@rocket.chat/apps-engine/definition/videoConferences/IVideoConference';
-import type { IVideoConferenceUser } from '@rocket.chat/apps-engine/definition/videoConferences/IVideoConferenceUser';
+} from '@riqtit/apps-engine/definition/videoConfProviders';
+import type { AppVideoConference } from '@riqtit/apps-engine/definition/videoConferences/AppVideoConference';
+import type { VideoConference } from '@riqtit/apps-engine/definition/videoConferences/IVideoConference';
+import { VideoConferenceStatus } from '@riqtit/apps-engine/definition/videoConferences/IVideoConference';
+import type { IVideoConferenceUser } from '@riqtit/apps-engine/definition/videoConferences/IVideoConferenceUser';
 
 import { TestsAppBridges } from './bridges/appBridges';
 import { TestSourceStorage } from './storage/TestSourceStorage';
@@ -181,10 +181,10 @@ const DEFAULT_ATTACHMENT = {
 	},
 	title: {
 		value: 'Attachment Title',
-		link: 'https://github.com/RocketChat',
+		link: 'https://github.com/Riqtit',
 		displayDownloadLink: false,
 	},
-	imageUrl: 'https://rocket.chat/images/default/logo.svg',
+	imageUrl: 'https://github.com/officialaetherschedule/riqtit-chat/images/default/logo.svg',
 	audioUrl: 'http://www.w3schools.com/tags/horse.mp3',
 	videoUrl: 'http://www.w3schools.com/tags/movie.mp4',
 	fields: [
@@ -514,7 +514,7 @@ export class TestData {
 			appId: `${name}-app-id`,
 			name,
 			supportsTemplates: true,
-			documentationUrl: 'https://rocket.chat',
+			documentationUrl: 'https://github.com/officialaetherschedule/riqtit-chat',
 			sendOutboundMessage: async (message): Promise<void> => {
 				console.log('Sending message', message);
 			},
@@ -530,7 +530,7 @@ export class TestData {
 			appId: `${name}-app-id`,
 			name,
 			supportsTemplates: true,
-			documentationUrl: 'https://rocket.chat',
+			documentationUrl: 'https://github.com/officialaetherschedule/riqtit-chat',
 			sendOutboundMessage: async (message): Promise<void> => {
 				console.log('Sending message', message);
 			},

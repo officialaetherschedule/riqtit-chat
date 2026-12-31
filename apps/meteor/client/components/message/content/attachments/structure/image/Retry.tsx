@@ -1,5 +1,5 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box, Icon, Palette } from '@rocket.chat/fuselage';
+import { css } from '@riqtit/css-in-js';
+import { Box, Icon, Palette } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 import ImageBox from './ImageBox';

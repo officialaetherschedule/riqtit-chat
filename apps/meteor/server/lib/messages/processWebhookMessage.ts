@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IMessage, IUser, RequiredField, MessageAttachment, IRoom } from '@rocket.chat/core-typings';
-import { removeEmpty } from '@rocket.chat/tools';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IMessage, IUser, RequiredField, MessageAttachment, IRoom } from '@riqtit/core-typings';
+import { removeEmpty } from '@riqtit/tools';
 import _ from 'underscore';
 
 import { sendMessage, validateMessage } from './sendMessage';

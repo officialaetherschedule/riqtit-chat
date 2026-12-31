@@ -1,5 +1,5 @@
-import type { ILivechatContact, ILivechatContactConflictingField } from '@rocket.chat/core-typings';
-import { LivechatContacts, Settings } from '@rocket.chat/models';
+import type { ILivechatContact, ILivechatContactConflictingField } from '@riqtit/core-typings';
+import { LivechatContacts, Settings } from '@riqtit/models';
 
 import { patchContact } from './patchContact';
 import { validateContactManager } from './validateContactManager';

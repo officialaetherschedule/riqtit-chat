@@ -1,4 +1,4 @@
-import type { CalendarEventSource, ICalendarEvent, IUser } from '@rocket.chat/core-typings';
+import type { CalendarEventSource, ICalendarEvent, IUser } from '@riqtit/core-typings';
 import type { DeleteResult, Document, FindCursor, UpdateResult } from 'mongodb';
 
 import type { IBaseModel, InsertionModel } from './IBaseModel';

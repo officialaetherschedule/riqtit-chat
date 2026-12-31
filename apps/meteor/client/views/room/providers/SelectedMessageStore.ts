@@ -1,4 +1,4 @@
-import { Emitter } from '@rocket.chat/emitter';
+import { Emitter } from '@riqtit/emitter';
 
 export class SelectedMessageStore extends Emitter<
 	{

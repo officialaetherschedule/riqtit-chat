@@ -1,6 +1,6 @@
 import { beforeEach, describe, it } from 'node:test';
 
-import { parse } from '@rocket.chat/message-parser';
+import { parse } from '@riqtit/message-parser';
 import { expect } from 'chai';
 
 import { MentionsServer } from './Mentions';
@@ -10,12 +10,12 @@ let mention;
 beforeEach(() => {
 	mention = new MentionsServer({
 		pattern: () => '[0-9a-zA-Z-_.]+',
-		messageMaxAll: () => 4, // || RocketChat.settings.get('Message_MaxAll')
+		messageMaxAll: () => 4, // || Riqtit.settings.get('Message_MaxAll')
 		getUsers: async (usernames) =>
 			[
 				{
 					_id: 1,
-					username: 'rocket.cat',
+					username: 'riqtit.bot',
 				},
 				{
 					_id: 2,
@@ -33,7 +33,7 @@ beforeEach(() => {
 					name: 'general',
 				},
 			].filter((channel) => channels.includes(channel.name));
-			// return RocketChat.models.Rooms.find({ name: {$in: _.unique(channels)}, t: 'c'	}, { fields: {_id: 1, name: 1 }}).fetch();
+			// return Riqtit.models.Rooms.find({ name: {$in: _.unique(channels)}, t: 'c'	}, { fields: {_id: 1, name: 1 }}).fetch();
 		},
 		getUser: (userId) => ({ _id: userId, language: 'en' }),
 		getTotalChannelMembers: (/* rid*/) => 2,
@@ -61,7 +61,7 @@ describe('Mention Server', () => {
 					usernames: [
 						{
 							_id: 1,
-							username: 'rocket.cat',
+							username: 'riqtit.bot',
 						},
 						{
 							_id: 2,
@@ -97,14 +97,14 @@ describe('Mention Server', () => {
 				const result = await mention.getUsersByMentions(message);
 				expect(expected).to.be.deep.equal(result);
 			});
-			it('should return "rocket.cat"', async () => {
+			it('should return "riqtit.bot"', async () => {
 				const message = {
-					msg: '@rocket.cat',
+					msg: '@riqtit.bot',
 				};
 				const expected = [
 					{
 						_id: 1,
-						username: 'rocket.cat',
+						username: 'riqtit.bot',
 					},
 				];
 				const result = await mention.getUsersByMentions(message);
@@ -129,9 +129,9 @@ describe('Mention Server', () => {
 				const result = await mention.getUsersByMentions(message);
 				expect(expected).to.be.deep.equal(result);
 			});
-			it('should return "here and rocket.cat"', async () => {
+			it('should return "here and riqtit.bot"', async () => {
 				const message = {
-					msg: '@here @rocket.cat',
+					msg: '@here @riqtit.bot',
 				};
 				const expected = [
 					{
@@ -140,16 +140,16 @@ describe('Mention Server', () => {
 					},
 					{
 						_id: 1,
-						username: 'rocket.cat',
+						username: 'riqtit.bot',
 					},
 				];
 				const result = await mention.getUsersByMentions(message);
 				expect(expected).to.be.deep.equal(result);
 			});
 
-			it('should return "here, rocket.cat, jon"', async () => {
+			it('should return "here, riqtit.bot, jon"', async () => {
 				const message = {
-					msg: '@here @rocket.cat @jon',
+					msg: '@here @riqtit.bot @jon',
 				};
 				const expected = [
 					{
@@ -158,7 +158,7 @@ describe('Mention Server', () => {
 					},
 					{
 						_id: 1,
-						username: 'rocket.cat',
+						username: 'riqtit.bot',
 					},
 					{
 						_id: 2,
@@ -235,12 +235,12 @@ describe('Mention Server', () => {
 			expect(result).to.be.deep.equal(expected);
 		});
 		it('should resolve local and federated users mentioned in the parsed message', async () => {
-			const msg = '@rocket.cat @bridge.bot:matrix.org @@bridge.bot:matrix.org';
+			const msg = '@riqtit.bot @bridge.bot:matrix.org @@bridge.bot:matrix.org';
 			const result = await mention.execute({ msg, md: parse(msg) });
 			expect(result.mentions).to.be.deep.equal([
 				{
 					_id: 1,
-					username: 'rocket.cat',
+					username: 'riqtit.bot',
 				},
 				{
 					_id: 3,
@@ -266,10 +266,10 @@ describe('Mention Server', () => {
 		describe('for message with only an md link', () => {
 			const result = [];
 			[
-				'[@rocket.cat](https://rocket.chat)',
-				'[@rocket.cat](https://rocket.chat) hello',
-				'[@rocket.cat](https://rocket.chat) hello how are you?',
-				'[test](https://rocket.chat)',
+				'[@riqtit.bot](https://github.com/officialaetherschedule/riqtit-chat)',
+				'[@riqtit.bot](https://github.com/officialaetherschedule/riqtit-chat) hello',
+				'[@riqtit.bot](https://github.com/officialaetherschedule/riqtit-chat) hello how are you?',
+				'[test](https://github.com/officialaetherschedule/riqtit-chat)',
 			].forEach((text) => {
 				it(`should return "${JSON.stringify(result)}" from "${text}"`, () => {
 					expect(result).to.be.deep.equal(mention.getUserMentions(text));
@@ -280,10 +280,10 @@ describe('Mention Server', () => {
 		describe('for message with md link and text', () => {
 			const result = ['@sauron'];
 			[
-				'@sauron please work on [user@password](https://rocket.chat)',
-				'@sauron hello [user@password](https://rocket.chat) hello',
-				'[user@password](https://rocket.chat) hello @sauron',
-				'@sauron please work on [user@password](https://rocket.chat) hello',
+				'@sauron please work on [user@password](https://github.com/officialaetherschedule/riqtit-chat)',
+				'@sauron hello [user@password](https://github.com/officialaetherschedule/riqtit-chat) hello',
+				'[user@password](https://github.com/officialaetherschedule/riqtit-chat) hello @sauron',
+				'@sauron please work on [user@password](https://github.com/officialaetherschedule/riqtit-chat) hello',
 			].forEach((text) => {
 				it(`should return "${JSON.stringify(result)}" from "${text}"`, () => {
 					expect(result).to.be.deep.equal(mention.getUserMentions(text));
@@ -296,10 +296,10 @@ describe('Mention Server', () => {
 		describe('for message with md link', () => {
 			const result = [];
 			[
-				'[#general](https://rocket.chat)',
-				'[#general](https://rocket.chat) hello',
-				'[#general](https://rocket.chat) hello how are you?',
-				'[test #general #other](https://rocket.chat)',
+				'[#general](https://github.com/officialaetherschedule/riqtit-chat)',
+				'[#general](https://github.com/officialaetherschedule/riqtit-chat) hello',
+				'[#general](https://github.com/officialaetherschedule/riqtit-chat) hello how are you?',
+				'[test #general #other](https://github.com/officialaetherschedule/riqtit-chat)',
 			].forEach((text) => {
 				it(`should return "${JSON.stringify(result)}" from "${text}"`, () => {
 					expect(result).to.be.deep.equal(mention.getChannelMentions(text));
@@ -310,10 +310,10 @@ describe('Mention Server', () => {
 		describe('for message with md link and text', () => {
 			const result = ['#somechannel'];
 			[
-				'#somechannel please [user#password](https://rocket.chat)',
-				'#somechannel hello [user#password](https://rocket.chat) hello',
-				'[user#password](https://rocket.chat) hello #somechannel',
-				'#somechannel join [#general on #other](https://rocket.chat)',
+				'#somechannel please [user#password](https://github.com/officialaetherschedule/riqtit-chat)',
+				'#somechannel hello [user#password](https://github.com/officialaetherschedule/riqtit-chat) hello',
+				'[user#password](https://github.com/officialaetherschedule/riqtit-chat) hello #somechannel',
+				'#somechannel join [#general on #other](https://github.com/officialaetherschedule/riqtit-chat)',
 			].forEach((text) => {
 				it(`should return "${JSON.stringify(result)}" from "${text}"`, () => {
 					expect(result).to.be.deep.equal(mention.getChannelMentions(text));

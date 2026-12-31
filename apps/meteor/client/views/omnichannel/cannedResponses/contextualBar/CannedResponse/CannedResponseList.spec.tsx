@@ -1,4 +1,4 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { composeStories } from '@storybook/react';
 import { render, screen } from '@testing-library/react';
 import { axe } from 'jest-axe';
@@ -10,8 +10,8 @@ import { expectListKeyboard, listWrapper } from '../../../../../../tests/mocks/u
 const testCases = Object.values(composeStories(stories)).map((Story) => [Story.storyName || 'Story', Story]);
 
 // Mock the useRoomToolbox hook
-jest.mock('@rocket.chat/ui-contexts', () => ({
-	...jest.requireActual('@rocket.chat/ui-contexts'),
+jest.mock('@riqtit/ui-contexts', () => ({
+	...jest.requireActual('@riqtit/ui-contexts'),
 	useRoomToolbox: () => ({
 		context: undefined,
 	}),
@@ -44,11 +44,11 @@ describe('CannedResponseList', () => {
 					_id: 'test',
 					_updatedAt: new Date(),
 					createdBy: {
-						_id: 'rocket.cat',
-						username: 'rocket.cat',
+						_id: 'riqtit.bot',
+						username: 'riqtit.bot',
 					},
 					departmentName: '',
-					userId: 'rocket.cat',
+					userId: 'riqtit.bot',
 					departmentId: '',
 				},
 			],

@@ -1,6 +1,6 @@
-import { Skeleton, Callout } from '@rocket.chat/fuselage';
-import { TextInput } from '@rocket.chat/fuselage-forms';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import { Skeleton, Callout } from '@riqtit/fuselage';
+import { TextInput } from '@riqtit/fuselage-forms';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import type { ComponentPropsWithoutRef } from 'react';
 import { useMemo } from 'react';

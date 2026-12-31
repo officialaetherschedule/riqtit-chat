@@ -1,4 +1,4 @@
-import { tracerSpan } from '@rocket.chat/tracing';
+import { tracerSpan } from '@riqtit/tracing';
 import type { MiddlewareHandler } from 'hono';
 
 export const tracerSpanMiddleware: MiddlewareHandler = async (c, next) => {

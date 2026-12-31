@@ -1,7 +1,7 @@
 import type { APIRequestContext, Page } from '@playwright/test';
-import type { ICallHistorySearchFilters, ICallHistorySearchPagination } from '@rocket.chat/apps-engine/definition/accessors';
-import type { IInternalCallHistoryItem } from '@rocket.chat/apps-engine/definition/mediaCalls';
-import type { CallPreventionRecord, IInternalMediaCallHistoryItem, IMediaCall } from '@rocket.chat/core-typings';
+import type { ICallHistorySearchFilters, ICallHistorySearchPagination } from '@riqtit/apps-engine/definition/accessors';
+import type { IInternalCallHistoryItem } from '@riqtit/apps-engine/definition/mediaCalls';
+import type { CallPreventionRecord, IInternalMediaCallHistoryItem, IMediaCall } from '@riqtit/core-typings';
 import type { Filter } from 'mongodb';
 import { MongoClient } from 'mongodb';
 
@@ -119,7 +119,7 @@ const waitForNewCallHistoryItem = async (
 const getNewestPreventedCall = async (connection: MongoClient, appId: string): Promise<IMediaCall | null> =>
 	connection
 		.db()
-		.collection<IMediaCall>('rocketchat_media_calls')
+		.collection<IMediaCall>('riqtit_media_calls')
 		.findOne({ 'preventedBy.appId': appId } as Filter<IMediaCall>, { sort: { createdAt: -1 } });
 
 /** Waits for the app to refuse a call it had not refused before, and returns the record of it. */

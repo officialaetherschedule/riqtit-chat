@@ -1,7 +1,7 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import type { Device, DeviceContextValue } from '@rocket.chat/ui-contexts';
-import { DeviceContext } from '@rocket.chat/ui-contexts';
-import { useMediaDevices } from '@rocket.chat/ui-media';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import type { Device, DeviceContextValue } from '@riqtit/ui-contexts';
+import { DeviceContext } from '@riqtit/ui-contexts';
+import { useMediaDevices } from '@riqtit/ui-media';
 import { useQuery } from '@tanstack/react-query';
 import type { ReactNode } from 'react';
 import { useState, useMemo } from 'react';

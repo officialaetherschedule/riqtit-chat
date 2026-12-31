@@ -1,6 +1,6 @@
-import { UserStatus } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { useStream } from '@rocket.chat/ui-contexts';
+import { UserStatus } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { useStream } from '@riqtit/ui-contexts';
 import { renderHook, act, waitFor } from '@testing-library/react';
 
 import type { RoomMember } from './useMembersList';
@@ -18,8 +18,8 @@ type MembersPage = {
 	}>;
 };
 
-jest.mock('@rocket.chat/ui-contexts', () => {
-	const originalModule = jest.requireActual('@rocket.chat/ui-contexts');
+jest.mock('@riqtit/ui-contexts', () => {
+	const originalModule = jest.requireActual('@riqtit/ui-contexts');
 
 	return {
 		__esModule: true,

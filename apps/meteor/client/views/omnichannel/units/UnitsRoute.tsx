@@ -1,5 +1,5 @@
-import { useHasLicenseModule } from '@rocket.chat/ui-client';
-import { usePermission } from '@rocket.chat/ui-contexts';
+import { useHasLicenseModule } from '@riqtit/ui-client';
+import { usePermission } from '@riqtit/ui-contexts';
 
 import UnitsPage from './UnitsPage';
 import NotAuthorizedPage from '../../notAuthorized/NotAuthorizedPage';

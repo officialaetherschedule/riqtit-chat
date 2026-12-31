@@ -1,4 +1,4 @@
-import { SETTINGS_MANAGEMENT_PERMISSIONS } from '@rocket.chat/ui-contexts';
+import { SETTINGS_MANAGEMENT_PERMISSIONS } from '@riqtit/ui-contexts';
 
 import { hasAtLeastOnePermission, hasPermission } from '../../lib/authorization';
 import { createSidebarItems } from '../../lib/createSidebarItems';

@@ -1,6 +1,6 @@
-import type { INotification, INotificationItemPush, INotificationItemEmail, NotificationItem, IUser } from '@rocket.chat/core-typings';
-import { NotificationQueue, Users } from '@rocket.chat/models';
-import { tracerSpan } from '@rocket.chat/tracing';
+import type { INotification, INotificationItemPush, INotificationItemEmail, NotificationItem, IUser } from '@riqtit/core-typings';
+import { NotificationQueue, Users } from '@riqtit/models';
+import { tracerSpan } from '@riqtit/tracing';
 
 import { SystemLogger } from '../../logger/system';
 import { sendEmailFromData } from '../message/email';

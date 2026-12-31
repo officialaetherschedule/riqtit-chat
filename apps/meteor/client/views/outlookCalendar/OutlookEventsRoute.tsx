@@ -1,4 +1,4 @@
-import { useRoomToolbox } from '@rocket.chat/ui-contexts';
+import { useRoomToolbox } from '@riqtit/ui-contexts';
 import { useState } from 'react';
 
 import OutlookEventsList from './OutlookEventsList';

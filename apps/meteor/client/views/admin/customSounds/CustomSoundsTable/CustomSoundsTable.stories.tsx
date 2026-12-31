@@ -1,4 +1,4 @@
-import { PageContent } from '@rocket.chat/ui-client';
+import { PageContent } from '@riqtit/ui-client';
 import type { Meta, StoryFn } from '@storybook/react';
 import { useRef } from 'react';
 import { action } from 'storybook/actions';

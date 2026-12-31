@@ -1,6 +1,6 @@
-import { OmnichannelIntegration } from '@rocket.chat/core-services';
-import { isEditedMessage } from '@rocket.chat/core-typings';
-import { LivechatVisitors } from '@rocket.chat/models';
+import { OmnichannelIntegration } from '@riqtit/core-services';
+import { isEditedMessage } from '@riqtit/core-typings';
+import { LivechatVisitors } from '@riqtit/models';
 
 import { callbackLogger } from './logger';
 import { settings } from '../../settings';

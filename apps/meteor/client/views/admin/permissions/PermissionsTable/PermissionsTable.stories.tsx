@@ -1,5 +1,5 @@
-import type { IPermission, IRole } from '@rocket.chat/core-typings';
-import { PageContent } from '@rocket.chat/ui-client';
+import type { IPermission, IRole } from '@riqtit/core-typings';
+import { PageContent } from '@riqtit/ui-client';
 import type { Meta } from '@storybook/react';
 
 import PermissionsTable from './PermissionsTable';

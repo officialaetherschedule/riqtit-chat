@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IImportProgress } from '@rocket.chat/core-typings';
-import { Imports } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IImportProgress } from '@riqtit/core-typings';
+import { Imports } from '@riqtit/models';
 
 import { Importers } from '../../lib/import';
 

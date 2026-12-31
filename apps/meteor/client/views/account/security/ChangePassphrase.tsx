@@ -11,16 +11,16 @@ import {
 	PasswordInput,
 	Stack,
 	Text,
-} from '@rocket.chat/fuselage';
-import { PasswordVerifierList } from '@rocket.chat/ui-client';
-import { useToastMessageDispatch, usePasswordPolicy } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { PasswordVerifierList } from '@riqtit/ui-client';
+import { useToastMessageDispatch, usePasswordPolicy } from '@riqtit/ui-contexts';
 import { useMutation } from '@tanstack/react-query';
 import { useEffect, useId } from 'react';
 import { Controller, useForm } from 'react-hook-form';
 import { Trans, useTranslation } from 'react-i18next';
 
 import SecuritySection from './layout/SecuritySection';
-import { e2e } from '../../../lib/e2ee/rocketchat.e2e';
+import { e2e } from '../../../lib/e2ee/riqtit.e2e';
 import { useE2EEState } from '../../room/hooks/useE2EEState';
 
 const PASSPHRASE_POLICY = Object.freeze({

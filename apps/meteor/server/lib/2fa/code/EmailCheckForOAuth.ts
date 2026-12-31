@@ -1,5 +1,5 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { TwoFactorChallenges } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import { TwoFactorChallenges } from '@riqtit/models';
 
 import { EmailCheck } from './EmailCheck';
 import type { TwoFactorUser } from './ICodeCheck';

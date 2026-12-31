@@ -1,4 +1,4 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { renderHook } from '@testing-library/react';
 
 import { useThemeMode } from './useThemeMode';
@@ -6,7 +6,7 @@ import { useThemePreview } from './useThemePreview';
 
 const mockUseDarkMode = jest.fn();
 
-jest.mock('@rocket.chat/fuselage-hooks', () => ({
+jest.mock('@riqtit/fuselage-hooks', () => ({
 	useDarkMode: (...args: unknown[]) => mockUseDarkMode(...args),
 }));
 

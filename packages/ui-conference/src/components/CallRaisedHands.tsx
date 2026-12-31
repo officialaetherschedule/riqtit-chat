@@ -1,6 +1,6 @@
-import { Box, Icon } from '@rocket.chat/fuselage';
-import { GenericMenu } from '@rocket.chat/ui-client';
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
+import { Box, Icon } from '@riqtit/fuselage';
+import { GenericMenu } from '@riqtit/ui-client';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import RaisedHandsButton from './RaisedHandsButton';

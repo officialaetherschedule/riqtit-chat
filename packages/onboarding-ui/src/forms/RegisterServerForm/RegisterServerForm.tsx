@@ -1,6 +1,6 @@
-import { Box, ButtonGroup, Button, Field, EmailInput, FieldLabel, FieldRow, FieldError, FieldGroup } from '@rocket.chat/fuselage';
-import { useBreakpoints } from '@rocket.chat/fuselage-hooks';
-import { Form, FormContainer, FormFooter, FormHeader, FormSteps, FormTitle } from '@rocket.chat/layout';
+import { Box, ButtonGroup, Button, Field, EmailInput, FieldLabel, FieldRow, FieldError, FieldGroup } from '@riqtit/fuselage';
+import { useBreakpoints } from '@riqtit/fuselage-hooks';
+import { Form, FormContainer, FormFooter, FormHeader, FormSteps, FormTitle } from '@riqtit/layout';
 import { useEffect, useId, useRef } from 'react';
 import type { FieldPathValue, SubmitHandler, Validate } from 'react-hook-form';
 import { Controller, useForm, FormProvider } from 'react-hook-form';
@@ -33,8 +33,8 @@ const RegisterServerForm = ({
 	validateEmail,
 	offline,
 	onSubmit,
-	termsHref = 'https://rocket.chat/terms',
-	policyHref = 'https://rocket.chat/privacy',
+	termsHref = 'https://github.com/officialaetherschedule/riqtit-chat/terms',
+	policyHref = 'https://github.com/officialaetherschedule/riqtit-chat/privacy',
 	onClickRegisterOffline,
 }: RegisterServerFormProps) => {
 	const { t } = useTranslation();
@@ -143,7 +143,7 @@ const RegisterServerForm = ({
 						</Box>
 						<Box id={`${formId}-informed-disclaimer`} marginBlockStart={24} fontScale='c1'>
 							<Trans i18nKey='form.registeredServerForm.registrationKeepInformed'>
-								By submitting this form you consent to receive more information about Rocket.Chat products, events and updates, according to
+								By submitting this form you consent to receive more information about Riqtit products, events and updates, according to
 								our
 								<a href={policyHref} target='_blank' rel='noopener noreferrer'>
 									Privacy Policy

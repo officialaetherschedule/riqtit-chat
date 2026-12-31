@@ -1,4 +1,4 @@
-// Riqtit CE: no-op stub replacing Rocket.Chat EE module "ee/server/settings/turnServersSchema"
+// Riqtit CE: no-op stub replacing Riqtit EE module "ee/server/settings/turnServersSchema"
 export const turnServersSchema = {
 	type: 'array',
 	items: {

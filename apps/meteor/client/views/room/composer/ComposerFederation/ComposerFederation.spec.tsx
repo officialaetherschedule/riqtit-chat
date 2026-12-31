@@ -1,5 +1,5 @@
-import type { LicenseModule } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import type { LicenseModule } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { render, screen } from '@testing-library/react';
 import type { ReactNode } from 'react';
 

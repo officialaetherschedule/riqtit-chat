@@ -1,10 +1,10 @@
-import type { IThreadMainMessage } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import type { IThreadMainMessage } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { render, screen } from '@testing-library/react';
 
 import ThreadListItem from './ThreadListItem';
 
-jest.mock('../../../../../lib/e2ee/rocketchat.e2e', () => ({
+jest.mock('../../../../../lib/e2ee/riqtit.e2e', () => ({
 	e2e: {
 		decryptMessage: jest.fn(),
 	},

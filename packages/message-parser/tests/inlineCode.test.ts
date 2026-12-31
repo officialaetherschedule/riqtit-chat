@@ -5,8 +5,8 @@ test.each([
 	['`[asd](https://localhost)`', [paragraph([inlineCode(plain('[asd](https://localhost)'))])]],
 	[`\`code\``, [paragraph([inlineCode(plain('code'))])]],
 	[`File extension (\`.mov\`)`, [paragraph([plain('File extension ('), inlineCode(plain('.mov')), plain(')')])]],
-	['`@rocket.chat`', [paragraph([inlineCode(plain('@rocket.chat'))])]],
-	['`@rocket.chat/message-parser`', [paragraph([inlineCode(plain('@rocket.chat/message-parser'))])]],
+	['`@riqtit`', [paragraph([inlineCode(plain('@riqtit'))])]],
+	['`@riqtit/message-parser`', [paragraph([inlineCode(plain('@riqtit/message-parser'))])]],
 ])('parses %p', (input, output) => {
 	expect(parse(input)).toEqual(output);
 });

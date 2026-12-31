@@ -1,4 +1,4 @@
-import type { IMessage } from '@rocket.chat/core-typings';
+import type { IMessage } from '@riqtit/core-typings';
 import {
 	MessageHeader as FuselageMessageHeader,
 	MessageName,
@@ -6,10 +6,10 @@ import {
 	MessageUsername,
 	MessageStatusPrivateIndicator,
 	MessageNameContainer,
-} from '@rocket.chat/fuselage';
-import { useButtonPattern } from '@rocket.chat/fuselage-hooks';
-import { useUserDisplayName } from '@rocket.chat/ui-client';
-import { useUserPresence, useUserCard } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { useButtonPattern } from '@riqtit/fuselage-hooks';
+import { useUserDisplayName } from '@riqtit/ui-client';
+import { useUserPresence, useUserCard } from '@riqtit/ui-contexts';
 import { memo, type MouseEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 

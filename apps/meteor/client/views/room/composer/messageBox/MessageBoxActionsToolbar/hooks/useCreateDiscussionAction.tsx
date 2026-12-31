@@ -1,7 +1,7 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { isRoomFederated } from '@rocket.chat/core-typings';
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { useSetting, usePermission, useSetModal, useUserSubscription } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import { isRoomFederated } from '@riqtit/core-typings';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { useSetting, usePermission, useSetModal, useUserSubscription } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import CreateDiscussion from '../../../../../../components/CreateDiscussion';

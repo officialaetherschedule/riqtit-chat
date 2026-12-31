@@ -1,6 +1,6 @@
-import type { IModerationModify } from '@rocket.chat/apps-engine/definition/accessors';
-import type { IMessage } from '@rocket.chat/apps-engine/definition/messages';
-import type { IUser } from '@rocket.chat/apps-engine/definition/users';
+import type { IModerationModify } from '@riqtit/apps-engine/definition/accessors';
+import type { IMessage } from '@riqtit/apps-engine/definition/messages';
+import type { IUser } from '@riqtit/apps-engine/definition/users';
 
 import { bridgeCall } from '../../bridges/bridgeCall';
 import type * as Messenger from '../../messenger';

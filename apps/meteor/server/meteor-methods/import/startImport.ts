@@ -1,7 +1,7 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import { Imports } from '@rocket.chat/models';
-import { type StartImportParamsPOST } from '@rocket.chat/rest-typings';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import { Imports } from '@riqtit/models';
+import { type StartImportParamsPOST } from '@riqtit/rest-typings';
 
 import { Importers } from '../../lib/import';
 

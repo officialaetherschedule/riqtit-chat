@@ -11,9 +11,9 @@ import {
 	ModalHeroImage,
 	ModalFooter,
 	ModalFooterControllers,
-} from '@rocket.chat/fuselage';
-import { useOutsideClick } from '@rocket.chat/fuselage-hooks';
-import { useRouter } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { useOutsideClick } from '@riqtit/fuselage-hooks';
+import { useRouter } from '@riqtit/ui-contexts';
 import { useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 

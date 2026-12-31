@@ -1,7 +1,7 @@
-import { UserStatus as UserStatusType } from '@rocket.chat/core-typings';
-import type { OptionType } from '@rocket.chat/fuselage';
-import { Button, PositionAnimated, Options, useCursor, Box } from '@rocket.chat/fuselage';
-import { useSetting } from '@rocket.chat/ui-contexts';
+import { UserStatus as UserStatusType } from '@riqtit/core-typings';
+import type { OptionType } from '@riqtit/fuselage';
+import { Button, PositionAnimated, Options, useCursor, Box } from '@riqtit/fuselage';
+import { useSetting } from '@riqtit/ui-contexts';
 import type { ComponentProps, ReactNode } from 'react';
 import { useRef, useCallback, useState, useMemo, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';

@@ -1,5 +1,5 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import type { useFormatTime, useFormatDateAndTime } from '@rocket.chat/ui-client';
+import type { IMessage } from '@riqtit/core-typings';
+import type { useFormatTime, useFormatDateAndTime } from '@riqtit/ui-client';
 import type { KeyboardEvent, MouseEvent } from 'react';
 import { createContext, useContext } from 'react';
 

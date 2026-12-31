@@ -1,6 +1,6 @@
-import { ServiceClassInternal } from '@rocket.chat/core-services';
-import type { IOmnichannelService } from '@rocket.chat/core-services';
-import type { AtLeast, IOmnichannelQueue, IOmnichannelRoom } from '@rocket.chat/core-typings';
+import { ServiceClassInternal } from '@riqtit/core-services';
+import type { IOmnichannelService } from '@riqtit/core-services';
+import type { AtLeast, IOmnichannelQueue, IOmnichannelRoom } from '@riqtit/core-typings';
 import { License } from '../../ee-stubs/license';
 import moment from 'moment';
 

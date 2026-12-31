@@ -1,6 +1,6 @@
-import { isDirectMessageRoom, isPrivateRoom, isPublicRoom } from '@rocket.chat/core-typings';
-import type { UserPickerProps } from '@rocket.chat/ui-conference';
-import { useEndpoint, useUserRoom } from '@rocket.chat/ui-contexts';
+import { isDirectMessageRoom, isPrivateRoom, isPublicRoom } from '@riqtit/core-typings';
+import type { UserPickerProps } from '@riqtit/ui-conference';
+import { useEndpoint, useUserRoom } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useMemo } from 'react';
 

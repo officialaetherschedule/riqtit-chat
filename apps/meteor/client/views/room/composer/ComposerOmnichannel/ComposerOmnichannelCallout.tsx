@@ -1,6 +1,6 @@
-import { Button, ButtonGroup, Callout, IconButton } from '@rocket.chat/fuselage';
-import { useSessionStorage } from '@rocket.chat/fuselage-hooks';
-import { useEndpoint, useRouter } from '@rocket.chat/ui-contexts';
+import { Button, ButtonGroup, Callout, IconButton } from '@riqtit/fuselage';
+import { useSessionStorage } from '@riqtit/fuselage-hooks';
+import { useEndpoint, useRouter } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useId } from 'react';
 import { useTranslation } from 'react-i18next';

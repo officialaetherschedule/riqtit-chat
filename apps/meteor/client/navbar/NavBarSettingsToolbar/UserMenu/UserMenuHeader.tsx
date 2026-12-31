@@ -1,7 +1,7 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { Box } from '@rocket.chat/fuselage';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
-import { useUserDisplayName } from '@rocket.chat/ui-client';
+import type { IUser } from '@riqtit/core-typings';
+import { Box } from '@riqtit/fuselage';
+import { UserAvatar } from '@riqtit/ui-avatar';
+import { useUserDisplayName } from '@riqtit/ui-client';
 
 export type UserMenuHeaderProps = { user: IUser };
 

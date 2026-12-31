@@ -1,4 +1,4 @@
-import { Box, InputBoxSkeleton, Stack } from '@rocket.chat/fuselage';
+import { Box, InputBoxSkeleton, Stack } from '@riqtit/fuselage';
 import type { ReactNode } from 'react';
 
 export type EngagementDashboardCardFilterProps = {

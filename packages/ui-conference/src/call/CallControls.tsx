@@ -1,9 +1,9 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box, ButtonGroup, Palette, RadioButton, SplitButton, borderRadius, backgroundColor, fontColor } from '@rocket.chat/fuselage';
-import type { Keys } from '@rocket.chat/icons';
-import { GenericMenu } from '@rocket.chat/ui-client';
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { ActionButton, ToggleButton } from '@rocket.chat/ui-media';
+import { css } from '@riqtit/css-in-js';
+import { Box, ButtonGroup, Palette, RadioButton, SplitButton, borderRadius, backgroundColor, fontColor } from '@riqtit/fuselage';
+import type { Keys } from '@riqtit/icons';
+import { GenericMenu } from '@riqtit/ui-client';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { ActionButton, ToggleButton } from '@riqtit/ui-media';
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 

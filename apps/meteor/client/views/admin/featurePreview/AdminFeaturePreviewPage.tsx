@@ -12,7 +12,7 @@ import {
 	FieldRow,
 	Text,
 	ToggleSwitch,
-} from '@rocket.chat/fuselage';
+} from '@riqtit/fuselage';
 import {
 	useDefaultSettingFeaturePreviewList,
 	Page,
@@ -20,8 +20,8 @@ import {
 	PageScrollableContentWithShadow,
 	PageFooter,
 	useFeaturePreviewEnableQuery,
-} from '@rocket.chat/ui-client';
-import { useToastMessageDispatch, useSettingsDispatch } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useToastMessageDispatch, useSettingsDispatch } from '@riqtit/ui-contexts';
 import type { ChangeEvent } from 'react';
 import { Fragment } from 'react';
 import { useForm } from 'react-hook-form';

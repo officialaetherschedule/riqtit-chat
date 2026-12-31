@@ -1,4 +1,4 @@
-import { Box, Button } from '@rocket.chat/fuselage';
+import { Box, Button } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 export type AbacRoomPreviewLoadMoreContext = {

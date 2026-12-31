@@ -1,5 +1,5 @@
-import { Palette, borderRadius, borderWidth } from '@rocket.chat/fuselage';
-import styled from '@rocket.chat/styled';
+import { Palette, borderRadius, borderWidth } from '@riqtit/fuselage';
+import styled from '@riqtit/styled';
 
 import { serializeCssUrl } from '../utils/serializeCssUrl';
 

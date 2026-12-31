@@ -1,4 +1,4 @@
-import type { IRoom } from '@rocket.chat/core-typings';
+import type { IRoom } from '@riqtit/core-typings';
 import {
 	Icon,
 	IconButton,
@@ -10,9 +10,9 @@ import {
 	ItemLink,
 	ItemMedia,
 	ItemTitle,
-} from '@rocket.chat/fuselage';
-import { ITEM_MEDIA_SIZE, UserAvatar } from '@rocket.chat/ui-avatar';
-import { useDeferredMenuMount } from '@rocket.chat/ui-client';
+} from '@riqtit/fuselage';
+import { ITEM_MEDIA_SIZE, UserAvatar } from '@riqtit/ui-avatar';
+import { useDeferredMenuMount } from '@riqtit/ui-client';
 import type { MouseEvent } from 'react';
 
 import UserActions from './RoomMembersActions';

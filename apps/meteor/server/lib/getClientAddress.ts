@@ -1,4 +1,4 @@
-import type { ISocketConnection } from '@rocket.chat/core-typings';
+import type { ISocketConnection } from '@riqtit/core-typings';
 
 export function getClientAddress(connection: Pick<ISocketConnection, 'clientAddress' | 'httpHeaders'>): string {
 	if (!connection) {

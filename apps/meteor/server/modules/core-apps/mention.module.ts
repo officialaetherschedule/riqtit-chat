@@ -1,7 +1,7 @@
-import { api } from '@rocket.chat/core-services';
-import type { IUiKitCoreApp, UiKitCoreAppBlockActionPayload } from '@rocket.chat/core-services';
-import type { IMessage, IUser } from '@rocket.chat/core-typings';
-import { Subscriptions, Messages } from '@rocket.chat/models';
+import { api } from '@riqtit/core-services';
+import type { IUiKitCoreApp, UiKitCoreAppBlockActionPayload } from '@riqtit/core-services';
+import type { IMessage, IUser } from '@riqtit/core-typings';
+import { Subscriptions, Messages } from '@riqtit/models';
 
 import { i18n } from '../../lib/i18n';
 import { processWebhookMessage } from '../../lib/messages/processWebhookMessage';

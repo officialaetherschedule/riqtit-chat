@@ -1,9 +1,9 @@
-import type { Job } from '@rocket.chat/agenda';
-import { Agenda } from '@rocket.chat/agenda';
-import type { IAppServerOrchestrator } from '@rocket.chat/apps';
-import { SchedulerBridge } from '@rocket.chat/apps/dist/server/bridges/SchedulerBridge';
-import type { IProcessor, IOnetimeSchedule, IRecurringSchedule, IJobContext } from '@rocket.chat/apps-engine/definition/scheduler';
-import { StartupType } from '@rocket.chat/apps-engine/definition/scheduler';
+import type { Job } from '@riqtit/agenda';
+import { Agenda } from '@riqtit/agenda';
+import type { IAppServerOrchestrator } from '@riqtit/apps';
+import { SchedulerBridge } from '@riqtit/apps/dist/server/bridges/SchedulerBridge';
+import type { IProcessor, IOnetimeSchedule, IRecurringSchedule, IJobContext } from '@riqtit/apps-engine/definition/scheduler';
+import { StartupType } from '@riqtit/apps-engine/definition/scheduler';
 import { ObjectId } from 'bson';
 
 import { client } from '../../../database/utils';
@@ -40,7 +40,7 @@ export class AppSchedulerBridge extends SchedulerBridge {
 		super();
 		this.scheduler = new Agenda({
 			mongo: client.db(),
-			db: { collection: 'rocketchat_apps_scheduler' },
+			db: { collection: 'riqtit_apps_scheduler' },
 			// this ensures the same job doesn't get executed multiple times in a cluster
 			defaultConcurrency: 1,
 		});
@@ -85,7 +85,7 @@ export class AppSchedulerBridge extends SchedulerBridge {
 					);
 					break;
 				default:
-					this.orch.getRocketChatLogger().error({ msg: 'Unknown startup setting type', type: (startupSetting as any).type });
+					this.orch.getRiqtitLogger().error({ msg: 'Unknown startup setting type', type: (startupSetting as any).type });
 					break;
 			}
 		});
@@ -105,7 +105,7 @@ export class AppSchedulerBridge extends SchedulerBridge {
 			const job = await this.scheduler.schedule(when, id, this.decorateJobData(data, appId));
 			return job.attrs._id.toString();
 		} catch (err) {
-			this.orch.getRocketChatLogger().error({ err });
+			this.orch.getRiqtitLogger().error({ err });
 		}
 	}
 
@@ -140,7 +140,7 @@ export class AppSchedulerBridge extends SchedulerBridge {
 			});
 			return job.attrs._id.toString();
 		} catch (err) {
-			this.orch.getRocketChatLogger().error({ err });
+			this.orch.getRiqtitLogger().error({ err });
 		}
 	}
 
@@ -167,7 +167,7 @@ export class AppSchedulerBridge extends SchedulerBridge {
 		try {
 			await this.scheduler.cancel(cancelQuery);
 		} catch (err) {
-			this.orch.getRocketChatLogger().error({ err });
+			this.orch.getRiqtitLogger().error({ err });
 		}
 	}
 
@@ -185,7 +185,7 @@ export class AppSchedulerBridge extends SchedulerBridge {
 		try {
 			await this.scheduler.cancel({ name: { $regex: matcher } });
 		} catch (err) {
-			this.orch.getRocketChatLogger().error({ err });
+			this.orch.getRiqtitLogger().error({ err });
 		}
 	}
 

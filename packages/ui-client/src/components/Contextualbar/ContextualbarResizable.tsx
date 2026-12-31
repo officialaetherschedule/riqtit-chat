@@ -1,6 +1,6 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Palette, Box } from '@rocket.chat/fuselage';
-import { useLocalStorage } from '@rocket.chat/fuselage-hooks';
+import { css } from '@riqtit/css-in-js';
+import { Palette, Box } from '@riqtit/fuselage';
+import { useLocalStorage } from '@riqtit/fuselage-hooks';
 import { Resizable } from 're-resizable';
 import type { ComponentProps } from 'react';
 

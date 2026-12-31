@@ -1,4 +1,4 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { renderHook, act, waitFor } from '@testing-library/react';
 
 import { useOpenEncryptedPdf } from './useOpenEncryptedPdf';
@@ -9,8 +9,8 @@ jest.mock('../../../../../../hooks/useDownloadFromServiceWorker', () => ({
 	registerDownloadForUid: jest.fn(),
 }));
 
-jest.mock('@rocket.chat/ui-contexts', () => ({
-	...jest.requireActual('@rocket.chat/ui-contexts'),
+jest.mock('@riqtit/ui-contexts', () => ({
+	...jest.requireActual('@riqtit/ui-contexts'),
 	useMediaUrl: () => (url: string) => url,
 }));
 
@@ -49,7 +49,7 @@ describe('useOpenEncryptedPdf', () => {
 	beforeEach(() => {
 		jest.clearAllMocks();
 
-		window.RocketChatDesktop = {
+		window.RiqtitDesktop = {
 			getE2ePdfPreviewSizeLimit: jest.fn(() => 15),
 		} as any;
 
@@ -75,7 +75,7 @@ describe('useOpenEncryptedPdf', () => {
 		global.URL.createObjectURL = originalCreateObjectURL;
 		global.URL.revokeObjectURL = originalRevokeObjectURL;
 		global.AbortController = originalAbortController;
-		delete (window as any).RocketChatDesktop;
+		delete (window as any).RiqtitDesktop;
 	});
 
 	describe('file size is not within the limit', () => {
@@ -156,7 +156,7 @@ describe('useOpenEncryptedPdf', () => {
 
 	describe('when the desktop size limit call throws', () => {
 		beforeEach(() => {
-			window.RocketChatDesktop = {
+			window.RiqtitDesktop = {
 				getE2ePdfPreviewSizeLimit: jest.fn(() => {
 					throw new Error('desktop failure');
 				}),
@@ -180,9 +180,9 @@ describe('useOpenEncryptedPdf', () => {
 		});
 	});
 
-	describe('when RocketChatDesktop is undefined', () => {
+	describe('when RiqtitDesktop is undefined', () => {
 		beforeEach(() => {
-			delete (window as any).RocketChatDesktop;
+			delete (window as any).RiqtitDesktop;
 		});
 
 		it('should fall back to 10MB limit and download if file exceeds it', async () => {

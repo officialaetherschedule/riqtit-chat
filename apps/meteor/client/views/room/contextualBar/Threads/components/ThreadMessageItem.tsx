@@ -1,5 +1,5 @@
-import type { IThreadMainMessage, IThreadMessage } from '@rocket.chat/core-typings';
-import { Bubble, MessageDivider } from '@rocket.chat/fuselage';
+import type { IThreadMainMessage, IThreadMessage } from '@riqtit/core-typings';
+import { Bubble, MessageDivider } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 import ListRow from '../../../../../components/ListRow';

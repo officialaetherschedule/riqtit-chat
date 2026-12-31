@@ -6,9 +6,9 @@ import {
 	useParticipants,
 	useTracks,
 } from '@livekit/components-react';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useUserDisplayName } from '@rocket.chat/ui-client';
-import type { CallActions, CallSelf, CallState, RemoteParticipantInfo } from '@rocket.chat/ui-conference';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useUserDisplayName } from '@riqtit/ui-client';
+import type { CallActions, CallSelf, CallState, RemoteParticipantInfo } from '@riqtit/ui-conference';
 import {
 	CallActionsProvider,
 	CallDiagnosticsProvider,
@@ -18,9 +18,9 @@ import {
 	playJoinChime,
 	playMutedReminder,
 	useUpdateCallPreferences,
-} from '@rocket.chat/ui-conference';
-import { useToastMessageDispatch, useUser, useUserAvatarPath } from '@rocket.chat/ui-contexts';
-import { DeviceSelectionProvider } from '@rocket.chat/ui-media';
+} from '@riqtit/ui-conference';
+import { useToastMessageDispatch, useUser, useUserAvatarPath } from '@riqtit/ui-contexts';
+import { DeviceSelectionProvider } from '@riqtit/ui-media';
 import type { RemoteParticipant } from 'livekit-client';
 import { ConnectionState, Room, RoomEvent, Track } from 'livekit-client';
 import type { ReactNode } from 'react';

@@ -1,5 +1,5 @@
-import { IconButton } from '@rocket.chat/fuselage';
-import { useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import { IconButton } from '@riqtit/fuselage';
+import { useToastMessageDispatch } from '@riqtit/ui-contexts';
 import type { ComponentProps } from 'react';
 import { useTranslation } from 'react-i18next';
 

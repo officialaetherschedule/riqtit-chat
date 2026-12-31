@@ -1,4 +1,4 @@
-// Riqtit CE: no-op stub replacing Rocket.Chat EE module "ee/lib/exchange/calendarSyncSchedule"
+// Riqtit CE: no-op stub replacing Riqtit EE module "ee/lib/exchange/calendarSyncSchedule"
 export const DEFAULT_INTERVAL_HOURS = 24;
 
 export const DEFAULT_WINDOW_DAYS = 7;

@@ -1,4 +1,4 @@
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useMutation } from '@tanstack/react-query';
 
 export const useSendTelemetryMutation = () => {

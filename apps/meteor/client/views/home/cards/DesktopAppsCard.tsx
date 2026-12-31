@@ -1,5 +1,5 @@
-import type { Card } from '@rocket.chat/fuselage';
-import { links } from '@rocket.chat/ui-client';
+import type { Card } from '@riqtit/fuselage';
+import { links } from '@riqtit/ui-client';
 import type { ComponentProps } from 'react';
 import { useTranslation } from 'react-i18next';
 
@@ -17,7 +17,7 @@ const DesktopAppsCard = (props: Omit<ComponentProps<typeof Card>, 'type'>) => {
 	return (
 		<GenericCard
 			title={t('Desktop_apps')}
-			body={t('Install_rocket_chat_on_your_preferred_desktop_platform')}
+			body={t('Install_riqtit_on_your_preferred_desktop_platform')}
 			buttons={[
 				<GenericCardButton key={1} onClick={() => handleOpenLink(WINDOWS_APP_URL)} role='link'>
 					{t('Platform_Windows')}

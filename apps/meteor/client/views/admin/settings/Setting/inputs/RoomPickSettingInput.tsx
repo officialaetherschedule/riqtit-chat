@@ -1,5 +1,5 @@
-import type { SettingValueRoomPick } from '@rocket.chat/core-typings';
-import { Field, FieldHint, FieldLabel, FieldRow } from '@rocket.chat/fuselage';
+import type { SettingValueRoomPick } from '@riqtit/core-typings';
+import { Field, FieldHint, FieldLabel, FieldRow } from '@riqtit/fuselage';
 
 import RoomAutoCompleteMultiple from '../../../../../components/RoomAutoCompleteMultiple';
 import ResetSettingButton from '../ResetSettingButton';

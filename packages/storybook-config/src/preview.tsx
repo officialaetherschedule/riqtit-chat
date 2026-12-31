@@ -1,12 +1,12 @@
-import { PaletteStyleTag } from '@rocket.chat/fuselage';
+import { PaletteStyleTag } from '@riqtit/fuselage';
 import type { Parameters, Decorator } from '@storybook/react';
 import { useSyncExternalStore } from 'react';
 
 import DocsContainer from './DocsContainer.js';
 import { resolveThemeMode, subscribeToSystemColorScheme, type ThemeMode } from './theme.js';
 
-import '@rocket.chat/fuselage/dist/fuselage.css';
-import '@rocket.chat/icons/dist/rocketchat.css';
+import '@riqtit/fuselage/dist/fuselage.css';
+import '@riqtit/icons/dist/riqtit.css';
 
 export const parameters: Parameters = {
 	backgrounds: {

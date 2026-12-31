@@ -1,4 +1,4 @@
-import type { Root } from '@rocket.chat/message-parser';
+import type { Root } from '@riqtit/message-parser';
 
 /**
  * Builds a `Root` that renders `text` verbatim.

@@ -1,7 +1,7 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IRoutingMethod, RoutingMethodConfig, SelectedAgent } from '@rocket.chat/core-typings';
-import { Users } from '@rocket.chat/models';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IRoutingMethod, RoutingMethodConfig, SelectedAgent } from '@riqtit/core-typings';
+import { Users } from '@riqtit/models';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
 
 import { settings } from '../../../settings';
 import { SystemLogger } from '../../logger/system';
@@ -43,9 +43,9 @@ class ExternalQueue implements IRoutingMethod {
 		try {
 			const request = await fetch(`${settings.get('Livechat_External_Queue_URL')}`, {
 				headers: {
-					'User-Agent': 'RocketChat Server',
+					'User-Agent': 'Riqtit Server',
 					'Accept': 'application/json',
-					'X-RocketChat-Secret-Token': settings.get('Livechat_External_Queue_Token'),
+					'X-Riqtit-Secret-Token': settings.get('Livechat_External_Queue_Token'),
 				},
 				params: {
 					...(department && { departmentId: department }),

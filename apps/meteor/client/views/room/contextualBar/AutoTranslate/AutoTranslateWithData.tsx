@@ -1,6 +1,6 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useEndpointMutation } from '@rocket.chat/ui-client';
-import { useEndpoint, useLanguage, useToastMessageDispatch, useRoomToolbox } from '@rocket.chat/ui-contexts';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useEndpointMutation } from '@riqtit/ui-client';
+import { useEndpoint, useLanguage, useToastMessageDispatch, useRoomToolbox } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import type { ChangeEvent } from 'react';
 import { useEffect, useState, memo } from 'react';

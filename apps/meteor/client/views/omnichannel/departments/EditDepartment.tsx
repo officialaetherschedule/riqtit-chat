@@ -1,4 +1,4 @@
-import type { ILivechatDepartment, ILivechatDepartmentAgents, Serialized } from '@rocket.chat/core-typings';
+import type { ILivechatDepartment, ILivechatDepartmentAgents, Serialized } from '@riqtit/core-typings';
 import {
 	FieldGroup,
 	Field,
@@ -17,17 +17,17 @@ import {
 	FieldHint,
 	Option,
 	Stack,
-} from '@rocket.chat/fuselage';
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
-import { validateEmail } from '@rocket.chat/tools';
+} from '@riqtit/fuselage';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
+import { validateEmail } from '@riqtit/tools';
 import {
 	Page,
 	PageHeader,
 	PageScrollableContentWithShadow,
 	useHasLicenseModule,
 	useFormSubmitWithDirtyCheck,
-} from '@rocket.chat/ui-client';
-import { useToastMessageDispatch, useEndpoint, useRouter, usePermission } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useToastMessageDispatch, useEndpoint, useRouter, usePermission } from '@riqtit/ui-contexts';
 import { useQueryClient } from '@tanstack/react-query';
 import { useId, useState } from 'react';
 import { Controller, useForm } from 'react-hook-form';

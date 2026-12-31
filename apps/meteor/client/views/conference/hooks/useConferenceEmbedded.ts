@@ -1,8 +1,8 @@
-import type { Serialized } from '@rocket.chat/core-typings';
-import { isInVideoConference } from '@rocket.chat/core-typings';
-import type { OperationResult } from '@rocket.chat/rest-typings';
-import { useUserDisplayName } from '@rocket.chat/ui-client';
-import type { CallPreferences, ConferenceChatAccess } from '@rocket.chat/ui-conference';
+import type { Serialized } from '@riqtit/core-typings';
+import { isInVideoConference } from '@riqtit/core-typings';
+import type { OperationResult } from '@riqtit/rest-typings';
+import { useUserDisplayName } from '@riqtit/ui-client';
+import type { CallPreferences, ConferenceChatAccess } from '@riqtit/ui-conference';
 import {
 	useConnectionStatus,
 	useEndpoint,
@@ -11,8 +11,8 @@ import {
 	useToastMessageDispatch,
 	useUser,
 	useUserId,
-} from '@rocket.chat/ui-contexts';
-import { useVideoConfWindowEnabled, useVideoConferenceInfo } from '@rocket.chat/ui-video-conf';
+} from '@riqtit/ui-contexts';
+import { useVideoConfWindowEnabled, useVideoConferenceInfo } from '@riqtit/ui-video-conf';
 import { skipToken, useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useEffect, useMemo, useRef, useState } from 'react';
 
@@ -39,7 +39,7 @@ const withDisplayName = (callUrl: string, displayName?: string): string => {
 
 	try {
 		// No base: a provider's url is absolute, and resolving a relative one against *our* origin would hand the
-		// call window a Rocket.Chat address instead of failing at naming, which is the harmless outcome.
+		// call window a Riqtit address instead of failing at naming, which is the harmless outcome.
 		const url = new URL(callUrl);
 		url.searchParams.set('name', displayName);
 		return url.toString();
@@ -294,7 +294,7 @@ export const useConferenceEmbedded = (callId: string) => {
 				wasRung: !!ownMember?.ringingAt,
 			}),
 			/**
-			 * A provider that runs the call inside Rocket.Chat rather than at a URL of its own. The server says so
+			 * A provider that runs the call inside Riqtit rather than at a URL of its own. The server says so
 			 * by answering the join with an empty url — there is no page to send anyone to — so that is what this
 			 * reads, rather than a second capability the two sides would have to keep in step.
 			 *

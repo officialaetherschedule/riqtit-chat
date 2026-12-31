@@ -1,8 +1,8 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { isDirectMessageRoom, isMultipleDirectMessageRoom } from '@rocket.chat/core-typings';
-import { RoomAvatar } from '@rocket.chat/ui-avatar';
-import { useUser } from '@rocket.chat/ui-contexts';
-import { VideoConfPopupInfo } from '@rocket.chat/ui-video-conf';
+import type { IRoom } from '@riqtit/core-typings';
+import { isDirectMessageRoom, isMultipleDirectMessageRoom } from '@riqtit/core-typings';
+import { RoomAvatar } from '@riqtit/ui-avatar';
+import { useUser } from '@riqtit/ui-contexts';
+import { VideoConfPopupInfo } from '@riqtit/ui-video-conf';
 
 import { RoomIcon } from '../../../../../../components/RoomIcon';
 import ReactiveUserStatus from '../../../../../../components/UserStatus/ReactiveUserStatus';

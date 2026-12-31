@@ -1,6 +1,6 @@
 import { ResponsiveBar } from '@nivo/bar';
-import { Skeleton, Palette, Stack, Tooltip } from '@rocket.chat/fuselage';
-import colors from '@rocket.chat/fuselage-tokens/dist/colors.json';
+import { Skeleton, Palette, Stack, Tooltip } from '@riqtit/fuselage';
+import colors from '@riqtit/fuselage-tokens/dist/colors.json';
 import { addDays } from 'date-fns/addDays';
 import { differenceInDays } from 'date-fns/differenceInDays';
 import { format } from 'date-fns/format';

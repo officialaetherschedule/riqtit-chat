@@ -40,11 +40,11 @@
 			"dependsOn": ["^build"],
 			"cache": false
 		},
-		"@rocket.chat/meteor#build": {
+		"@riqtit/meteor#build": {
 			"dependsOn": ["^build"],
 			"cache": false
 		},
-		"@rocket.chat/meteor#build:ci": {
+		"@riqtit/meteor#build:ci": {
 			"env": ["BABEL_ENV"],
 			"cache": false
 		}

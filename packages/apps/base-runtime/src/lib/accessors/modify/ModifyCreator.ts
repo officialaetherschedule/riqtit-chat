@@ -1,21 +1,21 @@
-import type { IContactCreator } from '@rocket.chat/apps-engine/definition/accessors/IContactCreator';
-import type { IDiscussionBuilder } from '@rocket.chat/apps-engine/definition/accessors/IDiscussionBuilder';
-import type { IEmailCreator } from '@rocket.chat/apps-engine/definition/accessors/IEmailCreator';
-import type { ILivechatCreator } from '@rocket.chat/apps-engine/definition/accessors/ILivechatCreator';
-import type { ILivechatMessageBuilder } from '@rocket.chat/apps-engine/definition/accessors/ILivechatMessageBuilder';
-import type { IMessageBuilder } from '@rocket.chat/apps-engine/definition/accessors/IMessageBuilder';
-import type { IModifyCreator } from '@rocket.chat/apps-engine/definition/accessors/IModifyCreator';
-import type { IRoomBuilder } from '@rocket.chat/apps-engine/definition/accessors/IRoomBuilder';
-import type { IUploadCreator } from '@rocket.chat/apps-engine/definition/accessors/IUploadCreator';
-import type { IUserBuilder } from '@rocket.chat/apps-engine/definition/accessors/IUserBuilder';
-import type { IVideoConferenceBuilder } from '@rocket.chat/apps-engine/definition/accessors/IVideoConferenceBuilder';
-import type { IMessage } from '@rocket.chat/apps-engine/definition/messages/IMessage';
-import { RocketChatAssociationModel } from '@rocket.chat/apps-engine/definition/metadata/RocketChatAssociations';
-import type { IRoom } from '@rocket.chat/apps-engine/definition/rooms/IRoom';
-import { RoomType } from '@rocket.chat/apps-engine/definition/rooms/RoomType';
-import type { IBotUser } from '@rocket.chat/apps-engine/definition/users/IBotUser';
-import type { IUser } from '@rocket.chat/apps-engine/definition/users/IUser';
-import { UserType } from '@rocket.chat/apps-engine/definition/users/UserType';
+import type { IContactCreator } from '@riqtit/apps-engine/definition/accessors/IContactCreator';
+import type { IDiscussionBuilder } from '@riqtit/apps-engine/definition/accessors/IDiscussionBuilder';
+import type { IEmailCreator } from '@riqtit/apps-engine/definition/accessors/IEmailCreator';
+import type { ILivechatCreator } from '@riqtit/apps-engine/definition/accessors/ILivechatCreator';
+import type { ILivechatMessageBuilder } from '@riqtit/apps-engine/definition/accessors/ILivechatMessageBuilder';
+import type { IMessageBuilder } from '@riqtit/apps-engine/definition/accessors/IMessageBuilder';
+import type { IModifyCreator } from '@riqtit/apps-engine/definition/accessors/IModifyCreator';
+import type { IRoomBuilder } from '@riqtit/apps-engine/definition/accessors/IRoomBuilder';
+import type { IUploadCreator } from '@riqtit/apps-engine/definition/accessors/IUploadCreator';
+import type { IUserBuilder } from '@riqtit/apps-engine/definition/accessors/IUserBuilder';
+import type { IVideoConferenceBuilder } from '@riqtit/apps-engine/definition/accessors/IVideoConferenceBuilder';
+import type { IMessage } from '@riqtit/apps-engine/definition/messages/IMessage';
+import { RiqtitAssociationModel } from '@riqtit/apps-engine/definition/metadata/RiqtitAssociations';
+import type { IRoom } from '@riqtit/apps-engine/definition/rooms/IRoom';
+import { RoomType } from '@riqtit/apps-engine/definition/rooms/RoomType';
+import type { IBotUser } from '@riqtit/apps-engine/definition/users/IBotUser';
+import type { IUser } from '@riqtit/apps-engine/definition/users/IUser';
+import { UserType } from '@riqtit/apps-engine/definition/users/UserType';
 
 import { ContactCreator } from './ContactCreator';
 import { EmailCreator } from './EmailCreator';
@@ -122,17 +122,17 @@ export class ModifyCreator implements IModifyCreator {
 		builder: IMessageBuilder | ILivechatMessageBuilder | IRoomBuilder | IDiscussionBuilder | IVideoConferenceBuilder | IUserBuilder,
 	): Promise<string> {
 		switch (builder.kind) {
-			case RocketChatAssociationModel.MESSAGE:
+			case RiqtitAssociationModel.MESSAGE:
 				return this._finishMessage(builder as IMessageBuilder);
-			case RocketChatAssociationModel.LIVECHAT_MESSAGE:
+			case RiqtitAssociationModel.LIVECHAT_MESSAGE:
 				return this._finishLivechatMessage(builder as ILivechatMessageBuilder);
-			case RocketChatAssociationModel.ROOM:
+			case RiqtitAssociationModel.ROOM:
 				return this._finishRoom(builder as IRoomBuilder);
-			case RocketChatAssociationModel.DISCUSSION:
+			case RiqtitAssociationModel.DISCUSSION:
 				return this._finishDiscussion(builder as DiscussionBuilder);
-			case RocketChatAssociationModel.VIDEO_CONFERENCE:
+			case RiqtitAssociationModel.VIDEO_CONFERENCE:
 				return this._finishVideoConference(builder as IVideoConferenceBuilder);
-			case RocketChatAssociationModel.USER:
+			case RiqtitAssociationModel.USER:
 				return this._finishUser(builder as IUserBuilder);
 			default:
 				throw new Error('Invalid builder passed to the ModifyCreator.finish function.');

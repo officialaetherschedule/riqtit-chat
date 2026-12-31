@@ -1,8 +1,8 @@
-import { AppEvents, Apps } from '@rocket.chat/apps';
-import { Message } from '@rocket.chat/core-services';
-import type { IMessage, IRoom } from '@rocket.chat/core-typings';
-import { Messages } from '@rocket.chat/models';
-import { isAbsoluteURL, isRecord } from '@rocket.chat/tools';
+import { AppEvents, Apps } from '@riqtit/apps';
+import { Message } from '@riqtit/core-services';
+import type { IMessage, IRoom } from '@riqtit/core-typings';
+import { Messages } from '@riqtit/models';
+import { isAbsoluteURL, isRecord } from '@riqtit/tools';
 
 import { isRelativeURL } from '../../../lib/utils/isRelativeURL';
 import { afterSaveMessage } from '../../hooks/messages/afterSaveMessage';
@@ -212,7 +212,7 @@ export const sendMessage = async function (user: any, message: any, room: any, o
 		message.unread = true;
 	}
 
-	// For the Rocket.Chat Apps :)
+	// For the Riqtit Apps :)
 	if (Apps.self?.isLoaded()) {
 		const prevent = await Apps.self?.triggerEvent(AppEvents.IPreMessageSentPrevent, message);
 

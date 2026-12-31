@@ -1,23 +1,23 @@
 {
-  "name": "@rocket.chat/onboarding-ui",
+  "name": "@riqtit/onboarding-ui",
   "version": "2.0.0",
-  "description": "Set of components and functions for the onboarding experience on Rocket.Chat",
+  "description": "Set of components and functions for the onboarding experience on Riqtit",
   "keywords": [
-    "rocketchat"
+    "riqtit"
   ],
-  "homepage": "https://github.com/RocketChat/Rocket.Chat#readme",
+  "homepage": "https://github.com/officialaetherschedule/riqtit-chat#readme",
   "bugs": {
-    "url": "https://github.com/RocketChat/Rocket.Chat/issues"
+    "url": "https://github.com/officialaetherschedule/riqtit-chat/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/RocketChat/Rocket.Chat.git",
+    "url": "git+https://github.com/officialaetherschedule/riqtit-chat.git",
     "directory": "packages/onboarding-ui"
   },
   "license": "MIT",
   "author": {
-    "name": "Rocket.Chat",
-    "url": "https://rocket.chat/"
+    "name": "Riqtit",
+    "url": "https://github.com/officialaetherschedule/riqtit-chat/"
   },
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
@@ -40,17 +40,17 @@
     "react-hook-form": "~7.54.2"
   },
   "devDependencies": {
-    "@rocket.chat/fuselage": "workspace:~",
-    "@rocket.chat/fuselage-hooks": "workspace:^",
-    "@rocket.chat/fuselage-tokens": "workspace:^",
-    "@rocket.chat/icons": "workspace:~",
-    "@rocket.chat/jest-presets": "workspace:~",
-    "@rocket.chat/layout": "workspace:~",
-    "@rocket.chat/logo": "workspace:~",
-    "@rocket.chat/mock-providers": "workspace:~",
-    "@rocket.chat/storybook-config": "workspace:~",
-    "@rocket.chat/styled": "workspace:~",
-    "@rocket.chat/tsconfig": "workspace:~",
+    "@riqtit/fuselage": "workspace:~",
+    "@riqtit/fuselage-hooks": "workspace:^",
+    "@riqtit/fuselage-tokens": "workspace:^",
+    "@riqtit/icons": "workspace:~",
+    "@riqtit/jest-presets": "workspace:~",
+    "@riqtit/layout": "workspace:~",
+    "@riqtit/logo": "workspace:~",
+    "@riqtit/mock-providers": "workspace:~",
+    "@riqtit/storybook-config": "workspace:~",
+    "@riqtit/styled": "workspace:~",
+    "@riqtit/tsconfig": "workspace:~",
     "@testing-library/dom": "~10.4.2",
     "@testing-library/react": "~16.3.3",
     "@types/react": "~19.2.18",
@@ -64,12 +64,12 @@
     "typescript": "~7.0.2"
   },
   "peerDependencies": {
-    "@rocket.chat/fuselage": "2.0.0",
-    "@rocket.chat/fuselage-hooks": "0.44.1",
-    "@rocket.chat/icons": "0.53.0",
-    "@rocket.chat/layout": "2.0.0",
-    "@rocket.chat/logo": "0.33.4",
-    "@rocket.chat/styled": "0.35.0",
+    "@riqtit/fuselage": "2.0.0",
+    "@riqtit/fuselage-hooks": "0.44.1",
+    "@riqtit/icons": "0.53.0",
+    "@riqtit/layout": "2.0.0",
+    "@riqtit/logo": "0.33.4",
+    "@riqtit/styled": "0.35.0",
     "react": "*",
     "react-dom": "*",
     "react-i18next": "*"

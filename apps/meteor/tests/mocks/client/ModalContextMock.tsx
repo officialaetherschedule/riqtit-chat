@@ -1,4 +1,4 @@
-import { ModalContext } from '@rocket.chat/ui-contexts';
+import { ModalContext } from '@riqtit/ui-contexts';
 import type { ContextType, ReactNode } from 'react';
 import { useMemo } from 'react';
 

@@ -1,5 +1,5 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { UserStatus } from '@rocket.chat/core-typings';
+import type { IUser } from '@riqtit/core-typings';
+import { UserStatus } from '@riqtit/core-typings';
 import { renderHook } from '@testing-library/react';
 
 import { UserPresence } from './userPresence';
@@ -19,7 +19,7 @@ const goOnline = jest.fn(async (): Promise<boolean | undefined> => true);
 const goAway = jest.fn(async (): Promise<boolean | undefined> => true);
 const storeUser = jest.fn();
 
-jest.mock('@rocket.chat/ui-contexts', () => ({
+jest.mock('@riqtit/ui-contexts', () => ({
 	useUser: () => state.user,
 	useConnectionStatus: () => ({ connected: state.connected }),
 	useIsLoggingIn: () => state.isLoggingIn,
@@ -176,7 +176,7 @@ describe('UserPresence', () => {
 		let setUserOnline: ((online: boolean) => void) | undefined;
 
 		Object.assign(window, {
-			RocketChatDesktop: {
+			RiqtitDesktop: {
 				setUserPresenceDetection: (options: { setUserOnline: (online: boolean) => void }) => {
 					setUserOnline = options.setUserOnline;
 				},
@@ -198,7 +198,7 @@ describe('UserPresence', () => {
 
 			expect(goAway).toHaveBeenCalledTimes(1);
 		} finally {
-			delete (window as { RocketChatDesktop?: unknown }).RocketChatDesktop;
+			delete (window as { RiqtitDesktop?: unknown }).RiqtitDesktop;
 		}
 	});
 
@@ -207,7 +207,7 @@ describe('UserPresence', () => {
 		const reassertUserPresenceDetection = jest.fn();
 
 		Object.assign(window, {
-			RocketChatDesktop: {
+			RiqtitDesktop: {
 				setUserPresenceDetection: (options: { setUserOnline: (online: boolean) => void }) => {
 					setUserOnline = options.setUserOnline;
 				},
@@ -235,7 +235,7 @@ describe('UserPresence', () => {
 
 			expect(goOnline).toHaveBeenCalledTimes(1);
 		} finally {
-			delete (window as { RocketChatDesktop?: unknown }).RocketChatDesktop;
+			delete (window as { RiqtitDesktop?: unknown }).RiqtitDesktop;
 		}
 	});
 
@@ -243,7 +243,7 @@ describe('UserPresence', () => {
 		const warn = jest.spyOn(console, 'warn').mockImplementation(() => undefined);
 
 		Object.assign(window, {
-			RocketChatDesktop: {
+			RiqtitDesktop: {
 				setUserPresenceDetection: () => {
 					throw new Error('desktop failure');
 				},
@@ -255,7 +255,7 @@ describe('UserPresence', () => {
 			// A detection that never registered has nothing to unregister.
 			expect(warn).toHaveBeenCalledTimes(1);
 		} finally {
-			delete (window as { RocketChatDesktop?: unknown }).RocketChatDesktop;
+			delete (window as { RiqtitDesktop?: unknown }).RiqtitDesktop;
 			warn.mockRestore();
 		}
 	});
@@ -265,7 +265,7 @@ describe('UserPresence', () => {
 		let fail = false;
 
 		Object.assign(window, {
-			RocketChatDesktop: {
+			RiqtitDesktop: {
 				setUserPresenceDetection: () => {
 					if (fail) throw new Error('desktop failure');
 				},
@@ -287,7 +287,7 @@ describe('UserPresence', () => {
 
 			expect(goAway).toHaveBeenCalledTimes(1);
 		} finally {
-			delete (window as { RocketChatDesktop?: unknown }).RocketChatDesktop;
+			delete (window as { RiqtitDesktop?: unknown }).RiqtitDesktop;
 			warn.mockRestore();
 		}
 	});
@@ -296,7 +296,7 @@ describe('UserPresence', () => {
 		const warn = jest.spyOn(console, 'warn').mockImplementation(() => undefined);
 
 		Object.assign(window, {
-			RocketChatDesktop: {
+			RiqtitDesktop: {
 				setUserPresenceDetection: () => {
 					throw new Error('desktop failure');
 				},
@@ -310,7 +310,7 @@ describe('UserPresence', () => {
 
 			expect(goAway).toHaveBeenCalledTimes(1);
 		} finally {
-			delete (window as { RocketChatDesktop?: unknown }).RocketChatDesktop;
+			delete (window as { RiqtitDesktop?: unknown }).RiqtitDesktop;
 			warn.mockRestore();
 		}
 	});
@@ -334,7 +334,7 @@ describe('UserPresence', () => {
 		let resolveGoAway: ((value: boolean) => void) | undefined;
 
 		Object.assign(window, {
-			RocketChatDesktop: {
+			RiqtitDesktop: {
 				setUserPresenceDetection: (options: { setUserOnline: (online: boolean) => void }) => {
 					setUserOnline = options.setUserOnline;
 				},
@@ -360,7 +360,7 @@ describe('UserPresence', () => {
 
 			expect(goOnline).toHaveBeenCalledTimes(1);
 		} finally {
-			delete (window as { RocketChatDesktop?: unknown }).RocketChatDesktop;
+			delete (window as { RiqtitDesktop?: unknown }).RiqtitDesktop;
 		}
 	});
 
@@ -368,7 +368,7 @@ describe('UserPresence', () => {
 		let setUserOnline: ((online: boolean) => void) | undefined;
 
 		Object.assign(window, {
-			RocketChatDesktop: {
+			RiqtitDesktop: {
 				setUserPresenceDetection: (options: { setUserOnline: (online: boolean) => void }) => {
 					setUserOnline = options.setUserOnline;
 				},
@@ -386,7 +386,7 @@ describe('UserPresence', () => {
 			expect(goAway).not.toHaveBeenCalled();
 			expect(goOnline).toHaveBeenCalledTimes(1);
 		} finally {
-			delete (window as { RocketChatDesktop?: unknown }).RocketChatDesktop;
+			delete (window as { RiqtitDesktop?: unknown }).RiqtitDesktop;
 		}
 	});
 

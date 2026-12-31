@@ -1,8 +1,8 @@
-import type { IAppServerOrchestrator, IAppsSetting } from '@rocket.chat/apps';
-import { InternalBridge } from '@rocket.chat/apps/dist/server/bridges/InternalBridge';
-import type { ISetting, ISubscription } from '@rocket.chat/core-typings';
-import { Settings, Subscriptions } from '@rocket.chat/models';
-import { isTruthy } from '@rocket.chat/tools';
+import type { IAppServerOrchestrator, IAppsSetting } from '@riqtit/apps';
+import { InternalBridge } from '@riqtit/apps/dist/server/bridges/InternalBridge';
+import type { ISetting, ISubscription } from '@riqtit/core-typings';
+import { Settings, Subscriptions } from '@riqtit/models';
+import { isTruthy } from '@riqtit/tools';
 
 import { deasyncPromise } from '../../../deasync/deasync';
 

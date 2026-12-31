@@ -1,4 +1,4 @@
-// Riqtit CE: no-op stub replacing Rocket.Chat EE module "ee/lib/misc/determineFileType"
+// Riqtit CE: no-op stub replacing Riqtit EE module "ee/lib/misc/determineFileType"
 const EXTENSION_MIME_TYPES: Record<string, string> = {
 	bmp: 'image/bmp',
 	csv: 'text/csv',

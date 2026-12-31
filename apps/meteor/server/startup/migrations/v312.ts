@@ -1,4 +1,4 @@
-import { LivechatRooms, Rooms, Subscriptions, Users } from '@rocket.chat/models';
+import { LivechatRooms, Rooms, Subscriptions, Users } from '@riqtit/models';
 
 import { addMigration } from '../../lib/migrations';
 

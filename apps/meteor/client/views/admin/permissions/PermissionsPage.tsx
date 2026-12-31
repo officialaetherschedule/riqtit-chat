@@ -1,7 +1,7 @@
-import { Button } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { usePagination, Page, PageHeader, PageContent } from '@rocket.chat/ui-client';
-import { useRoute, usePermission, useSetModal } from '@rocket.chat/ui-contexts';
+import { Button } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { usePagination, Page, PageHeader, PageContent } from '@riqtit/ui-client';
+import { useRoute, usePermission, useSetModal } from '@riqtit/ui-contexts';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 

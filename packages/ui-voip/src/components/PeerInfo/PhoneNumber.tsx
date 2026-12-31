@@ -1,4 +1,4 @@
-import { Box, Icon, Stack } from '@rocket.chat/fuselage';
+import { Box, Icon, Stack } from '@riqtit/fuselage';
 
 export type PhoneNumberProps = {
 	number: string;

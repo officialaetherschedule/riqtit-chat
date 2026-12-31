@@ -1,4 +1,4 @@
-import { Box, Avatar } from '@rocket.chat/fuselage';
+import { Box, Avatar } from '@riqtit/fuselage';
 import { memo } from 'react';
 
 export type AttachmentThumbProps = { url: string };

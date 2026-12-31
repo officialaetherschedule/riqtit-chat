@@ -1,5 +1,5 @@
-import { extractTranslationNamespaces } from '@rocket.chat/i18n';
-import languages from '@rocket.chat/i18n/dist/languages';
+import { extractTranslationNamespaces } from '@riqtit/i18n';
+import languages from '@riqtit/i18n/dist/languages';
 import type { GlobalTypes } from 'storybook/internal/types';
 
 export const FALLBACK_LANGUAGE = 'en';
@@ -12,7 +12,7 @@ const displayName = (language: string) => {
 	}
 };
 
-/** The toolbar control that picks the language stories render in, among every language Rocket.Chat ships. */
+/** The toolbar control that picks the language stories render in, among every language Riqtit ships. */
 export const languageGlobalTypes: GlobalTypes = {
 	language: {
 		description: 'Language the app root renders stories in',

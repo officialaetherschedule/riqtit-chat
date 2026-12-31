@@ -1,7 +1,7 @@
 import { isDeepStrictEqual } from 'node:util';
 
-import type { ISetting } from '@rocket.chat/core-typings';
-import type { Settings } from '@rocket.chat/models';
+import type { ISetting } from '@riqtit/core-typings';
+import type { Settings } from '@riqtit/models';
 
 import type { ICachedSettings } from './CachedSettings';
 

@@ -1,4 +1,4 @@
-import type { ILivechatDepartment, Serialized } from '@rocket.chat/core-typings';
+import type { ILivechatDepartment, Serialized } from '@riqtit/core-typings';
 import {
 	Button,
 	CheckBox,
@@ -21,9 +21,9 @@ import {
 	Stack,
 	Text,
 	TextInput,
-} from '@rocket.chat/fuselage';
-import { GenericModal } from '@rocket.chat/ui-client';
-import { useSetting, useUserPreference, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { GenericModal } from '@riqtit/ui-client';
+import { useSetting, useUserPreference, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useCallback, useEffect, useMemo } from 'react';
 import { useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

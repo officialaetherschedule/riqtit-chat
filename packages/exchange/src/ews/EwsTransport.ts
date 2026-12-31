@@ -5,14 +5,14 @@ import { Agent, request } from 'https';
 import type { Duplex } from 'stream';
 import type { TLSSocket } from 'tls';
 
-import { computeChannelBindingHash, createType1Message, createType3Message, decodeType2Message } from '@rocket.chat/ntlm';
+import { computeChannelBindingHash, createType1Message, createType3Message, decodeType2Message } from '@riqtit/ntlm';
 
 import type { IEwsTransport } from './IEwsTransport';
 import { ExchangeError } from '../errors';
 import { logger } from '../logger';
 
 /**
- * A bespoke agent rather than `@rocket.chat/server-fetch`, for two structural reasons: the NTLM handshake
+ * A bespoke agent rather than `@riqtit/server-fetch`, for two structural reasons: the NTLM handshake
  * is three messages that must share one connection, and channel binding needs that connection's TLS
  * certificate. `fetch` guarantees neither and hides the socket.
  *
@@ -45,7 +45,7 @@ const connectionClosed = (): ExchangeError =>
 const normalizeHost = (hostname: string): string => (hostname.startsWith('[') ? hostname.slice(1, -1) : hostname);
 
 const splitDomainAndUser = (username: string): { domain: string; user: string } => {
-	// `CORP\svc-rocketchat` is how administrators write it; Exchange expects the two parts separately.
+	// `CORP\svc-riqtit` is how administrators write it; Exchange expects the two parts separately.
 	const backslash = username.indexOf('\\');
 	if (backslash > 0) {
 		return { domain: username.slice(0, backslash).toUpperCase(), user: username.slice(backslash + 1) };

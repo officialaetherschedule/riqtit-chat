@@ -1,4 +1,4 @@
-import { useDebouncedCallback } from '@rocket.chat/fuselage-hooks';
+import { useDebouncedCallback } from '@riqtit/fuselage-hooks';
 import type { MutableRefObject } from 'react';
 import type { VirtualizerHandle } from 'virtua';
 

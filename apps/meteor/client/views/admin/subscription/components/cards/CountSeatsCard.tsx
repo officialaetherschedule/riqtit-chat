@@ -1,4 +1,4 @@
-import { Icon, Stack, Text } from '@rocket.chat/fuselage';
+import { Icon, Stack, Text } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 import FeatureUsageCardBody from '../../layout/FeatureUsageCardBody';

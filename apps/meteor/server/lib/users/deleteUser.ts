@@ -1,6 +1,6 @@
-import { Apps, AppEvents } from '@rocket.chat/apps';
-import { api, ClientSafeError } from '@rocket.chat/core-services';
-import { isUserFederated, type IUser } from '@rocket.chat/core-typings';
+import { Apps, AppEvents } from '@riqtit/apps';
+import { api, ClientSafeError } from '@riqtit/core-services';
+import { isUserFederated, type IUser } from '@riqtit/core-typings';
 import {
 	CalendarEvent,
 	ExchangeCalendarSyncState,
@@ -15,7 +15,7 @@ import {
 	ReadReceiptsArchive,
 	LivechatUnitMonitors,
 	ModerationReports,
-} from '@rocket.chat/models';
+} from '@riqtit/models';
 
 import { getUserSingleOwnedRooms } from './getUserSingleOwnedRooms';
 import { deleteUserContacts } from '../../ee-stubs/server/lib/contacts/deleteUserContacts';
@@ -63,8 +63,8 @@ async function deleteUserMessagesAndFiles(userId: string, deletedBy?: IUser['_id
 }
 
 export async function deleteUser(userId: string, confirmRelinquish = false, deletedBy?: IUser['_id']): Promise<{ deletedRooms: string[] }> {
-	if (userId === 'rocket.cat') {
-		throw new ClientSafeError('error-action-not-allowed', 'Deleting the rocket.cat user is not allowed', {
+	if (userId === 'riqtit.bot') {
+		throw new ClientSafeError('error-action-not-allowed', 'Deleting the riqtit.bot user is not allowed', {
 			method: 'deleteUser',
 			action: 'Delete_user',
 		});
@@ -103,7 +103,7 @@ export async function deleteUser(userId: string, confirmRelinquish = false, dele
 
 				break;
 			case 'Unlink':
-				userToReplaceWhenUnlinking = await Users.findOneById('rocket.cat');
+				userToReplaceWhenUnlinking = await Users.findOneById('riqtit.bot');
 				if (!userToReplaceWhenUnlinking?._id || !userToReplaceWhenUnlinking?.username) {
 					break;
 				}

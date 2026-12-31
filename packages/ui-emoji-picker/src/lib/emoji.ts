@@ -1,10 +1,10 @@
-import { escapeRegExp } from '@rocket.chat/tools';
-import type { TranslationKey } from '@rocket.chat/ui-contexts';
+import { escapeRegExp } from '@riqtit/tools';
+import type { TranslationKey } from '@riqtit/ui-contexts';
 
 import type { EmojiCategory, EmojiItem } from './types';
 import type { EmojiPackages } from '../contexts/EmojiRegistryContext';
 
-export const CUSTOM_CATEGORY = 'rocket';
+export const CUSTOM_CATEGORY = 'riqtit';
 export const CUSTOM_CATEGORY_CLASSNAME = 'emojipicker--custom';
 
 const MIXED_TONE_SUFFIX = /_tone([1-5])-[1-5]$/;
@@ -32,9 +32,9 @@ export const getCategoriesList = (registry: EmojiPackages) => {
 		}
 	}
 
-	const rocketPosition = categoriesList.findIndex((category) => category.key === CUSTOM_CATEGORY);
-	const rocketCategory = categoriesList.splice(rocketPosition, 1)[0];
-	categoriesList.push(rocketCategory);
+	const riqtitPosition = categoriesList.findIndex((category) => category.key === CUSTOM_CATEGORY);
+	const riqtitBotegory = categoriesList.splice(riqtitPosition, 1)[0];
+	categoriesList.push(riqtitBotegory);
 
 	return categoriesList;
 };

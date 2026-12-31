@@ -1,5 +1,5 @@
-import type { IUploadRead } from '@rocket.chat/apps-engine/definition/accessors';
-import type { IUpload } from '@rocket.chat/apps-engine/definition/uploads';
+import type { IUploadRead } from '@riqtit/apps-engine/definition/accessors';
+import type { IUpload } from '@riqtit/apps-engine/definition/uploads';
 
 import { bridgeCall } from '../../bridges/bridgeCall';
 import type * as Messenger from '../../messenger';

@@ -5,16 +5,16 @@ const popup = document.createElement('iframe');
 let embedded: Window;
 
 const receive = (source: Window, fn: string, args: unknown[] = [], origin = widgetOrigin) => {
-	window.dispatchEvent(new MessageEvent('message', { source, origin, data: { src: 'rocketchat', fn, args } }));
+	window.dispatchEvent(new MessageEvent('message', { source, origin, data: { src: 'riqtit', fn, args } }));
 };
 
 beforeAll(async () => {
 	jest.useFakeTimers();
-	Object.assign(window, { RocketChat: { _: [], url: `${widgetOrigin}/livechat` } });
+	Object.assign(window, { Riqtit: { _: [], url: `${widgetOrigin}/livechat` } });
 	Object.defineProperty(window, 'matchMedia', { value: () => ({ matches: false, addListener: jest.fn() }), configurable: true });
 	// The embed script reads its configuration and creates the iframe at module load.
 	await import('./widget');
-	const frame = document.querySelector<HTMLIFrameElement>('#rocketchat-iframe');
+	const frame = document.querySelector<HTMLIFrameElement>('#riqtit-iframe');
 	ok(frame?.contentWindow);
 	embedded = frame.contentWindow;
 	document.body.appendChild(popup);
@@ -24,7 +24,7 @@ afterAll(() => {
 	jest.useRealTimers();
 	jest.restoreAllMocks();
 	popup.remove();
-	document.querySelector('.rocketchat-widget')?.remove();
+	document.querySelector('.riqtit-widget')?.remove();
 });
 
 it('only releases queued commands to the configured iframe at its expected origin', () => {
@@ -51,5 +51,5 @@ it('syncs state exactly once when the opened popout is ready, not when the ifram
 	receive(popout, 'ready');
 	receive(popout, 'ready');
 	expect(send).toHaveBeenCalledTimes(1);
-	expect(send).toHaveBeenCalledWith({ src: 'rocketchat', fn: 'syncState', args: [state] }, widgetOrigin);
+	expect(send).toHaveBeenCalledWith({ src: 'riqtit', fn: 'syncState', args: [state] }, widgetOrigin);
 });

@@ -1,4 +1,4 @@
-import type * as UiKit from '@rocket.chat/ui-kit';
+import type * as UiKit from '@riqtit/ui-kit';
 
 /** A modal, contextual bar or banner view an app opened for a user, kept on the server as the app sent it. */
 export interface IUiKitView {

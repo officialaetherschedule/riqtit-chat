@@ -1,9 +1,9 @@
 import { after, before, beforeEach, describe, it } from 'node:test';
 
-import { api } from '@rocket.chat/core-services';
-import type { IIntegration, IIntegrationHistory } from '@rocket.chat/core-typings';
-import type { IIntegrationHistoryModel } from '@rocket.chat/model-typings';
-import { registerModel } from '@rocket.chat/models';
+import { api } from '@riqtit/core-services';
+import type { IIntegration, IIntegrationHistory } from '@riqtit/core-typings';
+import type { IIntegrationHistoryModel } from '@riqtit/model-typings';
+import { registerModel } from '@riqtit/models';
 import { expect } from 'chai';
 import sinon from 'sinon';
 

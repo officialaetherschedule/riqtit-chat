@@ -1,5 +1,5 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { Random } from '@rocket.chat/random';
+import type { IRoom } from '@riqtit/core-typings';
+import { Random } from '@riqtit/random';
 
 import { Users } from './fixtures/userStates';
 import { HomeChannel } from './page-objects/home-channel';
@@ -31,7 +31,7 @@ test.describe('prune-messages', () => {
 			tag: '@channel',
 			annotation: {
 				type: 'issue',
-				description: 'https://rocketchat.atlassian.net/browse/CORE-1146',
+				description: 'https://riqtit.atlassian.net/browse/CORE-1146',
 			},
 		},
 		async ({ api }) => {
@@ -98,7 +98,7 @@ test.describe('prune-messages', () => {
 			tag: '@channel',
 			annotation: {
 				type: 'issue',
-				description: 'https://rocketchat.atlassian.net/browse/CORE-1168',
+				description: 'https://riqtit.atlassian.net/browse/CORE-1168',
 			},
 		},
 		async () => {
@@ -134,7 +134,7 @@ test.describe('prune-messages', () => {
 			tag: '@channel',
 			annotation: {
 				type: 'issue',
-				description: 'https://rocketchat.atlassian.net/browse/CORE-1168',
+				description: 'https://riqtit.atlassian.net/browse/CORE-1168',
 			},
 		},
 		async ({ api }) => {

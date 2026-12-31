@@ -1,11 +1,11 @@
-import { createNodeServer, createRootApp, mountRouter } from '@rocket.chat/http-router';
+import { createNodeServer, createRootApp, mountRouter } from '@riqtit/http-router';
 import Ajv from 'ajv';
 import request from 'supertest';
 
 const mockSettingsStore = new Map<string, unknown>([['API_Enable_Rate_Limiter', false]]);
 
 jest.mock('meteor/meteor', () => ({ Meteor: {} }), { virtual: true });
-jest.mock('../lib/http/httpServer', () => ({ httpApp: jest.requireActual('@rocket.chat/http-router').createRootApp() }));
+jest.mock('../lib/http/httpServer', () => ({ httpApp: jest.requireActual('@riqtit/http-router').createRootApp() }));
 jest.mock('meteor/rate-limit', () => ({ RateLimiter: jest.fn() }), { virtual: true });
 jest.mock('meteor/accounts-base', () => ({ Accounts: { _accountData: {} as Record<string, unknown> } }), { virtual: true });
 jest.mock('meteor/ddp', () => ({ DDP: {} }), { virtual: true });
@@ -13,7 +13,7 @@ jest.mock('meteor/ddp-common', () => ({ DDPCommon: {} }), { virtual: true });
 jest.mock('meteor/facts-base', () => ({ Facts: { incrementServerFact: () => undefined } }), { virtual: true });
 jest.mock('meteor/email', () => ({ Email: {} }), { virtual: true });
 
-jest.mock('../../rocketchat.info', () => ({ Info: { version: '0.0.0' } }));
+jest.mock('../../riqtit.info', () => ({ Info: { version: '0.0.0' } }));
 
 jest.mock('../settings', () => ({
 	settings: {
@@ -25,7 +25,7 @@ jest.mock('../settings', () => ({
 	},
 }));
 
-const { ClientSafeError } = jest.requireActual<typeof import('@rocket.chat/core-services')>('@rocket.chat/core-services');
+const { ClientSafeError } = jest.requireActual<typeof import('@riqtit/core-services')>('@riqtit/core-services');
 jest.requireActual('./api');
 const { APIClass } = jest.requireActual<typeof import('./ApiClass')>('./ApiClass');
 

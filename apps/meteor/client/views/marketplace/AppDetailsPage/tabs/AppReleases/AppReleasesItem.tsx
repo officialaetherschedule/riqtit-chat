@@ -1,5 +1,5 @@
-import { AccordionItem, Stack, Text } from '@rocket.chat/fuselage';
-import { useTimeAgo } from '@rocket.chat/ui-client';
+import { AccordionItem, Stack, Text } from '@riqtit/fuselage';
+import { useTimeAgo } from '@riqtit/ui-client';
 import DOMPurify from 'dompurify';
 import { useTranslation } from 'react-i18next';
 

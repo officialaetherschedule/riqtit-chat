@@ -1,16 +1,16 @@
 import type {
-	RocketChatRecordDeleted,
+	RiqtitRecordDeleted,
 	IMediaCallNegotiation,
 	MediaCallNegotiationStream,
 	RTCSessionDescriptionInit,
-} from '@rocket.chat/core-typings';
-import type { IMediaCallNegotiationsModel, DocumentWithProjection, FindOptionsWithProjection } from '@rocket.chat/model-typings';
+} from '@riqtit/core-typings';
+import type { IMediaCallNegotiationsModel, DocumentWithProjection, FindOptionsWithProjection } from '@riqtit/model-typings';
 import type { IndexDescription, Collection, Db, Document, UpdateResult } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';
 
 export class MediaCallNegotiationsRaw extends BaseRaw<IMediaCallNegotiation> implements IMediaCallNegotiationsModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<IMediaCallNegotiation>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<IMediaCallNegotiation>>) {
 		super(db, 'media_call_negotiations', trash);
 	}
 

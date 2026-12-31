@@ -1,8 +1,8 @@
 import { describe, it } from 'node:test';
 
-import { RoomType } from '@rocket.chat/apps-engine/definition/rooms';
-import { SettingType } from '@rocket.chat/apps-engine/definition/settings';
-import { UserStatusConnection, UserType } from '@rocket.chat/apps-engine/definition/users';
+import { RoomType } from '@riqtit/apps-engine/definition/rooms';
+import { SettingType } from '@riqtit/apps-engine/definition/settings';
+import { UserStatusConnection, UserType } from '@riqtit/apps-engine/definition/users';
 import { expect } from 'chai';
 import * as z from 'zod';
 

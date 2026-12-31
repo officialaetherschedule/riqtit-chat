@@ -1,9 +1,9 @@
-import type { VideoConferenceCapabilities } from '@rocket.chat/core-typings';
-import { css } from '@rocket.chat/css-in-js';
-import { Box, Button, ButtonGroup, CheckBox } from '@rocket.chat/fuselage';
-import { Field, FieldLabel, FieldRow, TextInput } from '@rocket.chat/fuselage-forms';
-import { useBreakpoints, useMediaQuery } from '@rocket.chat/fuselage-hooks';
-import { ToggleButton } from '@rocket.chat/ui-media';
+import type { VideoConferenceCapabilities } from '@riqtit/core-typings';
+import { css } from '@riqtit/css-in-js';
+import { Box, Button, ButtonGroup, CheckBox } from '@riqtit/fuselage';
+import { Field, FieldLabel, FieldRow, TextInput } from '@riqtit/fuselage-forms';
+import { useBreakpoints, useMediaQuery } from '@riqtit/fuselage-hooks';
+import { ToggleButton } from '@riqtit/ui-media';
 import type { ComponentProps } from 'react';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';

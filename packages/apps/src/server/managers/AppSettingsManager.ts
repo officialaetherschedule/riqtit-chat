@@ -1,6 +1,6 @@
-import { AppMethod } from '@rocket.chat/apps-engine/definition/metadata';
-import type { ISetting } from '@rocket.chat/apps-engine/definition/settings';
-import type { ISettingUpdateContext } from '@rocket.chat/apps-engine/definition/settings/ISettingUpdateContext';
+import { AppMethod } from '@riqtit/apps-engine/definition/metadata';
+import type { ISetting } from '@riqtit/apps-engine/definition/settings';
+import type { ISettingUpdateContext } from '@riqtit/apps-engine/definition/settings/ISettingUpdateContext';
 
 import type { AppManager } from '../AppManager';
 import { Utilities } from '../misc/Utilities';

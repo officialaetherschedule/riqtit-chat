@@ -1,7 +1,7 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { useLogout } from '@rocket.chat/ui-contexts';
+import type { IUser } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { useLogout } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import UserMenuHeader from '../UserMenuHeader';

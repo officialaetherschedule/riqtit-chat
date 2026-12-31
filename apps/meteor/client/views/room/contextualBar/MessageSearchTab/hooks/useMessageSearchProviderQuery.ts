@@ -1,8 +1,8 @@
-import { useMethod } from '@rocket.chat/ui-contexts';
+import { useMethod } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 
 export const useMessageSearchProviderQuery = () => {
-	const getSearchProvider = useMethod('rocketchatSearch.getProvider');
+	const getSearchProvider = useMethod('riqtitSearch.getProvider');
 	return useQuery({
 		queryKey: ['search', 'provider'] as const,
 

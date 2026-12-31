@@ -1,6 +1,6 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { ItemSkeleton } from '@rocket.chat/fuselage';
-import { ITEM_MEDIA_SIZE } from '@rocket.chat/ui-avatar';
+import type { IRoom } from '@riqtit/core-typings';
+import { ItemSkeleton } from '@riqtit/fuselage';
+import { ITEM_MEDIA_SIZE } from '@riqtit/ui-avatar';
 import type { MouseEvent } from 'react';
 import { memo } from 'react';
 

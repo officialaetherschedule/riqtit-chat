@@ -1,6 +1,6 @@
-import { ILivechatAgentStatus } from '@rocket.chat/core-typings';
-import type { ILivechatAgent, IUser } from '@rocket.chat/core-typings';
-import { Users } from '@rocket.chat/models';
+import { ILivechatAgentStatus } from '@riqtit/core-typings';
+import type { ILivechatAgent, IUser } from '@riqtit/core-typings';
+import { Users } from '@riqtit/models';
 import type { Filter } from 'mongodb';
 
 import { RoutingManager } from './RoutingManager';

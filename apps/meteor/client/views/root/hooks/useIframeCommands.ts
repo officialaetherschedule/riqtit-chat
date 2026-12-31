@@ -1,6 +1,6 @@
-import type { OAuthConfiguration, UserStatus } from '@rocket.chat/core-typings';
-import { escapeRegExp } from '@rocket.chat/tools';
-import { type LocationPathname, UserContext, useLoginWithToken, useSetting, useUserId } from '@rocket.chat/ui-contexts';
+import type { OAuthConfiguration, UserStatus } from '@riqtit/core-typings';
+import { escapeRegExp } from '@riqtit/tools';
+import { type LocationPathname, UserContext, useLoginWithToken, useSetting, useUserId } from '@riqtit/ui-contexts';
 import { useContext, useEffect, useRef } from 'react';
 
 import { ltrim, rtrim } from '../../../../lib/utils/stringUtils';

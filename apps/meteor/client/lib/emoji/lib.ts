@@ -1,5 +1,5 @@
-import { Emitter } from '@rocket.chat/emitter';
-import type { EmojiPackages } from '@rocket.chat/ui-emoji-picker';
+import { Emitter } from '@riqtit/emitter';
+import type { EmojiPackages } from '@riqtit/ui-emoji-picker';
 
 export const emojiEmitter = new Emitter<{ updated: void }>();
 

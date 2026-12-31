@@ -1,6 +1,6 @@
-import type { IRoom, IUser } from '@rocket.chat/core-typings';
-import { ButtonGroup, IconButton, Skeleton } from '@rocket.chat/fuselage';
-import { GenericMenu, UserInfoAction } from '@rocket.chat/ui-client';
+import type { IRoom, IUser } from '@riqtit/core-typings';
+import { ButtonGroup, IconButton, Skeleton } from '@riqtit/fuselage';
+import { GenericMenu, UserInfoAction } from '@riqtit/ui-client';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

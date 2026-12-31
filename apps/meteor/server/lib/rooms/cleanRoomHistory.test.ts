@@ -1,6 +1,6 @@
 import { before, beforeEach, describe, it } from 'node:test';
 
-import { mockModel } from '@rocket.chat/models/testing';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import p from 'proxyquire';
 import sinon from 'sinon';
@@ -35,7 +35,7 @@ const notifyOnSubscriptionChangedByIdMock = sinon.stub();
 const notifyOnMessageChangeMock = sinon.stub();
 
 const { cleanRoomHistory } = p.noCallThru().load('./cleanRoomHistory.ts', {
-	'@rocket.chat/core-services': { api: { broadcast: broadcastMock } },
+	'@riqtit/core-services': { api: { broadcast: broadcastMock } },
 	'./deleteRoom': { deleteRoom: sinon.stub() },
 	'../media/file-upload': { FileUpload: { getStore: sinon.stub() } },
 	'../notifyListener': {

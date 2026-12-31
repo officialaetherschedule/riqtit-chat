@@ -1,8 +1,8 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box, Text, useStyle } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import type { ILivechatContactWithManagerData } from '@rocket.chat/rest-typings';
-import { GenericTableCell, GenericTableRow } from '@rocket.chat/ui-client';
+import { css } from '@riqtit/css-in-js';
+import { Box, Text, useStyle } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import type { ILivechatContactWithManagerData } from '@riqtit/rest-typings';
+import { GenericTableCell, GenericTableRow } from '@riqtit/ui-client';
 
 import ContactItemMenu from './ContactItemMenu';
 import { OmnichannelRoomIcon } from '../../../../components/RoomIcon/OmnichannelRoomIcon';

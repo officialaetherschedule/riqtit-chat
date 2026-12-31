@@ -1,13 +1,13 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IRoom, IUser } from '@rocket.chat/core-typings';
-import { Rooms } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IRoom, IUser } from '@riqtit/core-typings';
+import { Rooms } from '@riqtit/models';
 
 import { canAccessRoomAsync } from '../../lib/authorization';
 import type { RoomRoles } from '../../lib/roles/getRoomRoles';
 import { getRoomRoles } from '../../lib/roles/getRoomRoles';
 import { settings } from '../../settings';
 
-declare module '@rocket.chat/ddp-client' {
+declare module '@riqtit/ddp-client' {
 	interface ServerMethods {
 		getRoomRoles(rid: IRoom['_id']): RoomRoles[];
 	}

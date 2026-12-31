@@ -1,8 +1,8 @@
-import type { App, SettingValue } from '@rocket.chat/core-typings';
-import { Button, ButtonGroup, Stack } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { Page, PageFooter, PageHeader, PageScrollableContentWithShadow } from '@rocket.chat/ui-client';
-import { useRouteParameter, useToastMessageDispatch, usePermission, useRouter } from '@rocket.chat/ui-contexts';
+import type { App, SettingValue } from '@riqtit/core-typings';
+import { Button, ButtonGroup, Stack } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { Page, PageFooter, PageHeader, PageScrollableContentWithShadow } from '@riqtit/ui-client';
+import { useRouteParameter, useToastMessageDispatch, usePermission, useRouter } from '@riqtit/ui-contexts';
 import { useMemo, useCallback } from 'react';
 import { FormProvider, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

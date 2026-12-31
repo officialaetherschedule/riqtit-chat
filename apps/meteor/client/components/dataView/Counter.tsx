@@ -1,4 +1,4 @@
-import { Box, FlexContainer, Margins } from '@rocket.chat/fuselage';
+import { Box, FlexContainer, Margins } from '@riqtit/fuselage';
 import type { ReactNode } from 'react';
 
 import Growth from './Growth';

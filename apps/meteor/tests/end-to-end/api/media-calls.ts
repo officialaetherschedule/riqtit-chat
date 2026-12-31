@@ -1,7 +1,7 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import type { IMediaCall, IUser } from '@rocket.chat/core-typings';
+import type { Credentials } from '@riqtit/api-client';
+import type { IMediaCall, IUser } from '@riqtit/core-typings';
 import { expect } from 'chai';
 import type { Response } from 'supertest';
 
@@ -31,7 +31,7 @@ describe('[Media Calls]', () => {
 				.get(api('media-calls.info'))
 				.set(credentials)
 				.query({
-					callId: 'rocketchat.internal.call.test',
+					callId: 'riqtit.internal.call.test',
 				})
 				.expect('Content-Type', 'application/json')
 				.expect(200)
@@ -40,7 +40,7 @@ describe('[Media Calls]', () => {
 					expect(res.body).to.have.property('call').that.is.an('object');
 
 					const { call } = res.body;
-					expect(call).to.have.property('_id', 'rocketchat.internal.call.test');
+					expect(call).to.have.property('_id', 'riqtit.internal.call.test');
 					expect(call).to.have.property('service', 'webrtc');
 					expect(call).to.have.property('kind', 'direct');
 					expect(call).to.have.property('state', 'hangup');
@@ -64,7 +64,7 @@ describe('[Media Calls]', () => {
 				.get(api('media-calls.info'))
 				.set(credentials)
 				.query({
-					callId: 'rocketchat.external.call.test.outbound',
+					callId: 'riqtit.external.call.test.outbound',
 				})
 				.expect('Content-Type', 'application/json')
 				.expect(200)
@@ -73,7 +73,7 @@ describe('[Media Calls]', () => {
 					expect(res.body).to.have.property('call').that.is.an('object');
 
 					const { call } = res.body;
-					expect(call).to.have.property('_id', 'rocketchat.external.call.test.outbound');
+					expect(call).to.have.property('_id', 'riqtit.external.call.test.outbound');
 					expect(call).to.have.property('service', 'webrtc');
 					expect(call).to.have.property('kind', 'direct');
 					expect(call).to.have.property('state', 'hangup');
@@ -109,7 +109,7 @@ describe('[Media Calls]', () => {
 				.get(api('media-calls.info'))
 				.set(userCredentials)
 				.query({
-					callId: 'rocketchat.internal.call.test',
+					callId: 'riqtit.internal.call.test',
 				})
 				.expect('Content-Type', 'application/json')
 				.expect(404);
@@ -143,15 +143,15 @@ describe('[Media Calls]', () => {
 		before(async () => {
 			dmId = (await createRoom({ type: 'd', username: user2.username as string })).body.room._id;
 			await withDatabase((db) =>
-				db.collection<IMediaCall>('rocketchat_media_calls').insertMany([mediaCall(liveCallId, false), mediaCall(endedCallId, true)]),
+				db.collection<IMediaCall>('riqtit_media_calls').insertMany([mediaCall(liveCallId, false), mediaCall(endedCallId, true)]),
 			);
 		});
 
 		after(async () => {
 			await withDatabase((db) =>
 				Promise.all([
-					db.collection<IMediaCall>('rocketchat_media_calls').deleteMany({ _id: { $in: [liveCallId, endedCallId] } }),
-					db.collection('rocketchat_call_history').deleteMany({ callId: liveCallId }),
+					db.collection<IMediaCall>('riqtit_media_calls').deleteMany({ _id: { $in: [liveCallId, endedCallId] } }),
+					db.collection('riqtit_call_history').deleteMany({ callId: liveCallId }),
 				]),
 			);
 			await deleteRoom({ type: 'd', roomId: dmId });
@@ -191,7 +191,7 @@ describe('[Media Calls]', () => {
 
 				expect(res.body).to.have.property('error', 'not-found');
 
-				const call = await withDatabase((db) => db.collection<IMediaCall>('rocketchat_media_calls').findOne({ _id: liveCallId }));
+				const call = await withDatabase((db) => db.collection<IMediaCall>('riqtit_media_calls').findOne({ _id: liveCallId }));
 				expect(call).to.include({ state: 'ringing', ended: false });
 			});
 
@@ -210,7 +210,7 @@ describe('[Media Calls]', () => {
 					async () => {
 						const history = await withDatabase((db) =>
 							db
-								.collection('rocketchat_call_history')
+								.collection('riqtit_call_history')
 								.find({ callId: liveCallId, messageId: { $exists: true } })
 								.toArray(),
 						);

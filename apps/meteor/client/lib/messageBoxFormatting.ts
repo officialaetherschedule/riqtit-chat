@@ -1,6 +1,6 @@
-import type { Keys as IconName } from '@rocket.chat/icons';
-import { imperativeModal } from '@rocket.chat/ui-client';
-import type { TranslationKey } from '@rocket.chat/ui-contexts';
+import type { Keys as IconName } from '@riqtit/icons';
+import { imperativeModal } from '@riqtit/ui-client';
+import type { TranslationKey } from '@riqtit/ui-contexts';
 import { flushSync } from 'react-dom';
 
 import type { ComposerAPI } from './chats/ChatAPI';

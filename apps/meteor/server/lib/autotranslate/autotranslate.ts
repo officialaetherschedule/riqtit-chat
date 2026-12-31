@@ -5,10 +5,10 @@ import type {
 	IProviderMetadata,
 	ISupportedLanguage,
 	ITranslationResult,
-} from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
-import { Messages, Subscriptions } from '@rocket.chat/models';
-import { escapeHTML, isTruthy } from '@rocket.chat/tools';
+} from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
+import { Messages, Subscriptions } from '@riqtit/models';
+import { escapeHTML, isTruthy } from '@riqtit/tools';
 import _ from 'underscore';
 
 import { settings } from '../../settings';

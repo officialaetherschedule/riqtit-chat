@@ -1,6 +1,6 @@
-import type { RoomType } from '@rocket.chat/core-typings';
-import { GenericMenu } from '@rocket.chat/ui-client';
-import type { LocationPathname } from '@rocket.chat/ui-contexts';
+import type { RoomType } from '@riqtit/core-typings';
+import { GenericMenu } from '@riqtit/ui-client';
+import type { LocationPathname } from '@riqtit/ui-contexts';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';
 

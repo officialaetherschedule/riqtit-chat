@@ -1,6 +1,6 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { HeaderState } from '@rocket.chat/ui-client';
-import { useSetting } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import { HeaderState } from '@riqtit/ui-client';
+import { useSetting } from '@riqtit/ui-contexts';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';
 

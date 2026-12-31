@@ -1,4 +1,4 @@
-// Riqtit CE: no-op stub replacing Rocket.Chat EE module "ee/server/api/v1/middlewares/license"
+// Riqtit CE: no-op stub replacing Riqtit EE module "ee/server/api/v1/middlewares/license"
 import type { MiddlewareHandler } from 'hono';
 
 export const license =

@@ -1,5 +1,5 @@
-import type { ILivechatBusinessHour } from '@rocket.chat/core-typings';
-import { LivechatBusinessHourTypes } from '@rocket.chat/core-typings';
+import type { ILivechatBusinessHour } from '@riqtit/core-typings';
+import { LivechatBusinessHourTypes } from '@riqtit/core-typings';
 import moment from 'moment-timezone';
 
 import type { IBusinessHourType } from './AbstractBusinessHour';

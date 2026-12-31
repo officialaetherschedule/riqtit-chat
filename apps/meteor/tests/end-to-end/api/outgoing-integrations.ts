@@ -1,7 +1,7 @@
 import { after, afterEach, before, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import type { IIntegration, IOutgoingIntegration, IRoom, IUser } from '@rocket.chat/core-typings';
+import type { Credentials } from '@riqtit/api-client';
+import type { IIntegration, IOutgoingIntegration, IRoom, IUser } from '@riqtit/core-typings';
 import { assert, expect } from 'chai';
 
 import { getCredentials, api, request, credentials } from '../../data/api-data';
@@ -28,7 +28,7 @@ describe('[Outgoing Integrations]', () => {
 				type: 'webhook-outgoing',
 				name: 'Guggy',
 				enabled: true,
-				username: 'rocket.cat',
+				username: 'riqtit.bot',
 				urls: ['http://text2gif.guggy.com/guggify'],
 				scriptEnabled: false,
 				channel: '#general',
@@ -73,7 +73,7 @@ describe('[Outgoing Integrations]', () => {
 						type: 'webhook-outgoing',
 						name: 'Guggy',
 						enabled: true,
-						username: 'rocket.cat',
+						username: 'riqtit.bot',
 						urls: ['http://text2gif.guggy.com/guggify'],
 						scriptEnabled: false,
 						channel: '#general',
@@ -102,7 +102,7 @@ describe('[Outgoing Integrations]', () => {
 						type: 'webhook-outgoing',
 						name: 'Guggy',
 						enabled: true,
-						username: 'rocket.cat',
+						username: 'riqtit.bot',
 						urls: ['http://text2gif.guggy.com/guggify'],
 						scriptEnabled: false,
 						channel: '#general',
@@ -130,7 +130,7 @@ describe('[Outgoing Integrations]', () => {
 					type: 'webhook-outgoing-invalid',
 					name: 'Guggy',
 					enabled: true,
-					username: 'rocket.cat',
+					username: 'riqtit.bot',
 					urls: ['http://text2gif.guggy.com/guggify'],
 					scriptEnabled: false,
 					channel: '#general',
@@ -159,7 +159,7 @@ describe('[Outgoing Integrations]', () => {
 						type: 'webhook-outgoing',
 						name: 'Guggy',
 						enabled: true,
-						username: 'rocket.cat',
+						username: 'riqtit.bot',
 						urls: ['http://text2gif.guggy.com/guggify'],
 						scriptEnabled: false,
 						channel: '#general',
@@ -190,7 +190,7 @@ describe('[Outgoing Integrations]', () => {
 							type: 'webhook-outgoing',
 							name: 'Guggy',
 							enabled: true,
-							username: 'rocket.cat',
+							username: 'riqtit.bot',
 							urls: ['http://text2gif.guggy.com/guggify'],
 							scriptEnabled: false,
 							channel: '#general',
@@ -221,7 +221,7 @@ describe('[Outgoing Integrations]', () => {
 					type: 'webhook-outgoing',
 					name: 'Guggy',
 					enabled: true,
-					username: 'rocket.cat',
+					username: 'riqtit.bot',
 					urls: ['http://text2gif.guggy.com/guggify'],
 					scriptEnabled: false,
 					channel: '#general',
@@ -238,7 +238,7 @@ describe('[Outgoing Integrations]', () => {
 					expect(res.body).to.have.nested.property('integration.name', 'Guggy');
 					expect(res.body).to.have.nested.property('integration.type', 'webhook-outgoing');
 					expect(res.body).to.have.nested.property('integration.enabled', true);
-					expect(res.body).to.have.nested.property('integration.username', 'rocket.cat');
+					expect(res.body).to.have.nested.property('integration.username', 'riqtit.bot');
 					expect(res.body).to.have.nested.property('integration.event', 'sendMessage');
 					integrationId = res.body.integration._id;
 				})
@@ -459,7 +459,7 @@ describe('[Outgoing Integrations]', () => {
 			type: 'webhook-outgoing' as const,
 			enabled: true,
 			event: 'sendMessage' as const,
-			username: 'rocket.cat',
+			username: 'riqtit.bot',
 			urls: ['http://example.com/hook'],
 			scriptEnabled: true,
 			script: 'class Script { prepare_outgoing_request({ request }) { return request; } }',
@@ -704,7 +704,7 @@ describe('[Outgoing Integrations]', () => {
 					type: 'webhook-outgoing',
 					name: 'clear-replay-test',
 					enabled: true,
-					username: 'rocket.cat',
+					username: 'riqtit.bot',
 					urls: ['http://example.com/hook'],
 					scriptEnabled: false,
 					channel: '#general',

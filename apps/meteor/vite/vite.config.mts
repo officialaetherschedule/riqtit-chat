@@ -25,9 +25,9 @@ const monorepoRoot = resolve(appRoot, '../..');
 const require = createRequire(import.meta.url);
 const swiperRoot = dirname(require.resolve('swiper/package.json'));
 
-// Replaces the rocketchat:version Meteor compiler plugin for `rocketchat.info`.
-const rocketchatInfo = (): Plugin => {
-	const virtualId = '\0rocketchat-info';
+// Replaces the riqtit:version Meteor compiler plugin for `riqtit.info`.
+const riqtitInfo = (): Plugin => {
+	const virtualId = '\0riqtit-info';
 
 	const git = (command: string) => {
 		try {
@@ -38,15 +38,15 @@ const rocketchatInfo = (): Plugin => {
 	};
 
 	return {
-		name: 'rocketchat-info',
+		name: 'riqtit-info',
 		enforce: 'pre',
-		resolveId: (id) => (id.endsWith('rocketchat.info') ? virtualId : undefined),
+		resolveId: (id) => (id.endsWith('riqtit.info') ? virtualId : undefined),
 		load: (id) => {
 			if (id !== virtualId) return undefined;
 
 			const info = {
-				...JSON.parse(readFileSync(join(appRoot, 'rocketchat.info'), 'utf8')),
-				marketplaceApiVersion: require('@rocket.chat/apps-engine/package.json').version.replace(/^[^0-9]/g, ''),
+				...JSON.parse(readFileSync(join(appRoot, 'riqtit.info'), 'utf8')),
+				marketplaceApiVersion: require('@riqtit/apps-engine/package.json').version.replace(/^[^0-9]/g, ''),
 				build: { date: new Date().toISOString() },
 				commit: { hash: git('rev-parse HEAD'), branch: process.env.GITHUB_HEAD_REF || git('rev-parse --abbrev-ref HEAD') },
 			};
@@ -56,7 +56,7 @@ const rocketchatInfo = (): Plugin => {
 	};
 };
 
-// The Rocket.Chat server serves the client itself (`RC_CLIENT_TARGET=server`), or another host serves it in front of
+// The Riqtit server serves the client itself (`RC_CLIENT_TARGET=server`), or another host serves it in front of
 // a proxy to the server (the default, used by the dev server and ui-preview).
 const servedByServer = process.env.RC_CLIENT_TARGET === 'server';
 
@@ -74,7 +74,7 @@ const coverage = (): Plugin => {
 	const instrumenter = createInstrumenter({ esModules: true, compact: false, produceSourceMap: true });
 
 	return {
-		name: 'rocketchat-coverage',
+		name: 'riqtit-coverage',
 		apply: 'build',
 		enforce: 'post',
 		transform(code, id) {
@@ -91,7 +91,7 @@ const coverage = (): Plugin => {
 // A production install has the peer and dev dependencies of workspace packages only in the app, so an import a
 // package compiled from source cannot resolve from its own folder is resolved from the app, as Meteor's build does.
 const appFallbackResolve = (): Plugin => ({
-	name: 'rocketchat-app-fallback-resolve',
+	name: 'riqtit-app-fallback-resolve',
 	enforce: 'pre',
 	async resolveId(source, importer, options) {
 		if (!importer || source.startsWith('.') || source.startsWith('/') || source.startsWith('\0')) return null;
@@ -105,7 +105,7 @@ const appFallbackResolve = (): Plugin => ({
 // twice, once per format, and the two copies don't share React contexts (react-aria's overlays, for one). Resolving
 // `require` like `import` loads each package once, as Meteor's build does.
 const singlePackageFormat = (): Plugin => ({
-	name: 'rocketchat-single-package-format',
+	name: 'riqtit-single-package-format',
 	apply: 'build',
 	enforce: 'pre',
 	async resolveId(source, importer, options) {
@@ -128,7 +128,7 @@ const nativeModules = (): Plugin => {
 	);
 
 	return {
-		name: 'rocketchat-native-modules',
+		name: 'riqtit-native-modules',
 		enforce: 'pre',
 		async resolveId(source, importer, options) {
 			if (!importer || !(source.startsWith('.') || source.startsWith('/'))) return null;
@@ -159,7 +159,7 @@ const dedupeTopLevelRules = (css: string) => {
 // Vite serves component stylesheets as `<style>` tags appended to `<head>` in dev, after the zero stylesheet's link;
 // the built page lists the zero stylesheet last. Moving the link to the end of `<body>` gives dev the same order.
 const zeroStylesheetLastInDev = (): Plugin => ({
-	name: 'rocketchat-zero-stylesheet-last-in-dev',
+	name: 'riqtit-zero-stylesheet-last-in-dev',
 	apply: 'serve',
 	// Runs after Tamagui's own `post` plugin, which injects the link.
 	enforce: 'post',
@@ -181,7 +181,7 @@ const zeroStylesheetInBundle = (): Plugin => {
 	let config: ResolvedConfig;
 
 	return {
-		name: 'rocketchat-zero-stylesheet-in-bundle',
+		name: 'riqtit-zero-stylesheet-in-bundle',
 		apply: 'build',
 		configResolved(resolved) {
 			config = resolved;
@@ -224,14 +224,14 @@ const zeroStylesheetInBundle = (): Plugin => {
 
 const fuselageRoot = resolve(appRoot, '../../packages/fuselage');
 
-// Routes the running Rocket.Chat server answers; everything else is served by Vite.
+// Routes the running Riqtit server answers; everything else is served by Vite.
 const serverUrl = process.env.RC_SERVER_URL || 'http://localhost:3100';
 
 // In dev the page is the one the local server renders, as in production, with Vite's entry in place of the built one.
 // A remote server renders its own built client, so against one (or while the local server is still starting) the page
 // is `index.html` with the runtime config the server would otherwise inject.
 const devPage = (): Plugin => ({
-	name: 'rocketchat-dev-page',
+	name: 'riqtit-dev-page',
 	apply: 'serve',
 	transformIndexHtml: {
 		order: 'pre',
@@ -349,7 +349,7 @@ const workspaceSources = findWorkspaceSources();
 
 const escapeRegExp = (value: string) => value.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&');
 
-// A package's own entry, and deep imports into its dist (`@rocket.chat/x/dist/y`), both land on its source.
+// A package's own entry, and deep imports into its dist (`@riqtit/x/dist/y`), both land on its source.
 const workspaceSourceAliases = workspaceSources.flatMap(({ name, root, entry }) => [
 	...(entry ? [{ find: new RegExp(`^${escapeRegExp(name)}$`), replacement: entry }] : []),
 	{ find: new RegExp(`^${escapeRegExp(name)}/dist/(.+)$`), replacement: `${join(root, 'src')}/$1` },
@@ -361,48 +361,48 @@ const isServedFromSource = (dep: string) =>
 // Linked workspace packages read from dist are CommonJS, which the dev server does not convert to ESM unless they
 // are listed here. The production build handles the interop on its own.
 const prebundledWorkspaceDeps = [
-	'@rocket.chat/ai-search',
-	'@rocket.chat/api-client',
-	'@rocket.chat/apps-engine/definition/AppStatus',
-	'@rocket.chat/apps-engine/definition/ui',
-	'@rocket.chat/apps/dist/client/AppClientManager',
-	'@rocket.chat/apps/dist/client/AppsEngineUIHost',
-	'@rocket.chat/authorization/dist/AuthorizationUtils',
-	'@rocket.chat/base64',
-	'@rocket.chat/core-typings',
-	'@rocket.chat/css-in-js',
-	'@rocket.chat/ddp-client',
-	'@rocket.chat/emitter',
-	'@rocket.chat/favicon',
-	'@rocket.chat/fuselage',
-	'@rocket.chat/fuselage-forms',
-	'@rocket.chat/fuselage-hooks',
-	'@rocket.chat/fuselage-toastbar',
-	'@rocket.chat/fuselage-ui-kit',
-	'@rocket.chat/gazzodown',
-	'@rocket.chat/gazzodown-alt',
-	'@rocket.chat/i18n',
-	'@rocket.chat/icons',
-	'@rocket.chat/layout',
-	'@rocket.chat/message-parser',
-	'@rocket.chat/message-types',
-	'@rocket.chat/mongo-adapter',
-	'@rocket.chat/random',
-	'@rocket.chat/rest-typings',
-	'@rocket.chat/sha256',
-	'@rocket.chat/styled',
-	'@rocket.chat/tools',
-	'@rocket.chat/ui-account',
-	'@rocket.chat/ui-avatar',
-	'@rocket.chat/ui-client',
-	'@rocket.chat/ui-composer',
-	'@rocket.chat/ui-conference',
-	'@rocket.chat/ui-contacts',
-	'@rocket.chat/ui-contexts',
-	'@rocket.chat/ui-kit',
-	'@rocket.chat/ui-registration',
-	'@rocket.chat/ui-video-conf',
-	'@rocket.chat/ui-voip',
+	'@riqtit/ai-search',
+	'@riqtit/api-client',
+	'@riqtit/apps-engine/definition/AppStatus',
+	'@riqtit/apps-engine/definition/ui',
+	'@riqtit/apps/dist/client/AppClientManager',
+	'@riqtit/apps/dist/client/AppsEngineUIHost',
+	'@riqtit/authorization/dist/AuthorizationUtils',
+	'@riqtit/base64',
+	'@riqtit/core-typings',
+	'@riqtit/css-in-js',
+	'@riqtit/ddp-client',
+	'@riqtit/emitter',
+	'@riqtit/favicon',
+	'@riqtit/fuselage',
+	'@riqtit/fuselage-forms',
+	'@riqtit/fuselage-hooks',
+	'@riqtit/fuselage-toastbar',
+	'@riqtit/fuselage-ui-kit',
+	'@riqtit/gazzodown',
+	'@riqtit/gazzodown-alt',
+	'@riqtit/i18n',
+	'@riqtit/icons',
+	'@riqtit/layout',
+	'@riqtit/message-parser',
+	'@riqtit/message-types',
+	'@riqtit/mongo-adapter',
+	'@riqtit/random',
+	'@riqtit/rest-typings',
+	'@riqtit/sha256',
+	'@riqtit/styled',
+	'@riqtit/tools',
+	'@riqtit/ui-account',
+	'@riqtit/ui-avatar',
+	'@riqtit/ui-client',
+	'@riqtit/ui-composer',
+	'@riqtit/ui-conference',
+	'@riqtit/ui-contacts',
+	'@riqtit/ui-contexts',
+	'@riqtit/ui-kit',
+	'@riqtit/ui-registration',
+	'@riqtit/ui-video-conf',
+	'@riqtit/ui-voip',
 ];
 
 export default defineConfig({
@@ -415,7 +415,7 @@ export default defineConfig({
 		react(),
 		appFallbackResolve(),
 		singlePackageFormat(),
-		rocketchatInfo(),
+		riqtitInfo(),
 		...(servedByServer ? [] : [nativeModules()]),
 		...(servedByServer && process.env.BABEL_ENV === 'coverage' ? [coverage()] : []),
 		devPage(),
@@ -448,7 +448,7 @@ export default defineConfig({
 			'i18next',
 			'react-i18next',
 			'@tanstack/react-query',
-			'@rocket.chat/fuselage',
+			'@riqtit/fuselage',
 			'@react-aria/focus',
 			'date-fns',
 		],
@@ -460,7 +460,7 @@ export default defineConfig({
 	css: {
 		preprocessorOptions: {
 			scss: {
-				// Fuselage's stylesheets import the tokens as `~@rocket.chat/fuselage-tokens/...`, the webpack form.
+				// Fuselage's stylesheets import the tokens as `~@riqtit/fuselage-tokens/...`, the webpack form.
 				importers: [
 					{
 						findFileUrl: (url: string) => (url.startsWith('~') ? pathToFileURL(require.resolve(url.slice(1))) : null),

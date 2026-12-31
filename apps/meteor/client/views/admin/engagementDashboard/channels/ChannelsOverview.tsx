@@ -1,4 +1,4 @@
-import { Icon, Pagination, Skeleton, Stack, Table, TableBody, TableCell, TableHead, TableRow } from '@rocket.chat/fuselage';
+import { Icon, Pagination, Skeleton, Stack, Table, TableBody, TableCell, TableHead, TableRow } from '@riqtit/fuselage';
 import { format } from 'date-fns/format';
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';

@@ -1,9 +1,9 @@
 import { log } from 'console';
 
-import { Analytics } from '@rocket.chat/core-services';
-import type { IStats } from '@rocket.chat/core-typings';
+import { Analytics } from '@riqtit/core-services';
+import type { IStats } from '@riqtit/core-typings';
 import { License } from '../../../ee-stubs/license';
-import { CannedResponse, OmnichannelServiceLevelAgreements, LivechatRooms, LivechatTag, LivechatUnit, Users } from '@rocket.chat/models';
+import { CannedResponse, OmnichannelServiceLevelAgreements, LivechatRooms, LivechatTag, LivechatUnit, Users } from '@riqtit/models';
 
 type ENTERPRISE_STATISTICS = IStats['enterprise'];
 

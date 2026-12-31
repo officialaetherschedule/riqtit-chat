@@ -1,11 +1,11 @@
-import { AppLogs } from '@rocket.chat/models';
+import { AppLogs } from '@riqtit/models';
 
 import { addMigration } from '../../lib/migrations';
 
-// Remove outdated indexes on rocketchat_apps_logs
+// Remove outdated indexes on riqtit_apps_logs
 addMigration({
 	version: 323,
-	name: 'Remove outdated indexes on rocketchat_apps_logs',
+	name: 'Remove outdated indexes on riqtit_apps_logs',
 	async up() {
 		// Idempotent drops: ignore "IndexNotFound" (code 27)
 		try {

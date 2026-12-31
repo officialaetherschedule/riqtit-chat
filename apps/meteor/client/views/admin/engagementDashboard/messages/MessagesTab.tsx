@@ -1,4 +1,4 @@
-import { Stack } from '@rocket.chat/fuselage';
+import { Stack } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 import MessagesPerChannelSection from './MessagesPerChannelSection';

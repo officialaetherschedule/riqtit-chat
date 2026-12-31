@@ -1,6 +1,6 @@
-import type { IImport } from '@rocket.chat/core-typings';
-import { Settings, Users } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
+import type { IImport } from '@riqtit/core-typings';
+import { Settings, Users } from '@riqtit/models';
+import { Random } from '@riqtit/random';
 import { parse } from 'csv-parse/lib/sync';
 
 import { Importer, ProgressStep, ImporterWebsocket } from '..';

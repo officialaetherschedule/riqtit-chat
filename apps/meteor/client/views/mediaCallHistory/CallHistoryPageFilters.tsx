@@ -1,6 +1,6 @@
-import { Select } from '@rocket.chat/fuselage';
-import type { OptionProp } from '@rocket.chat/ui-client';
-import { MultiSelectCustom } from '@rocket.chat/ui-client';
+import { Select } from '@riqtit/fuselage';
+import type { OptionProp } from '@riqtit/ui-client';
+import { MultiSelectCustom } from '@riqtit/ui-client';
 import { useCallback, useMemo, useState } from 'react';
 import type { Key } from 'react';
 import { useTranslation } from 'react-i18next';

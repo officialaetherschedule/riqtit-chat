@@ -1,5 +1,5 @@
-import { Button, Stack } from '@rocket.chat/fuselage';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { Button, Stack } from '@riqtit/fuselage';
+import type * as UiKit from '@riqtit/ui-kit';
 import { useState } from 'react';
 
 import { useStringFromTextObject } from '../hooks/useStringFromTextObject';

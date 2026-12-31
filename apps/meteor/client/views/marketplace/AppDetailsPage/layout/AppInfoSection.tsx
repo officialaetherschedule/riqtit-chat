@@ -1,4 +1,4 @@
-import { Stack } from '@rocket.chat/fuselage';
+import { Stack } from '@riqtit/fuselage';
 import type { ReactNode } from 'react';
 
 type AppInfoSectionProps = {

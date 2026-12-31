@@ -1,12 +1,12 @@
-# `@rocket.chat/api-client`
+# `@riqtit/api-client`
 
-> A typed `fetch`-based client for the Rocket.Chat REST API.
+> A typed `fetch`-based client for the Riqtit REST API.
 
-[![npm](https://img.shields.io/npm/v/@rocket.chat/api-client?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/api-client) [![downloads](https://img.shields.io/npm/dw/@rocket.chat/api-client?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/api-client)
+[![npm](https://img.shields.io/npm/v/@riqtit/api-client?style=flat-square)](https://www.npmjs.com/package/@riqtit/api-client) [![downloads](https://img.shields.io/npm/dw/@riqtit/api-client?style=flat-square)](https://www.npmjs.com/package/@riqtit/api-client)
 
-`RestClient` sends requests to a Rocket.Chat server's `/api` routes. Endpoint paths, parameters and results are typed by [`@rocket.chat/rest-typings`](https://www.npmjs.com/package/@rocket.chat/rest-typings), so the compiler checks each call against the endpoint it targets. Results are typed as `Serialized<...>` from [`@rocket.chat/core-typings`](https://www.npmjs.com/package/@rocket.chat/core-typings): what actually arrives over JSON, with dates as strings.
+`RestClient` sends requests to a Riqtit server's `/api` routes. Endpoint paths, parameters and results are typed by [`@riqtit/rest-typings`](https://www.npmjs.com/package/@riqtit/rest-typings), so the compiler checks each call against the endpoint it targets. Results are typed as `Serialized<...>` from [`@riqtit/core-typings`](https://www.npmjs.com/package/@riqtit/core-typings): what actually arrives over JSON, with dates as strings.
 
-The Rocket.Chat web client uses this package, and [`@rocket.chat/ddp-client`](https://www.npmjs.com/package/@rocket.chat/ddp-client) builds its `rest` property on top of it.
+The Riqtit web client uses this package, and [`@riqtit/ddp-client`](https://www.npmjs.com/package/@riqtit/ddp-client) builds its `rest` property on top of it.
 
 - Typed `get`, `post`, `put` and `delete` methods.
 - Authentication through `X-User-Id` / `X-Auth-Token` headers.
@@ -17,10 +17,10 @@ The Rocket.Chat web client uses this package, and [`@rocket.chat/ddp-client`](ht
 ## Installation
 
 ```sh
-npm install @rocket.chat/api-client
+npm install @riqtit/api-client
 ```
 
-`@rocket.chat/rest-typings` and `@rocket.chat/core-typings` come in as dependencies.
+`@riqtit/rest-typings` and `@riqtit/core-typings` come in as dependencies.
 
 The package is published as CommonJS. It relies on the global `fetch`, `FormData` and `File`, so it runs in browsers and in recent Node.js versions. `upload()` uses `XMLHttpRequest` and only works in browsers.
 
@@ -31,9 +31,9 @@ The package is published as CommonJS. It relies on the global `fetch`, `FormData
 Pass the server URL without the `/api` suffix; the client adds it.
 
 ```ts
-import { RestClient } from '@rocket.chat/api-client';
+import { RestClient } from '@riqtit/api-client';
 
-const client = new RestClient({ baseUrl: 'https://open.rocket.chat' });
+const client = new RestClient({ baseUrl: 'https://github.com/officialaetherschedule/riqtit-chat' });
 
 const info = await client.get('/info');
 ```
@@ -55,7 +55,7 @@ If you already have a personal access token, pass the credentials to the constru
 
 ```ts
 const client = new RestClient({
-	baseUrl: 'https://open.rocket.chat',
+	baseUrl: 'https://github.com/officialaetherschedule/riqtit-chat',
 	credentials: { 'X-User-Id': userId, 'X-Auth-Token': authToken },
 });
 ```
@@ -171,15 +171,15 @@ const xhr = client.upload(
 
 ## Development
 
-This package lives in the [Rocket.Chat monorepo](https://github.com/RocketChat/Rocket.Chat/tree/develop/packages/api-client). From the repository root:
+This package lives in the [Riqtit monorepo](https://github.com/officialaetherschedule/riqtit-chat/tree/develop/packages/api-client). From the repository root:
 
 ```sh
-yarn workspace @rocket.chat/api-client build
-yarn workspace @rocket.chat/api-client dev
-yarn workspace @rocket.chat/api-client lint
-yarn workspace @rocket.chat/api-client testunit
+yarn workspace @riqtit/api-client build
+yarn workspace @riqtit/api-client dev
+yarn workspace @riqtit/api-client lint
+yarn workspace @riqtit/api-client testunit
 ```
 
 ## License
 
-MIT — see [LICENSE](https://github.com/RocketChat/Rocket.Chat/blob/develop/LICENSE).
+MIT — see [LICENSE](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/LICENSE).

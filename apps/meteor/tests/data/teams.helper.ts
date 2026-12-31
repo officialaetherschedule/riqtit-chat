@@ -1,4 +1,4 @@
-import type { ITeam, TeamType } from '@rocket.chat/core-typings';
+import type { ITeam, TeamType } from '@riqtit/core-typings';
 
 import { api, request } from './api-data';
 

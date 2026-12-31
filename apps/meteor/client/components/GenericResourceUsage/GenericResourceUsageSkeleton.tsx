@@ -1,4 +1,4 @@
-import { Box, Skeleton } from '@rocket.chat/fuselage';
+import { Box, Skeleton } from '@riqtit/fuselage';
 import type { ComponentProps } from 'react';
 
 export type GenericResourceUsageSkeletonProps = {

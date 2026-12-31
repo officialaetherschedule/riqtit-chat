@@ -1,4 +1,4 @@
-import { mockModel } from '@rocket.chat/models/testing';
+import { mockModel } from '@riqtit/models/testing';
 
 import { buildVersionUpdateMessage } from './buildVersionUpdateMessage';
 import { sendMessagesToAdmins } from '../../../sendMessagesToAdmins';
@@ -7,7 +7,7 @@ const originalTestMode = process.env.TEST_MODE;
 
 const mockInfoVersion = jest.fn(() => '7.5.0');
 
-jest.mock('../../../../../rocketchat.info', () => ({
+jest.mock('../../../../../riqtit.info', () => ({
 	Info: {
 		get version() {
 			return mockInfoVersion();

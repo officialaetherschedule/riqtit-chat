@@ -1,5 +1,5 @@
 // oxlint-disable jest/expect-expect -- these tests assert types at compile time
-import type { PaginatedResult } from '@rocket.chat/rest-typings';
+import type { PaginatedResult } from '@riqtit/rest-typings';
 import type { ValidateFunction } from 'ajv';
 
 import type { APIClass, ExtractRoutesFromAPI } from './ApiClass';

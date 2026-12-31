@@ -1,5 +1,5 @@
-import type { ILivechatContact, Serialized } from '@rocket.chat/core-typings';
-import { Field, FieldError, FieldLabel, FieldRow } from '@rocket.chat/fuselage';
+import type { ILivechatContact, Serialized } from '@riqtit/core-typings';
+import { Field, FieldError, FieldLabel, FieldRow } from '@riqtit/fuselage';
 import type { ComponentProps } from 'react';
 import type { Control } from 'react-hook-form';
 import { useController } from 'react-hook-form';

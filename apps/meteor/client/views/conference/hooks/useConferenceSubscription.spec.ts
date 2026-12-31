@@ -1,5 +1,5 @@
-import type { StreamControllerRef } from '@rocket.chat/mock-providers';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import type { StreamControllerRef } from '@riqtit/mock-providers';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { renderHook, waitFor } from '@testing-library/react';
 
 import { shouldApplySubscriptionChange, useConferenceSubscription } from './useConferenceSubscription';

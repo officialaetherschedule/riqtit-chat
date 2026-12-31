@@ -1,4 +1,4 @@
-import type { ILivechatVisitor } from '@rocket.chat/core-typings';
+import type { ILivechatVisitor } from '@riqtit/core-typings';
 import { expect } from 'chai';
 
 import { api, credentials, request } from '../api-data';

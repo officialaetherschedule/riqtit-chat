@@ -1,13 +1,13 @@
 import type { UrlWithStringQuery } from 'node:url';
 
-import type Icons from '@rocket.chat/icons';
-import type { Root } from '@rocket.chat/message-parser';
-import type { MessageSurfaceLayout } from '@rocket.chat/ui-kit';
+import type Icons from '@riqtit/icons';
+import type { Root } from '@riqtit/message-parser';
+import type { MessageSurfaceLayout } from '@riqtit/ui-kit';
 
 import type { ILivechatPriority } from '../ILivechatPriority';
 import type { ILivechatVisitor } from '../ILivechatVisitor';
 import type { IOmnichannelServiceLevelAgreements } from '../IOmnichannelServiceLevelAgreements';
-import type { IRocketChatRecord } from '../IRocketChatRecord';
+import type { IRiqtitRecord } from '../IRiqtitRecord';
 import type { IRoom } from '../IRoom';
 import type { IUser } from '../IUser';
 import type { FileProp } from './MessageAttachment/Files/FileProp';
@@ -143,7 +143,7 @@ interface IEncryptedContentFederation extends IEncryptedContent {
 
 export type EncryptedContent = IEncryptedContentV1 | IEncryptedContentV2 | IEncryptedContentFederation;
 
-export interface IMessage extends IRocketChatRecord {
+export interface IMessage extends IRiqtitRecord {
 	rid: IRoom['_id'];
 	msg: string;
 	tmid?: string;
@@ -402,7 +402,7 @@ export type IMessageWithPendingFileImport = IMessage & {
 		external: boolean;
 		source: 'slack' | 'hipchat-enterprise';
 		original: Record<string, any>;
-		rocketChatUrl?: string;
+		riqtitChatUrl?: string;
 		downloaded?: boolean;
 	};
 };

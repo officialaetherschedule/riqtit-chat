@@ -1,6 +1,6 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { ISetting } from '@rocket.chat/core-typings';
+import type { ISetting } from '@riqtit/core-typings';
 import { expect } from 'chai';
 import sharp from 'sharp';
 import type { Response } from 'supertest';
@@ -252,7 +252,7 @@ const waitForLdapConnection = () =>
 					await request
 						.post(api('users.update'))
 						.set(credentials)
-						.send({ userId: body.user._id, data: { name: 'Renamed In Rocket.Chat' } })
+						.send({ userId: body.user._id, data: { name: 'Renamed In Riqtit' } })
 						.expect(200);
 				});
 

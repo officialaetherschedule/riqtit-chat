@@ -1,5 +1,5 @@
-import { Button, Callout, Chip, Stack, Text } from '@rocket.chat/fuselage';
-import { ExternalLink, useHasLicenseModule } from '@rocket.chat/ui-client';
+import { Button, Callout, Chip, Stack, Text } from '@riqtit/fuselage';
+import { ExternalLink, useHasLicenseModule } from '@riqtit/ui-client';
 import DOMPurify from 'dompurify';
 import { useTranslation } from 'react-i18next';
 

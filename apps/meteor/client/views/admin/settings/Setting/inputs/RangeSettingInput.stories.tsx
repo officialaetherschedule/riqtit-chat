@@ -1,4 +1,4 @@
-import { Field } from '@rocket.chat/fuselage';
+import { Field } from '@riqtit/fuselage';
 import type { Meta, StoryFn } from '@storybook/react';
 
 import RangeSettingInput from './RangeSettingInput';

@@ -1,5 +1,5 @@
-import { NPS } from '@rocket.chat/core-services';
-import { cronJobs } from '@rocket.chat/cron';
+import { NPS } from '@riqtit/core-services';
+import { cronJobs } from '@riqtit/cron';
 
 import { settings } from '../settings';
 

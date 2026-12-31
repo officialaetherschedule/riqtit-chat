@@ -1,4 +1,4 @@
-import { ExternalLink, GenericModal } from '@rocket.chat/ui-client';
+import { ExternalLink, GenericModal } from '@riqtit/ui-client';
 import { Trans, useTranslation } from 'react-i18next';
 
 import { DOWNGRADE_LINK } from '../utils/links';

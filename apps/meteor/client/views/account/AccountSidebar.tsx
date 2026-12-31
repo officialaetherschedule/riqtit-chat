@@ -1,4 +1,4 @@
-import { useCurrentRoutePath, useLayout } from '@rocket.chat/ui-contexts';
+import { useCurrentRoutePath, useLayout } from '@riqtit/ui-contexts';
 import { memo, useSyncExternalStore } from 'react';
 import { useTranslation } from 'react-i18next';
 

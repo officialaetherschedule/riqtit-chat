@@ -1,4 +1,4 @@
-import { Callout } from '@rocket.chat/fuselage';
+import { Callout } from '@riqtit/fuselage';
 
 import InviteUsersWrapper from './InviteUsersWrapper';
 

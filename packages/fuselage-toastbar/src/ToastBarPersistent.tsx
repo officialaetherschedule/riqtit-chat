@@ -1,4 +1,4 @@
-import { ToastBar } from '@rocket.chat/fuselage';
+import { ToastBar } from '@riqtit/fuselage';
 
 import type { ToastBarPayload } from './ToastBarContext';
 

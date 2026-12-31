@@ -1,6 +1,6 @@
-import type { IRoom, IUser } from '@rocket.chat/core-typings';
-import { isRoomFederated, isDirectMessageRoom, isTeamRoom, isRoomNativeFederated } from '@rocket.chat/core-typings';
-import { useStableCallback, useDebouncedValue, useLocalStorage } from '@rocket.chat/fuselage-hooks';
+import type { IRoom, IUser } from '@riqtit/core-typings';
+import { isRoomFederated, isDirectMessageRoom, isTeamRoom, isRoomNativeFederated } from '@riqtit/core-typings';
+import { useStableCallback, useDebouncedValue, useLocalStorage } from '@riqtit/fuselage-hooks';
 import {
 	useUserRoom,
 	useAtLeastOnePermission,
@@ -8,7 +8,7 @@ import {
 	usePermission,
 	useUserSubscription,
 	useRoomToolbox,
-} from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-contexts';
 import type { ChangeEvent, MouseEvent } from 'react';
 import { useCallback, useMemo, useState } from 'react';
 

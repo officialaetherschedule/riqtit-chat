@@ -1,5 +1,5 @@
-import { Box, Button, ButtonGroup } from '@rocket.chat/fuselage';
-import { ActionButton } from '@rocket.chat/ui-media';
+import { Box, Button, ButtonGroup } from '@riqtit/fuselage';
+import { ActionButton } from '@riqtit/ui-media';
 import { useTranslation } from 'react-i18next';
 
 import {

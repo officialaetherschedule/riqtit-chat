@@ -1,9 +1,9 @@
-import type { IOmnichannelRoom, IVisitor } from '@rocket.chat/core-typings';
-import { Stack, Tag, Button, ButtonGroup } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { ContextualbarScrollableContent, ContextualbarFooter, InfoPanelField, InfoPanelLabel, InfoPanelText } from '@rocket.chat/ui-client';
-import type { IRouterPaths } from '@rocket.chat/ui-contexts';
-import { useToastMessageDispatch, useRoute, useUserSubscription, usePermission, useUserId } from '@rocket.chat/ui-contexts';
+import type { IOmnichannelRoom, IVisitor } from '@riqtit/core-typings';
+import { Stack, Tag, Button, ButtonGroup } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { ContextualbarScrollableContent, ContextualbarFooter, InfoPanelField, InfoPanelLabel, InfoPanelText } from '@riqtit/ui-client';
+import type { IRouterPaths } from '@riqtit/ui-contexts';
+import { useToastMessageDispatch, useRoute, useUserSubscription, usePermission, useUserId } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

@@ -1,6 +1,6 @@
-import type { IMessage, IRoom } from '@rocket.chat/core-typings';
-import type { Keys as IconName } from '@rocket.chat/icons';
-import type { TranslationKey } from '@rocket.chat/ui-contexts';
+import type { IMessage, IRoom } from '@riqtit/core-typings';
+import type { Keys as IconName } from '@riqtit/icons';
+import type { TranslationKey } from '@riqtit/ui-contexts';
 
 import type { ChatAPI } from './chats/ChatAPI';
 

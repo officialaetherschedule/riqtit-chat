@@ -1,5 +1,5 @@
-import { Box, Icon } from '@rocket.chat/fuselage';
-import type { Keys as IconName } from '@rocket.chat/icons';
+import { Box, Icon } from '@riqtit/fuselage';
+import type { Keys as IconName } from '@riqtit/icons';
 import type { ReactNode } from 'react';
 
 export type InfoPanelTitleProps = {

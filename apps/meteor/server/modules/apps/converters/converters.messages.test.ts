@@ -1,7 +1,7 @@
 import { before, beforeEach, describe, it } from 'node:test';
 
-import type { IAppServerOrchestrator, IAppsMessage } from '@rocket.chat/apps';
-import { mockModel } from '@rocket.chat/models/testing';
+import type { IAppServerOrchestrator, IAppsMessage } from '@riqtit/apps';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import sinon from 'sinon';
 
@@ -52,7 +52,7 @@ describe('AppMessagesConverter.convertAppMessage', () => {
 		expect(result).to.deep.equal({ _id: 'msg-1', msg: 'hi' });
 	});
 
-	it('produces exactly the Rocket.Chat fields the app message carries, adding no undefined keys', async () => {
+	it('produces exactly the Riqtit fields the app message carries, adding no undefined keys', async () => {
 		const result = await converter.convertAppMessage({
 			id: 'msg-1',
 			room: { id: 'room-1' },
@@ -148,7 +148,7 @@ describe('AppMessagesConverter.convertAppMessage', () => {
 		expect(result).to.not.have.property('attachments');
 	});
 
-	it('maps the attachment author, title and timestamp back to the Rocket.Chat shape', async () => {
+	it('maps the attachment author, title and timestamp back to the Riqtit shape', async () => {
 		const result: any = await converter.convertAppMessage({
 			id: 'msg-1',
 			room: { id: 'room-1' },

@@ -1,4 +1,4 @@
-import { hasJoinedVideoConference, type VideoConference } from '@rocket.chat/core-typings';
+import { hasJoinedVideoConference, type VideoConference } from '@riqtit/core-typings';
 import {
 	Button,
 	Message,
@@ -13,11 +13,11 @@ import {
 	IconButton,
 	ButtonGroup,
 	AvatarStack,
-} from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
-import { useTimeAgo, useUserDisplayName } from '@rocket.chat/ui-client';
-import { useVideoConfJoinCall } from '@rocket.chat/ui-video-conf';
+} from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { UserAvatar } from '@riqtit/ui-avatar';
+import { useTimeAgo, useUserDisplayName } from '@riqtit/ui-client';
+import { useVideoConfJoinCall } from '@riqtit/ui-video-conf';
 import { useTranslation } from 'react-i18next';
 
 import { VIDEOCONF_STACK_MAX_USERS } from '../../../../../lib/constants';

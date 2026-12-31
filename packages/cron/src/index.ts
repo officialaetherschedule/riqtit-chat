@@ -1,7 +1,7 @@
-import { type Job, Agenda } from '@rocket.chat/agenda';
-import { Logger } from '@rocket.chat/logger';
-import { CronHistory } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
+import { type Job, Agenda } from '@riqtit/agenda';
+import { Logger } from '@riqtit/logger';
+import { CronHistory } from '@riqtit/models';
+import { Random } from '@riqtit/random';
 import type { Db } from 'mongodb';
 
 const logger = new Logger('Cron');
@@ -71,7 +71,7 @@ export class AgendaCronJobs {
 	public async start(mongo: Db): Promise<void> {
 		this.scheduler = new Agenda({
 			mongo,
-			db: { collection: 'rocketchat_cron' },
+			db: { collection: 'riqtit_cron' },
 			defaultConcurrency: 1,
 			processEvery: '1 minute',
 		});

@@ -1,7 +1,7 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box, Button, Field, FieldHint, FieldLabel, FieldRow, Icon, Palette } from '@rocket.chat/fuselage';
-import { Random } from '@rocket.chat/random';
-import { useToastMessageDispatch, useEndpoint, useUpload } from '@rocket.chat/ui-contexts';
+import { css } from '@riqtit/css-in-js';
+import { Box, Button, Field, FieldHint, FieldLabel, FieldRow, Icon, Palette } from '@riqtit/fuselage';
+import { Random } from '@riqtit/random';
+import { useToastMessageDispatch, useEndpoint, useUpload } from '@riqtit/ui-contexts';
 import type { DragEvent } from 'react';
 import { useId, useRef } from 'react';
 import { useTranslation } from 'react-i18next';

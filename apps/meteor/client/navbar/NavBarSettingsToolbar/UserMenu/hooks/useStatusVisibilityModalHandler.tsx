@@ -1,4 +1,4 @@
-import { useSetModal } from '@rocket.chat/ui-contexts';
+import { useSetModal } from '@riqtit/ui-contexts';
 
 import { EditStatusVisibilityModal } from '../EditStatusVisibilityModal';
 

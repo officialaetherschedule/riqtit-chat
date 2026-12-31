@@ -1,7 +1,7 @@
-import type { ILivechatBusinessHour, LivechatBusinessHourTypes } from '@rocket.chat/core-typings';
-import { Button, States, StatesAction, StatesActions, StatesIcon, StatesTitle } from '@rocket.chat/fuselage';
-import { Page, PageHeader, PageContent, PageSkeleton } from '@rocket.chat/ui-client';
-import { useEndpoint, useRouter } from '@rocket.chat/ui-contexts';
+import type { ILivechatBusinessHour, LivechatBusinessHourTypes } from '@riqtit/core-typings';
+import { Button, States, StatesAction, StatesActions, StatesIcon, StatesTitle } from '@riqtit/fuselage';
+import { Page, PageHeader, PageContent, PageSkeleton } from '@riqtit/ui-client';
+import { useEndpoint, useRouter } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 

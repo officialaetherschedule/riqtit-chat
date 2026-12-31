@@ -1,4 +1,4 @@
-import { SettingEditor } from '@rocket.chat/core-typings';
+import { SettingEditor } from '@riqtit/core-typings';
 
 import { settingsRegistry } from '.';
 

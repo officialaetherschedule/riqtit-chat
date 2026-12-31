@@ -1,5 +1,5 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { Page } from '@rocket.chat/ui-client';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { Page } from '@riqtit/ui-client';
 import type { Meta, StoryObj } from '@storybook/react';
 
 import AppInstances from './AppInstances';

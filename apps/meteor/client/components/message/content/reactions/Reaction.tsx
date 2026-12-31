@@ -1,6 +1,6 @@
-import { MessageReaction as MessageReactionTemplate, MessageReactionEmoji, MessageReactionCounter } from '@rocket.chat/fuselage';
-import { useButtonPattern } from '@rocket.chat/fuselage-hooks';
-import { useTooltipClose, useTooltipOpen } from '@rocket.chat/ui-contexts';
+import { MessageReaction as MessageReactionTemplate, MessageReactionEmoji, MessageReactionCounter } from '@riqtit/fuselage';
+import { useButtonPattern } from '@riqtit/fuselage-hooks';
+import { useTooltipClose, useTooltipOpen } from '@riqtit/ui-contexts';
 import type { ComponentProps } from 'react';
 import { useRef, useContext } from 'react';
 import { useTranslation } from 'react-i18next';

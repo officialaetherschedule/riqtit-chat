@@ -1,4 +1,4 @@
-import { ActionManagerContext, useRouter } from '@rocket.chat/ui-contexts';
+import { ActionManagerContext, useRouter } from '@riqtit/ui-contexts';
 import type { ReactNode } from 'react';
 
 import { useAppActionButtons } from '../hooks/useAppActionButtons';

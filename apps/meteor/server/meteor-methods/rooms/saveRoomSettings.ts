@@ -1,7 +1,7 @@
-import { Team, ClientSafeError } from '@rocket.chat/core-services';
-import type { IRoom, IRoomWithRetentionPolicy, IUser, MessageTypesValues, ITeam, RequiredField } from '@rocket.chat/core-typings';
-import { TeamType } from '@rocket.chat/core-typings';
-import { Rooms, Subscriptions, Users } from '@rocket.chat/models';
+import { Team, ClientSafeError } from '@riqtit/core-services';
+import type { IRoom, IRoomWithRetentionPolicy, IUser, MessageTypesValues, ITeam, RequiredField } from '@riqtit/core-typings';
+import { TeamType } from '@riqtit/core-typings';
+import { Rooms, Subscriptions, Users } from '@riqtit/models';
 
 import { RoomSettingsEnum } from '../../../definition/IRoomTypeConfig';
 import { hasPermissionAsync } from '../../lib/authorization/hasPermission';

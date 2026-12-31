@@ -1,5 +1,5 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { escapeRegExp } from '@rocket.chat/tools';
+import type { IMessage } from '@riqtit/core-typings';
+import { escapeRegExp } from '@riqtit/tools';
 
 /**
  * Checks if a message contains a user highlight

@@ -1,5 +1,5 @@
-import type * as MessageParser from '@rocket.chat/message-parser';
-import * as UiKit from '@rocket.chat/ui-kit';
+import type * as MessageParser from '@riqtit/message-parser';
+import * as UiKit from '@riqtit/ui-kit';
 
 export type MentionNames = {
 	users: Readonly<Record<string, string>>;

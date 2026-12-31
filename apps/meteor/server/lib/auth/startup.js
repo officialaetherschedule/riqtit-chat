@@ -1,7 +1,7 @@
-import { Apps, AppEvents } from '@rocket.chat/apps';
-import { User, ClientSafeError } from '@rocket.chat/core-services';
-import { Roles, Settings, Users } from '@rocket.chat/models';
-import { escapeRegExp, escapeHTML, getLoginExpirationInDays, removeEmpty } from '@rocket.chat/tools';
+import { Apps, AppEvents } from '@riqtit/apps';
+import { User, ClientSafeError } from '@riqtit/core-services';
+import { Roles, Settings, Users } from '@riqtit/models';
+import { escapeRegExp, escapeHTML, getLoginExpirationInDays, removeEmpty } from '@riqtit/tools';
 import { Accounts } from 'meteor/accounts-base';
 import _ from 'underscore';
 
@@ -355,7 +355,7 @@ Accounts.insertUserDoc = async function (options, user) {
 	if (!options.skipAppsEngineEvent) {
 		// `post` triggered events don't need to wait for the promise to resolve
 		Apps.self?.triggerEvent(AppEvents.IPostUserCreated, { user, performedBy: options.performedBy }).catch((e) => {
-			Apps.self?.getRocketChatLogger().error({ msg: 'Error while executing post user created event', err: e });
+			Apps.self?.getRiqtitLogger().error({ msg: 'Error while executing post user created event', err: e });
 		});
 	}
 
@@ -425,7 +425,7 @@ const validateLoginAttemptAsync = async function (raw) {
 
 	/**
 	 * Trigger the event only when the
-	 * user does login in Rocket.chat
+	 * user does login in Riqtit
 	 */
 	if (login.type !== 'resume') {
 		// App IPostUserLoggedIn event hook

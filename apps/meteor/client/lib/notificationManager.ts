@@ -1,4 +1,4 @@
-import { Emitter } from '@rocket.chat/emitter';
+import { Emitter } from '@riqtit/emitter';
 
 class NotificationPermissionEmitter extends Emitter {
 	allowed: boolean;

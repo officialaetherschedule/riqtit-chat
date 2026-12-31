@@ -11,8 +11,8 @@ const sendFileLivechatMessage = sinon.stub();
 const getSetting = sinon.stub();
 
 const { AppUploadBridge } = proxyquire.noCallThru().load('./uploads', {
-	'@rocket.chat/apps/dist/server/bridges/UploadBridge': { UploadBridge: class {} },
-	'@rocket.chat/models': { Messages: { findOneById } },
+	'@riqtit/apps/dist/server/bridges/UploadBridge': { UploadBridge: class {} },
+	'@riqtit/models': { Messages: { findOneById } },
 	'../../../ee-stubs/lib/misc/determineFileType': { determineFileType: () => 'text/plain' },
 	'../../../lib/media/file-upload': { FileUpload: { getStore: () => ({ insert }) } },
 	'../../../meteor-methods/messages/sendFileMessage': { sendFileMessage },

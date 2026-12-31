@@ -1,5 +1,5 @@
-import { Box, AccordionItem, Icon, FieldGroup, Stack } from '@rocket.chat/fuselage';
-import type { Keys as IconName } from '@rocket.chat/icons';
+import { Box, AccordionItem, Icon, FieldGroup, Stack } from '@riqtit/fuselage';
+import type { Keys as IconName } from '@riqtit/icons';
 import type { ReactNode } from 'react';
 import { memo } from 'react';
 

@@ -5,7 +5,7 @@ import {
 	ContextualbarHeader,
 	ContextualbarIcon,
 	ContextualbarTitle,
-} from '@rocket.chat/ui-client';
+} from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 export type ContactNotFoundProps = {

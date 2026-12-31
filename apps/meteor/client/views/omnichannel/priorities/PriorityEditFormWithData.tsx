@@ -1,4 +1,4 @@
-import { FormSkeleton } from '@rocket.chat/ui-client';
+import { FormSkeleton } from '@riqtit/ui-client';
 
 import type { PriorityEditFormProps } from './PriorityEditForm';
 import PriorityEditForm from './PriorityEditForm';

@@ -1,12 +1,12 @@
-import { Box } from '@rocket.chat/fuselage';
-import { ExternalLink } from '@rocket.chat/ui-client';
+import { Box } from '@riqtit/fuselage';
+import { ExternalLink } from '@riqtit/ui-client';
 import { Trans } from 'react-i18next';
 
 const NewBot = () => (
 	<Box paddingBlock={20} fontScale='h4' key='bots'>
 		<Trans
 			i18nKey='additional_integrations_Bots'
-			components={{ a: <ExternalLink to='https://github.com/RocketChat/hubot-rocketchat' /> }}
+			components={{ a: <ExternalLink to='https://github.com/officialaetherschedule/riqtit-chat' /> }}
 		/>
 	</Box>
 );

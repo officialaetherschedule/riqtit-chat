@@ -1,5 +1,5 @@
-import { ButtonGroup } from '@rocket.chat/fuselage';
-import { ActionButton, ToggleButton } from '@rocket.chat/ui-media';
+import { ButtonGroup } from '@riqtit/fuselage';
+import { ActionButton, ToggleButton } from '@riqtit/ui-media';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 

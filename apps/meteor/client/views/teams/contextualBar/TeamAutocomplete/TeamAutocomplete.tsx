@@ -1,6 +1,6 @@
-import { AutoComplete, Option, Box } from '@rocket.chat/fuselage';
-import { ITEM_MEDIA_SIZE, RoomAvatar } from '@rocket.chat/ui-avatar';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import { AutoComplete, Option, Box } from '@riqtit/fuselage';
+import { ITEM_MEDIA_SIZE, RoomAvatar } from '@riqtit/ui-avatar';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import type { ComponentProps } from 'react';
 import { memo, useMemo, useState } from 'react';

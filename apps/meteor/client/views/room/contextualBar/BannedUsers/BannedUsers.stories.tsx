@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import { Contextualbar } from '@rocket.chat/ui-client';
+import { Box } from '@riqtit/fuselage';
+import { Contextualbar } from '@riqtit/ui-client';
 import type { Meta, StoryObj } from '@storybook/react';
 import { action } from 'storybook/actions';
 
@@ -43,8 +43,8 @@ export const Default: Story = {
 			},
 			{
 				_id: 'user3',
-				username: 'rocket.cat',
-				name: 'Rocket.Cat',
+				username: 'riqtit.bot',
+				name: 'Riqtit Bot',
 			},
 		],
 		useRealName: false,

@@ -1,5 +1,5 @@
-import { Stack } from '@rocket.chat/fuselage';
-import { useBreakpoints } from '@rocket.chat/fuselage-hooks';
+import { Stack } from '@riqtit/fuselage';
+import { useBreakpoints } from '@riqtit/fuselage-hooks';
 import { useTranslation } from 'react-i18next';
 
 import ActiveUsersSection from './ActiveUsersSection';

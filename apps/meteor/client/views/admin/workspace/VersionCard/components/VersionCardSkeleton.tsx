@@ -1,4 +1,4 @@
-import { Skeleton } from '@rocket.chat/fuselage';
+import { Skeleton } from '@riqtit/fuselage';
 
 import VersionCardSkeletonRow from '../layout/VersionCardSkeletonRow';
 

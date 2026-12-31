@@ -1,7 +1,7 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { isDiscussion, isPublicRoom } from '@rocket.chat/core-typings';
-import { MessageFooterCallout, MessageFooterCalloutAction, MessageFooterCalloutContent } from '@rocket.chat/ui-composer';
-import { useRoomToolbox } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import { isDiscussion, isPublicRoom } from '@riqtit/core-typings';
+import { MessageFooterCallout, MessageFooterCalloutAction, MessageFooterCalloutContent } from '@riqtit/ui-composer';
+import { useRoomToolbox } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import { ABAC_ATTRIBUTES_MANAGE_CONTEXT, ABAC_ATTRIBUTES_TAB } from '../../../lib/constants';

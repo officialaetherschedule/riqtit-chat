@@ -1,4 +1,4 @@
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
 
 import { getWorkspaceAccessTokenOrThrow } from './getWorkspaceAccessToken';
 import { syncWorkspace } from './syncWorkspace';
@@ -6,7 +6,7 @@ import { settings } from '../../settings';
 import { SystemLogger } from '../logger/system';
 import { getURL } from '../utils/getURL';
 
-export const fallback = 'https://go.rocket.chat/i/contact-sales';
+export const fallback = 'https://github.com/officialaetherschedule/riqtit-chat/i/contact-sales';
 
 export const getCheckoutUrl = async (): Promise<{
 	url: string;
@@ -44,7 +44,7 @@ export const getCheckoutUrl = async (): Promise<{
 		return response.json();
 	} catch (err: any) {
 		SystemLogger.error({
-			msg: 'Failed to get Checkout URL with Rocket.Chat Billing Service',
+			msg: 'Failed to get Checkout URL with Riqtit Billing Service',
 			url: '/api/v2/checkout',
 			err,
 		});

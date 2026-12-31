@@ -1,5 +1,5 @@
-import { Button, ButtonGroup } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
+import { Button, ButtonGroup } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
 import {
 	ContextualbarTitle,
 	ContextualbarHeader,
@@ -8,8 +8,8 @@ import {
 	Page,
 	PageHeader,
 	PageContent,
-} from '@rocket.chat/ui-client';
-import { useRouteParameter, useRoute } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useRouteParameter, useRoute } from '@riqtit/ui-contexts';
 import { useRef, useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 

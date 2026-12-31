@@ -1,4 +1,4 @@
-// Riqtit CE: no-op stub replacing Rocket.Chat EE module "@rocket.chat/license"
+// Riqtit CE: no-op stub replacing Riqtit EE module "@riqtit/license"
 import { createHash } from 'node:crypto';
 
 import { settings } from '../settings/cached';

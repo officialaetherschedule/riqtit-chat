@@ -1,6 +1,6 @@
 name: 'Docker Image Size Tracker'
 description: 'Track and report Docker image sizes in Pull Requests'
-author: 'Rocket.Chat'
+author: 'Riqtit'
 
 inputs:
   github-token:
@@ -14,7 +14,7 @@ inputs:
     required: false
     default: 'ghcr.io'
   repository:
-    description: 'Repository name (e.g., rocketchat)'
+    description: 'Repository name (e.g., riqtit)'
     required: true
   tag:
     description: 'Image tag to measure'
@@ -28,11 +28,11 @@ inputs:
     required: false
     default: 'amd64'
   size-thresholds:
-    description: 'Optional JSON: per-image trigger thresholds. Only comment when an image increase exceeds its threshold. Example: {"rocketchat":{"mb":50,"percent":5},"omnichannel":{"mb":10,"percent":2}}'
+    description: 'Optional JSON: per-image trigger thresholds. Only comment when an image increase exceeds its threshold. Example: {"riqtit":{"mb":50,"percent":5},"omnichannel":{"mb":10,"percent":2}}'
     required: false
     default: ''
   fail-thresholds:
-    description: 'Optional JSON: per-image fail thresholds. Task fails when an image increase exceeds its threshold (mb and/or percent). Example: {"rocketchat":{"mb":100,"percent":15}}'
+    description: 'Optional JSON: per-image fail thresholds. Task fails when an image increase exceeds its threshold (mb and/or percent). Example: {"riqtit":{"mb":100,"percent":15}}'
     required: false
     default: ''
 
@@ -154,10 +154,10 @@ runs:
         while IFS= read -r service; do
           services_list+=("$service")
 
-          # Map service name to image name (handle rocketchat -> rocket.chat)
-          if [[ "$service" == "rocketchat" ]] || [[ "$service" == "rocketchat-cov" ]]; then
-            image_name="rocket.chat"
-            [[ "$service" == "rocketchat-cov" ]] && image_name="rocket.chat-cov"
+          # Map service name to image name (handle riqtit -> riqtit)
+          if [[ "$service" == "riqtit" ]] || [[ "$service" == "riqtit-cov" ]]; then
+            image_name="riqtit"
+            [[ "$service" == "riqtit-cov" ]] && image_name="riqtit-cov"
           else
             image_name="$service"
           fi
@@ -280,8 +280,8 @@ runs:
         cd /tmp/history-worktree
         git add "history/${timestamp}.json"
         git commit -m "Add measurement for ${timestamp} (${commit_sha:0:7})"
-        git config --global user.email "ci@rocket.chat"
-        git config --global user.name "rocketchat-ci[bot]"
+        git config --global user.email "ci@riqtit.chat"
+        git config --global user.name "riqtit-ci[bot]"
         git config --global url.https://$CI_PAT@github.com/.insteadOf https://github.com/
         git push origin image-size-history
         cd -

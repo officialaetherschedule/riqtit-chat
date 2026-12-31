@@ -7,8 +7,8 @@ describe('isValidLink', () => {
 		['test/test', false],
 		['.', false],
 		['./test', false],
-		['https://rocket.chat', true],
-		['rocket.chat', false],
+		['https://github.com/officialaetherschedule/riqtit-chat', true],
+		['riqtit', false],
 		['data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAAsBAAEAAAICTAEAOw==', true],
 	] as const;
 

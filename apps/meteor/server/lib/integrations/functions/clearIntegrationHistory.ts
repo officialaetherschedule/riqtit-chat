@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IOutgoingIntegration, IIntegration } from '@rocket.chat/core-typings';
-import { Integrations, IntegrationHistory } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IOutgoingIntegration, IIntegration } from '@riqtit/core-typings';
+import { Integrations, IntegrationHistory } from '@riqtit/models';
 
 import { hasPermissionAsync } from '../../authorization/hasPermission';
 import notifications from '../../notifications/core/lib/Notifications';

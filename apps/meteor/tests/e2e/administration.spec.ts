@@ -1,5 +1,5 @@
 import { faker } from '@faker-js/faker';
-import type { IUser } from '@rocket.chat/apps-engine/definition/users';
+import type { IUser } from '@riqtit/apps-engine/definition/users';
 
 import { IS_EE } from './config/constants';
 import { Users } from './fixtures/userStates';
@@ -452,7 +452,7 @@ test.describe.parallel('administration', () => {
 			await poAdminIntegrations.btnNew.click();
 			await poAdminIntegrations.inputName.fill(incomingIntegrationName);
 			await poAdminIntegrations.inputPostToChannel.fill('#general');
-			await poAdminIntegrations.inputPostAs.fill('rocket.cat');
+			await poAdminIntegrations.inputPostAs.fill('riqtit.bot');
 			await poAdminIntegrations.btnSave.click();
 
 			await expect(poAdminIntegrations.inputWebhookUrl).not.toHaveValue('Will be available here after saving.');

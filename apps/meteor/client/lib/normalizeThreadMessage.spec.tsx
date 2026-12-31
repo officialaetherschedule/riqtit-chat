@@ -1,5 +1,5 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { parse } from '@rocket.chat/message-parser';
+import type { IMessage } from '@riqtit/core-typings';
+import { parse } from '@riqtit/message-parser';
 import { render, screen } from '@testing-library/react';
 import type { TFunction } from 'i18next';
 
@@ -9,8 +9,8 @@ import { filterMarkdown } from '../../lib/markdown/parser/filtered/filtered';
 
 jest.mock('./getMarkdownParserLimit');
 jest.mock('../../lib/markdown/parser/filtered/filtered');
-jest.mock('@rocket.chat/message-parser');
-jest.mock('../../rocketchat.info', () => ({}));
+jest.mock('@riqtit/message-parser');
+jest.mock('../../riqtit.info', () => ({}));
 
 const mockedGetMarkdownParserLimit = jest.mocked(getMarkdownParserLimit);
 const mockedFilterMarkdown = jest.mocked(filterMarkdown);

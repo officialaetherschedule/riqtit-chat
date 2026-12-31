@@ -1,6 +1,6 @@
-import type { CallHistoryItem, IRegisterUser, IUser } from '@rocket.chat/core-typings';
-import type { FindPaginated, ICallHistoryModel, DocumentWithProjection, FindOptionsWithProjection } from '@rocket.chat/model-typings';
-import { escapeRegExp } from '@rocket.chat/tools';
+import type { CallHistoryItem, IRegisterUser, IUser } from '@riqtit/core-typings';
+import type { FindPaginated, ICallHistoryModel, DocumentWithProjection, FindOptionsWithProjection } from '@riqtit/model-typings';
+import { escapeRegExp } from '@riqtit/tools';
 import type { Db, Filter, FindCursor, IndexDescription, Document } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';

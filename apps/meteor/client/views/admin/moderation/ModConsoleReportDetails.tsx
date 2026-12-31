@@ -1,8 +1,8 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { Box, Tabs, TabsItem } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { ContextualbarClose, ContextualbarDialog, ContextualbarHeader, ContextualbarTitle } from '@rocket.chat/ui-client';
-import { useRouter, useRouteParameter } from '@rocket.chat/ui-contexts';
+import type { IUser } from '@riqtit/core-typings';
+import { Box, Tabs, TabsItem } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { ContextualbarClose, ContextualbarDialog, ContextualbarHeader, ContextualbarTitle } from '@riqtit/ui-client';
+import { useRouter, useRouteParameter } from '@riqtit/ui-contexts';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 

@@ -1,6 +1,6 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 
-export interface ICronHistoryItem extends IRocketChatRecord {
+export interface ICronHistoryItem extends IRiqtitRecord {
 	name: string;
 	intendedAt: Date;
 	startedAt: Date;

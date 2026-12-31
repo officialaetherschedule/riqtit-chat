@@ -1,5 +1,5 @@
-import { Select } from '@rocket.chat/fuselage';
-import { PageScrollableContent, Page, PageHeader } from '@rocket.chat/ui-client';
+import { Select } from '@riqtit/fuselage';
+import { PageScrollableContent, Page, PageHeader } from '@riqtit/ui-client';
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 

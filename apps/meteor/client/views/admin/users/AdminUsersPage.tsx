@@ -1,8 +1,8 @@
-import type { LicenseInfo } from '@rocket.chat/core-typings';
-import { Badge, Box, Callout, Skeleton } from '@rocket.chat/fuselage';
-import { useDebouncedValue, useStableCallback } from '@rocket.chat/fuselage-hooks';
-import type { UsersListStatusParamsGET } from '@rocket.chat/rest-typings';
-import type { OptionProp } from '@rocket.chat/ui-client';
+import type { LicenseInfo } from '@riqtit/core-typings';
+import { Badge, Box, Callout, Skeleton } from '@riqtit/fuselage';
+import { useDebouncedValue, useStableCallback } from '@riqtit/fuselage-hooks';
+import type { UsersListStatusParamsGET } from '@riqtit/rest-typings';
+import type { OptionProp } from '@riqtit/ui-client';
 import {
 	ExternalLink,
 	ContextualbarHeader,
@@ -14,8 +14,8 @@ import {
 	Page,
 	PageHeader,
 	PageContent,
-} from '@rocket.chat/ui-client';
-import { useRouteParameter, useRouter, useEndpoint, useSetting } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useRouteParameter, useRouter, useEndpoint, useSetting } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useMemo, useState } from 'react';
 import { Trans, useTranslation } from 'react-i18next';

@@ -1,5 +1,5 @@
-import type { IUser, IOmnichannelRoom } from '@rocket.chat/core-typings';
-import { LivechatDepartmentAgents, LivechatInquiry, LivechatRooms, LivechatDepartment } from '@rocket.chat/models';
+import type { IUser, IOmnichannelRoom } from '@riqtit/core-typings';
+import { LivechatDepartmentAgents, LivechatInquiry, LivechatRooms, LivechatDepartment } from '@riqtit/models';
 
 import { RoutingManager } from './RoutingManager';
 import { hasPermissionAsync } from '../authorization/hasPermission';
@@ -85,13 +85,13 @@ export const validators: OmnichannelRoomAccessValidator[] = [
 		return hasPermissionAsync(user._id, 'view-livechat-room-closed-same-department');
 	},
 	function (_room, user) {
-		// Check if user is rocket.cat
+		// Check if user is riqtit.bot
 		if (!user?._id) {
 			return false;
 		}
 
-		// This opens the ability for rocketcat to upload files to a livechat room without being included in it :)
-		// Worst case, someone manages to log in as rocketcat lol
-		return user._id === 'rocket.cat';
+		// This opens the ability for riqtit.bot to upload files to a livechat room without being included in it :)
+		// Worst case, someone manages to log in as riqtit.bot lol
+		return user._id === 'riqtit.bot';
 	},
 ];

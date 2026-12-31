@@ -1,7 +1,7 @@
-import { Box, Tag } from '@rocket.chat/fuselage';
-import type { TagProps } from '@rocket.chat/fuselage';
-import { Markup } from '@rocket.chat/gazzodown';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { Box, Tag } from '@riqtit/fuselage';
+import type { TagProps } from '@riqtit/fuselage';
+import { Markup } from '@riqtit/gazzodown';
+import type * as UiKit from '@riqtit/ui-kit';
 import type { ReactNode } from 'react';
 
 import type { RichTextPart } from '../utils/richText/richTextRuns';

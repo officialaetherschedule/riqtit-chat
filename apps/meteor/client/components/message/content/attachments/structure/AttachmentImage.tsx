@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import { useAttachmentDimensions } from '@rocket.chat/ui-contexts';
+import { Box } from '@riqtit/fuselage';
+import { useAttachmentDimensions } from '@riqtit/ui-contexts';
 import { memo, useState, useMemo } from 'react';
 
 import ImageBox from './image/ImageBox';

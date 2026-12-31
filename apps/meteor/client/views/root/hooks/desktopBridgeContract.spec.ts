@@ -1,5 +1,5 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import type { IUser } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { renderHook } from '@testing-library/react';
 
 import { useDesktopUnreadAlert } from './loggedIn/useDesktopUnreadAlert';
@@ -7,7 +7,7 @@ import { useDesktopBridgeContract } from './useDesktopBridgeContract';
 import { useDesktopOutlookCredentials } from './useDesktopOutlookCredentials';
 import { useDesktopUserLoggedIn } from './useDesktopUserLoggedIn';
 
-jest.mock('../../../../rocketchat.info', () => ({
+jest.mock('../../../../riqtit.info', () => ({
 	Info: { version: '9.0.0', commit: { hash: 'abc123' } },
 }));
 
@@ -16,8 +16,8 @@ let mockUser: Pick<IUser, '_id' | 'settings'> | null = null;
 // `null` keeps the user id of the `mockAppRoot` wrapper.
 let mockUserId: string | undefined | null = null;
 
-jest.mock('@rocket.chat/ui-contexts', () => {
-	const actual = jest.requireActual('@rocket.chat/ui-contexts');
+jest.mock('@riqtit/ui-contexts', () => {
+	const actual = jest.requireActual('@riqtit/ui-contexts');
 	return {
 		...actual,
 		useLoginToken: () => 'login-token',
@@ -38,7 +38,7 @@ const mockDesktop = () => {
 		setOutlookExchangeUrl: jest.fn(),
 		clearOutlookCredentials: jest.fn(),
 	};
-	Object.assign(window, { RocketChatDesktop: desktop });
+	Object.assign(window, { RiqtitDesktop: desktop });
 	return desktop;
 };
 
@@ -47,7 +47,7 @@ afterEach(() => {
 	mockUser = null;
 	mockUserId = null;
 	jest.restoreAllMocks();
-	delete (window as { RocketChatDesktop?: unknown }).RocketChatDesktop;
+	delete (window as { RiqtitDesktop?: unknown }).RiqtitDesktop;
 });
 
 describe('useDesktopBridgeContract', () => {
@@ -63,7 +63,7 @@ describe('useDesktopBridgeContract', () => {
 
 	it('should still send the server build to desktop apps that predate the handshake', () => {
 		const { setWebClientBridgeVersion: _, ...desktop } = mockDesktop();
-		Object.assign(window, { RocketChatDesktop: desktop });
+		Object.assign(window, { RiqtitDesktop: desktop });
 
 		renderHook(() => useDesktopBridgeContract(), { wrapper: mockAppRoot().build() });
 
@@ -274,7 +274,7 @@ describe('useDesktopOutlookCredentials', () => {
 
 	it('should skip the Outlook calls quietly on desktop apps that predate the Outlook integration', () => {
 		const { setUserToken: _token, setOutlookExchangeUrl: _url, clearOutlookCredentials: _clear, ...desktop } = mockDesktop();
-		Object.assign(window, { RocketChatDesktop: desktop });
+		Object.assign(window, { RiqtitDesktop: desktop });
 		const warn = jest.spyOn(console, 'warn').mockImplementation(() => undefined);
 		mockUser = outlookUser(true);
 

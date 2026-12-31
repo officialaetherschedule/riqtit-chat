@@ -1,8 +1,8 @@
-import { hashPassword } from '@rocket.chat/account-utils';
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { UserStatus, type IUser } from '@rocket.chat/core-typings';
-import { Settings, Rooms, Users, Roles } from '@rocket.chat/models';
-import { validateEmail } from '@rocket.chat/tools';
+import { hashPassword } from '@riqtit/account-utils';
+import { ClientSafeError } from '@riqtit/core-services';
+import { UserStatus, type IUser } from '@riqtit/core-typings';
+import { Settings, Rooms, Users, Roles } from '@riqtit/models';
+import { validateEmail } from '@riqtit/tools';
 import colors from 'colors/safe';
 import { Meteor } from 'meteor/meteor';
 
@@ -126,13 +126,13 @@ export const insertInitialData = async (): Promise<void> => {
 	}
 
 	try {
-		const createdRocketCat =
-			!(await Users.findOneById('rocket.cat', { projection: { _id: 1 } })) &&
+		const createdRiqtitCat =
+			!(await Users.findOneById('riqtit.bot', { projection: { _id: 1 } })) &&
 			(
 				await Users.createIfNotExists({
-					_id: 'rocket.cat',
-					name: 'Rocket.Cat',
-					username: 'rocket.cat',
+					_id: 'riqtit.bot',
+					name: 'Riqtit Bot',
+					username: 'riqtit.bot',
 					status: UserStatus.ONLINE,
 					statusDefault: UserStatus.ONLINE,
 					utcOffset: 0,
@@ -141,26 +141,26 @@ export const insertInitialData = async (): Promise<void> => {
 				})
 			).upsertedCount > 0;
 
-		if (createdRocketCat) {
-			await addUserRolesAsync('rocket.cat', ['bot']);
+		if (createdRiqtitCat) {
+			await addUserRolesAsync('riqtit.bot', ['bot']);
 
-			const buffer = await readPrivateAsset('avatars/rocketcat.png');
+			const buffer = await readPrivateAsset('avatars/riqtit.bot.png');
 
 			const fileStore = FileUpload.getStore('Avatars');
-			await fileStore.deleteByName('rocket.cat');
+			await fileStore.deleteByName('riqtit.bot');
 
 			const file = {
-				userId: 'rocket.cat',
+				userId: 'riqtit.bot',
 				type: 'image/png',
 				size: buffer.length,
 			};
 
 			const upload = await fileStore.insert(file, buffer);
-			await Users.setAvatarData('rocket.cat', 'local', upload.etag);
+			await Users.setAvatarData('riqtit.bot', 'local', upload.etag);
 		}
 	} catch (error) {
 		console.log(
-			'Error creating default `rocket.cat` user, if you created a user with this username please remove it and restart the server',
+			'Error creating default `riqtit.bot` user, if you created a user with this username please remove it and restart the server',
 		);
 		throw error;
 	}
@@ -203,18 +203,18 @@ export const insertInitialData = async (): Promise<void> => {
 		}
 	}
 
-	await Users.removeById('rocketchat.internal.admin.test');
+	await Users.removeById('riqtit.internal.admin.test');
 
 	if (process.env.TEST_MODE === 'true' || process.env.TEST_MODE === 'api') {
 		console.log(colors.green('Inserting admin test user:'));
 
 		const adminUser: Omit<IUser, 'createdAt' | 'roles' | '_updatedAt'> = {
-			_id: 'rocketchat.internal.admin.test',
-			name: 'RocketChat Internal Admin Test',
-			username: 'rocketchat.internal.admin.test',
+			_id: 'riqtit.internal.admin.test',
+			name: 'Riqtit Internal Admin Test',
+			username: 'riqtit.internal.admin.test',
 			emails: [
 				{
-					address: 'rocketchat.internal.admin.test@rocket.chat',
+					address: 'riqtit.internal.admin.test@riqtit.chat',
 					verified: true,
 				},
 			],
@@ -252,6 +252,6 @@ export const insertInitialData = async (): Promise<void> => {
 		await addUserToDefaultChannels(adminUser as IUser, true);
 
 		// Create sample call history for API tests
-		return addCallHistoryTestData('rocketchat.internal.admin.test', 'rocket.cat');
+		return addCallHistoryTestData('riqtit.internal.admin.test', 'riqtit.bot');
 	}
 };

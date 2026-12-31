@@ -625,12 +625,12 @@
 					"warn",
 					{
 						"types": {
-							"FC": "Useless and has some drawbacks, see https://adr.rocket.chat/0094",
-							"React.FC": "Useless and has some drawbacks, see https://adr.rocket.chat/0094",
-							"VFC": "Useless and has some drawbacks, see https://adr.rocket.chat/0094",
-							"React.VFC": "Useless and has some drawbacks, see https://adr.rocket.chat/0094",
-							"FunctionComponent": "Useless and has some drawbacks, see https://adr.rocket.chat/0094",
-							"React.FunctionComponent": "Useless and has some drawbacks, see https://adr.rocket.chat/0094"
+							"FC": "Useless and has some drawbacks, see https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs/adr/0094",
+							"React.FC": "Useless and has some drawbacks, see https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs/adr/0094",
+							"VFC": "Useless and has some drawbacks, see https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs/adr/0094",
+							"React.VFC": "Useless and has some drawbacks, see https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs/adr/0094",
+							"FunctionComponent": "Useless and has some drawbacks, see https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs/adr/0094",
+							"React.FunctionComponent": "Useless and has some drawbacks, see https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs/adr/0094"
 						}
 					}
 				],

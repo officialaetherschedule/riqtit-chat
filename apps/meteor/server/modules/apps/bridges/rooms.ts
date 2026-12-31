@@ -1,11 +1,11 @@
 import { AbacContractError, AbacErrorCode } from '../../../ee-stubs/abac';
-import type { IAppServerOrchestrator } from '@rocket.chat/apps';
-import type { GetMessagesOptions, GetRoomsFilters, GetRoomsOptions } from '@rocket.chat/apps/dist/server/bridges/RoomBridge';
-import { RoomBridge, suppliesAbacAttributes } from '@rocket.chat/apps/dist/server/bridges/RoomBridge';
-import type { IMessage, IMessageRaw } from '@rocket.chat/apps-engine/definition/messages';
-import type { IRoom, IRoomRaw } from '@rocket.chat/apps-engine/definition/rooms';
-import { RoomType } from '@rocket.chat/apps-engine/definition/rooms';
-import type { IUser } from '@rocket.chat/apps-engine/definition/users';
+import type { IAppServerOrchestrator } from '@riqtit/apps';
+import type { GetMessagesOptions, GetRoomsFilters, GetRoomsOptions } from '@riqtit/apps/dist/server/bridges/RoomBridge';
+import { RoomBridge, suppliesAbacAttributes } from '@riqtit/apps/dist/server/bridges/RoomBridge';
+import type { IMessage, IMessageRaw } from '@riqtit/apps-engine/definition/messages';
+import type { IRoom, IRoomRaw } from '@riqtit/apps-engine/definition/rooms';
+import { RoomType } from '@riqtit/apps-engine/definition/rooms';
+import type { IUser } from '@riqtit/apps-engine/definition/users';
 import type {
 	IAbacAttributeDefinition,
 	ISubscription,
@@ -13,9 +13,9 @@ import type {
 	IRoom as ICoreRoom,
 	IMessage as ICoreMessage,
 	MinimalApp,
-} from '@rocket.chat/core-typings';
-import { Subscriptions, Users, Rooms, Messages } from '@rocket.chat/models';
-import { ajv } from '@rocket.chat/rest-typings';
+} from '@riqtit/core-typings';
+import { Subscriptions, Users, Rooms, Messages } from '@riqtit/models';
+import { ajv } from '@riqtit/rest-typings';
 import type { FindOptions, Sort } from 'mongodb';
 
 import { addUserToRoom } from '../../../lib/rooms/addUserToRoom';

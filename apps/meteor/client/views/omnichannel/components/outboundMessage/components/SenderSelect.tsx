@@ -1,5 +1,5 @@
-import type { IOutboundProviderMetadata } from '@rocket.chat/core-typings';
-import { Select } from '@rocket.chat/fuselage';
+import type { IOutboundProviderMetadata } from '@riqtit/core-typings';
+import { Select } from '@riqtit/fuselage';
 import { useMemo, type ComponentProps } from 'react';
 
 import { formatPhoneNumber } from '../../../../../lib/formatPhoneNumber';

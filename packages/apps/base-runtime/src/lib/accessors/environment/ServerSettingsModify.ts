@@ -1,5 +1,5 @@
-import type { IServerSettingsModify } from '@rocket.chat/apps-engine/definition/accessors';
-import type { ISetting } from '@rocket.chat/apps-engine/definition/settings';
+import type { IServerSettingsModify } from '@riqtit/apps-engine/definition/accessors';
+import type { ISetting } from '@riqtit/apps-engine/definition/settings';
 
 import { bridgeCall } from '../../bridges/bridgeCall';
 import type * as Messenger from '../../messenger';

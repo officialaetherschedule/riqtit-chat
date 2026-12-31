@@ -1,6 +1,6 @@
-import { Button } from '@rocket.chat/fuselage';
-import type { Keys as IconName } from '@rocket.chat/icons';
-import type { TranslationKey } from '@rocket.chat/ui-contexts';
+import { Button } from '@riqtit/fuselage';
+import type { Keys as IconName } from '@riqtit/icons';
+import type { TranslationKey } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 const resolveLegacyIcon = (legacyIcon: IconName | `icon-${IconName | 'videocam'}`): IconName => {

@@ -2,18 +2,18 @@ import type {
 	IMessage,
 	IModerationAudit,
 	IModerationReport,
-	RocketChatRecordDeleted,
+	RiqtitRecordDeleted,
 	MessageReport,
 	UserReport,
-} from '@rocket.chat/core-typings';
-import type { FindPaginated, IModerationReportsModel, PaginationParams } from '@rocket.chat/model-typings';
+} from '@riqtit/core-typings';
+import type { FindPaginated, IModerationReportsModel, PaginationParams } from '@riqtit/model-typings';
 import type { AggregationCursor, Collection, Db, Document, FindCursor, FindOptions, IndexDescription, UpdateResult } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';
 import { readSecondaryPreferred } from '../readSecondaryPreferred';
 
 export class ModerationReportsRaw extends BaseRaw<IModerationReport> implements IModerationReportsModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<IModerationReport>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<IModerationReport>>) {
 		super(db, 'moderation_reports', trash);
 	}
 

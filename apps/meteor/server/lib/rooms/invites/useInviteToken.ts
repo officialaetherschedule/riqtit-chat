@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { isBannedSubscription } from '@rocket.chat/core-typings';
-import { Invites, Subscriptions, Users } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import { isBannedSubscription } from '@riqtit/core-typings';
+import { Invites, Subscriptions, Users } from '@riqtit/models';
 
 import { validateInviteToken } from './validateInviteToken';
 import { RoomMemberActions } from '../../../../definition/IRoomTypeConfig';

@@ -1,14 +1,14 @@
-import { Markup } from '@rocket.chat/gazzodown';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { Markup } from '@riqtit/gazzodown';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { render, screen } from '@testing-library/react';
 
 import GazzodownText from './GazzodownText';
 import { useMessageListHighlights } from './message/list/MessageListContext';
 
-jest.mock('@rocket.chat/ui-client', () => ({
+jest.mock('@riqtit/ui-client', () => ({
 	useFeaturePreview: () => false,
 }));
-jest.mock('@rocket.chat/fuselage-hooks', () => ({
+jest.mock('@riqtit/fuselage-hooks', () => ({
 	useLocalStorage: () => ['en', jest.fn()],
 }));
 jest.mock('./message/list/MessageListContext', () => ({

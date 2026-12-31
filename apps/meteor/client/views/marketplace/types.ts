@@ -1,3 +1,3 @@
-import type { App } from '@rocket.chat/core-typings';
+import type { App } from '@riqtit/core-typings';
 
 export type { App };

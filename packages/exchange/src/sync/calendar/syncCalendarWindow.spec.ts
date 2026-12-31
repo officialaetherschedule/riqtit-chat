@@ -14,7 +14,7 @@ const saveCursor = jest.fn();
 const setLastError = jest.fn();
 const clearCursorByUserId = jest.fn();
 
-jest.mock('@rocket.chat/core-services', () => ({
+jest.mock('@riqtit/core-services', () => ({
 	Calendar: {
 		importMany: (...args: unknown[]) => importMany(...args),
 		deleteImported: (...args: unknown[]) => deleteImported(...args),
@@ -23,7 +23,7 @@ jest.mock('@rocket.chat/core-services', () => ({
 	},
 }));
 
-jest.mock('@rocket.chat/models', () => ({
+jest.mock('@riqtit/models', () => ({
 	ExchangeCalendarSyncState: {
 		findOneByUserId: (...args: unknown[]) => findOneByUserId(...args),
 		saveCursor: (...args: unknown[]) => saveCursor(...args),

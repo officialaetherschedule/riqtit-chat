@@ -1,4 +1,4 @@
-import type { cssFn } from '@rocket.chat/css-in-js';
+import type { cssFn } from '@riqtit/css-in-js';
 import type { ReactElement } from 'react';
 import { cloneElement } from 'react';
 

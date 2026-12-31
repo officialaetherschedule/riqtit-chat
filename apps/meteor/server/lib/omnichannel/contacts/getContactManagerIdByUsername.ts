@@ -1,5 +1,5 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { Users } from '@rocket.chat/models';
+import type { IUser } from '@riqtit/core-typings';
+import { Users } from '@riqtit/models';
 import type { ClientSession } from 'mongodb';
 
 export async function getContactManagerIdByUsername(

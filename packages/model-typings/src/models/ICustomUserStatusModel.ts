@@ -1,4 +1,4 @@
-import type { ICustomUserStatus } from '@rocket.chat/core-typings';
+import type { ICustomUserStatus } from '@riqtit/core-typings';
 import type { FindCursor, InsertOneResult, UpdateResult, WithId, Document } from 'mongodb';
 
 import type { IBaseModel, InsertionModel } from './IBaseModel';

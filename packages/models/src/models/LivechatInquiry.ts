@@ -1,12 +1,12 @@
 import type {
 	ILivechatInquiryRecord,
 	IMessage,
-	RocketChatRecordDeleted,
+	RiqtitRecordDeleted,
 	ILivechatPriority,
 	SelectedAgent,
-} from '@rocket.chat/core-typings';
-import { LivechatInquiryStatus } from '@rocket.chat/core-typings';
-import type { ILivechatInquiryModel, DocumentWithProjection, FindOptionsWithProjection } from '@rocket.chat/model-typings';
+} from '@riqtit/core-typings';
+import { LivechatInquiryStatus } from '@riqtit/core-typings';
+import type { ILivechatInquiryModel, DocumentWithProjection, FindOptionsWithProjection } from '@riqtit/model-typings';
 import type {
 	Collection,
 	Db,
@@ -29,7 +29,7 @@ import { readSecondaryPreferred } from '../readSecondaryPreferred';
 const { INQUIRY_LOCK_TIMEOUT = '10000' } = process.env;
 
 export class LivechatInquiryRaw extends BaseRaw<ILivechatInquiryRecord> implements ILivechatInquiryModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<ILivechatInquiryRecord>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<ILivechatInquiryRecord>>) {
 		super(db, 'livechat_inquiry', trash);
 	}
 

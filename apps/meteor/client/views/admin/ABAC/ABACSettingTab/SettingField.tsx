@@ -1,7 +1,7 @@
-import type { ISettingColor, SettingEditor, SettingValue } from '@rocket.chat/core-typings';
-import { isSettingColor, isSetting } from '@rocket.chat/core-typings';
-import { useDebouncedCallback } from '@rocket.chat/fuselage-hooks';
-import { useSettingsDispatch, useSettingStructure } from '@rocket.chat/ui-contexts';
+import type { ISettingColor, SettingEditor, SettingValue } from '@riqtit/core-typings';
+import { isSettingColor, isSetting } from '@riqtit/core-typings';
+import { useDebouncedCallback } from '@riqtit/fuselage-hooks';
+import { useSettingsDispatch, useSettingStructure } from '@riqtit/ui-contexts';
 import DOMPurify from 'dompurify';
 import { useEffect, useMemo, useState, useCallback } from 'react';
 import { useTranslation } from 'react-i18next';

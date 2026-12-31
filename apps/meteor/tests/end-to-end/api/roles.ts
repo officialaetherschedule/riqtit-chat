@@ -1,6 +1,6 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { IUser } from '@rocket.chat/core-typings';
+import type { IUser } from '@riqtit/core-typings';
 import { expect } from 'chai';
 import type { Response } from 'supertest';
 

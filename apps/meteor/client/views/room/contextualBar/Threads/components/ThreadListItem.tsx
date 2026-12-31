@@ -1,5 +1,5 @@
-import type { IThreadMainMessage } from '@rocket.chat/core-typings';
-import { useSetting, useUserId } from '@rocket.chat/ui-contexts';
+import type { IThreadMainMessage } from '@riqtit/core-typings';
+import { useSetting, useUserId } from '@riqtit/ui-contexts';
 import type { MouseEvent } from 'react';
 import { useCallback, memo } from 'react';
 import { useTranslation } from 'react-i18next';

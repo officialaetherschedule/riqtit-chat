@@ -1,6 +1,6 @@
 import { createPublicKey, verify } from 'node:crypto';
 
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
 
 type AppleJWK = {
 	kty: string;
@@ -22,7 +22,7 @@ type AppleJWTPayload = {
 	is_private_email?: string | boolean;
 };
 
-const DEFAULT_APPLE_AUDIENCES = ['chat.rocket.ios'];
+const DEFAULT_APPLE_AUDIENCES = ['chat.riqtit.ios'];
 
 let cachedKeys: AppleJWK[] | null = null;
 let lastFetchTime = 0;

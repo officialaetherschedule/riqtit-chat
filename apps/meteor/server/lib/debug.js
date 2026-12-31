@@ -1,6 +1,6 @@
-import { InstanceStatus } from '@rocket.chat/instance-status';
-import { Logger } from '@rocket.chat/logger';
-import { tracerActiveSpan } from '@rocket.chat/tracing';
+import { InstanceStatus } from '@riqtit/instance-status';
+import { Logger } from '@riqtit/logger';
+import { tracerActiveSpan } from '@riqtit/tracing';
 import { Meteor } from 'meteor/meteor';
 
 import { getMethodArgs } from './logger/logPayloads';
@@ -130,7 +130,7 @@ Meteor.publish = function (name, func) {
 	});
 };
 
-/** @type {import('@rocket.chat/http-router').RootMiddleware} */
+/** @type {import('@riqtit/http-router').RootMiddleware} */
 export const instanceIdHeader = async (c, next) => {
 	c.env.outgoing.setHeader('X-Instance-ID', InstanceStatus.id());
 	return next();

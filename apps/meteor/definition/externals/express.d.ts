@@ -1,6 +1,6 @@
 import 'express';
 
-import type { IUser } from '@rocket.chat/core-typings';
+import type { IUser } from '@riqtit/core-typings';
 
 declare module 'express' {
 	interface Request {

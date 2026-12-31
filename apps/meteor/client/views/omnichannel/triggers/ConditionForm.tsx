@@ -1,5 +1,5 @@
-import type { SelectOption } from '@rocket.chat/fuselage';
-import { Field, FieldGroup, FieldLabel, FieldRow, NumberInput, Select, TextInput } from '@rocket.chat/fuselage';
+import type { SelectOption } from '@riqtit/fuselage';
+import { Field, FieldGroup, FieldLabel, FieldRow, NumberInput, Select, TextInput } from '@riqtit/fuselage';
 import type { ComponentProps } from 'react';
 import { useId, useMemo } from 'react';
 import type { Control } from 'react-hook-form';

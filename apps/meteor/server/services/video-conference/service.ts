@@ -1,8 +1,8 @@
-import { Apps } from '@rocket.chat/apps';
-import type { AppVideoConfProviderManager } from '@rocket.chat/apps/dist/server/managers/AppVideoConfProviderManager';
-import type { VideoConfData, VideoConfDataExtended } from '@rocket.chat/apps-engine/definition/videoConfProviders';
-import type { IVideoConfService, VideoConferenceJoinOptions } from '@rocket.chat/core-services';
-import { api, ServiceClassInternal, Message, Presence, Room } from '@rocket.chat/core-services';
+import { Apps } from '@riqtit/apps';
+import type { AppVideoConfProviderManager } from '@riqtit/apps/dist/server/managers/AppVideoConfProviderManager';
+import type { VideoConfData, VideoConfDataExtended } from '@riqtit/apps-engine/definition/videoConfProviders';
+import type { IVideoConfService, VideoConferenceJoinOptions } from '@riqtit/core-services';
+import { api, ServiceClassInternal, Message, Presence, Room } from '@riqtit/core-services';
 import type {
 	IDirectVideoConference,
 	ILivechatVideoConference,
@@ -26,7 +26,7 @@ import type {
 	Optional,
 	ExternalVideoConference,
 	IVoIPVideoConference,
-} from '@rocket.chat/core-typings';
+} from '@riqtit/core-typings';
 import {
 	UserStatus,
 	VideoConferenceStatus,
@@ -35,14 +35,14 @@ import {
 	isInVideoConference,
 	isGroupVideoConference,
 	isLivechatVideoConference,
-} from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
-import type { InsertionModel } from '@rocket.chat/model-typings';
-import { Users, VideoConference as VideoConferenceModel, Rooms, Messages, Subscriptions } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
-import type { PaginatedResult } from '@rocket.chat/rest-typings';
-import { wrapExceptions } from '@rocket.chat/tools';
-import type * as UiKit from '@rocket.chat/ui-kit';
+} from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
+import type { InsertionModel } from '@riqtit/model-typings';
+import { Users, VideoConference as VideoConferenceModel, Rooms, Messages, Subscriptions } from '@riqtit/models';
+import { Random } from '@riqtit/random';
+import type { PaginatedResult } from '@riqtit/rest-typings';
+import { wrapExceptions } from '@riqtit/tools';
+import type * as UiKit from '@riqtit/ui-kit';
 
 import { RoomMemberActions } from '../../../definition/IRoomTypeConfig';
 import { resolveChatAccessMode } from '../../../lib/videoConference/chatAccess';
@@ -57,7 +57,7 @@ import { hasAtLeastOnePermissionAsync } from '../../lib/authorization/hasPermiss
 import { callbacks } from '../../lib/callbacks';
 import { i18n } from '../../lib/i18n';
 import { isRoomCompatibleWithVideoConfRinging } from '../../lib/isRoomCompatibleWithVideoConfRinging';
-import { RocketChatAssets } from '../../lib/media/assets';
+import { RiqtitAssets } from '../../lib/media/assets';
 import { sendMessage } from '../../lib/messages/sendMessage';
 import { follow } from '../../lib/messaging/threads/functions';
 import { metrics } from '../../lib/metrics/lib/metrics';
@@ -528,7 +528,7 @@ export class VideoConfService extends ServiceClassInternal implements IVideoConf
 		void api.broadcast('room.video-conference', { rid, callId });
 	}
 
-	/** Whether the provider runs the call inside Rocket.Chat rather than at a page of its own. */
+	/** Whether the provider runs the call inside Riqtit rather than at a page of its own. */
 	private isEmbeddedProvider(providerName: string): boolean {
 		return videoConfProviders.getProviderCapabilities(providerName)?.embedded === true;
 	}
@@ -650,7 +650,7 @@ export class VideoConfService extends ServiceClassInternal implements IVideoConf
 
 		const room = await Rooms.findOneById(call.rid);
 		const appId = videoConfProviders.getProviderAppId(call.providerName);
-		const user = createdBy || (appId && (await Users.findOneByAppId(appId))) || (await Users.findOneById('rocket.cat'));
+		const user = createdBy || (appId && (await Users.findOneByAppId(appId))) || (await Users.findOneById('riqtit.bot'));
 
 		const message = await sendMessage(user, record, room);
 
@@ -664,7 +664,7 @@ export class VideoConfService extends ServiceClassInternal implements IVideoConf
 	/**
 	 * Whether this call happens inside a window of ours, rather than being handed off to a page we don't run.
 	 *
-	 * True for a provider that renders inside Rocket.Chat, and true for *any* provider once the conference window
+	 * True for a provider that renders inside Riqtit, and true for *any* provider once the conference window
 	 * is enabled — an iframed provider renders inside our page, so our code is alive there either way.
 	 */
 	private runsInOurCallWindow(providerName: string): boolean {
@@ -797,7 +797,7 @@ export class VideoConfService extends ServiceClassInternal implements IVideoConf
 			notId: PushNotification.getNotificationId(`${call.rid}|${call._id}`),
 			gcm: {
 				style: 'inbox',
-				image: RocketChatAssets.getURL('Assets_favicon_192'),
+				image: RiqtitAssets.getURL('Assets_favicon_192'),
 			},
 			apn: {
 				category: 'VIDEOCONF',

@@ -1,5 +1,5 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import type { IMessage } from '@riqtit/core-typings';
+import { useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 
 import { useChat } from '../../contexts/ChatContext';

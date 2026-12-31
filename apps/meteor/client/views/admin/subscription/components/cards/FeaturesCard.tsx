@@ -1,5 +1,5 @@
-import { Card, CardBody, CardControls, CardTitle, FramedIcon, Stack, Text } from '@rocket.chat/fuselage';
-import { useMediaQuery } from '@rocket.chat/fuselage-hooks';
+import { Card, CardBody, CardControls, CardTitle, FramedIcon, Stack, Text } from '@riqtit/fuselage';
+import { useMediaQuery } from '@riqtit/fuselage-hooks';
 import { useTranslation } from 'react-i18next';
 
 import FeatureListItem from '../../layout/FeatureListItem';
@@ -38,8 +38,8 @@ const getFeatureSet = (modules: string[], isEnterprise: boolean): FeatureSet[] =
 		},
 		{
 			success: modules.includes('hide-watermark'),
-			title: 'Remove_RocketChat_Watermark',
-			infoText: 'Remove_RocketChat_Watermark_InfoText',
+			title: 'Remove_Riqtit_Watermark',
+			infoText: 'Remove_Riqtit_Watermark_InfoText',
 		},
 		{
 			success: modules.includes('scalability'),

@@ -1,5 +1,5 @@
 {
-	"name": "Rocket.Chat Gitpod",
+	"name": "Riqtit Gitpod",
 	"build": {
         "context": "..",
         "dockerfile": "./Dockerfile"

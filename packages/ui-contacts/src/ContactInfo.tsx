@@ -1,6 +1,6 @@
-import type { IContactPublic, Serialized } from '@rocket.chat/core-typings';
-import { Chip, Divider, Stack } from '@rocket.chat/fuselage';
-import { BaseAvatar } from '@rocket.chat/ui-avatar';
+import type { IContactPublic, Serialized } from '@riqtit/core-typings';
+import { Chip, Divider, Stack } from '@riqtit/fuselage';
+import { BaseAvatar } from '@riqtit/ui-avatar';
 import {
 	ContextualbarClose,
 	ContextualbarDialog,
@@ -14,8 +14,8 @@ import {
 	InfoPanelSection,
 	InfoPanelText,
 	InfoPanelTitle,
-} from '@rocket.chat/ui-client';
-import { useContactAvatarPath } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useContactAvatarPath } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import ContactInfoEntry from './ContactInfoEntry';
@@ -133,7 +133,7 @@ const ContactInfo = ({ contact, onEdit, onClose }: ContactInfoProps) => {
 
 						<InfoPanelField>
 							<InfoPanelLabel>{t('Source')}</InfoPanelLabel>
-							<InfoPanelText>{source === 'local' ? 'Rocket.Chat' : 'Outlook'}</InfoPanelText>
+							<InfoPanelText>{source === 'local' ? 'Riqtit' : 'Outlook'}</InfoPanelText>
 						</InfoPanelField>
 					</InfoPanelSection>
 				</InfoPanel>

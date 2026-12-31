@@ -1,5 +1,5 @@
-import { isMessageFromVisitor } from '@rocket.chat/core-typings';
-import { LivechatRooms } from '@rocket.chat/models';
+import { isMessageFromVisitor } from '@riqtit/core-typings';
+import { LivechatRooms } from '@riqtit/models';
 
 import { callbacks } from '../../lib/callbacks';
 

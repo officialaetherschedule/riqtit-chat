@@ -1,5 +1,5 @@
-import type { AppliedFilter } from '@rocket.chat/ai-search';
-import { useUserSubscriptions } from '@rocket.chat/ui-contexts';
+import type { AppliedFilter } from '@riqtit/ai-search';
+import { useUserSubscriptions } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 
 export const useDiscussionFilterLabels = (filters: AppliedFilter[]): AppliedFilter[] => {

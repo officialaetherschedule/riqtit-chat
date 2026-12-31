@@ -1,4 +1,4 @@
-import type { ICustomUserStatus } from '@rocket.chat/core-typings';
+import type { ICustomUserStatus } from '@riqtit/core-typings';
 
 export type CustomUserStatusEndpoints = {
 	'/v1/custom-user-status.create': {

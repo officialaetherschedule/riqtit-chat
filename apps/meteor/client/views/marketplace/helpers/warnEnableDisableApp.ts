@@ -1,4 +1,4 @@
-import type { AppStatus } from '@rocket.chat/apps-engine/definition/AppStatus';
+import type { AppStatus } from '@riqtit/apps-engine/definition/AppStatus';
 
 import { appErroredStatuses } from './appErroredStatuses';
 import { t } from '../../../../lib/i18n';

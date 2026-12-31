@@ -1,10 +1,10 @@
-import type { AvailableAgentsAggregation, ILivechatDepartmentAgents, RocketChatRecordDeleted } from '@rocket.chat/core-typings';
+import type { AvailableAgentsAggregation, ILivechatDepartmentAgents, RiqtitRecordDeleted } from '@riqtit/core-typings';
 import type {
 	FindPaginated,
 	ILivechatDepartmentAgentsModel,
 	DocumentWithProjection,
 	FindOptionsWithProjection,
-} from '@rocket.chat/model-typings';
+} from '@riqtit/model-typings';
 import type {
 	Collection,
 	FindCursor,
@@ -22,7 +22,7 @@ import { Users } from '../proxies';
 import { BaseRaw } from './BaseRaw';
 
 export class LivechatDepartmentAgentsRaw extends BaseRaw<ILivechatDepartmentAgents> implements ILivechatDepartmentAgentsModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<ILivechatDepartmentAgents>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<ILivechatDepartmentAgents>>) {
 		super(db, 'livechat_department_agents', trash);
 	}
 
@@ -293,7 +293,7 @@ export class LivechatDepartmentAgentsRaw extends BaseRaw<ILivechatDepartmentAgen
 			},
 			{
 				$lookup: {
-					from: 'rocketchat_livechat_department',
+					from: 'riqtit_livechat_department',
 					localField: 'departmentId',
 					foreignField: '_id',
 					as: 'department',

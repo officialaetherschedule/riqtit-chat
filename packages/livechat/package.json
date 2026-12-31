@@ -1,10 +1,10 @@
 {
-	"name": "@rocket.chat/livechat",
+	"name": "@riqtit/livechat",
 	"version": "4.0.1",
-	"homepage": "https://rocket.chat",
+	"homepage": "https://github.com/officialaetherschedule/riqtit-chat",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/RocketChat/Rocket.Chat.git",
+		"url": "git+https://github.com/officialaetherschedule/riqtit-chat.git",
 		"directory": "packages/livechat"
 	},
 	"license": "MIT",
@@ -29,11 +29,11 @@
 		"Firefox ESR"
 	],
 	"dependencies": {
-		"@rocket.chat/emitter": "workspace:~",
-		"@rocket.chat/gazzodown": "workspace:^",
-		"@rocket.chat/message-parser": "workspace:^",
-		"@rocket.chat/random": "workspace:~",
-		"@rocket.chat/ui-kit": "workspace:~",
+		"@riqtit/emitter": "workspace:~",
+		"@riqtit/gazzodown": "workspace:^",
+		"@riqtit/message-parser": "workspace:^",
+		"@riqtit/random": "workspace:~",
+		"@riqtit/ui-kit": "workspace:~",
 		"ajv": "^8.20.0",
 		"ajv-formats": "^3.0.1",
 		"css-vars-ponyfill": "^2.4.9",
@@ -57,14 +57,14 @@
 		"@babel/preset-env": "~7.29.7",
 		"@babel/preset-react": "~7.28.5",
 		"@babel/preset-typescript": "~7.28.5",
-		"@rocket.chat/core-typings": "workspace:^",
-		"@rocket.chat/ddp-client": "workspace:^",
-		"@rocket.chat/fuselage-hooks": "workspace:^",
-		"@rocket.chat/fuselage-tokens": "workspace:^",
-		"@rocket.chat/jest-presets": "workspace:~",
-		"@rocket.chat/logo": "workspace:~",
-		"@rocket.chat/storybook-config": "workspace:~",
-		"@rocket.chat/ui-contexts": "workspace:^",
+		"@riqtit/core-typings": "workspace:^",
+		"@riqtit/ddp-client": "workspace:^",
+		"@riqtit/fuselage-hooks": "workspace:^",
+		"@riqtit/fuselage-tokens": "workspace:^",
+		"@riqtit/jest-presets": "workspace:~",
+		"@riqtit/logo": "workspace:~",
+		"@riqtit/storybook-config": "workspace:~",
+		"@riqtit/ui-contexts": "workspace:^",
 		"@storybook/addon-docs": "~10.6.5",
 		"@storybook/preact": "~10.6.5",
 		"@storybook/preact-vite": "~10.6.5",
@@ -101,15 +101,10 @@
 		"webpack": "~5.104.1"
 	},
 	"peerDependencies": {
-		"@rocket.chat/fuselage-tokens": "0.37.0",
-		"@rocket.chat/logo": "0.33.4"
+		"@riqtit/fuselage-tokens": "0.37.0",
+		"@riqtit/logo": "0.33.4"
 	},
 	"volta": {
 		"extends": "../../package.json"
-	},
-	"houston": {
-		"updateFiles": [
-			"package.json"
-		]
 	}
 }

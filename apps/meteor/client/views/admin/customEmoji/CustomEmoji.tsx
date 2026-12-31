@@ -7,8 +7,8 @@ import {
 	StatesTitle,
 	type TableColumnWidth,
 	Text,
-} from '@rocket.chat/fuselage';
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
+} from '@riqtit/fuselage';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
 import {
 	GenericTable,
 	GenericTableBody,
@@ -21,8 +21,8 @@ import {
 	usePagination,
 	useSort,
 	GenericNoResults,
-} from '@rocket.chat/ui-client';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import type { MutableRefObject } from 'react';
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';

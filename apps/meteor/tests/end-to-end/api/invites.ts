@@ -1,7 +1,7 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import type { IInvite, IRoom, ISetting, IUser } from '@rocket.chat/core-typings';
+import type { Credentials } from '@riqtit/api-client';
+import type { IInvite, IRoom, ISetting, IUser } from '@riqtit/core-typings';
 import { expect } from 'chai';
 
 import { getCredentials, api, request, credentials } from '../../data/api-data';
@@ -12,7 +12,7 @@ import type { TestUser } from '../../data/users.helper';
 import { createUser, deleteUser, login } from '../../data/users.helper';
 
 const counterValue = async (settingId: string) =>
-	(await withDatabase((db) => db.collection<ISetting>('rocketchat_settings').findOne({ _id: settingId })))?.value as number;
+	(await withDatabase((db) => db.collection<ISetting>('riqtit_settings').findOne({ _id: settingId })))?.value as number;
 
 describe('Invites', () => {
 	let testInviteID: IInvite['_id'];

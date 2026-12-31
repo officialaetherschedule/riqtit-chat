@@ -1,13 +1,13 @@
-import { Base64 } from '@rocket.chat/base64';
-import type { IMessage, MessageAttachment } from '@rocket.chat/core-typings';
+import { Base64 } from '@riqtit/base64';
+import type { IMessage, MessageAttachment } from '@riqtit/core-typings';
 import {
 	isFileImageAttachment,
 	isFileAttachment,
 	isFileAudioAttachment,
 	isFileVideoAttachment,
 	isQuoteAttachment,
-} from '@rocket.chat/core-typings';
-import type { Options } from '@rocket.chat/message-parser';
+} from '@riqtit/core-typings';
+import type { Options } from '@riqtit/message-parser';
 
 import type { MessageWithMdEnforced } from './parseMessageTextToAstMarkdown';
 import { parseMessageTextToAstMarkdown } from './parseMessageTextToAstMarkdown';

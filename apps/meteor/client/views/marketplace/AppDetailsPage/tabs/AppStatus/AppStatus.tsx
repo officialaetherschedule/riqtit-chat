@@ -1,8 +1,8 @@
-import type { App } from '@rocket.chat/core-typings';
-import { Button, Icon, Tag, Stack } from '@rocket.chat/fuselage';
-import { useSafely } from '@rocket.chat/fuselage-hooks';
-import { useHasLicenseModule, useIsEnterprise } from '@rocket.chat/ui-client';
-import { useRouteParameter, usePermission, useSetModal } from '@rocket.chat/ui-contexts';
+import type { App } from '@riqtit/core-typings';
+import { Button, Icon, Tag, Stack } from '@riqtit/fuselage';
+import { useSafely } from '@riqtit/fuselage-hooks';
+import { useHasLicenseModule, useIsEnterprise } from '@riqtit/ui-client';
+import { useRouteParameter, usePermission, useSetModal } from '@riqtit/ui-contexts';
 import { useCallback, useState, memo } from 'react';
 import { useTranslation } from 'react-i18next';
 import semver from 'semver';

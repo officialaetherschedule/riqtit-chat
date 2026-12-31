@@ -1,7 +1,7 @@
-import { Media, ClientSafeError } from '@rocket.chat/core-services';
-import type { IEmojiCustom, RocketChatRecordDeleted } from '@rocket.chat/core-typings';
-import { EmojiCustom } from '@rocket.chat/models';
-import type { PaginatedRequest } from '@rocket.chat/rest-typings';
+import { Media, ClientSafeError } from '@riqtit/core-services';
+import type { IEmojiCustom, RiqtitRecordDeleted } from '@riqtit/core-typings';
+import { EmojiCustom } from '@riqtit/models';
+import type { PaginatedRequest } from '@riqtit/rest-typings';
 import {
 	ajv,
 	ajvQuery,
@@ -9,8 +9,8 @@ import {
 	paginatedResponseProperties,
 	validateBadRequestErrorResponse,
 	validateUnauthorizedErrorResponse,
-} from '@rocket.chat/rest-typings';
-import { escapeRegExp } from '@rocket.chat/tools';
+} from '@riqtit/rest-typings';
+import { escapeRegExp } from '@riqtit/tools';
 import type { WithId } from 'mongodb';
 
 import type { EmojiData } from '../../lib/media/emoji-custom/lib/insertOrUpdateEmoji';
@@ -68,7 +68,7 @@ function validateDateParam(paramName: string, paramValue: string | undefined): D
 }
 
 const emojiCustomListResponseSchema = ajv.compile<{
-	emojis: { update: IEmojiCustom[]; remove: WithId<RocketChatRecordDeleted<IEmojiCustom>>[] };
+	emojis: { update: IEmojiCustom[]; remove: WithId<RiqtitRecordDeleted<IEmojiCustom>>[] };
 }>({
 	type: 'object',
 	properties: {
@@ -324,7 +324,7 @@ type EmojiCustomCreateEndpoints = ExtractRoutesFromAPI<typeof emojiCustomCreateE
 
 export type EmojiCustomEndpoints = EmojiCustomCreateEndpoints;
 
-declare module '@rocket.chat/rest-typings' {
+declare module '@riqtit/rest-typings' {
 	// oxlint-disable-next-line @typescript-eslint/no-empty-interface
 	interface Endpoints extends EmojiCustomCreateEndpoints {}
 }

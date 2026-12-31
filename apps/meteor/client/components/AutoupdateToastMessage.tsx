@@ -1,6 +1,6 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box, Button } from '@rocket.chat/fuselage';
-import { ModalContext } from '@rocket.chat/ui-contexts';
+import { css } from '@riqtit/css-in-js';
+import { Box, Button } from '@riqtit/fuselage';
+import { ModalContext } from '@riqtit/ui-contexts';
 import { useContext } from 'react';
 import { useTranslation } from 'react-i18next';
 

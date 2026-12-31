@@ -1,7 +1,7 @@
-import type { LoginServiceConfiguration } from '@rocket.chat/core-typings';
-import { Emitter } from '@rocket.chat/emitter';
-import { capitalize } from '@rocket.chat/tools';
-import type { LoginService } from '@rocket.chat/ui-contexts';
+import type { LoginServiceConfiguration } from '@riqtit/core-typings';
+import { Emitter } from '@riqtit/emitter';
+import { capitalize } from '@riqtit/tools';
+import type { LoginService } from '@riqtit/ui-contexts';
 
 import { sdk } from './SDKClient';
 

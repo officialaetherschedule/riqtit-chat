@@ -11,9 +11,9 @@ import {
 	ModalContent,
 	ModalFooter,
 	ModalFooterControllers,
-} from '@rocket.chat/fuselage';
-import { UiKitComponent, UiKitContext, UiKitModal, modalParser } from '@rocket.chat/fuselage-ui-kit';
-import type * as UiKit from '@rocket.chat/ui-kit';
+} from '@riqtit/fuselage';
+import { UiKitComponent, UiKitContext, UiKitModal, modalParser } from '@riqtit/fuselage-ui-kit';
+import type * as UiKit from '@riqtit/ui-kit';
 import type { FormEvent, FormEventHandler } from 'react';
 import { useContext, useId, useCallback, useEffect, useMemo, useRef } from 'react';
 

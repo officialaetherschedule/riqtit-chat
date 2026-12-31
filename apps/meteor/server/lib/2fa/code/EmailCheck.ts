@@ -1,7 +1,7 @@
-import { BCRYPT_ROUNDS } from '@rocket.chat/account-utils';
-import { isOAuthUser } from '@rocket.chat/core-typings';
-import { Users } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
+import { BCRYPT_ROUNDS } from '@riqtit/account-utils';
+import { isOAuthUser } from '@riqtit/core-typings';
+import { Users } from '@riqtit/models';
+import { Random } from '@riqtit/random';
 import bcrypt from 'bcrypt';
 
 import type { ICodeCheck, IProcessInvalidCodeResult, TwoFactorUser } from './ICodeCheck';

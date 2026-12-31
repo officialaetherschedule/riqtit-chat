@@ -1,5 +1,5 @@
-import type { CloudRegistrationIntentData } from '@rocket.chat/core-typings';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
+import type { CloudRegistrationIntentData } from '@riqtit/core-typings';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
 
 import { buildWorkspaceRegistrationData } from './buildRegistrationData';
 import { assertNotOfflineLicense } from './offlineLicense';
@@ -30,7 +30,7 @@ export async function startRegisterWorkspaceSetupWizard(resend = false, email: s
 		payload = await response.json();
 	} catch (err: any) {
 		SystemLogger.error({
-			msg: 'Failed to register workspace intent with Rocket.Chat Cloud',
+			msg: 'Failed to register workspace intent with Riqtit Cloud',
 			url: '/api/v2/register/workspace',
 			err,
 		});

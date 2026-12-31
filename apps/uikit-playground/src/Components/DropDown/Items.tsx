@@ -1,5 +1,5 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box, Label, Chevron, useStyle } from '@rocket.chat/fuselage';
+import { css } from '@riqtit/css-in-js';
+import { Box, Label, Chevron, useStyle } from '@riqtit/fuselage';
 import { useState, useContext } from 'react';
 
 import ItemsIcon from './ItemsIcon';

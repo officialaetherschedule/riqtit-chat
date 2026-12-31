@@ -1,5 +1,5 @@
-import type { cssFn } from '@rocket.chat/css-in-js';
-import { css } from '@rocket.chat/css-in-js';
+import type { cssFn } from '@riqtit/css-in-js';
+import { css } from '@riqtit/css-in-js';
 
 import { useStyle } from './useStyle';
 import { appendClassName } from '../helpers/appendClassName';

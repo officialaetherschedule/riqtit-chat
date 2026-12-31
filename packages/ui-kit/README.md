@@ -1,26 +1,26 @@
-# `@rocket.chat/ui-kit`
+# `@riqtit/ui-kit`
 
-> Types, validators and rendering contracts for UiKit, the block language Rocket.Chat Apps use to build UI.
+> Types, validators and rendering contracts for UiKit, the block language Riqtit Apps use to build UI.
 
-[![npm](https://img.shields.io/npm/v/@rocket.chat/ui-kit?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/ui-kit) [![downloads](https://img.shields.io/npm/dw/@rocket.chat/ui-kit?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/ui-kit)
+[![npm](https://img.shields.io/npm/v/@riqtit/ui-kit?style=flat-square)](https://www.npmjs.com/package/@riqtit/ui-kit) [![downloads](https://img.shields.io/npm/dw/@riqtit/ui-kit?style=flat-square)](https://www.npmjs.com/package/@riqtit/ui-kit)
 
-UiKit describes UI as plain JSON: a list of layout blocks (sections, actions, inputs, images, ...), each holding elements (buttons, selects, date pickers, ...) and text objects. Rocket.Chat Apps send these blocks to the client, which draws them on one of five surfaces: message, modal, banner, contextual bar and attachment.
+UiKit describes UI as plain JSON: a list of layout blocks (sections, actions, inputs, images, ...), each holding elements (buttons, selects, date pickers, ...) and text objects. Riqtit Apps send these blocks to the client, which draws them on one of five surfaces: message, modal, banner, contextual bar and attachment.
 
 This package is the shared contract between the parties:
 
 - **Types** for every block, element, text object and view, so you can write blocks with type checking.
 - **Runtime validators** for views and interaction payloads (`isModalView`, `isServerInteraction`, ...).
-- **Renderer base classes**, one per surface, that walk a block list and call your rendering functions. Rocket.Chat's React renderer, [`fuselage-ui-kit`](https://github.com/RocketChat/Rocket.Chat/tree/develop/packages/fuselage-ui-kit), is built on them.
+- **Renderer base classes**, one per surface, that walk a block list and call your rendering functions. Riqtit's React renderer, [`fuselage-ui-kit`](https://github.com/officialaetherschedule/riqtit-chat/tree/develop/packages/fuselage-ui-kit), is built on them.
 
-App authors usually get these types through [`@rocket.chat/apps-engine`](https://www.npmjs.com/package/@rocket.chat/apps-engine). Use this package directly when you build a renderer or handle UiKit payloads yourself.
+App authors usually get these types through [`@riqtit/apps-engine`](https://www.npmjs.com/package/@riqtit/apps-engine). Use this package directly when you build a renderer or handle UiKit payloads yourself.
 
 ## Installation
 
 ```sh
-npm install @rocket.chat/ui-kit @rocket.chat/icons
+npm install @riqtit/ui-kit @riqtit/icons
 ```
 
-`@rocket.chat/icons` is a peer dependency; the banner view uses its icon names. The package is compiled to ES2024 JavaScript with ES module syntax and ships TypeScript declarations. It depends on [`typia`](https://typia.io/) for its runtime validators.
+`@riqtit/icons` is a peer dependency; the banner view uses its icon names. The package is compiled to ES2024 JavaScript with ES module syntax and ships TypeScript declarations. It depends on [`typia`](https://typia.io/) for its runtime validators.
 
 ## Usage
 
@@ -29,7 +29,7 @@ npm install @rocket.chat/ui-kit @rocket.chat/icons
 Blocks are plain objects. Each surface has a layout type that only accepts the blocks it can show, such as `MessageSurfaceLayout` and `ModalSurfaceLayout`.
 
 ```ts
-import type { MessageSurfaceLayout } from '@rocket.chat/ui-kit';
+import type { MessageSurfaceLayout } from '@riqtit/ui-kit';
 
 const appId = 'my-app-id';
 
@@ -69,7 +69,7 @@ Interactive elements (buttons, selects, inputs, ...) carry `appId`, `blockId` an
 A view wraps blocks with what its surface needs, such as a title and submit button for a modal.
 
 ```ts
-import { isModalView, type ModalView } from '@rocket.chat/ui-kit';
+import { isModalView, type ModalView } from '@riqtit/ui-kit';
 
 const view: ModalView = {
 	id: 'feedback-modal',
@@ -109,8 +109,8 @@ isModalView(view); // true
 Extend the parser for the surface you draw and add a method for each block, element and text object type you support. The method is named after the `type` and receives the block, a `BlockContext` and its index. Blocks without a method are skipped, and so are blocks the surface does not accept.
 
 ```ts
-import { BlockContext, UiKitParserMessage, uiKitMessage } from '@rocket.chat/ui-kit';
-import type { ButtonElement, Markdown, PlainText, SectionBlock } from '@rocket.chat/ui-kit';
+import { BlockContext, UiKitParserMessage, uiKitMessage } from '@riqtit/ui-kit';
+import type { ButtonElement, Markdown, PlainText, SectionBlock } from '@riqtit/ui-kit';
 
 class TextRenderer extends UiKitParserMessage<string> {
 	plain_text({ text }: PlainText): string {
@@ -156,7 +156,7 @@ Each surface has the same trio: a parser class, a render function and the list o
 A `conditional` block shows its `render` blocks only on the engines listed in `when`. Pass the current engine as the second argument of a render function; without it, every conditional block is shown.
 
 ```ts
-import type { ConditionalBlock } from '@rocket.chat/ui-kit';
+import type { ConditionalBlock } from '@riqtit/ui-kit';
 
 const livechatOnly: ConditionalBlock = {
 	type: 'conditional',
@@ -165,7 +165,7 @@ const livechatOnly: ConditionalBlock = {
 };
 
 uiKitMessage(new TextRenderer(), { engine: 'livechat' })([livechatOnly]); // ['Only in Livechat']
-uiKitMessage(new TextRenderer(), { engine: 'rocket.chat' })([livechatOnly]); // []
+uiKitMessage(new TextRenderer(), { engine: 'riqtit' })([livechatOnly]); // []
 ```
 
 ### Interactions
@@ -173,7 +173,7 @@ uiKitMessage(new TextRenderer(), { engine: 'rocket.chat' })([livechatOnly]); // 
 `UserInteraction` types what the client sends to an App (`blockAction`, `viewSubmit`, `viewClosed`, action buttons). `ServerInteraction` types what the App answers with (`modal.open`, `banner.update`, `contextual_bar.close`, `errors`, ...). Each variant has a validator:
 
 ```ts
-import { isOpenModalServerInteraction, isServerInteraction } from '@rocket.chat/ui-kit';
+import { isOpenModalServerInteraction, isServerInteraction } from '@riqtit/ui-kit';
 
 if (isServerInteraction(payload) && isOpenModalServerInteraction(payload)) {
 	openModal(payload.view);
@@ -186,11 +186,11 @@ if (isServerInteraction(payload) && isOpenModalServerInteraction(payload)) {
 
 ### Further reading
 
-The [UiKit feature notes](https://github.com/RocketChat/Rocket.Chat/tree/develop/docs/features/uikit) in the repository go deeper:
+The [UiKit feature notes](https://github.com/officialaetherschedule/riqtit-chat/tree/develop/docs/features/uikit) in the repository go deeper:
 
-- [reference.md](https://github.com/RocketChat/Rocket.Chat/blob/develop/docs/features/uikit/reference.md): every block, element and text object, with its fields
-- [support-matrix.md](https://github.com/RocketChat/Rocket.Chat/blob/develop/docs/features/uikit/support-matrix.md): which surface accepts which block, and which renderer draws it
-- [rendering.md](https://github.com/RocketChat/Rocket.Chat/blob/develop/docs/features/uikit/rendering.md), [surfaces.md](https://github.com/RocketChat/Rocket.Chat/blob/develop/docs/features/uikit/surfaces.md), [text-objects.md](https://github.com/RocketChat/Rocket.Chat/blob/develop/docs/features/uikit/text-objects.md) and [interactions.md](https://github.com/RocketChat/Rocket.Chat/blob/develop/docs/features/uikit/interactions.md)
+- [reference.md](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/docs/features/uikit/reference.md): every block, element and text object, with its fields
+- [support-matrix.md](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/docs/features/uikit/support-matrix.md): which surface accepts which block, and which renderer draws it
+- [rendering.md](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/docs/features/uikit/rendering.md), [surfaces.md](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/docs/features/uikit/surfaces.md), [text-objects.md](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/docs/features/uikit/text-objects.md) and [interactions.md](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/docs/features/uikit/interactions.md)
 
 ## API
 
@@ -223,19 +223,19 @@ The [UiKit feature notes](https://github.com/RocketChat/Rocket.Chat/tree/develop
 
 ## Development
 
-This package lives in the [Rocket.Chat monorepo](https://github.com/RocketChat/Rocket.Chat/tree/develop/packages/ui-kit). From the repository root:
+This package lives in the [Riqtit monorepo](https://github.com/officialaetherschedule/riqtit-chat/tree/develop/packages/ui-kit). From the repository root:
 
 ```sh
-yarn workspace @rocket.chat/ui-kit build
-yarn workspace @rocket.chat/ui-kit testunit
-yarn workspace @rocket.chat/ui-kit lint
-yarn workspace @rocket.chat/ui-kit typecheck
+yarn workspace @riqtit/ui-kit build
+yarn workspace @riqtit/ui-kit testunit
+yarn workspace @riqtit/ui-kit lint
+yarn workspace @riqtit/ui-kit typecheck
 ```
 
 The build patches TypeScript with `ts-patch` and `typia` so that the `typia.createIs<T>()` calls are turned into validators at compile time.
 
-When you add or change a block, follow [adding-a-block.md](https://github.com/RocketChat/Rocket.Chat/blob/develop/docs/features/uikit/adding-a-block.md): a block has to be wired in this package, in the renderers and in the Apps-Engine.
+When you add or change a block, follow [adding-a-block.md](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/docs/features/uikit/adding-a-block.md): a block has to be wired in this package, in the renderers and in the Apps-Engine.
 
 ## License
 
-MIT — see [LICENSE](https://github.com/RocketChat/Rocket.Chat/blob/develop/LICENSE).
+MIT — see [LICENSE](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/LICENSE).

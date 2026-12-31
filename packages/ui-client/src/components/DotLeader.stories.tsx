@@ -1,4 +1,4 @@
-import { Box } from '@rocket.chat/fuselage';
+import { Box } from '@riqtit/fuselage';
 import type { Meta, StoryObj } from '@storybook/react';
 
 import DotLeader from './DotLeader';

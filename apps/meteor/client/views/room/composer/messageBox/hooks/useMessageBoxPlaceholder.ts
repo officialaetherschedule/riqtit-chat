@@ -1,5 +1,5 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { isDirectMessageRoom } from '@rocket.chat/core-typings';
+import type { IRoom } from '@riqtit/core-typings';
+import { isDirectMessageRoom } from '@riqtit/core-typings';
 
 import { useRoomName } from '../../../hooks/useRoomName';
 

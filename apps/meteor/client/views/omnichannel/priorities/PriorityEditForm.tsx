@@ -1,7 +1,7 @@
-import type { ILivechatPriority, Serialized } from '@rocket.chat/core-typings';
-import { Field, FieldError, FieldLabel, FieldRow, TextInput, Button, ButtonGroup } from '@rocket.chat/fuselage';
-import { ContextualbarFooter, ContextualbarScrollableContent, useFormSubmitWithDirtyCheck } from '@rocket.chat/ui-client';
-import type { TranslationKey } from '@rocket.chat/ui-contexts';
+import type { ILivechatPriority, Serialized } from '@riqtit/core-typings';
+import { Field, FieldError, FieldLabel, FieldRow, TextInput, Button, ButtonGroup } from '@riqtit/fuselage';
+import { ContextualbarFooter, ContextualbarScrollableContent, useFormSubmitWithDirtyCheck } from '@riqtit/ui-client';
+import type { TranslationKey } from '@riqtit/ui-contexts';
 import { useId } from 'react';
 import { Controller, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

@@ -1,5 +1,5 @@
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { useSetting, useAtLeastOnePermission } from '@rocket.chat/ui-contexts';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { useSetting, useAtLeastOnePermission } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import { useCreateRoomModal } from './useCreateRoomModal';

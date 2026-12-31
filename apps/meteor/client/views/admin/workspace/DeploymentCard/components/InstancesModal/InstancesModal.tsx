@@ -1,6 +1,6 @@
-import { Accordion, AccordionItem } from '@rocket.chat/fuselage';
-import type { IInstance } from '@rocket.chat/rest-typings';
-import { GenericModal, useFormatDateAndTime } from '@rocket.chat/ui-client';
+import { Accordion, AccordionItem } from '@riqtit/fuselage';
+import type { IInstance } from '@riqtit/rest-typings';
+import { GenericModal, useFormatDateAndTime } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import DescriptionList from './DescriptionList';

@@ -31,13 +31,13 @@ class MockImporter {
 }
 
 const { executeDownloadPublicImportFile } = proxyquire.noCallThru().load('./downloadPublicImportFile.ts', {
-	'@rocket.chat/core-services': { Import: { newOperation: stubs.newOperation } },
-	'@rocket.chat/server-fetch': { serverFetch: stubs.serverFetch },
+	'@riqtit/core-services': { Import: { newOperation: stubs.newOperation } },
+	'@riqtit/server-fetch': { serverFetch: stubs.serverFetch },
 	'meteor/meteor': { Meteor: { methods: sinon.stub() } },
 	'../../lib/authorization/hasPermission': { hasPermissionAsync: sinon.stub() },
 	'../../lib/deprecationWarningLogger': { methodDeprecationLogger: { method: sinon.stub() } },
 	'../../lib/import': { Importers: { get: stubs.importersGet } },
-	'../../lib/import/startup/store': { RocketChatImportFileInstance: { createWriteStream: stubs.createWriteStream } },
+	'../../lib/import/startup/store': { RiqtitImportFileInstance: { createWriteStream: stubs.createWriteStream } },
 	'../../lib/logger/system': { SystemLogger: { error: stubs.systemLoggerError } },
 	'../../settings': { settings: { get: sinon.stub().returns('') } },
 	'../../../lib/importer/ImporterProgressStep': { ProgressStep: progressStep },

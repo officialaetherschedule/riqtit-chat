@@ -1,5 +1,5 @@
-import type { SearchFilterSuggestion } from '@rocket.chat/ai-search';
-import { Box } from '@rocket.chat/fuselage';
+import type { SearchFilterSuggestion } from '@riqtit/ai-search';
+import { Box } from '@riqtit/fuselage';
 import type { ReactElement, SyntheticEvent } from 'react';
 
 import NavBarSearchFilterSuggestionOption from './NavBarSearchFilterSuggestionOption';

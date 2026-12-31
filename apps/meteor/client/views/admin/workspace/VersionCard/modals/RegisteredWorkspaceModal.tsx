@@ -8,9 +8,9 @@ import {
 	ModalHeader,
 	ModalHeaderText,
 	ModalTitle,
-} from '@rocket.chat/fuselage';
-import { useSafely } from '@rocket.chat/fuselage-hooks';
-import { useEndpoint, useSetModal, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { useSafely } from '@riqtit/fuselage-hooks';
+import { useEndpoint, useSetModal, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 

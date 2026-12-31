@@ -1,7 +1,7 @@
-import type { IRoom, IMessage } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import type { UiKitContext } from '@rocket.chat/fuselage-ui-kit';
-import { useRoomToolbox } from '@rocket.chat/ui-contexts';
+import type { IRoom, IMessage } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import type { UiKitContext } from '@riqtit/fuselage-ui-kit';
+import { useRoomToolbox } from '@riqtit/ui-contexts';
 import {
 	useVideoConfDispatchOutgoing,
 	useVideoConfIsCalling,
@@ -11,7 +11,7 @@ import {
 	useVideoConfSetPreferences,
 	useVideoConfStartCall,
 	useVideoConfWindowEnabled,
-} from '@rocket.chat/ui-video-conf';
+} from '@riqtit/ui-video-conf';
 import type { ContextType } from 'react';
 
 import { useForwardToMentionedUsers } from './useForwardToMentionedUsers';

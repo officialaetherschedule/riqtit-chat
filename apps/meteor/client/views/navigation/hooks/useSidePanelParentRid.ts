@@ -1,5 +1,5 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { useStableCallback, useLocalStorage } from '@rocket.chat/fuselage-hooks';
+import type { IRoom } from '@riqtit/core-typings';
+import { useStableCallback, useLocalStorage } from '@riqtit/fuselage-hooks';
 
 import { collapsibleFilters, type AllGroupsKeys } from '../contexts/RoomsNavigationContext';
 

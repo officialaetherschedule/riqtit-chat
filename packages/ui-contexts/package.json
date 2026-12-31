@@ -1,5 +1,5 @@
 {
-	"name": "@rocket.chat/ui-contexts",
+	"name": "@riqtit/ui-contexts",
 	"version": "37.0.0",
 	"private": true,
 	"main": "./dist/index.js",
@@ -17,20 +17,20 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
-		"@rocket.chat/password-policies": "workspace:^"
+		"@riqtit/password-policies": "workspace:^"
 	},
 	"devDependencies": {
-		"@rocket.chat/core-typings": "workspace:^",
-		"@rocket.chat/ddp-client": "workspace:~",
-		"@rocket.chat/emitter": "workspace:~",
-		"@rocket.chat/fuselage": "workspace:~",
-		"@rocket.chat/fuselage-hooks": "workspace:^",
-		"@rocket.chat/fuselage-tokens": "workspace:^",
-		"@rocket.chat/i18n": "workspace:~",
-		"@rocket.chat/icons": "workspace:~",
-		"@rocket.chat/jest-presets": "workspace:~",
-		"@rocket.chat/rest-typings": "workspace:^",
-		"@rocket.chat/tools": "workspace:~",
+		"@riqtit/core-typings": "workspace:^",
+		"@riqtit/ddp-client": "workspace:~",
+		"@riqtit/emitter": "workspace:~",
+		"@riqtit/fuselage": "workspace:~",
+		"@riqtit/fuselage-hooks": "workspace:^",
+		"@riqtit/fuselage-tokens": "workspace:^",
+		"@riqtit/i18n": "workspace:~",
+		"@riqtit/icons": "workspace:~",
+		"@riqtit/jest-presets": "workspace:~",
+		"@riqtit/rest-typings": "workspace:^",
+		"@riqtit/tools": "workspace:~",
 		"@types/react": "~19.2.18",
 		"@types/react-dom": "~19.2.7",
 		"i18next": "~26.4.2",
@@ -42,12 +42,12 @@
 		"typescript": "~7.0.2"
 	},
 	"peerDependencies": {
-		"@rocket.chat/core-typings": "workspace:^",
-		"@rocket.chat/ddp-client": "workspace:^",
-		"@rocket.chat/emitter": "workspace:~",
-		"@rocket.chat/fuselage-hooks": "0.44.1",
-		"@rocket.chat/i18n": "workspace:~",
-		"@rocket.chat/rest-typings": "workspace:^",
+		"@riqtit/core-typings": "workspace:^",
+		"@riqtit/ddp-client": "workspace:^",
+		"@riqtit/emitter": "workspace:~",
+		"@riqtit/fuselage-hooks": "0.44.1",
+		"@riqtit/i18n": "workspace:~",
+		"@riqtit/rest-typings": "workspace:^",
 		"react": "*"
 	},
 	"volta": {

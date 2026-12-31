@@ -1,9 +1,9 @@
 import { useFocusManager } from '@react-aria/focus';
 import { useOverlayTrigger } from '@react-aria/overlays';
 import { useOverlayTriggerState } from '@react-stately/overlays';
-import type { NavBarSearchFormValues } from '@rocket.chat/ai-search';
-import { Box, TextInput } from '@rocket.chat/fuselage';
-import { useMergedRefs, useStableCallback } from '@rocket.chat/fuselage-hooks';
+import type { NavBarSearchFormValues } from '@riqtit/ai-search';
+import { Box, TextInput } from '@riqtit/fuselage';
+import { useMergedRefs, useStableCallback } from '@riqtit/fuselage-hooks';
 import type { ChangeEvent, FocusEvent, KeyboardEvent } from 'react';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useFormContext, useWatch } from 'react-hook-form';

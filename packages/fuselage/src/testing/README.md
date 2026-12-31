@@ -7,8 +7,8 @@ The spec is a Storybook `play` function, so one source runs twice:
 
 | Where                                | Command                                                                                   |
 | ------------------------------------ | ----------------------------------------------------------------------------------------- |
-| jsdom, runtime build                 | `yarn workspace @rocket.chat/fuselage jest src/testing` (or the whole suite)              |
-| Chromium, any Storybook build        | `yarn workspace @rocket.chat/fuselage test:stories <storybook-static dir>`                |
+| jsdom, runtime build                 | `yarn workspace @riqtit/fuselage jest src/testing` (or the whole suite)              |
+| Chromium, any Storybook build        | `yarn workspace @riqtit/fuselage test:stories <storybook-static dir>`                |
 
 For the zero-runtime build, build it first: `FUSELAGE_ZERO_RUNTIME=1 yarn build-storybook --output-dir <dir>`.
 
@@ -45,5 +45,5 @@ Import the helpers from `../../testing/g0`, and `expect` and `fn` from `storyboo
 - `play` runs in jsdom without the Storybook decorators and in the browser with them, so the helpers take the story root
   (`canvasElement`) and never `document.body`.
 - Two more checks need no spec: `textNodes.spec.tsx` renders every story and fails on a text node under a `View`, and
-  `yarn workspace @rocket.chat/fuselage test:verify` covers `scripts/verify/frame-platform.mjs`, which fails a Tamagui frame that
+  `yarn workspace @riqtit/fuselage test:verify` covers `scripts/verify/frame-platform.mjs`, which fails a Tamagui frame that
   imports `react-dom` or names a DOM-only type.

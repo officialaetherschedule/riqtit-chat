@@ -1,4 +1,4 @@
-import type * as UiKit from '@rocket.chat/ui-kit';
+import type * as UiKit from '@riqtit/ui-kit';
 
 const week = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'];
 

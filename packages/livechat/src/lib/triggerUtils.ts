@@ -1,4 +1,4 @@
-import type { ILivechatAgent, ILivechatTrigger, ILivechatTriggerAction, ILivechatTriggerType, Serialized } from '@rocket.chat/core-typings';
+import type { ILivechatAgent, ILivechatTrigger, ILivechatTriggerAction, ILivechatTriggerType, Serialized } from '@riqtit/core-typings';
 
 import { Livechat } from '../api';
 import { processUnread } from './main';
@@ -54,7 +54,7 @@ export const getAgent = async (triggerAction: ILivechatTriggerAction): Promise<A
 			try {
 				return await getNextAgentFromQueue();
 			} catch (_) {
-				return { username: 'rocket.cat' };
+				return { username: 'riqtit.bot' };
 			}
 		}
 

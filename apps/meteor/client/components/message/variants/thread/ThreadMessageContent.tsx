@@ -1,8 +1,8 @@
-import type { IThreadMainMessage, IThreadMessage } from '@rocket.chat/core-typings';
-import { isE2EEMessage } from '@rocket.chat/core-typings';
-import { MessageBody } from '@rocket.chat/fuselage';
-import type { TranslationKey } from '@rocket.chat/ui-contexts';
-import { useUserId, useUserPresence } from '@rocket.chat/ui-contexts';
+import type { IThreadMainMessage, IThreadMessage } from '@riqtit/core-typings';
+import { isE2EEMessage } from '@riqtit/core-typings';
+import { MessageBody } from '@riqtit/fuselage';
+import type { TranslationKey } from '@riqtit/ui-contexts';
+import { useUserId, useUserPresence } from '@riqtit/ui-contexts';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';
 

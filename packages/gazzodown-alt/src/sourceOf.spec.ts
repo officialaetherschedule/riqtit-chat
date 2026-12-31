@@ -1,4 +1,4 @@
-import type * as MessageParser from '@rocket.chat/message-parser';
+import type * as MessageParser from '@riqtit/message-parser';
 
 import { sourceOf } from './sourceOf.js';
 
@@ -20,7 +20,7 @@ describe('inline markup', () => {
 		['strike', { type: 'STRIKE', value: [plain('x')] } as MessageParser.Strike, '~x~'],
 		['spoiler', { type: 'SPOILER', value: [plain('x')] } as MessageParser.Spoiler, '||x||'],
 		['inline code', { type: 'INLINE_CODE', value: plain('x') } as MessageParser.InlineCode, '`x`'],
-		['user mention', { type: 'MENTION_USER', value: plain('rocket.cat') } as MessageParser.UserMention, '@rocket.cat'],
+		['user mention', { type: 'MENTION_USER', value: plain('riqtit.bot') } as MessageParser.UserMention, '@riqtit.bot'],
 		['channel mention', { type: 'MENTION_CHANNEL', value: plain('general') } as MessageParser.ChannelMention, '#general'],
 	])('restores the delimiters of a %s node', (_label, node, expected) => {
 		expect(sourceOf(node, '')).toBe(expected);
@@ -70,21 +70,21 @@ describe('emoji', () => {
 
 describe('links', () => {
 	it.each([
-		['an autolinked URL', link('https://rocket.chat', plain('https://rocket.chat')), 'https://rocket.chat'],
-		['a schemeless autolinked URL', link('//rocket.chat/docs', plain('rocket.chat/docs')), 'rocket.chat/docs'],
-		['an autolinked email', link('mailto:me@rocket.chat', plain('me@rocket.chat')), 'me@rocket.chat'],
+		['an autolinked URL', link('https://github.com/officialaetherschedule/riqtit-chat', plain('https://github.com/officialaetherschedule/riqtit-chat')), 'https://github.com/officialaetherschedule/riqtit-chat'],
+		['a schemeless autolinked URL', link('//riqtit/docs', plain('riqtit/docs')), 'riqtit/docs'],
+		['an autolinked email', link('mailto:me@riqtit.chat', plain('me@riqtit.chat')), 'me@riqtit.chat'],
 	])('keeps only the typed text of %s', (_label, node, expected) => {
 		expect(sourceOf(node, '')).toBe(expected);
 	});
 
 	it('restores the bracket form of a markdown link', () => {
-		expect(sourceOf(link('https://rocket.chat/docs', plain('the docs')), '')).toBe('[the docs](https://rocket.chat/docs)');
+		expect(sourceOf(link('https://github.com/officialaetherschedule/riqtit-chat/docs', plain('the docs')), '')).toBe('[the docs](https://github.com/officialaetherschedule/riqtit-chat/docs)');
 	});
 
 	it('restores a label made of several nodes', () => {
-		const node = link('https://rocket.chat', [plain('see '), { type: 'BOLD', value: [plain('docs')] }]);
+		const node = link('https://github.com/officialaetherschedule/riqtit-chat', [plain('see '), { type: 'BOLD', value: [plain('docs')] }]);
 
-		expect(sourceOf(node, '')).toBe('[see *docs*](https://rocket.chat)');
+		expect(sourceOf(node, '')).toBe('[see *docs*](https://github.com/officialaetherschedule/riqtit-chat)');
 	});
 });
 
@@ -92,19 +92,19 @@ describe('images', () => {
 	it('restores the bracket form of an image', () => {
 		const node: MessageParser.Image = {
 			type: 'IMAGE',
-			value: { src: plain('https://rocket.chat/a.png'), label: plain('alt') },
+			value: { src: plain('https://github.com/officialaetherschedule/riqtit-chat/a.png'), label: plain('alt') },
 		};
 
-		expect(sourceOf(node, '')).toBe('![alt](https://rocket.chat/a.png)');
+		expect(sourceOf(node, '')).toBe('![alt](https://github.com/officialaetherschedule/riqtit-chat/a.png)');
 	});
 
 	it('leaves the label empty when it only repeats the source', () => {
 		const node: MessageParser.Image = {
 			type: 'IMAGE',
-			value: { src: plain('https://rocket.chat/a.png'), label: plain('https://rocket.chat/a.png') },
+			value: { src: plain('https://github.com/officialaetherschedule/riqtit-chat/a.png'), label: plain('https://github.com/officialaetherschedule/riqtit-chat/a.png') },
 		};
 
-		expect(sourceOf(node, '')).toBe('![](https://rocket.chat/a.png)');
+		expect(sourceOf(node, '')).toBe('![](https://github.com/officialaetherschedule/riqtit-chat/a.png)');
 	});
 });
 

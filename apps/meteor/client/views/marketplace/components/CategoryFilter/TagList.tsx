@@ -1,4 +1,4 @@
-import { Chip, ButtonGroup } from '@rocket.chat/fuselage';
+import { Chip, ButtonGroup } from '@riqtit/fuselage';
 
 import type { CategoryDropdownItem, CategoryDropDownListProps } from '../../definitions/CategoryDropdownDefinitions';
 

@@ -1,7 +1,7 @@
-import type { IRoom, IUser } from '@rocket.chat/core-typings';
-import { isDirectMessageRoom } from '@rocket.chat/core-typings';
-import { FlexItem, Box } from '@rocket.chat/fuselage';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
+import type { IRoom, IUser } from '@riqtit/core-typings';
+import { isDirectMessageRoom } from '@riqtit/core-typings';
+import { FlexItem, Box } from '@riqtit/fuselage';
+import { UserAvatar } from '@riqtit/ui-avatar';
 import { useTranslation } from 'react-i18next';
 
 import RoomForewordUsernameList from './RoomForewordUsernameList';

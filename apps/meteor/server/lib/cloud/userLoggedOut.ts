@@ -1,4 +1,4 @@
-import { Users } from '@rocket.chat/models';
+import { Users } from '@riqtit/models';
 
 export async function userLoggedOut(userId: string) {
 	if (!userId) {

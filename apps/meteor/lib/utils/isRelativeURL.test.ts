@@ -11,10 +11,10 @@ describe('isRelativeURL', () => {
 		['test/test', true],
 		['.', false], // TODO: should be true?
 		['./test', true],
-		['https://rocket.chat', false],
+		['https://github.com/officialaetherschedule/riqtit-chat', false],
 		['data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==', true], // TODO: should be false?
 		['test/test\n', false],
-		['https://rocket.chat\n/test', false],
+		['https://github.com/officialaetherschedule/riqtit-chat\n/test', false],
 	] as const;
 
 	testCases.forEach(([parameter, expectedResult]) => {

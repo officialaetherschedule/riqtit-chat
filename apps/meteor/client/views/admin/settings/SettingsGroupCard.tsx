@@ -1,8 +1,8 @@
-import type { ISetting } from '@rocket.chat/core-typings';
-import { css } from '@rocket.chat/css-in-js';
-import { Button, Box, Card, CardTitle, CardBody, CardControls } from '@rocket.chat/fuselage';
-import type { TranslationKey } from '@rocket.chat/ui-contexts';
-import { useRouter } from '@rocket.chat/ui-contexts';
+import type { ISetting } from '@riqtit/core-typings';
+import { css } from '@riqtit/css-in-js';
+import { Button, Box, Card, CardTitle, CardBody, CardControls } from '@riqtit/fuselage';
+import type { TranslationKey } from '@riqtit/ui-contexts';
+import { useRouter } from '@riqtit/ui-contexts';
 import { useId } from 'react';
 import { useTranslation } from 'react-i18next';
 

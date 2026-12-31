@@ -1,7 +1,7 @@
-import { Box } from '@rocket.chat/fuselage';
-import { isTruthy } from '@rocket.chat/tools';
-import { CustomVirtuaScrollbars, useEmbeddedLayout, useMergedRefsV2 } from '@rocket.chat/ui-client';
-import { useRole, useUser, useUserPreference, useRoomToolbox } from '@rocket.chat/ui-contexts';
+import { Box } from '@riqtit/fuselage';
+import { isTruthy } from '@riqtit/tools';
+import { CustomVirtuaScrollbars, useEmbeddedLayout, useMergedRefsV2 } from '@riqtit/ui-client';
+import { useRole, useUser, useUserPreference, useRoomToolbox } from '@riqtit/ui-contexts';
 import type { MouseEvent } from 'react';
 import { memo, useCallback, useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';

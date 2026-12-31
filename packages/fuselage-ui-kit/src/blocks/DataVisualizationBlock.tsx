@@ -1,5 +1,5 @@
-import { Box, Skeleton } from '@rocket.chat/fuselage';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { Box, Skeleton } from '@riqtit/fuselage';
+import type * as UiKit from '@riqtit/ui-kit';
 import { Suspense, lazy, memo, useMemo } from 'react';
 
 import ErrorBoundary from './DataVisualizationErrorBoundary';

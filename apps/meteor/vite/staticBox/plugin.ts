@@ -94,14 +94,14 @@ const walk = (node: unknown, visit: (node: Node) => void): void => {
 // without their runtime: their styles are compiled into a stylesheet,
 // and `StaticBox`, `StaticStack` and `StaticText` render the element with the class names they would give it.
 export const staticBox = ({ report = false }: { report?: boolean } = {}): Plugin => {
-	const { extractStylingProps, stackStylingProps, textClassName } = require('@rocket.chat/fuselage') as {
+	const { extractStylingProps, stackStylingProps, textClassName } = require('@riqtit/fuselage') as {
 		extractStylingProps: (props: Record<string, unknown>) => [Record<string, unknown>, ((arg?: unknown) => string) | undefined];
 		stackStylingProps: (props: Record<string, unknown>) => Record<string, unknown>;
 		textClassName: (props: Record<string, unknown>) => string;
 	};
 
-	const { createClassName, escapeName, transpile } = require('@rocket.chat/css-in-js');
-	const { createLogicalPropertiesMiddleware } = require('@rocket.chat/stylis-logical-props-middleware');
+	const { createClassName, escapeName, transpile } = require('@riqtit/css-in-js');
+	const { createLogicalPropertiesMiddleware } = require('@riqtit/stylis-logical-props-middleware');
 	const { middleware, prefixer, stringify } = require('stylis');
 
 	const transpileMiddleware = middleware([
@@ -137,7 +137,7 @@ export const staticBox = ({ report = false }: { report?: boolean } = {}): Plugin
 	let conditional = 0;
 
 	return {
-		name: 'rocketchat-static-box',
+		name: 'riqtit-static-box',
 		apply: 'build',
 		enforce: 'pre',
 
@@ -153,7 +153,7 @@ export const staticBox = ({ report = false }: { report?: boolean } = {}): Plugin
 		load: (id) => (id.startsWith(virtualPrefix) ? stylesheets.get(id.slice(virtualPrefix.length, -'.css'.length)) : undefined),
 
 		transform(code, id) {
-			if (id.includes('?') || id.includes('/node_modules/') || !/\.[jt]sx$/.test(id) || !code.includes('@rocket.chat/fuselage')) {
+			if (id.includes('?') || id.includes('/node_modules/') || !/\.[jt]sx$/.test(id) || !code.includes('@riqtit/fuselage')) {
 				return null;
 			}
 
@@ -178,7 +178,7 @@ export const staticBox = ({ report = false }: { report?: boolean } = {}): Plugin
 			for (const statement of program.body as Node[]) {
 				if (
 					statement.type !== 'ImportDeclaration' ||
-					statement.source.value !== '@rocket.chat/fuselage' ||
+					statement.source.value !== '@riqtit/fuselage' ||
 					statement.importKind === 'type'
 				) {
 					continue;
@@ -374,7 +374,7 @@ export const staticBox = ({ report = false }: { report?: boolean } = {}): Plugin
 
 			const percent = boxes ? ((compiled / boxes) * 100).toFixed(1) : '0.0';
 
-			console.log('\n[RocketChat StaticBox] Compilation diagnostics');
+			console.log('\n[Riqtit StaticBox] Compilation diagnostics');
 			console.log(
 				`${compiled}/${boxes} Box, Stack and Text components compiled (${percent}%), ${conditional} of them with conditional styling props.`,
 			);

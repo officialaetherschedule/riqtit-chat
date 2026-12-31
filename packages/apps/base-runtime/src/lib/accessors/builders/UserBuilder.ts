@@ -1,16 +1,16 @@
-import type { IUserBuilder } from '@rocket.chat/apps-engine/definition/accessors/IUserBuilder';
-import { RocketChatAssociationModel } from '@rocket.chat/apps-engine/definition/metadata/RocketChatAssociations';
-import type { IUser } from '@rocket.chat/apps-engine/definition/users/IUser';
-import type { IUserEmail } from '@rocket.chat/apps-engine/definition/users/IUserEmail';
-import type { IUserSettings } from '@rocket.chat/apps-engine/definition/users/IUserSettings';
+import type { IUserBuilder } from '@riqtit/apps-engine/definition/accessors/IUserBuilder';
+import { RiqtitAssociationModel } from '@riqtit/apps-engine/definition/metadata/RiqtitAssociations';
+import type { IUser } from '@riqtit/apps-engine/definition/users/IUser';
+import type { IUserEmail } from '@riqtit/apps-engine/definition/users/IUserEmail';
+import type { IUserSettings } from '@riqtit/apps-engine/definition/users/IUserSettings';
 
 export class UserBuilder implements IUserBuilder {
-	public kind: RocketChatAssociationModel.USER;
+	public kind: RiqtitAssociationModel.USER;
 
 	private user: Partial<IUser>;
 
 	constructor(user?: Partial<IUser>) {
-		this.kind = RocketChatAssociationModel.USER;
+		this.kind = RiqtitAssociationModel.USER;
 		this.user = user || ({} as Partial<IUser>);
 	}
 

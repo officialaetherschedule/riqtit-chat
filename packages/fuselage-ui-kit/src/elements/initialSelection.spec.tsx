@@ -1,5 +1,5 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import type * as UiKit from '@riqtit/ui-kit';
 import { render, screen, waitFor } from '@testing-library/react';
 
 import { modalParser } from '../surfaces';
@@ -8,7 +8,7 @@ import { modalParser } from '../surfaces';
 // A fresh app root per test keeps one test's cached answers from leaking into the next.
 const buildWrapper = () =>
 	mockAppRoot()
-		.withEndpoint('GET', '/v1/users.autocomplete', () => ({ items: [{ _id: 'u1', username: 'rocket.cat', name: 'Rocket Cat' }] }) as any)
+		.withEndpoint('GET', '/v1/users.autocomplete', () => ({ items: [{ _id: 'u1', username: 'riqtit.bot', name: 'Riqtit Bot' }] }) as any)
 		.withEndpoint(
 			'GET',
 			'/v1/users.info',
@@ -32,8 +32,8 @@ it.each([
 	['users_select', { ...ids, type: 'users_select', initial_user: 'jane.roe' }, ['Name of jane.roe']],
 	[
 		'multi_users_select',
-		{ ...ids, type: 'multi_users_select', initial_users: ['jane.roe', 'rocket.cat'] },
-		['Name of jane.roe', 'Rocket Cat'],
+		{ ...ids, type: 'multi_users_select', initial_users: ['jane.roe', 'riqtit.bot'] },
+		['Name of jane.roe', 'Riqtit Bot'],
 	],
 	['channels_select', { ...ids, type: 'channels_select', initial_channel: 'r1' }, ['room-r1']],
 	['multi_channels_select', { ...ids, type: 'multi_channels_select', initial_channels: ['r1', 'r2'] }, ['room-r1', 'room-r2']],

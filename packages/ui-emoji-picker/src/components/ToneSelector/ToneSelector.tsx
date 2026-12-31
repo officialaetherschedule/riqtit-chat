@@ -1,5 +1,5 @@
-import type { OptionType } from '@rocket.chat/fuselage';
-import { IconButton, useCursor, PositionAnimated, Options } from '@rocket.chat/fuselage';
+import type { OptionType } from '@riqtit/fuselage';
+import { IconButton, useCursor, PositionAnimated, Options } from '@riqtit/fuselage';
 import type { ReactNode } from 'react';
 import { useMemo, useRef, useCallback, useEffect } from 'react';
 

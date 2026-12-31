@@ -1,6 +1,6 @@
-import type { AppStatus } from '@rocket.chat/apps';
-import { AppStatusUtils } from '@rocket.chat/apps-engine/definition/AppStatus';
-import { Stack, Tag, type TableColumnWidth } from '@rocket.chat/fuselage';
+import type { AppStatus } from '@riqtit/apps';
+import { AppStatusUtils } from '@riqtit/apps-engine/definition/AppStatus';
+import { Stack, Tag, type TableColumnWidth } from '@riqtit/fuselage';
 import {
 	GenericMenu,
 	CustomScrollbars,
@@ -11,8 +11,8 @@ import {
 	GenericTableHeaderCell,
 	GenericTableRow,
 	GenericNoResults,
-} from '@rocket.chat/ui-client';
-import { useRouter } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useRouter } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import AccordionLoading from '../../../components/AccordionLoading';

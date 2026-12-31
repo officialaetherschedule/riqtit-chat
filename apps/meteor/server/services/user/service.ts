@@ -1,6 +1,6 @@
-import { ServiceClassInternal } from '@rocket.chat/core-services';
-import type { IUserService } from '@rocket.chat/core-services';
-import { Users } from '@rocket.chat/models';
+import { ServiceClassInternal } from '@riqtit/core-services';
+import type { IUserService } from '@riqtit/core-services';
+import { Users } from '@riqtit/models';
 
 import { getMaxLoginTokens } from '../../lib/getMaxLoginTokens';
 

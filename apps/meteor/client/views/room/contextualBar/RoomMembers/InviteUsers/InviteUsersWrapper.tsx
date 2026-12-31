@@ -5,7 +5,7 @@ import {
 	ContextualbarClose,
 	ContextualbarScrollableContent,
 	ContextualbarDialog,
-} from '@rocket.chat/ui-client';
+} from '@riqtit/ui-client';
 import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 

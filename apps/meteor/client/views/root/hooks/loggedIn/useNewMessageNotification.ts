@@ -1,6 +1,6 @@
-import type { AtLeast, ISubscription } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useNotificationSounds } from '@rocket.chat/ui-contexts';
+import type { AtLeast, ISubscription } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useNotificationSounds } from '@riqtit/ui-contexts';
 
 export const useNewMessageNotification = () => {
 	const notificationSounds = useNotificationSounds();

@@ -38,10 +38,10 @@ test.each([
 	['~~~Hello~~~', [paragraph([plain(`~`), strike([plain('Hello')]), plain(`~`)])]],
 	['~~~Hello~~', [paragraph([plain(`~`), strike([plain('Hello')])])]],
 	['~Hello~ this is dog', [paragraph([strike([plain('Hello')]), plain(` this is dog`)])]],
-	['Rocket cat says ~Hello~', [paragraph([plain(`Rocket cat says `), strike([plain('Hello')])])]],
+	['Riqtit cat says ~Hello~', [paragraph([plain(`Riqtit cat says `), strike([plain('Hello')])])]],
 	['He said ~Hello~ to her', [paragraph([plain(`He said `), strike([plain('Hello')]), plain(` to her`)])]],
 	['~~Hello~~ this is dog', [paragraph([strike([plain('Hello')]), plain(` this is dog`)])]],
-	['Rocket cat says ~~Hello~~', [paragraph([plain(`Rocket cat says `), strike([plain('Hello')])])]],
+	['Riqtit cat says ~~Hello~~', [paragraph([plain(`Riqtit cat says `), strike([plain('Hello')])])]],
 	['He said ~~Hello~~ to her', [paragraph([plain(`He said `), strike([plain('Hello')]), plain(` to her`)])]],
 ])('parses %p', (input, output) => {
 	expect(parse(input)).toEqual(output);

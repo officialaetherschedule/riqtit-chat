@@ -1,8 +1,8 @@
-import type { ISetting, SettingValidationRule } from '@rocket.chat/core-typings';
-import { isSettingCode } from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
-import { createPredicateFromFilter } from '@rocket.chat/mongo-adapter';
-import { isRecord } from '@rocket.chat/tools';
+import type { ISetting, SettingValidationRule } from '@riqtit/core-typings';
+import { isSettingCode } from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
+import { createPredicateFromFilter } from '@riqtit/mongo-adapter';
+import { isRecord } from '@riqtit/tools';
 import { isValidCron } from 'cron-validator';
 
 import { settings } from '../settings';

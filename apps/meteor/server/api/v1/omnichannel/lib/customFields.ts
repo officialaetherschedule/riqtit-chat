@@ -1,7 +1,7 @@
-import type { ILivechatCustomField } from '@rocket.chat/core-typings';
-import { LivechatCustomField, LivechatVisitors, LivechatRooms } from '@rocket.chat/models';
-import type { PaginatedResult } from '@rocket.chat/rest-typings';
-import { escapeRegExp } from '@rocket.chat/tools';
+import type { ILivechatCustomField } from '@riqtit/core-typings';
+import { LivechatCustomField, LivechatVisitors, LivechatRooms } from '@riqtit/models';
+import type { PaginatedResult } from '@riqtit/rest-typings';
+import { escapeRegExp } from '@riqtit/tools';
 import type { UpdateResult, Document } from 'mongodb';
 
 export async function findLivechatCustomFields({

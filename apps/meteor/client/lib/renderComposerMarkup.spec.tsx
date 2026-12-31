@@ -1,5 +1,5 @@
-import { renderComposerMarkup } from '@rocket.chat/gazzodown-alt';
-import { parse } from '@rocket.chat/message-parser';
+import { renderComposerMarkup } from '@riqtit/gazzodown-alt';
+import { parse } from '@riqtit/message-parser';
 
 import { renderComposerContent } from './messageStateHandler';
 import { getSelectionRange, setSelectionRange } from './selectionRange';
@@ -37,7 +37,7 @@ describe('caret round-trip on real rendered markup', () => {
 		['inline code', 'a `code` b'],
 		['code block', '```js\nconst a = 1;\n```'],
 		['heading', '# Title'],
-		['heading with a link', '# see rocket.chat'],
+		['heading with a link', '# see riqtit'],
 		['quote', '> quoted'],
 		['multiline quote', '> one\n> two'],
 		['quote with an empty line', '> one\n>\n> two'],
@@ -56,15 +56,15 @@ describe('caret round-trip on real rendered markup', () => {
 		['blank line made of spaces between quotes', '> one\n  \n> two'],
 		['message that is only a blank line made of spaces', '  \n'],
 		['multiline', 'first\nsecond\nthird'],
-		['user mention', 'hi @rocket.cat'],
+		['user mention', 'hi @riqtit.bot'],
 		['channel mention', 'hi #general'],
-		['markdown link', 'see [the docs](https://rocket.chat/docs)'],
-		['bare domain', 'see rocket.chat/docs now'],
-		['email', 'mail me@rocket.chat now'],
-		['link inside bold', 'a *see rocket.chat* b'],
-		['markdown link inside bold', 'a *[docs](https://rocket.chat)* b'],
+		['markdown link', 'see [the docs](https://github.com/officialaetherschedule/riqtit-chat/docs)'],
+		['bare domain', 'see riqtit/docs now'],
+		['email', 'mail me@riqtit.chat now'],
+		['link inside bold', 'a *see riqtit* b'],
+		['markdown link inside bold', 'a *[docs](https://github.com/officialaetherschedule/riqtit-chat)* b'],
 		['link with an unsafe scheme', 'see [x](javascript:alert(1))'],
-		['image', 'look ![alt](https://rocket.chat/a.png)'],
+		['image', 'look ![alt](https://github.com/officialaetherschedule/riqtit-chat/a.png)'],
 		['timestamp', 'at <t:1700000000:t> ok'],
 		['horizontal rule', '---'],
 		['horizontal rule between paragraphs', 'a\n---\nb'],
@@ -98,7 +98,7 @@ describe('caret round-trip on real rendered markup', () => {
 describe('markup reaching the composer', () => {
 	it.each([
 		['inline markup', 'a *bold* _em_ b'],
-		['a link', 'see [the docs](https://rocket.chat/docs)'],
+		['a link', 'see [the docs](https://github.com/officialaetherschedule/riqtit-chat/docs)'],
 		['a list', '- one\n- two'],
 	])('renders %s as the text it was typed from', (_label, text) => {
 		expect(stripLineEnd(mountMarkup(text).textContent ?? '')).toBe(text);
@@ -111,7 +111,7 @@ describe('markup the renderer cannot reproduce', () => {
 		['hyphen list with extra spacing', '-  one'],
 		['ordered list with a leading zero', '01. one'],
 		['ordered list with extra spacing', '1.  one'],
-		['slack-style link', '<https://rocket.chat|docs>'],
+		['slack-style link', '<https://github.com/officialaetherschedule/riqtit-chat|docs>'],
 		['phone link', 'call +15551234567 now'],
 		['padded horizontal rule', '  ---'],
 		['several big emoji', '😄 😄'],

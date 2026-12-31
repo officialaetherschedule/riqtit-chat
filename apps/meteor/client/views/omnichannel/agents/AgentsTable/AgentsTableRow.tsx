@@ -1,7 +1,7 @@
-import { Box, IconButton, Text } from '@rocket.chat/fuselage';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
-import { GenericTableRow, GenericTableCell } from '@rocket.chat/ui-client';
-import { useRouter } from '@rocket.chat/ui-contexts';
+import { Box, IconButton, Text } from '@riqtit/fuselage';
+import { UserAvatar } from '@riqtit/ui-avatar';
+import { GenericTableRow, GenericTableCell } from '@riqtit/ui-client';
+import { useRouter } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import { useRemoveAgent } from '../hooks/useRemoveAgent';

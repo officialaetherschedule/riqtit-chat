@@ -1,7 +1,7 @@
-import type { ISettingSelectOption } from '@rocket.chat/core-typings';
-import { Settings } from '@rocket.chat/models';
-import { isPOSTLivechatAppearanceParams } from '@rocket.chat/rest-typings';
-import { isTruthy } from '@rocket.chat/tools';
+import type { ISettingSelectOption } from '@riqtit/core-typings';
+import { Settings } from '@riqtit/models';
+import { isPOSTLivechatAppearanceParams } from '@riqtit/rest-typings';
+import { isTruthy } from '@riqtit/tools';
 
 import { API } from '../..';
 import { findAppearance } from './lib/appearance';

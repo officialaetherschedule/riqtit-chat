@@ -1,7 +1,7 @@
-import { Box, Button, ButtonGroup, Callout } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { ContextualbarDialog, links, Page, PageContent, PageHeader } from '@rocket.chat/ui-client';
-import { useSetting, useRouteParameter, useRouter } from '@rocket.chat/ui-contexts';
+import { Box, Button, ButtonGroup, Callout } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { ContextualbarDialog, links, Page, PageContent, PageHeader } from '@riqtit/ui-client';
+import { useSetting, useRouteParameter, useRouter } from '@riqtit/ui-contexts';
 import { Trans, useTranslation } from 'react-i18next';
 
 import AttributesContextualBar from './ABACAttributesTab/AttributesContextualBar';

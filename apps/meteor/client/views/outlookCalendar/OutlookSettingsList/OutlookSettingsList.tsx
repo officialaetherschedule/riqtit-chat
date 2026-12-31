@@ -1,4 +1,4 @@
-import { ButtonGroup, Button } from '@rocket.chat/fuselage';
+import { ButtonGroup, Button } from '@riqtit/fuselage';
 import {
 	ContextualbarHeader,
 	ContextualbarIcon,
@@ -7,8 +7,8 @@ import {
 	ContextualbarContent,
 	ContextualbarFooter,
 	ContextualbarDialog,
-} from '@rocket.chat/ui-client';
-import { useUserPreference, useEndpoint, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useUserPreference, useEndpoint, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 

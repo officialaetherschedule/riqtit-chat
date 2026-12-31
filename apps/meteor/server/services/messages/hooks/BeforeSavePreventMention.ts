@@ -1,5 +1,5 @@
-import { Authorization, ClientSafeError } from '@rocket.chat/core-services';
-import type { IMessage, IUser } from '@rocket.chat/core-typings';
+import { Authorization, ClientSafeError } from '@riqtit/core-services';
+import type { IMessage, IUser } from '@riqtit/core-typings';
 
 import { i18n } from '../../../lib/i18n';
 

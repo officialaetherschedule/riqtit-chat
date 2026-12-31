@@ -1,5 +1,5 @@
-import { useHasLicenseModule } from '@rocket.chat/ui-client';
-import { usePermission, useSetting } from '@rocket.chat/ui-contexts';
+import { useHasLicenseModule } from '@riqtit/ui-client';
+import { usePermission, useSetting } from '@riqtit/ui-contexts';
 
 import type { CloseChatEntitlements } from '../lib/closeChat';
 import { getCloseChatEntitlements } from '../lib/closeChat';

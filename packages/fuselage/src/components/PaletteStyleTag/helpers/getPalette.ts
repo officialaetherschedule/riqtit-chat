@@ -1,11 +1,11 @@
-import badge from '@rocket.chat/fuselage-tokens/dist/badge.json';
-import button from '@rocket.chat/fuselage-tokens/dist/button.json';
-import font from '@rocket.chat/fuselage-tokens/dist/font.json';
-import shadow from '@rocket.chat/fuselage-tokens/dist/shadow.json';
-import status from '@rocket.chat/fuselage-tokens/dist/status.json';
-import statusBullet from '@rocket.chat/fuselage-tokens/dist/statusBullet.json';
-import stroke from '@rocket.chat/fuselage-tokens/dist/stroke.json';
-import surface from '@rocket.chat/fuselage-tokens/dist/surface.json';
+import badge from '@riqtit/fuselage-tokens/dist/badge.json';
+import button from '@riqtit/fuselage-tokens/dist/button.json';
+import font from '@riqtit/fuselage-tokens/dist/font.json';
+import shadow from '@riqtit/fuselage-tokens/dist/shadow.json';
+import status from '@riqtit/fuselage-tokens/dist/status.json';
+import statusBullet from '@riqtit/fuselage-tokens/dist/statusBullet.json';
+import stroke from '@riqtit/fuselage-tokens/dist/stroke.json';
+import surface from '@riqtit/fuselage-tokens/dist/surface.json';
 
 import type { Themes } from '../types/themes';
 

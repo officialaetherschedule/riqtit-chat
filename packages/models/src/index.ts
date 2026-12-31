@@ -1,4 +1,4 @@
-import type { ILivechatDepartmentAgents, ILivechatInquiryRecord, ISubscription, RocketChatRecordDeleted } from '@rocket.chat/core-typings';
+import type { ILivechatDepartmentAgents, ILivechatInquiryRecord, ISubscription, RiqtitRecordDeleted } from '@riqtit/core-typings';
 import type { Collection, Db } from 'mongodb';
 
 import {
@@ -43,13 +43,13 @@ export * from './proxies';
 export { type Updater, UpdaterImpl } from './updater';
 export { readSecondaryPreferred } from './readSecondaryPreferred';
 
-export function registerServiceModels(db: Db, trash?: Collection<RocketChatRecordDeleted<any>>): void {
+export function registerServiceModels(db: Db, trash?: Collection<RiqtitRecordDeleted<any>>): void {
 	registerModel('IUsersSessionsModel', () => new UsersSessionsRaw(db));
 	registerModel('IUsersModel', () => new UsersRaw(db));
 
 	registerModel('IRolesModel', () => new RolesRaw(db));
 	registerModel('IRoomsModel', () => new RoomsRaw(db));
-	registerModel('ISubscriptionsModel', () => new SubscriptionsRaw(db, trash as Collection<RocketChatRecordDeleted<ISubscription>>));
+	registerModel('ISubscriptionsModel', () => new SubscriptionsRaw(db, trash as Collection<RiqtitRecordDeleted<ISubscription>>));
 	registerModel('ITeamModel', () => new TeamRaw(db));
 	registerModel('ITeamMemberModel', () => new TeamMemberRaw(db));
 
@@ -57,11 +57,11 @@ export function registerServiceModels(db: Db, trash?: Collection<RocketChatRecor
 
 	registerModel(
 		'ILivechatInquiryModel',
-		() => new LivechatInquiryRaw(db, trash as Collection<RocketChatRecordDeleted<ILivechatInquiryRecord>>),
+		() => new LivechatInquiryRaw(db, trash as Collection<RiqtitRecordDeleted<ILivechatInquiryRecord>>),
 	);
 	registerModel(
 		'ILivechatDepartmentAgentsModel',
-		() => new LivechatDepartmentAgentsRaw(db, trash as Collection<RocketChatRecordDeleted<ILivechatDepartmentAgents>>),
+		() => new LivechatDepartmentAgentsRaw(db, trash as Collection<RiqtitRecordDeleted<ILivechatDepartmentAgents>>),
 	);
 
 	registerModel('IPermissionsModel', () => new PermissionsRaw(db));

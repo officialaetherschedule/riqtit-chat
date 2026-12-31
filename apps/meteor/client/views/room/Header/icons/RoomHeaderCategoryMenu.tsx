@@ -1,7 +1,7 @@
-import type { IRoom, ISubscription } from '@rocket.chat/core-typings';
-import { Icon, IconButton } from '@rocket.chat/fuselage';
-import { GenericMenu } from '@rocket.chat/ui-client';
-import { useSetting } from '@rocket.chat/ui-contexts';
+import type { IRoom, ISubscription } from '@riqtit/core-typings';
+import { Icon, IconButton } from '@riqtit/fuselage';
+import { GenericMenu } from '@riqtit/ui-client';
+import { useSetting } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import { useCategoryMenuItems } from '../../../../sidebar/categories/hooks/useCategoryMenuItems';

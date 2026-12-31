@@ -1,6 +1,6 @@
-import { Box, CodeSnippet, Stack } from '@rocket.chat/fuselage';
-import { useClipboard } from '@rocket.chat/fuselage-hooks';
-import { ExternalLink, GenericModal, links } from '@rocket.chat/ui-client';
+import { Box, CodeSnippet, Stack } from '@riqtit/fuselage';
+import { useClipboard } from '@riqtit/fuselage-hooks';
+import { ExternalLink, GenericModal, links } from '@riqtit/ui-client';
 import { useId } from 'react';
 import { useTranslation } from 'react-i18next';
 

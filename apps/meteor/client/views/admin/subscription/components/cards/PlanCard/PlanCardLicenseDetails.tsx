@@ -1,7 +1,7 @@
-import { Divider, IconButton, Stack, Text } from '@rocket.chat/fuselage';
-import { ActionLink } from '@rocket.chat/layout';
-import { useClipboardWithToast } from '@rocket.chat/ui-client';
-import { usePermission, useSetModal, useSetting } from '@rocket.chat/ui-contexts';
+import { Divider, IconButton, Stack, Text } from '@riqtit/fuselage';
+import { ActionLink } from '@riqtit/layout';
+import { useClipboardWithToast } from '@riqtit/ui-client';
+import { usePermission, useSetModal, useSetting } from '@riqtit/ui-contexts';
 import { useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 

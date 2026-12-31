@@ -1,8 +1,8 @@
-import { useSetting } from '@rocket.chat/ui-contexts';
+import { useSetting } from '@riqtit/ui-contexts';
 import { Trans } from 'react-i18next';
 
 export const RegisterTitle = () => {
-	const siteName = useSetting('Site_Name', 'Rocket.Chat');
+	const siteName = useSetting('Site_Name', 'Riqtit');
 	const hideTitle = useSetting('Layout_Login_Hide_Title', false);
 
 	if (hideTitle) {

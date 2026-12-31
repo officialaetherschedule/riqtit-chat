@@ -1,6 +1,6 @@
-import type { LoginServiceConfiguration } from '@rocket.chat/core-typings';
-import { capitalize } from '@rocket.chat/tools';
-import { AuthenticationContext, useSetting } from '@rocket.chat/ui-contexts';
+import type { LoginServiceConfiguration } from '@riqtit/core-typings';
+import { capitalize } from '@riqtit/tools';
+import { AuthenticationContext, useSetting } from '@riqtit/ui-contexts';
 import type { Meteor } from 'meteor/meteor';
 import type { ContextType, ReactNode } from 'react';
 import { useMemo, useSyncExternalStore } from 'react';

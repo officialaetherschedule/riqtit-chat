@@ -1,8 +1,8 @@
 import { afterEach, before, beforeEach, describe, it } from 'node:test';
 
-import type { IPushNotificationConfig, IPushToken } from '@rocket.chat/core-typings';
-import { mockModel } from '@rocket.chat/models/testing';
-import { isRecord, pick, truncateString } from '@rocket.chat/tools';
+import type { IPushNotificationConfig, IPushToken } from '@riqtit/core-typings';
+import { mockModel } from '@riqtit/models/testing';
+import { isRecord, pick, truncateString } from '@riqtit/tools';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
@@ -19,7 +19,7 @@ const { Push } = proxyquire.noCallThru().load('./push', {
 	'../../../settings': { settings: settingsStub },
 	'./apn': { initAPN: sinon.stub(), sendAPN: sendAPNStub, shutdownAPN: sinon.stub() },
 	'./fcm': { sendFCM: sendFCMStub },
-	'@rocket.chat/tools': { isRecord, pick, truncateString },
+	'@riqtit/tools': { isRecord, pick, truncateString },
 	'../../utils/getURL': { getWorkspaceURL: sinon.stub().returns('http://localhost') },
 });
 
@@ -196,7 +196,7 @@ describe('Push Notifications [PushClass]', () => {
 
 		beforeEach(() => {
 			settingsStub.get.returns('');
-			Push.options = { gateways: ['https://gateway.rocket.chat'] };
+			Push.options = { gateways: ['https://gateway.riqtit'] };
 			sendGatewayPushStub = sinon.stub(Push, 'sendGatewayPush').resolves();
 		});
 
@@ -256,7 +256,7 @@ describe('Push Notifications [PushClass]', () => {
 
 		beforeEach(() => {
 			settingsStub.get.returns(true);
-			Push.options = { gateways: ['https://gateway.rocket.chat'] };
+			Push.options = { gateways: ['https://gateway.riqtit'] };
 			sendNotificationGatewayStub = sinon
 				.stub(Push, 'sendNotificationGateway')
 				.callsFake(() => new Promise<void>((resolve) => pendingGatewayRequests.push(resolve)));

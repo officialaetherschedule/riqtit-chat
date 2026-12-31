@@ -1,14 +1,14 @@
 import './lib/loader-hook';
 
-import { setSandboxGlobals, setSandboxRequire } from '@rocket.chat/apps/base-runtime/dist/handlers/app/construct';
-import { startMainLoop } from '@rocket.chat/apps/base-runtime/dist/mainLoop';
+import { setSandboxGlobals, setSandboxRequire } from '@riqtit/apps/base-runtime/dist/handlers/app/construct';
+import { startMainLoop } from '@riqtit/apps/base-runtime/dist/mainLoop';
 
 import registerErrorListeners from './error-handlers';
 import { sandboxRequire } from './lib/require';
 
 if (!process.argv.includes('--subprocess') || typeof process.send !== 'function') {
 	console.error(`
-            This is the Node wrapper for the Rocket.Chat Apps runtime. It is not meant to be executed stand-alone;
+            This is the Node wrapper for the Riqtit Apps runtime. It is not meant to be executed stand-alone;
             It is instead meant to be executed as a subprocess by the Apps-Engine framework, connected to the host
             process via an IPC channel.
        `);

@@ -1,13 +1,13 @@
-import type { IDiscussionBuilder } from '@rocket.chat/apps-engine/definition/accessors/IDiscussionBuilder';
-import type { IMessage } from '@rocket.chat/apps-engine/definition/messages/IMessage';
-import { RocketChatAssociationModel } from '@rocket.chat/apps-engine/definition/metadata/RocketChatAssociations';
-import type { IRoom } from '@rocket.chat/apps-engine/definition/rooms/IRoom';
-import { RoomType } from '@rocket.chat/apps-engine/definition/rooms/RoomType';
+import type { IDiscussionBuilder } from '@riqtit/apps-engine/definition/accessors/IDiscussionBuilder';
+import type { IMessage } from '@riqtit/apps-engine/definition/messages/IMessage';
+import { RiqtitAssociationModel } from '@riqtit/apps-engine/definition/metadata/RiqtitAssociations';
+import type { IRoom } from '@riqtit/apps-engine/definition/rooms/IRoom';
+import { RoomType } from '@riqtit/apps-engine/definition/rooms/RoomType';
 
 import { RoomBuilder } from './RoomBuilder';
 
 export class DiscussionBuilder extends RoomBuilder implements IDiscussionBuilder {
-	declare public kind: RocketChatAssociationModel.DISCUSSION;
+	declare public kind: RiqtitAssociationModel.DISCUSSION;
 
 	private reply?: string;
 
@@ -15,7 +15,7 @@ export class DiscussionBuilder extends RoomBuilder implements IDiscussionBuilder
 
 	constructor(data?: Partial<IRoom>) {
 		super(data);
-		this.kind = RocketChatAssociationModel.DISCUSSION;
+		this.kind = RiqtitAssociationModel.DISCUSSION;
 		this.room.type = RoomType.PRIVATE_GROUP;
 	}
 

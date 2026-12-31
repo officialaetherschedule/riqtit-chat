@@ -59,7 +59,7 @@ type PermissionsRequired = string[] | Record<string, string[] | { operation: TOp
 export type OpenAPIDocumentation = {
 	summary?: string;
 	description?: string;
-	/** Defaults to `<method>-<path>`, matching the ids published at developer.rocket.chat. */
+	/** Defaults to `<method>-<path>`, matching the ids published at developer.riqtit. */
 	operationId?: string;
 	deprecated?: boolean;
 	externalDocs?: OpenAPIExternalDocs;
@@ -135,7 +135,7 @@ const SUCCESS_RESPONSE_REF = { $ref: '#/components/schemas/ApiSuccessV1' } as co
 export const openAPIErrorComponents: Record<string, AnySchema> = {
 	ApiSuccessV1: {
 		type: 'object',
-		description: 'Rocket.Chat REST API success payload whose shape is not documented yet',
+		description: 'Riqtit REST API success payload whose shape is not documented yet',
 		properties: {
 			success: { type: 'boolean', enum: [true] },
 		},
@@ -143,7 +143,7 @@ export const openAPIErrorComponents: Record<string, AnySchema> = {
 	},
 	ApiFailureV1: {
 		type: 'object',
-		description: 'Standard Rocket.Chat REST API error payload',
+		description: 'Standard Riqtit REST API error payload',
 		properties: {
 			success: { type: 'boolean', enum: [false] },
 			error: { type: 'string', example: 'error-invalid-params' },

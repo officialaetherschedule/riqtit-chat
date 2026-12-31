@@ -1,4 +1,4 @@
-import type { IAppLogsModel } from '@rocket.chat/model-typings';
+import type { IAppLogsModel } from '@riqtit/model-typings';
 import type { Db, IndexDescription } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';

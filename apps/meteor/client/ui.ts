@@ -1,4 +1,4 @@
-import type { RoomToolboxActionConfig } from '@rocket.chat/ui-contexts';
+import type { RoomToolboxActionConfig } from '@riqtit/ui-contexts';
 
 import { useChatForwardQuickAction } from './hooks/quickActions/useChatForwardQuickAction';
 import { useCloseChatQuickAction } from './hooks/quickActions/useCloseChatQuickAction';
@@ -22,7 +22,7 @@ import { useMentionsRoomAction } from './hooks/roomActions/useMentionsRoomAction
 import { useOutlookCalenderRoomAction } from './hooks/roomActions/useOutlookCalenderRoomAction';
 import { usePinnedMessagesRoomAction } from './hooks/roomActions/usePinnedMessagesRoomAction';
 import { usePushNotificationsRoomAction } from './hooks/roomActions/usePushNotificationsRoomAction';
-import { useRocketSearchRoomAction } from './hooks/roomActions/useRocketSearchRoomAction';
+import { useRiqtitSearchRoomAction } from './hooks/roomActions/useRiqtitSearchRoomAction';
 import { useStarredMessagesRoomAction } from './hooks/roomActions/useStarredMessagesRoomAction';
 import { useTeamChannelsRoomAction } from './hooks/roomActions/useTeamChannelsRoomAction';
 import { useTeamInfoRoomAction } from './hooks/roomActions/useTeamInfoRoomAction';
@@ -60,7 +60,7 @@ export const roomActionHooks = [
 	useOutlookCalenderRoomAction,
 	usePinnedMessagesRoomAction,
 	usePushNotificationsRoomAction,
-	useRocketSearchRoomAction,
+	useRiqtitSearchRoomAction,
 	useRoomInfoRoomAction,
 	useStarredMessagesRoomAction,
 	useTeamChannelsRoomAction,

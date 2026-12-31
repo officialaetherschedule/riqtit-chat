@@ -1,4 +1,4 @@
-import { useToastMessageDispatch, useEndpoint, useSetting } from '@rocket.chat/ui-contexts';
+import { useToastMessageDispatch, useEndpoint, useSetting } from '@riqtit/ui-contexts';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 

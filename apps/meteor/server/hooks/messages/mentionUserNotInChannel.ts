@@ -1,9 +1,9 @@
-import { api } from '@rocket.chat/core-services';
-import type { IMessage } from '@rocket.chat/core-typings';
-import { isDirectMessageRoom, isEditedMessage, isOmnichannelRoom, isRoomFederated, getUserDisplayName } from '@rocket.chat/core-typings';
-import { Subscriptions, Users } from '@rocket.chat/models';
-import { isTruthy } from '@rocket.chat/tools';
-import type { ActionsBlock } from '@rocket.chat/ui-kit';
+import { api } from '@riqtit/core-services';
+import type { IMessage } from '@riqtit/core-typings';
+import { isDirectMessageRoom, isEditedMessage, isOmnichannelRoom, isRoomFederated, getUserDisplayName } from '@riqtit/core-typings';
+import { Subscriptions, Users } from '@riqtit/models';
+import { isTruthy } from '@riqtit/tools';
+import type { ActionsBlock } from '@riqtit/ui-kit';
 import moment from 'moment';
 
 import { hasPermissionAsync } from '../../lib/authorization/hasPermission';

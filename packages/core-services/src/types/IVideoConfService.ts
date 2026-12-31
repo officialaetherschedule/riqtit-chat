@@ -10,10 +10,10 @@ import type {
 	VideoConferenceChatAccessMode,
 	VideoConferenceCreateData,
 	VideoConferenceInstructions,
-} from '@rocket.chat/core-typings';
-import type { InsertionModel } from '@rocket.chat/model-typings';
-import type { PaginatedResult } from '@rocket.chat/rest-typings';
-import type * as UiKit from '@rocket.chat/ui-kit';
+} from '@riqtit/core-typings';
+import type { InsertionModel } from '@riqtit/model-typings';
+import type { PaginatedResult } from '@riqtit/rest-typings';
+import type * as UiKit from '@riqtit/ui-kit';
 
 export type VideoConferenceJoinOptions = {
 	mic?: boolean;

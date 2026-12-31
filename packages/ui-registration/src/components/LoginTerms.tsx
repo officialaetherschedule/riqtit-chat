@@ -1,6 +1,6 @@
-import { Box } from '@rocket.chat/fuselage';
-import { HorizontalWizardLayoutCaption } from '@rocket.chat/layout';
-import { useSetting } from '@rocket.chat/ui-contexts';
+import { Box } from '@riqtit/fuselage';
+import { HorizontalWizardLayoutCaption } from '@riqtit/layout';
+import { useSetting } from '@riqtit/ui-contexts';
 import DOMPurify from 'dompurify';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';

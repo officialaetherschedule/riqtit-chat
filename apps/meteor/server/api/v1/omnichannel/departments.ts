@@ -1,13 +1,13 @@
-import type { ILivechatDepartment } from '@rocket.chat/core-typings';
-import { LivechatDepartment, LivechatDepartmentAgents } from '@rocket.chat/models';
-import { isDepartmentCreationAvailable } from '@rocket.chat/omni-core';
+import type { ILivechatDepartment } from '@riqtit/core-typings';
+import { LivechatDepartment, LivechatDepartmentAgents } from '@riqtit/models';
+import { isDepartmentCreationAvailable } from '@riqtit/omni-core';
 import {
 	isGETLivechatDepartmentProps,
 	isLivechatDepartmentDepartmentIdAgentsGETProps,
 	isLivechatDepartmentDepartmentIdAgentsPOSTProps,
 	isPOSTLivechatDepartmentProps,
 	isPUTLivechatDepartmentProps,
-} from '@rocket.chat/rest-typings';
+} from '@riqtit/rest-typings';
 
 import { API } from '../..';
 import {

@@ -1,6 +1,6 @@
-import type { IUser, IUserEmail } from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
-import { Users } from '@rocket.chat/models';
+import type { IUser, IUserEmail } from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
+import { Users } from '@riqtit/models';
 
 import { settings } from '../../settings';
 import { hasPermissionAsync } from '../authorization/hasPermission';
@@ -144,7 +144,7 @@ export async function getFullUserDataByUniqueSearchTerm(
 
 	const fields = getFields(canViewAllInfo);
 
-	// When PDP type is not local, Rocket.Chat doesn't manage ABAC attributes, so there's no point in fetching them
+	// When PDP type is not local, Riqtit doesn't manage ABAC attributes, so there's no point in fetching them
 	if (settings.get('ABAC_PDP_Type') !== 'local') {
 		delete fields.abacAttributes;
 	}

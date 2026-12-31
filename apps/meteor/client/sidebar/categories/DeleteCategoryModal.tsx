@@ -1,6 +1,6 @@
-import type { ISidebarCategory } from '@rocket.chat/core-typings';
-import { Box } from '@rocket.chat/fuselage';
-import { GenericModal } from '@rocket.chat/ui-client';
+import type { ISidebarCategory } from '@riqtit/core-typings';
+import { Box } from '@riqtit/fuselage';
+import { GenericModal } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import { useCategoryRoomIds } from './hooks/useCategoryRoomIds';

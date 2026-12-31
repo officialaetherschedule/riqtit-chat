@@ -1,4 +1,4 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { renderHook } from '@testing-library/react';
 
 import { useUnread } from './useUnread';
@@ -13,11 +13,11 @@ const alertOnlyRoom = (unreadAlert: 'default' | 'all' | 'nothing') => createFake
 describe('useUnread', () => {
 	describe('when the desktop app is present', () => {
 		beforeEach(() => {
-			Object.assign(window, { RocketChatDesktop: { setBadge } });
+			Object.assign(window, { RiqtitDesktop: { setBadge } });
 		});
 
 		afterEach(() => {
-			delete (window as { RocketChatDesktop?: unknown }).RocketChatDesktop;
+			delete (window as { RiqtitDesktop?: unknown }).RiqtitDesktop;
 			setBadge.mockClear();
 		});
 
@@ -94,7 +94,7 @@ describe('useUnread', () => {
 		beforeEach(() => {
 			warn = jest.spyOn(console, 'warn').mockImplementation(() => undefined);
 			Object.assign(window, {
-				RocketChatDesktop: {
+				RiqtitDesktop: {
 					setBadge: () => {
 						throw new Error('desktop failure');
 					},
@@ -103,7 +103,7 @@ describe('useUnread', () => {
 		});
 
 		afterEach(() => {
-			delete (window as { RocketChatDesktop?: unknown }).RocketChatDesktop;
+			delete (window as { RiqtitDesktop?: unknown }).RiqtitDesktop;
 			warn.mockRestore();
 		});
 

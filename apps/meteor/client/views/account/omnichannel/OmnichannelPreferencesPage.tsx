@@ -1,6 +1,6 @@
-import { ButtonGroup, Button, Accordion, Stack } from '@rocket.chat/fuselage';
-import { Page, PageHeader, PageScrollableContentWithShadow, PageFooter } from '@rocket.chat/ui-client';
-import { useToastMessageDispatch, useEndpoint, useUserPreference, useSetting } from '@rocket.chat/ui-contexts';
+import { ButtonGroup, Button, Accordion, Stack } from '@riqtit/fuselage';
+import { Page, PageHeader, PageScrollableContentWithShadow, PageFooter } from '@riqtit/ui-client';
+import { useToastMessageDispatch, useEndpoint, useUserPreference, useSetting } from '@riqtit/ui-contexts';
 import { useForm, FormProvider } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 

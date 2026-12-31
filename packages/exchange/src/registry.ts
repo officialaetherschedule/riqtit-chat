@@ -1,4 +1,4 @@
-import { startOfDayAt } from '@rocket.chat/tools';
+import { startOfDayAt } from '@riqtit/tools';
 
 import type { IExchangeProvider } from './definition/IExchangeProvider';
 import type { DateRange } from './definition/types';

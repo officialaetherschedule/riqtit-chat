@@ -1,4 +1,4 @@
-import type { IUiKitView } from '@rocket.chat/core-typings';
+import type { IUiKitView } from '@riqtit/core-typings';
 
 import type { IBaseModel } from './IBaseModel';
 

@@ -1,5 +1,5 @@
-import { Box, Icon, type IconProps } from '@rocket.chat/fuselage';
-import type { PasswordPolicyValidation } from '@rocket.chat/ui-contexts';
+import { Box, Icon, type IconProps } from '@riqtit/fuselage';
+import type { PasswordPolicyValidation } from '@riqtit/ui-contexts';
 import { useId } from 'react';
 import { useTranslation, type UseTranslationResponse } from 'react-i18next';
 

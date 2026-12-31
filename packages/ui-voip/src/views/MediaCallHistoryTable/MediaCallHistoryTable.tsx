@@ -1,5 +1,5 @@
-import type { TableColumnWidth } from '@rocket.chat/fuselage';
-import { GenericTable, GenericTableHeaderCell, GenericTableHeader, GenericTableBody, GenericTableCell } from '@rocket.chat/ui-client';
+import type { TableColumnWidth } from '@riqtit/fuselage';
+import { GenericTable, GenericTableHeaderCell, GenericTableHeader, GenericTableBody, GenericTableCell } from '@riqtit/ui-client';
 import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 

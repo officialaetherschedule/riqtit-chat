@@ -7,9 +7,9 @@ import {
 	MessageGenericPreviewFooter,
 	MessageGenericPreviewThumb,
 	Box,
-} from '@rocket.chat/fuselage';
-import * as UiKit from '@rocket.chat/ui-kit';
-import { isPreviewBlockWithThumb, isPreviewBlockWithPreview } from '@rocket.chat/ui-kit';
+} from '@riqtit/fuselage';
+import * as UiKit from '@riqtit/ui-kit';
+import { isPreviewBlockWithThumb, isPreviewBlockWithPreview } from '@riqtit/ui-kit';
 import { memo } from 'react';
 
 import ContextBlock from './ContextBlock';

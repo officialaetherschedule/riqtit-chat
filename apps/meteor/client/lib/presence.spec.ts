@@ -1,4 +1,4 @@
-import { UserStatus } from '@rocket.chat/core-typings';
+import { UserStatus } from '@riqtit/core-typings';
 
 import { Presence } from './presence';
 

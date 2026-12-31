@@ -1,5 +1,5 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { GenericMenu, useSort } from '@rocket.chat/ui-client';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { GenericMenu, useSort } from '@riqtit/ui-client';
 import type { Meta, StoryObj } from '@storybook/react';
 import { action } from 'storybook/actions';
 

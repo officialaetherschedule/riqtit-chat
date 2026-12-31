@@ -1,4 +1,4 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { renderHook, waitFor } from '@testing-library/react';
 
 import { useCustomEmoji } from './useCustomEmoji';
@@ -45,7 +45,7 @@ it('should populate emoji.packages.emojiCustom with the emojis and aliases retur
 			.build(),
 	});
 
-	await waitFor(() => expect(emoji.packages.emojiCustom.emojisByCategory.rocket).toContain('my-emoji'));
+	await waitFor(() => expect(emoji.packages.emojiCustom.emojisByCategory.riqtit).toContain('my-emoji'));
 
 	expect(emoji.packages.emojiCustom.list).toEqual(expect.arrayContaining([':my-emoji:', ':my-alias:']));
 	expect(emoji.list[':my-emoji:']).toMatchObject({ name: 'my-emoji', emojiPackage: 'emojiCustom' });
@@ -67,5 +67,5 @@ it('should reset emoji.packages.emojiCustom to an empty list when the request fa
 	await waitFor(() => expect(consoleErrorSpy).toHaveBeenCalledWith('Error getting custom emoji ', expect.any(Error)));
 
 	expect(emoji.packages.emojiCustom.list).toEqual([]);
-	expect(emoji.packages.emojiCustom.emojisByCategory.rocket).toEqual([]);
+	expect(emoji.packages.emojiCustom.emojisByCategory.riqtit).toEqual([]);
 });

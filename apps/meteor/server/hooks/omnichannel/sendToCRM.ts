@@ -1,7 +1,7 @@
-import type { IOmnichannelRoom, IOmnichannelSystemMessage, IMessage } from '@rocket.chat/core-typings';
-import { isEditedMessage, isOmnichannelRoom } from '@rocket.chat/core-typings';
-import { LivechatRooms, Messages } from '@rocket.chat/models';
-import type { Response } from '@rocket.chat/server-fetch';
+import type { IOmnichannelRoom, IOmnichannelSystemMessage, IMessage } from '@riqtit/core-typings';
+import { isEditedMessage, isOmnichannelRoom } from '@riqtit/core-typings';
+import { LivechatRooms, Messages } from '@riqtit/models';
+import type { Response } from '@riqtit/server-fetch';
 
 import { callbacks } from '../../lib/callbacks';
 import { getLivechatRoomGuestInfo } from '../../lib/omnichannel/guests';

@@ -20,9 +20,9 @@ type Story = StoryObj<typeof meta>;
 export const Default: Story = {
 	args: {
 		inviter: {
-			username: 'rocket.cat',
-			name: 'Rocket Cat',
-			_id: 'rocket.cat',
+			username: 'riqtit.bot',
+			name: 'Riqtit Bot',
+			_id: 'riqtit.bot',
 		},
 	},
 };
@@ -31,12 +31,12 @@ export const WithInfoLink: Story = {
 	args: {
 		infoLink: {
 			label: 'Learn more',
-			href: 'https://rocket.chat',
+			href: 'https://github.com/officialaetherschedule/riqtit-chat',
 		},
 		inviter: {
-			username: 'rocket.cat',
-			name: 'Rocket Cat',
-			_id: 'rocket.cat',
+			username: 'riqtit.bot',
+			name: 'Riqtit Bot',
+			_id: 'riqtit.bot',
 		},
 	},
 };
@@ -45,9 +45,9 @@ export const Loading: Story = {
 	args: {
 		isLoading: true,
 		inviter: {
-			username: 'rocket.cat',
-			name: 'Rocket Cat',
-			_id: 'rocket.cat',
+			username: 'riqtit.bot',
+			name: 'Riqtit Bot',
+			_id: 'riqtit.bot',
 		},
 	},
 };

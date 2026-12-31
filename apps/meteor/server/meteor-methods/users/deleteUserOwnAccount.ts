@@ -1,7 +1,7 @@
-import { Apps, AppEvents } from '@rocket.chat/apps';
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { Users } from '@rocket.chat/models';
-import { SHA256 } from '@rocket.chat/sha256';
+import { Apps, AppEvents } from '@riqtit/apps';
+import { ClientSafeError } from '@riqtit/core-services';
+import { Users } from '@riqtit/models';
+import { SHA256 } from '@riqtit/sha256';
 
 import { trim } from '../../../lib/utils/stringUtils';
 import { compareUserPassword } from '../../lib/compareUserPassword';

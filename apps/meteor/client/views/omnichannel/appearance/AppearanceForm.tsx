@@ -12,8 +12,8 @@ import {
 	Select,
 	MultiSelect,
 	FieldHint,
-} from '@rocket.chat/fuselage';
-import { useHasLicenseModule } from '@rocket.chat/ui-client';
+} from '@riqtit/fuselage';
+import { useHasLicenseModule } from '@riqtit/ui-client';
 import { useId, type ChangeEvent } from 'react';
 import { Controller, useFormContext } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

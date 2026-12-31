@@ -1,6 +1,6 @@
-import { Box } from '@rocket.chat/fuselage';
-import { useMediaQueries } from '@rocket.chat/fuselage-hooks';
-import { ToastBarProvider } from '@rocket.chat/fuselage-toastbar';
+import { Box } from '@riqtit/fuselage';
+import { useMediaQueries } from '@riqtit/fuselage-hooks';
+import { ToastBarProvider } from '@riqtit/fuselage-toastbar';
 import { useContext, useEffect } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 

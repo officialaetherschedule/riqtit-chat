@@ -1,4 +1,4 @@
-import { GenericModal } from '@rocket.chat/ui-client';
+import { GenericModal } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 export type ReturnChatQueueModalProps = {

@@ -1,4 +1,4 @@
-import type { LayoutBlock } from '@rocket.chat/ui-kit';
+import type { LayoutBlock } from '@riqtit/ui-kit';
 
 export const alert: readonly LayoutBlock[] = (['default', 'info', 'warning', 'error', 'success'] as const).map((level) => ({
 	type: 'alert',

@@ -1,5 +1,5 @@
-import { Box, Divider } from '@rocket.chat/fuselage';
-import * as UiKit from '@rocket.chat/ui-kit';
+import { Box, Divider } from '@riqtit/fuselage';
+import * as UiKit from '@riqtit/ui-kit';
 import { Fragment, memo, useMemo } from 'react';
 
 import type { BlockProps } from '../utils/BlockProps';

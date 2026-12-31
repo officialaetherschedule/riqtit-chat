@@ -1,7 +1,7 @@
 import crypto from 'node:crypto';
 
-import { Logger } from '@rocket.chat/logger';
-import { Settings } from '@rocket.chat/models';
+import { Logger } from '@riqtit/logger';
+import { Settings } from '@riqtit/models';
 
 import { settingsRegistry, settings } from '.';
 import { updateAuditedBySystem } from './lib/auditedSettingUpdates';

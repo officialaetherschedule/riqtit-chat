@@ -1,5 +1,5 @@
-import { Presence } from '@rocket.chat/core-services';
-import { ajv, validateUnauthorizedErrorResponse, validateForbiddenErrorResponse } from '@rocket.chat/rest-typings';
+import { Presence } from '@riqtit/core-services';
+import { ajv, validateUnauthorizedErrorResponse, validateForbiddenErrorResponse } from '@riqtit/rest-typings';
 
 import { API } from '../api';
 

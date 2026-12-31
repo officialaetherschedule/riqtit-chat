@@ -1,6 +1,6 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 
-export interface ISmarshHistory extends IRocketChatRecord {
+export interface ISmarshHistory extends IRiqtitRecord {
 	lastRan: Date;
 	lastResult: string;
 }

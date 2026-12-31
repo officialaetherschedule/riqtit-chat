@@ -1,5 +1,5 @@
-import { Uploads } from '@rocket.chat/models';
-import { flattenBlocks } from '@rocket.chat/ui-kit';
+import { Uploads } from '@riqtit/models';
+import { flattenBlocks } from '@riqtit/ui-kit';
 
 const DEFAULT_MAX_FILES = 10;
 

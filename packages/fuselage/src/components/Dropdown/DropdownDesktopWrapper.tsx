@@ -1,5 +1,5 @@
-import type { UsePositionOptions } from '@rocket.chat/fuselage-hooks';
-import { usePosition } from '@rocket.chat/fuselage-hooks';
+import type { UsePositionOptions } from '@riqtit/fuselage-hooks';
+import { usePosition } from '@riqtit/fuselage-hooks';
 import type { HTMLAttributes, ReactNode, RefAttributes, RefObject } from 'react';
 
 import { DropdownDesktop } from './DropdownDesktop';

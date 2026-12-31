@@ -1,5 +1,5 @@
-import { FieldLabel as FieldLabelComponent } from '@rocket.chat/fuselage';
-import { useMergedRefs } from '@rocket.chat/fuselage-hooks';
+import { FieldLabel as FieldLabelComponent } from '@riqtit/fuselage';
+import { useMergedRefs } from '@riqtit/fuselage-hooks';
 import type { ComponentProps } from 'react';
 
 import { useFieldLabel } from '../FieldContext';

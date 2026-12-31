@@ -1,6 +1,6 @@
-import type { SearchFilterSuggestion } from '@rocket.chat/ai-search';
-import { Icon } from '@rocket.chat/fuselage';
-import { useUserRoom } from '@rocket.chat/ui-contexts';
+import type { SearchFilterSuggestion } from '@riqtit/ai-search';
+import { Icon } from '@riqtit/fuselage';
+import { useUserRoom } from '@riqtit/ui-contexts';
 import type { ReactElement } from 'react';
 
 import { RoomIcon } from '../../components/RoomIcon';

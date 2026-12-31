@@ -1,8 +1,8 @@
-import type { IRoom, RoomAdminFieldsType } from '@rocket.chat/core-typings';
-import { isRoomFederated } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { GenericModal } from '@rocket.chat/ui-client';
-import { useSetModal, useToastMessageDispatch, useRouter, usePermission, useEndpoint } from '@rocket.chat/ui-contexts';
+import type { IRoom, RoomAdminFieldsType } from '@riqtit/core-typings';
+import { isRoomFederated } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { GenericModal } from '@riqtit/ui-client';
+import { useSetModal, useToastMessageDispatch, useRouter, usePermission, useEndpoint } from '@riqtit/ui-contexts';
 import { useMutation } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 

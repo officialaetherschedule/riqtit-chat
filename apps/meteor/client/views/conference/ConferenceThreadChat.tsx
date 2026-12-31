@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import { ConferenceErrorState } from '@rocket.chat/ui-conference';
+import { Box } from '@riqtit/fuselage';
+import { ConferenceErrorState } from '@riqtit/ui-conference';
 import { useEffect } from 'react';
 
 import ThreadChat from '../room/contextualBar/Threads/components/ThreadChat';

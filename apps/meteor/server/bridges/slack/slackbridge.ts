@@ -5,24 +5,24 @@
 // @ts-nocheck
 import { debounce } from 'lodash';
 
-import RocketAdapter from './RocketAdapter';
+import RiqtitAdapter from './RiqtitAdapter';
 import SlackAdapter from './SlackAdapter';
 import { classLogger, connLogger } from './logger';
 import { settings } from '../../settings';
 
 /**
- * SlackBridge interfaces between this Rocket installation and a remote Slack installation.
+ * SlackBridge interfaces between this Riqtit installation and a remote Slack installation.
  */
 class SlackBridgeClass {
 	constructor() {
 		this.isEnabled = false;
 		this.isLegacyRTM = true;
 		this.slackAdapters = [];
-		this.rocket = new RocketAdapter(this);
-		this.reactionsMap = new Map(); // Sync object between rocket and slack
+		this.riqtit = new RiqtitAdapter(this);
+		this.reactionsMap = new Map(); // Sync object between riqtit and slack
 
 		this.connected = false;
-		this.rocket.clearSlackAdapters();
+		this.riqtit.clearSlackAdapters();
 
 		// Settings that we cache versus looking up at runtime
 		this.apiTokens = false;
@@ -39,15 +39,15 @@ class SlackBridgeClass {
 	connect() {
 		if (this.connected === false) {
 			this.slackAdapters = [];
-			this.rocket.clearSlackAdapters();
+			this.riqtit.clearSlackAdapters();
 
 			if (this.isLegacyRTM) {
 				const tokenList = this.apiTokens.split('\n');
 
 				tokenList.forEach((apiToken) => {
 					const slack = new SlackAdapter(this);
-					slack.setRocket(this.rocket);
-					this.rocket.addSlack(slack);
+					slack.setRiqtit(this.riqtit);
+					this.riqtit.addSlack(slack);
 					this.slackAdapters.push(slack);
 
 					slack.connect({ apiToken }).catch((err) => connLogger.error({ msg: 'error connecting to slack', err }));
@@ -71,8 +71,8 @@ class SlackBridgeClass {
 
 				appCredentials.forEach((appCredential) => {
 					const slack = new SlackAdapter(this);
-					slack.setRocket(this.rocket);
-					this.rocket.addSlack(slack);
+					slack.setRiqtit(this.riqtit);
+					this.riqtit.addSlack(slack);
 					this.slackAdapters.push(slack);
 
 					slack.connect({ appCredential }).catch((err) => connLogger.error({ msg: 'error connecting to slack', err }));
@@ -80,7 +80,7 @@ class SlackBridgeClass {
 			}
 
 			if (settings.get('SlackBridge_Out_Enabled')) {
-				this.rocket.connect();
+				this.riqtit.connect();
 			}
 
 			this.connected = true;
@@ -107,7 +107,7 @@ class SlackBridgeClass {
 	async disconnect() {
 		try {
 			if (this.connected === true) {
-				await this.rocket.disconnect();
+				await this.riqtit.disconnect();
 				await Promise.all(this.slackAdapters.map((slack) => slack.disconnect()));
 				this.slackAdapters = [];
 				this.connected = false;

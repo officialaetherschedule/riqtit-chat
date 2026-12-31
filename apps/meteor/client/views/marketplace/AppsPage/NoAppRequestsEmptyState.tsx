@@ -1,4 +1,4 @@
-import { States, StatesIcon, StatesSubtitle, StatesTitle, Stack } from '@rocket.chat/fuselage';
+import { States, StatesIcon, StatesSubtitle, StatesTitle, Stack } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 const NoAppRequestsEmptyState = () => {

@@ -1,4 +1,4 @@
-import { useHasLicenseModule } from '@rocket.chat/ui-client';
+import { useHasLicenseModule } from '@riqtit/ui-client';
 
 import AutoCompleteAgent from '../components/AutoCompleteAgent';
 

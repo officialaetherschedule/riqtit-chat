@@ -1,6 +1,6 @@
-import { NavBarGroup, NavBarItem } from '@rocket.chat/fuselage';
-import { useRouter } from '@rocket.chat/ui-contexts';
-import { useMediaCallAction } from '@rocket.chat/ui-voip';
+import { NavBarGroup, NavBarItem } from '@riqtit/fuselage';
+import { useRouter } from '@riqtit/ui-contexts';
+import { useMediaCallAction } from '@riqtit/ui-voip';
 import { useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 

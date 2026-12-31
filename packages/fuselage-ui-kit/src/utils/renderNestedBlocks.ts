@@ -1,4 +1,4 @@
-import type * as UiKit from '@rocket.chat/ui-kit';
+import type * as UiKit from '@riqtit/ui-kit';
 import type { ReactElement } from 'react';
 
 type Holder = { appId?: string; blockId?: string };

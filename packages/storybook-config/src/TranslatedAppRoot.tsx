@@ -3,7 +3,7 @@ import { use, useLayoutEffect, useMemo } from 'react';
 
 import { FALLBACK_LANGUAGE, isRightToLeft, loadTranslations } from './language.js';
 
-/** The part of the mocked app root builder from `@rocket.chat/mock-providers` that the decorator drives. */
+/** The part of the mocked app root builder from `@riqtit/mock-providers` that the decorator drives. */
 export type AppRootBuilder<TBuilder> = {
 	withTranslations(language: string, namespace: string, resources: Record<string, string>): TBuilder;
 	withDefaultLanguage(language: string): TBuilder;
@@ -17,7 +17,7 @@ type TranslatedAppRootProps<TBuilder extends AppRootBuilder<TBuilder>> = {
 	children: ReactNode;
 };
 
-/** Mounts a mocked app root speaking a language with Rocket.Chat's real translations, then the caller's customizations. */
+/** Mounts a mocked app root speaking a language with Riqtit's real translations, then the caller's customizations. */
 const TranslatedAppRoot = <TBuilder extends AppRootBuilder<TBuilder>>({
 	createRoot,
 	customize,

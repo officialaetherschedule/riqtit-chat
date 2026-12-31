@@ -1,5 +1,5 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { Callout } from '@rocket.chat/fuselage';
+import type { IRoom } from '@riqtit/core-typings';
+import { Callout } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 import { usePruneWarningMessage } from '../../hooks/usePruneWarningMessage';

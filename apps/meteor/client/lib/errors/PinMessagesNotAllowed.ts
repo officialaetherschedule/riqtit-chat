@@ -1,6 +1,6 @@
-import { RocketChatError } from './RocketChatError';
+import { RiqtitError } from './RiqtitError';
 
-export class PinMessagesNotAllowed extends RocketChatError<'error-pinning-message'> {
+export class PinMessagesNotAllowed extends RiqtitError<'error-pinning-message'> {
 	constructor(message = 'Pinning messages is not allowed', details?: unknown) {
 		super('error-pinning-message', message, details);
 	}

@@ -1,6 +1,6 @@
-import type { ITeam } from '@rocket.chat/core-typings';
-import { TeamType } from '@rocket.chat/core-typings';
-import { useUserId } from '@rocket.chat/ui-contexts';
+import type { ITeam } from '@riqtit/core-typings';
+import { TeamType } from '@riqtit/core-typings';
+import { useUserId } from '@riqtit/ui-contexts';
 
 import { useTeamInfoQuery } from '../../../../hooks/useTeamInfoQuery';
 import { isForbiddenError } from '../../../../lib/utils/isForbiddenError';

@@ -5,8 +5,8 @@ import { axe } from 'jest-axe';
 
 import RoomMembersItem from './RoomMembersItem';
 
-jest.mock('@rocket.chat/ui-avatar', () => ({
-	...jest.requireActual('@rocket.chat/ui-avatar'),
+jest.mock('@riqtit/ui-avatar', () => ({
+	...jest.requireActual('@riqtit/ui-avatar'),
 	UserAvatar: () => null,
 }));
 

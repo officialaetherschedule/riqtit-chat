@@ -1,4 +1,4 @@
-import { useConnectionStatus, useEndpoint, useStream } from '@rocket.chat/ui-contexts';
+import { useConnectionStatus, useEndpoint, useStream } from '@riqtit/ui-contexts';
 import { act, render } from '@testing-library/react';
 
 import ConnectionStatusProvider from './ConnectionStatusProvider';
@@ -6,7 +6,7 @@ import ServerProvider from './ServerProvider';
 import { getDdpSdk } from '../lib/sdk/ddpSdk';
 import { type ConnectionStatus, getConnectionStatus } from '../meteor/connection';
 
-jest.mock('../../rocketchat.info', () => ({ Info: {} }));
+jest.mock('../../riqtit.info', () => ({ Info: {} }));
 
 jest.mock('../meteor/connection', () => ({
 	getConnectionStatus: jest.fn(() => ({ status: 'connected', connected: true, retryCount: 0 })),

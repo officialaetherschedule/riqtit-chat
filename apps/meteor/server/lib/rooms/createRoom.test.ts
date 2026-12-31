@@ -1,8 +1,8 @@
 import { beforeEach, describe, it } from 'node:test';
 
-import { AppsEngineException } from '@rocket.chat/apps-engine/definition/exceptions';
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { mockModel } from '@rocket.chat/models/testing';
+import { AppsEngineException } from '@riqtit/apps-engine/definition/exceptions';
+import { ClientSafeError } from '@riqtit/core-services';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import p from 'proxyquire';
 import sinon from 'sinon';
@@ -46,8 +46,8 @@ const AppEvents = {
 };
 
 const { createRoom } = p.noCallThru().load('./createRoom.ts', {
-	'@rocket.chat/apps': { Apps: { self: { triggerEvent: selfTriggerEvent }, triggerEvent: appsTriggerEvent }, AppEvents },
-	'@rocket.chat/core-services': { FederationMatrix, Message, Room, Team, ClientSafeError, XMPPServer },
+	'@riqtit/apps': { Apps: { self: { triggerEvent: selfTriggerEvent }, triggerEvent: appsTriggerEvent }, AppEvents },
+	'@riqtit/core-services': { FederationMatrix, Message, Room, Team, ClientSafeError, XMPPServer },
 	'./createDirectRoom': { createDirectRoom },
 	'./filterUsersAllowedInRoom': { filterUsersAllowedInRoom },
 	'../callbacks': { callbacks },
@@ -238,7 +238,7 @@ describe('createRoom', () => {
 			const error = await createRoom('c', 'general', owner, []).catch((e: unknown) => e);
 
 			expect(error).to.be.instanceOf(ClientSafeError);
-			expect(error).to.include({ error: 'error-app-prevented', reason: 'A Rocket.Chat App prevented the room creation.' });
+			expect(error).to.include({ error: 'error-app-prevented', reason: 'A Riqtit App prevented the room creation.' });
 			expect(appsTriggerEvent.called).to.be.false;
 			expect(beforeCreateRoomCallback.run.called).to.be.false;
 			expect(Rooms.createWithFullRoomData.called).to.be.false;

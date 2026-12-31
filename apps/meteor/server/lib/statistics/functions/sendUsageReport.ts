@@ -1,11 +1,11 @@
-import type { IStats } from '@rocket.chat/core-typings';
+import type { IStats } from '@riqtit/core-typings';
 import { License } from '../../../ee-stubs/license';
-import type { Logger } from '@rocket.chat/logger';
-import { Statistics } from '@rocket.chat/models';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
-import { tracerSpan } from '@rocket.chat/tracing';
+import type { Logger } from '@riqtit/logger';
+import { Statistics } from '@riqtit/models';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
+import { tracerSpan } from '@riqtit/tracing';
 
-import { Info } from '../../../../rocketchat.info';
+import { Info } from '../../../../riqtit.info';
 import { shouldReportStatistics } from '../../../cron/usageReport';
 import { getWorkspaceAccessToken } from '../../cloud';
 import { getWorkspaceURL } from '../../utils/getURL';
@@ -16,7 +16,7 @@ async function sendStats(logger: Logger, cronStatistics: IStats): Promise<string
 		const token = await getWorkspaceAccessToken();
 		const headers = { ...(token && { Authorization: `Bearer ${token}` }) };
 
-		const response = await fetch('https://collector.rocket.chat/', {
+		const response = await fetch('https://collector.riqtit/', {
 			method: 'POST',
 			body: {
 				...cronStatistics,

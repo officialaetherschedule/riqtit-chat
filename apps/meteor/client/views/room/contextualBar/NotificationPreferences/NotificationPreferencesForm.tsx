@@ -1,5 +1,5 @@
-import type { SelectOption } from '@rocket.chat/fuselage';
-import { FieldGroup, IconButton } from '@rocket.chat/fuselage';
+import type { SelectOption } from '@riqtit/fuselage';
+import { FieldGroup, IconButton } from '@riqtit/fuselage';
 import { useFormContext, Controller } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 

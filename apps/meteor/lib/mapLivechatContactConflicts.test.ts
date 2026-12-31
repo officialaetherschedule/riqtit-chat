@@ -1,6 +1,6 @@
 import { describe, it } from 'node:test';
 
-import type { Serialized, ILivechatContact } from '@rocket.chat/core-typings';
+import type { Serialized, ILivechatContact } from '@riqtit/core-typings';
 import { expect } from 'chai';
 
 import { mapLivechatContactConflicts } from './mapLivechatContactConflicts';

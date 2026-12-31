@@ -1,6 +1,6 @@
-import { usePrefersReducedData } from '@rocket.chat/fuselage-hooks';
-import type { AttachmentContextValue } from '@rocket.chat/ui-contexts';
-import { AttachmentContext, useLayout, useUserPreference } from '@rocket.chat/ui-contexts';
+import { usePrefersReducedData } from '@riqtit/fuselage-hooks';
+import type { AttachmentContextValue } from '@riqtit/ui-contexts';
+import { AttachmentContext, useLayout, useUserPreference } from '@riqtit/ui-contexts';
 import type { ReactNode } from 'react';
 import { useMemo } from 'react';
 

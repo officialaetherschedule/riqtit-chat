@@ -1,7 +1,7 @@
-import type { IOutboundProvider, Serialized } from '@rocket.chat/core-typings';
-import type { OperationResult } from '@rocket.chat/rest-typings';
-import { useHasLicenseModule } from '@rocket.chat/ui-client';
-import { useEndpoint, usePermission } from '@rocket.chat/ui-contexts';
+import type { IOutboundProvider, Serialized } from '@riqtit/core-typings';
+import type { OperationResult } from '@riqtit/rest-typings';
+import { useHasLicenseModule } from '@riqtit/ui-client';
+import { useEndpoint, usePermission } from '@riqtit/ui-contexts';
 import type { UseQueryOptions } from '@tanstack/react-query';
 import { useQuery } from '@tanstack/react-query';
 

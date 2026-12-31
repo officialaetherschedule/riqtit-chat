@@ -1,6 +1,6 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 
-export interface ILivechatDepartment extends IRocketChatRecord {
+export interface ILivechatDepartment extends IRiqtitRecord {
 	name: string;
 	enabled: boolean;
 	description?: string;

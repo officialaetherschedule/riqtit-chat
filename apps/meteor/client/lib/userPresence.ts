@@ -1,7 +1,7 @@
 /* oxlint-disable react-hooks/rules-of-hooks */
-import type { IUser } from '@rocket.chat/core-typings';
-import { UserStatus } from '@rocket.chat/core-typings';
-import { useConnectionStatus, useIsLoggingIn, useMethod, useUser, useUserPreference } from '@rocket.chat/ui-contexts';
+import type { IUser } from '@riqtit/core-typings';
+import { UserStatus } from '@riqtit/core-typings';
+import { useConnectionStatus, useIsLoggingIn, useMethod, useUser, useUserPreference } from '@riqtit/ui-contexts';
 import { useEffect, useState } from 'react';
 
 import { withDebouncing } from '../../lib/utils/highOrderFunctions';
@@ -130,9 +130,9 @@ export class UserPresence {
 		const isLoggingIn = useIsLoggingIn();
 		const enableAutoAway = useUserPreference<boolean>('enableAutoAway');
 		const idleTimeLimit = useUserPreference<number>('idleTimeLimit') ?? 300;
-		const { RocketChatDesktop } = window;
+		const { RiqtitDesktop } = window;
 		// The desktop app detects idleness itself; when it cannot, the browser's own detection takes over.
-		const [desktopDetectsIdle, setDesktopDetectsIdle] = useState(() => Boolean(RocketChatDesktop));
+		const [desktopDetectsIdle, setDesktopDetectsIdle] = useState(() => Boolean(RiqtitDesktop));
 
 		const awayTime = enableAutoAway && !desktopDetectsIdle ? idleTimeLimit * 1000 : undefined;
 
@@ -144,7 +144,7 @@ export class UserPresence {
 		this.storeUser = Users.use((state) => state.store);
 
 		useEffect(() => {
-			if (!RocketChatDesktop) return;
+			if (!RiqtitDesktop) return;
 
 			const registered =
 				callDesktopBridge((desktop) => {
@@ -175,7 +175,7 @@ export class UserPresence {
 					}),
 				);
 			};
-		}, [RocketChatDesktop, enableAutoAway, idleTimeLimit]);
+		}, [RiqtitDesktop, enableAutoAway, idleTimeLimit]);
 
 		useEffect(() => {
 			if (desktopDetectsIdle) return;

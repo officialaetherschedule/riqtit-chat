@@ -1,4 +1,4 @@
-import { useRouteParameter, useRoomToolbox } from '@rocket.chat/ui-contexts';
+import { useRouteParameter, useRoomToolbox } from '@riqtit/ui-contexts';
 import { useCallback, useSyncExternalStore } from 'react';
 
 import { useUiKitActionManager } from '../../../hooks/uikit/useUiKitActionManager';

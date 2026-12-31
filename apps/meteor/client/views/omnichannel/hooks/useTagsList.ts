@@ -1,5 +1,5 @@
-import type { ILivechatTag, Serialized } from '@rocket.chat/core-typings';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import type { ILivechatTag, Serialized } from '@riqtit/core-typings';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useInfiniteQuery } from '@tanstack/react-query';
 
 type TagsListOptions = {

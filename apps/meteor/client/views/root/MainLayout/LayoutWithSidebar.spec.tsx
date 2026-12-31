@@ -1,11 +1,11 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { useCurrentRoutePath, useRouter } from '@rocket.chat/ui-contexts';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { useCurrentRoutePath, useRouter } from '@riqtit/ui-contexts';
 import { render, screen } from '@testing-library/react';
 
 import LayoutWithSidebar from './LayoutWithSidebar';
 
-jest.mock('@rocket.chat/ui-contexts', () => ({
-	...jest.requireActual('@rocket.chat/ui-contexts'),
+jest.mock('@riqtit/ui-contexts', () => ({
+	...jest.requireActual('@riqtit/ui-contexts'),
 	useCurrentRoutePath: jest.fn(),
 	useRouter: jest.fn(),
 }));

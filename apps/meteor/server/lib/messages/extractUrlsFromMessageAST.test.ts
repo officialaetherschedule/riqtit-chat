@@ -15,12 +15,12 @@ describe('extractUrlsFromMessageAST', () => {
 						value: {
 							src: {
 								type: 'PLAIN_TEXT',
-								value: 'https://rocket.chat',
+								value: 'https://github.com/officialaetherschedule/riqtit-chat',
 							},
 							label: [
 								{
 									type: 'PLAIN_TEXT',
-									value: 'rocket.chat',
+									value: 'riqtit',
 								},
 							],
 						},
@@ -30,7 +30,7 @@ describe('extractUrlsFromMessageAST', () => {
 		];
 
 		const urls = extractUrlsFromMessageAST(md as any);
-		expect(urls).to.deep.equal(['https://rocket.chat']);
+		expect(urls).to.deep.equal(['https://github.com/officialaetherschedule/riqtit-chat']);
 	});
 
 	// TODO: this spec was never wired to a test runner; these two expectations predate the
@@ -45,12 +45,12 @@ describe('extractUrlsFromMessageAST', () => {
 						value: {
 							src: {
 								type: 'PLAIN_TEXT',
-								value: '//github.com/RocketChat/Rocket.Chat',
+								value: '//github.com/officialaetherschedule/riqtit-chat',
 							},
 							label: [
 								{
 									type: 'PLAIN_TEXT',
-									value: 'github.com/RocketChat/Rocket.Chat',
+									value: 'github.com/officialaetherschedule/riqtit-chat',
 								},
 							],
 						},
@@ -60,7 +60,7 @@ describe('extractUrlsFromMessageAST', () => {
 		];
 
 		const urls = extractUrlsFromMessageAST(md as any);
-		expect(urls).to.deep.equal(['https://github.com/RocketChat/Rocket.Chat']);
+		expect(urls).to.deep.equal(['https://github.com/officialaetherschedule/riqtit-chat']);
 	});
 
 	it.skip('should handle multiple links', () => {
@@ -73,12 +73,12 @@ describe('extractUrlsFromMessageAST', () => {
 						value: {
 							src: {
 								type: 'PLAIN_TEXT',
-								value: 'https://rocket.chat',
+								value: 'https://github.com/officialaetherschedule/riqtit-chat',
 							},
 							label: [
 								{
 									type: 'PLAIN_TEXT',
-									value: 'rocket.chat',
+									value: 'riqtit',
 								},
 							],
 						},
@@ -92,12 +92,12 @@ describe('extractUrlsFromMessageAST', () => {
 						value: {
 							src: {
 								type: 'PLAIN_TEXT',
-								value: '//github.com/RocketChat',
+								value: '//github.com/Riqtit',
 							},
 							label: [
 								{
 									type: 'PLAIN_TEXT',
-									value: 'github.com/RocketChat',
+									value: 'github.com/Riqtit',
 								},
 							],
 						},
@@ -107,7 +107,7 @@ describe('extractUrlsFromMessageAST', () => {
 		];
 
 		const urls = extractUrlsFromMessageAST(md as any);
-		expect(urls).to.deep.equal(['https://rocket.chat', 'https://github.com/RocketChat']);
+		expect(urls).to.deep.equal(['https://github.com/officialaetherschedule/riqtit-chat', 'https://github.com/Riqtit']);
 	});
 
 	it('should return empty array for undefined or non-array input', () => {

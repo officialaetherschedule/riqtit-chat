@@ -1,9 +1,9 @@
 {
-	"name": "@rocket.chat/api-client",
+	"name": "@riqtit/api-client",
 	"version": "0.2.57",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/RocketChat/Rocket.Chat.git",
+		"url": "git+https://github.com/officialaetherschedule/riqtit-chat.git",
 		"directory": "packages/api-client"
 	},
 	"license": "MIT",
@@ -21,16 +21,16 @@
 		"testunit": "jest"
 	},
 	"dependencies": {
-		"@rocket.chat/core-typings": "workspace:^",
-		"@rocket.chat/rest-typings": "workspace:^",
+		"@riqtit/core-typings": "workspace:^",
+		"@riqtit/rest-typings": "workspace:^",
 		"filter-obj": "^3.0.0",
 		"query-string": "^7.1.3",
 		"split-on-first": "^3.0.0",
 		"strict-uri-encode": "^2.0.0"
 	},
 	"devDependencies": {
-		"@rocket.chat/jest-presets": "workspace:~",
-		"@rocket.chat/tsconfig": "workspace:*",
+		"@riqtit/jest-presets": "workspace:~",
+		"@riqtit/tsconfig": "workspace:*",
 		"@types/strict-uri-encode": "^2.0.2",
 		"jest": "~30.5.2",
 		"jest-fetch-mock": "~4.2.0",

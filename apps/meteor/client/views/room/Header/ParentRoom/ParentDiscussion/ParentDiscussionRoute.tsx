@@ -1,5 +1,5 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { useUserSubscription } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import { useUserSubscription } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 
 import ParentDiscussion from './ParentDiscussion';

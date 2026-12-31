@@ -1,5 +1,5 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { GenericModal } from '@rocket.chat/ui-client';
+import type { IMessage } from '@riqtit/core-typings';
+import { GenericModal } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import Reactions from './Reactions';

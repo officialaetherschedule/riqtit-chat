@@ -4,8 +4,8 @@ import type {
 	ILivechatContactChannel,
 	ILivechatContactVisitorAssociation,
 	ILivechatVisitor,
-	RocketChatRecordDeleted,
-} from '@rocket.chat/core-typings';
+	RiqtitRecordDeleted,
+} from '@riqtit/core-typings';
 import type {
 	FindPaginated,
 	ILivechatContactsModel,
@@ -13,8 +13,8 @@ import type {
 	Updater,
 	DocumentWithProjection,
 	FindOptionsWithProjection,
-} from '@rocket.chat/model-typings';
-import { escapeRegExp } from '@rocket.chat/tools';
+} from '@riqtit/model-typings';
+import { escapeRegExp } from '@riqtit/tools';
 import type {
 	Document,
 	Collection,
@@ -34,7 +34,7 @@ import { BaseRaw } from './BaseRaw';
 import { readSecondaryPreferred } from '../readSecondaryPreferred';
 
 export class LivechatContactsRaw extends BaseRaw<ILivechatContact> implements ILivechatContactsModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<ILivechatContact>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<ILivechatContact>>) {
 		super(db, 'livechat_contact', trash);
 	}
 

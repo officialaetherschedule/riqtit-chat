@@ -1,10 +1,10 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { isE2EEMessage } from '@rocket.chat/core-typings';
-import { useSafely } from '@rocket.chat/fuselage-hooks';
+import type { IMessage } from '@riqtit/core-typings';
+import { isE2EEMessage } from '@riqtit/core-typings';
+import { useSafely } from '@riqtit/fuselage-hooks';
 import { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { e2e } from '../../../../../lib/e2ee/rocketchat.e2e';
+import { e2e } from '../../../../../lib/e2ee/riqtit.e2e';
 
 export const useDecryptedMessage = (message: IMessage): string => {
 	const { t } = useTranslation();

@@ -1,4 +1,4 @@
-import { TableHead } from '@rocket.chat/fuselage';
+import { TableHead } from '@riqtit/fuselage';
 import type { ComponentPropsWithoutRef } from 'react';
 
 import { GenericTableRow } from './GenericTableRow';

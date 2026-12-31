@@ -1,8 +1,8 @@
-import type { IRole, IUser, Serialized } from '@rocket.chat/core-typings';
-import { Pagination, type TableColumnWidth } from '@rocket.chat/fuselage';
-import { useStableCallback, useBreakpoints } from '@rocket.chat/fuselage-hooks';
-import type { DefaultUserInfo } from '@rocket.chat/rest-typings';
-import type { usePagination, useSort } from '@rocket.chat/ui-client';
+import type { IRole, IUser, Serialized } from '@riqtit/core-typings';
+import { Pagination, type TableColumnWidth } from '@riqtit/fuselage';
+import { useStableCallback, useBreakpoints } from '@riqtit/fuselage-hooks';
+import type { DefaultUserInfo } from '@riqtit/rest-typings';
+import type { usePagination, useSort } from '@riqtit/ui-client';
 import {
 	GenericTable,
 	GenericTableHeader,
@@ -10,8 +10,8 @@ import {
 	GenericTableBody,
 	GenericTableLoadingTable,
 	GenericNoResults,
-} from '@rocket.chat/ui-client';
-import { useRouter } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useRouter } from '@riqtit/ui-contexts';
 import type { Dispatch, SetStateAction, MouseEvent, KeyboardEvent } from 'react';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';

@@ -1,6 +1,6 @@
-import type { IOmnichannelCannedResponse, ILivechatDepartment } from '@rocket.chat/core-typings';
-import { useDebouncedValue, useLocalStorage, useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useSetModal, useRouter, useRoomToolbox } from '@rocket.chat/ui-contexts';
+import type { IOmnichannelCannedResponse, ILivechatDepartment } from '@riqtit/core-typings';
+import { useDebouncedValue, useLocalStorage, useStableCallback } from '@riqtit/fuselage-hooks';
+import { useSetModal, useRouter, useRoomToolbox } from '@riqtit/ui-contexts';
 import type { ChangeEvent, MouseEvent } from 'react';
 import { memo, useCallback, useState } from 'react';
 

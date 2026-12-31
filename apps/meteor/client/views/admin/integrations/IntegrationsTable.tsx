@@ -1,6 +1,6 @@
-import { Pagination, States, StatesActions, StatesAction, StatesIcon, StatesTitle } from '@rocket.chat/fuselage';
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
-import { escapeRegExp } from '@rocket.chat/tools';
+import { Pagination, States, StatesActions, StatesAction, StatesIcon, StatesTitle } from '@riqtit/fuselage';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
+import { escapeRegExp } from '@riqtit/tools';
 import {
 	GenericTable,
 	GenericTableBody,
@@ -11,8 +11,8 @@ import {
 	usePagination,
 	useSort,
 	GenericNoResults,
-} from '@rocket.chat/ui-client';
-import { useEndpoint, useRoute, useLayout } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useEndpoint, useRoute, useLayout } from '@riqtit/ui-contexts';
 import { useMemo, useCallback, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 

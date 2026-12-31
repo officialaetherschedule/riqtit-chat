@@ -1,5 +1,5 @@
-import type { IUserStatus } from '@rocket.chat/core-typings';
-import { GenericTableRow, GenericTableCell } from '@rocket.chat/ui-client';
+import type { IUserStatus } from '@riqtit/core-typings';
+import { GenericTableRow, GenericTableCell } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import MarkdownText from '../../../../components/MarkdownText';

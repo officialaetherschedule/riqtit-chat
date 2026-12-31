@@ -1,7 +1,7 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import '@rocket.chat/icons/dist/rocketchat.css';
-import '@rocket.chat/fuselage/dist/fuselage.css';
+import '@riqtit/icons/dist/riqtit.css';
+import '@riqtit/fuselage/dist/fuselage.css';
 
 import App from './App';
 import PersistStore from './Components/PersistStore/PersistStore';

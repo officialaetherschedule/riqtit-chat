@@ -1,8 +1,8 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box, MessageBody, MessageContainer } from '@rocket.chat/fuselage';
-import colors from '@rocket.chat/fuselage-tokens/dist/colors.json';
-import type { Options } from '@rocket.chat/message-parser';
-import { parse } from '@rocket.chat/message-parser';
+import { css } from '@riqtit/css-in-js';
+import { Box, MessageBody, MessageContainer } from '@riqtit/fuselage';
+import colors from '@riqtit/fuselage-tokens/dist/colors.json';
+import type { Options } from '@riqtit/message-parser';
+import { parse } from '@riqtit/message-parser';
 import type { Meta, StoryObj } from '@storybook/react';
 import outdent from 'outdent';
 import { Suspense } from 'react';
@@ -271,7 +271,7 @@ export const Table: StoryObj<typeof Markup> = {
 		| :--- | :----: | ----: |
 		| Alice | **done** | 9.5 |
 		| Bob | :smile: | 7 |
-		| Carol | [profile](https://rocket.chat) | 12 |
+		| Carol | [profile](https://github.com/officialaetherschedule/riqtit-chat) | 12 |
 	`),
 	},
 };

@@ -1,5 +1,5 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { makeFunction } from '@rocket.chat/patch-injection';
+import type { IRoom } from '@riqtit/core-typings';
+import { makeFunction } from '@riqtit/patch-injection';
 
 export const beforeSendMessageToRoom = makeFunction(async (_room: IRoom) => {
 	// no op on CE

@@ -1,8 +1,8 @@
-import { UserStatus as Status } from '@rocket.chat/core-typings';
-import { Box, Text } from '@rocket.chat/fuselage';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { GenericMenu, GenericTableRow, GenericTableCell } from '@rocket.chat/ui-client';
+import { UserStatus as Status } from '@riqtit/core-typings';
+import { Box, Text } from '@riqtit/fuselage';
+import { UserAvatar } from '@riqtit/ui-avatar';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { GenericMenu, GenericTableRow, GenericTableCell } from '@riqtit/ui-client';
 import type { KeyboardEvent, SyntheticEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 

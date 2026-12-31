@@ -1,8 +1,8 @@
-import { Calendar } from '@rocket.chat/core-services';
-import type { CalendarBatchResult } from '@rocket.chat/core-services';
-import type { ICalendarEvent, IUser } from '@rocket.chat/core-typings';
-import type { InsertionModel } from '@rocket.chat/model-typings';
-import { ExchangeCalendarSyncState } from '@rocket.chat/models';
+import { Calendar } from '@riqtit/core-services';
+import type { CalendarBatchResult } from '@riqtit/core-services';
+import type { ICalendarEvent, IUser } from '@riqtit/core-typings';
+import type { InsertionModel } from '@riqtit/model-typings';
+import { ExchangeCalendarSyncState } from '@riqtit/models';
 
 import type { IExchangeProvider } from '../../definition/IExchangeProvider';
 import type { DateRange, ExchangeEventUpsert } from '../../definition/types';

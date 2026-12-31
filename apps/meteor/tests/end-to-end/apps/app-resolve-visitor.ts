@@ -1,6 +1,6 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { App, ILivechatVisitor } from '@rocket.chat/core-typings';
+import type { App, ILivechatVisitor } from '@riqtit/core-typings';
 import { expect } from 'chai';
 import { MongoClient } from 'mongodb';
 
@@ -187,7 +187,7 @@ import { IS_EE, URL_MONGODB } from '../../e2e/config/constants';
 			try {
 				await connection
 					.db()
-					.collection<ILivechatVisitor>('rocketchat_livechat_visitor')
+					.collection<ILivechatVisitor>('riqtit_livechat_visitor')
 					.updateOne({ _id: visitorId }, { $push: { externalIds: externalId } });
 			} finally {
 				await connection.close();

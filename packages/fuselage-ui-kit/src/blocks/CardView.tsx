@@ -1,5 +1,5 @@
-import { Box, Card, CardBody, CardControls, CardHeader, CardTitle } from '@rocket.chat/fuselage';
-import * as UiKit from '@rocket.chat/ui-kit';
+import { Box, Card, CardBody, CardControls, CardHeader, CardTitle } from '@riqtit/fuselage';
+import * as UiKit from '@riqtit/ui-kit';
 
 import type { BlockProps } from '../utils/BlockProps';
 import { isTextObject } from '../utils/isTextObject';

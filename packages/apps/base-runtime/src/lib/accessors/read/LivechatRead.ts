@@ -1,8 +1,8 @@
-import type { ILivechatRead } from '@rocket.chat/apps-engine/definition/accessors/ILivechatRead';
-import type { IDepartment } from '@rocket.chat/apps-engine/definition/livechat';
-import type { ILivechatRoom } from '@rocket.chat/apps-engine/definition/livechat/ILivechatRoom';
-import type { IVisitor } from '@rocket.chat/apps-engine/definition/livechat/IVisitor';
-import type { IMessage } from '@rocket.chat/apps-engine/definition/messages';
+import type { ILivechatRead } from '@riqtit/apps-engine/definition/accessors/ILivechatRead';
+import type { IDepartment } from '@riqtit/apps-engine/definition/livechat';
+import type { ILivechatRoom } from '@riqtit/apps-engine/definition/livechat/ILivechatRoom';
+import type { IVisitor } from '@riqtit/apps-engine/definition/livechat/IVisitor';
+import type { IMessage } from '@riqtit/apps-engine/definition/messages';
 
 import { bridgeCall } from '../../bridges/bridgeCall';
 import type * as Messenger from '../../messenger';

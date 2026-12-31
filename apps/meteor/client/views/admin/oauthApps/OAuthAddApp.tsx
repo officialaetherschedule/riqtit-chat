@@ -10,9 +10,9 @@ import {
 	TextAreaInput,
 	ToggleSwitch,
 	FieldGroup,
-} from '@rocket.chat/fuselage';
-import { ContextualbarScrollableContent } from '@rocket.chat/ui-client';
-import { useToastMessageDispatch, useRoute, useEndpoint } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { ContextualbarScrollableContent } from '@riqtit/ui-client';
+import { useToastMessageDispatch, useRoute, useEndpoint } from '@riqtit/ui-contexts';
 import { useCallback, useId } from 'react';
 import type { SubmitHandler } from 'react-hook-form';
 import { useForm, Controller } from 'react-hook-form';

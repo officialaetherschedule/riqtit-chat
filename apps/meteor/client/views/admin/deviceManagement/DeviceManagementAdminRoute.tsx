@@ -1,5 +1,5 @@
-import { PageSkeleton, useHasLicenseModule } from '@rocket.chat/ui-client';
-import { usePermission, useRouter, useSetModal, useCurrentModal } from '@rocket.chat/ui-contexts';
+import { PageSkeleton, useHasLicenseModule } from '@riqtit/ui-client';
+import { usePermission, useRouter, useSetModal, useCurrentModal } from '@riqtit/ui-contexts';
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 

@@ -1,9 +1,9 @@
-import type { ISettingColor, SettingEditor, SettingValue } from '@rocket.chat/core-typings';
-import { isSettingColor, isSetting, isSettingCode } from '@rocket.chat/core-typings';
-import { Box, Button, ButtonGroup, Tag } from '@rocket.chat/fuselage';
-import { useDebouncedCallback } from '@rocket.chat/fuselage-hooks';
-import { links } from '@rocket.chat/ui-client';
-import { useSettingStructure } from '@rocket.chat/ui-contexts';
+import type { ISettingColor, SettingEditor, SettingValue } from '@riqtit/core-typings';
+import { isSettingColor, isSetting, isSettingCode } from '@riqtit/core-typings';
+import { Box, Button, ButtonGroup, Tag } from '@riqtit/fuselage';
+import { useDebouncedCallback } from '@riqtit/fuselage-hooks';
+import { links } from '@riqtit/ui-client';
+import { useSettingStructure } from '@riqtit/ui-contexts';
 import { useEffect, useMemo, useState, useCallback } from 'react';
 import { Trans, useTranslation } from 'react-i18next';
 

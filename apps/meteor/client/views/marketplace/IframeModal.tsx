@@ -1,4 +1,4 @@
-import { Modal } from '@rocket.chat/fuselage';
+import { Modal } from '@riqtit/fuselage';
 import type { ComponentProps } from 'react';
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';

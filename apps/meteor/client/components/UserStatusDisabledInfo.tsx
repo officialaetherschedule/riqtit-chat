@@ -1,4 +1,4 @@
-import { Box, Icon } from '@rocket.chat/fuselage';
+import { Box, Icon } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 export type UserStatusDisabledInfoProps = { workspace: boolean };

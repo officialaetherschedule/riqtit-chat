@@ -1,6 +1,6 @@
-import { useBreakpoints } from '@rocket.chat/fuselage-hooks';
-import { useFeaturePreview } from '@rocket.chat/ui-client';
-import { LayoutContext, useRouter, useSetting } from '@rocket.chat/ui-contexts';
+import { useBreakpoints } from '@riqtit/fuselage-hooks';
+import { useFeaturePreview } from '@riqtit/ui-client';
+import { LayoutContext, useRouter, useSetting } from '@riqtit/ui-contexts';
 import type { ReactNode } from 'react';
 import { useMemo, useState, useEffect } from 'react';
 

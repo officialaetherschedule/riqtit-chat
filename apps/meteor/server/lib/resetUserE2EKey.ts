@@ -1,5 +1,5 @@
-import { api, ClientSafeError } from '@rocket.chat/core-services';
-import { Subscriptions, Users, Rooms } from '@rocket.chat/models';
+import { api, ClientSafeError } from '@riqtit/core-services';
+import { Subscriptions, Users, Rooms } from '@riqtit/models';
 
 import { i18n } from './i18n';
 import { isUserIdFederated } from './isUserIdFederated';

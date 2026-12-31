@@ -132,7 +132,7 @@ export default defineConfig(({ command }) => ({
 	resolve: {
 		alias: [
 			// Fuselage is compiled from its source, by the Tamagui compiler above.
-			{ find: /^@rocket\.chat\/fuselage$/, replacement: join(fuselageRoot, 'src/index.ts') },
+			{ find: /^@riqtit\.chat\/fuselage$/, replacement: join(fuselageRoot, 'src/index.ts') },
 			{ find: /^react$/, replacement: join(here, 'reactCompat.mjs') },
 			{ find: 'react', replacement: 'preact/compat' },
 			{ find: 'react-dom', replacement: 'preact/compat' },
@@ -156,12 +156,12 @@ export default defineConfig(({ command }) => ({
 		// Linked workspace packages shipping CommonJS, which the dev server only converts to ESM when listed here. The
 		// ones reaching Fuselage ship ESM and stay out, so the Tamagui compiler sees Fuselage in dev too.
 		include: [
-			'@rocket.chat/core-typings',
-			'@rocket.chat/ddp-client',
-			'@rocket.chat/icons',
-			'@rocket.chat/message-types',
-			'@rocket.chat/random',
-			'@rocket.chat/tools',
+			'@riqtit/core-typings',
+			'@riqtit/ddp-client',
+			'@riqtit/icons',
+			'@riqtit/message-types',
+			'@riqtit/random',
+			'@riqtit/tools',
 		],
 	},
 	server: {

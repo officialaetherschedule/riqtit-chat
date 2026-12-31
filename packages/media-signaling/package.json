@@ -1,6 +1,6 @@
 {
-	"name": "@rocket.chat/media-signaling",
-	"description": "Rocket.Chat signaling client for media calls",
+	"name": "@riqtit/media-signaling",
+	"description": "Riqtit signaling client for media calls",
 	"type": "module",
 	"exports": {
 		".": {
@@ -10,14 +10,14 @@
 	},
 	"version": "1.5.0",
 	"license": "MIT",
-	"homepage": "https://github.com/RocketChat/Rocket.Chat/#readme",
+	"homepage": "https://github.com/officialaetherschedule/riqtit-chat/#readme",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/RocketChat/Rocket.Chat.git",
+		"url": "git+https://github.com/officialaetherschedule/riqtit-chat.git",
 		"directory": "packages/media-signaling"
 	},
 	"bugs": {
-		"url": "https://github.com/RocketChat/Rocket.Chat/issues"
+		"url": "https://github.com/officialaetherschedule/riqtit-chat/issues"
 	},
 	"main": "./dist/index.js",
 	"typings": "./dist/index.d.ts",
@@ -35,12 +35,12 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
-		"@rocket.chat/emitter": "workspace:~",
+		"@riqtit/emitter": "workspace:~",
 		"ajv": "^8.20.0"
 	},
 	"devDependencies": {
-		"@rocket.chat/jest-presets": "workspace:~",
-		"@rocket.chat/tsconfig": "workspace:*",
+		"@riqtit/jest-presets": "workspace:~",
+		"@riqtit/tsconfig": "workspace:*",
 		"jest": "~30.5.2",
 		"typescript": "~7.0.2"
 	}

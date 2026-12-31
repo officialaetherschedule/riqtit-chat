@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { type IUser, type RequiredField } from '@rocket.chat/core-typings';
-import { type Logger } from '@rocket.chat/logger';
+import { ClientSafeError } from '@riqtit/core-services';
+import { type IUser, type RequiredField } from '@riqtit/core-typings';
+import { type Logger } from '@riqtit/logger';
 import type { MiddlewareHandler } from 'hono';
 
 import { settings } from '../../../settings';

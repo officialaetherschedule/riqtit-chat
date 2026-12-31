@@ -1,8 +1,8 @@
-import type { IAuditLog } from '@rocket.chat/core-typings';
-import { Box, Text } from '@rocket.chat/fuselage';
-import { useMediaQuery } from '@rocket.chat/fuselage-hooks';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
-import { GenericTableRow, GenericTableCell, useFormatDateAndTime } from '@rocket.chat/ui-client';
+import type { IAuditLog } from '@riqtit/core-typings';
+import { Box, Text } from '@riqtit/fuselage';
+import { useMediaQuery } from '@riqtit/fuselage-hooks';
+import { UserAvatar } from '@riqtit/ui-avatar';
+import { GenericTableRow, GenericTableCell, useFormatDateAndTime } from '@riqtit/ui-client';
 import { memo, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

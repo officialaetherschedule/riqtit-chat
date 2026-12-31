@@ -1,7 +1,7 @@
-import { UserStatus } from '@rocket.chat/core-typings';
-import { Box, Pagination } from '@rocket.chat/fuselage';
-import { useMediaQuery } from '@rocket.chat/fuselage-hooks';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
+import { UserStatus } from '@riqtit/core-typings';
+import { Box, Pagination } from '@riqtit/fuselage';
+import { useMediaQuery } from '@riqtit/fuselage-hooks';
+import { UserAvatar } from '@riqtit/ui-avatar';
 import {
 	GenericTable,
 	GenericTableHeader,
@@ -14,8 +14,8 @@ import {
 	usePagination,
 	useSort,
 	GenericNoResults,
-} from '@rocket.chat/ui-client';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 

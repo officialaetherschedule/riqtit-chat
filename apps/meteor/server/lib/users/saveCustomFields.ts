@@ -1,5 +1,5 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import type { Updater } from '@rocket.chat/models';
+import type { IUser } from '@riqtit/core-typings';
+import type { Updater } from '@riqtit/models';
 import type { ClientSession } from 'mongodb';
 
 import { saveCustomFieldsWithoutValidation } from './saveCustomFieldsWithoutValidation';

@@ -1,7 +1,7 @@
-import { Team } from '@rocket.chat/core-services';
-import type { IUser, AtLeast } from '@rocket.chat/core-typings';
-import { Rooms, Users, Subscriptions } from '@rocket.chat/models';
-import { escapeRegExp, isTruthy } from '@rocket.chat/tools';
+import { Team } from '@riqtit/core-services';
+import type { IUser, AtLeast } from '@riqtit/core-typings';
+import { Rooms, Users, Subscriptions } from '@riqtit/models';
+import { escapeRegExp, isTruthy } from '@riqtit/tools';
 import mem from 'mem';
 import { DDPRateLimiter } from 'meteor/ddp-rate-limiter';
 import type { FindOptions, SortDirection } from 'mongodb';

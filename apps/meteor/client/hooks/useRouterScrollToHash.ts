@@ -1,5 +1,5 @@
-import { usePrefersReducedMotion } from '@rocket.chat/fuselage-hooks';
-import type { RouterContextValue } from '@rocket.chat/ui-contexts';
+import { usePrefersReducedMotion } from '@riqtit/fuselage-hooks';
+import type { RouterContextValue } from '@riqtit/ui-contexts';
 import { useEffect, useRef, useSyncExternalStore } from 'react';
 
 /**

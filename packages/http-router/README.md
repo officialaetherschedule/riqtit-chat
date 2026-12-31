@@ -1,6 +1,6 @@
-# Rocket.Chat HTTP Router
+# Riqtit HTTP Router
 
-This package provides a flexible HTTP routing solution for Rocket.Chat services, built on top of Hono.
+This package provides a flexible HTTP routing solution for Riqtit services, built on top of Hono.
 
 ## Features
 
@@ -15,13 +15,13 @@ This package provides a flexible HTTP routing solution for Rocket.Chat services,
 ## Installation
 
 ```sh
-yarn add @rocket.chat/http-router
+yarn add @riqtit/http-router
 ```
 
 ## Usage
 
 ```typescript
-import { Router, createRootApp, mountRouter } from '@rocket.chat/http-router';
+import { Router, createRootApp, mountRouter } from '@riqtit/http-router';
 
 // Create a new router
 const api = new Router('api');
@@ -111,7 +111,7 @@ A root app answers requests on a Node HTTP server. Mount routers on it, and run 
 
 ```typescript
 import express from 'express';
-import { Router, createNodeServer, createRootApp, mountRouter, nodeHandler } from '@rocket.chat/http-router';
+import { Router, createNodeServer, createRootApp, mountRouter, nodeHandler } from '@riqtit/http-router';
 
 const app = createRootApp();
 const api = new Router('/api');

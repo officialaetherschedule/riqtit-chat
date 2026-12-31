@@ -1,4 +1,4 @@
-import type { IInstanceStatus } from '@rocket.chat/core-typings';
+import type { IInstanceStatus } from '@riqtit/core-typings';
 
 export interface IInstance {
 	address?: string;

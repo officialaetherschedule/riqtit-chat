@@ -1,4 +1,4 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
+import { ClientSafeError } from '@riqtit/core-services';
 import type {
 	IIntegrationHistory,
 	IMessage,
@@ -8,10 +8,10 @@ import type {
 	IRoom,
 	RequiredField,
 	AtLeast,
-} from '@rocket.chat/core-typings';
-import { Integrations, Users, Rooms, Messages } from '@rocket.chat/models';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
-import { wrapExceptions } from '@rocket.chat/tools';
+} from '@riqtit/core-typings';
+import { Integrations, Users, Rooms, Messages } from '@riqtit/models';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
+import { wrapExceptions } from '@riqtit/tools';
 import _ from 'underscore';
 
 import type { OutgoingRequestData } from './ScriptEngine';
@@ -55,7 +55,7 @@ type IntegrationData = {
 	owner?: Partial<IUser>;
 };
 
-class RocketChatIntegrationHandler {
+class RiqtitIntegrationHandler {
 	private successResults: number[];
 
 	private triggers: Trigger;
@@ -836,5 +836,5 @@ class RocketChatIntegrationHandler {
 		});
 	}
 }
-const triggerHandler = new RocketChatIntegrationHandler();
+const triggerHandler = new RiqtitIntegrationHandler();
 export { triggerHandler };

@@ -1,5 +1,5 @@
-import { Cloud } from '@rocket.chat/core-typings';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
+import { Cloud } from '@riqtit/core-typings';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
 import * as z from 'zod';
 
 import { handleAnnouncementsOnWorkspaceSync, handleNpsOnWorkspaceSync } from './handleCommsSync';
@@ -32,9 +32,9 @@ const fetchCloudAnnouncementsSync = async ({
 	if (!response.ok) {
 		try {
 			const { error } = await response.json();
-			throw new CloudWorkspaceConnectionError(`Failed to connect to Rocket.Chat Cloud: ${error}`);
+			throw new CloudWorkspaceConnectionError(`Failed to connect to Riqtit Cloud: ${error}`);
 		} catch (error) {
-			throw new CloudWorkspaceConnectionError(`Failed to connect to Rocket.Chat Cloud: ${response.statusText}`);
+			throw new CloudWorkspaceConnectionError(`Failed to connect to Riqtit Cloud: ${response.statusText}`);
 		}
 	}
 
@@ -85,7 +85,7 @@ export async function announcementSync() {
 			case err instanceof CloudWorkspaceRegistrationError:
 			case err instanceof CloudWorkspaceAccessTokenEmptyError: {
 				SystemLogger.info({
-					msg: 'Failed to sync with Rocket.Chat Cloud',
+					msg: 'Failed to sync with Riqtit Cloud',
 					function: 'announcementSync',
 					err,
 				});

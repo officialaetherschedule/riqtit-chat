@@ -1,5 +1,5 @@
-import type { IOAuthAppParams } from '@rocket.chat/apps-engine/definition/accessors/IOAuthApp';
-import type { IOAuthAppsModify } from '@rocket.chat/apps-engine/definition/accessors/IOAuthAppsModify';
+import type { IOAuthAppParams } from '@riqtit/apps-engine/definition/accessors/IOAuthApp';
+import type { IOAuthAppsModify } from '@riqtit/apps-engine/definition/accessors/IOAuthAppsModify';
 
 import { bridgeCall } from '../../bridges/bridgeCall';
 import type * as Messenger from '../../messenger';

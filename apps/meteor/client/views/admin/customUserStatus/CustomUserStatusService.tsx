@@ -10,9 +10,9 @@ import {
 	StatesSubtitle,
 	Text,
 	ToggleSwitch,
-} from '@rocket.chat/fuselage';
-import { ContextualbarContent, ContextualbarFooter, links, useIsEnterprise } from '@rocket.chat/ui-client';
-import { useEndpoint, useSetting } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { ContextualbarContent, ContextualbarFooter, links, useIsEnterprise } from '@riqtit/ui-client';
+import { useEndpoint, useSetting } from '@riqtit/ui-contexts';
 import { useMutation } from '@tanstack/react-query';
 import { Trans, useTranslation } from 'react-i18next';
 

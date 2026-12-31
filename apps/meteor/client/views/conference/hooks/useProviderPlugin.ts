@@ -5,8 +5,8 @@ import type {
 	PluginSelf,
 	ProviderPluginActions,
 	ProviderPluginControls,
-} from '@rocket.chat/ui-conference';
-import { PLUGIN_FEATURES } from '@rocket.chat/ui-conference';
+} from '@riqtit/ui-conference';
+import { PLUGIN_FEATURES } from '@riqtit/ui-conference';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
 /**
@@ -15,7 +15,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
  * The contract itself — who sends what, and what each message means — is in
  * [the feature doc](../../../../../../docs/features/video-conference-persistent-chat/README.md).
  */
-const PLUGIN_NS = 'rocketchat:videoconf';
+const PLUGIN_NS = 'riqtit:videoconf';
 
 type UseProviderPluginOptions = {
 	/**

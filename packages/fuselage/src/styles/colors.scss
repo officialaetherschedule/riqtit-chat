@@ -2,15 +2,15 @@
 @use 'sass:map';
 @use 'sass:meta';
 @use 'sass:string';
-@use '~@rocket.chat/fuselage-tokens/dist/colors.scss' as token-colors;
-@use '~@rocket.chat/fuselage-tokens/dist/surface.scss' as token-surface;
-@use '~@rocket.chat/fuselage-tokens/dist/font.scss' as token-font;
-@use '~@rocket.chat/fuselage-tokens/dist/status.scss' as token-status;
-@use '~@rocket.chat/fuselage-tokens/dist/statusBullet.scss' as token-status-bullet;
-@use '~@rocket.chat/fuselage-tokens/dist/stroke.scss' as token-stroke;
-@use '~@rocket.chat/fuselage-tokens/dist/badge.scss' as token-badge;
-@use '~@rocket.chat/fuselage-tokens/dist/shadow.scss' as token-shadow;
-@use '~@rocket.chat/fuselage-tokens/dist/button.scss' as token-button;
+@use '~@riqtit/fuselage-tokens/dist/colors.scss' as token-colors;
+@use '~@riqtit/fuselage-tokens/dist/surface.scss' as token-surface;
+@use '~@riqtit/fuselage-tokens/dist/font.scss' as token-font;
+@use '~@riqtit/fuselage-tokens/dist/status.scss' as token-status;
+@use '~@riqtit/fuselage-tokens/dist/statusBullet.scss' as token-status-bullet;
+@use '~@riqtit/fuselage-tokens/dist/stroke.scss' as token-stroke;
+@use '~@riqtit/fuselage-tokens/dist/badge.scss' as token-badge;
+@use '~@riqtit/fuselage-tokens/dist/shadow.scss' as token-shadow;
+@use '~@riqtit/fuselage-tokens/dist/button.scss' as token-button;
 
 $colors: token-colors.$colors;
 $surface: token-surface.$surface;

@@ -1,5 +1,5 @@
-import type { ILivechatContact, Serialized } from '@rocket.chat/core-typings';
-import { useRouter } from '@rocket.chat/ui-contexts';
+import type { ILivechatContact, Serialized } from '@riqtit/core-typings';
+import { useRouter } from '@riqtit/ui-contexts';
 import { useState } from 'react';
 
 import ContactInfoHistory from './ContactInfoHistory';

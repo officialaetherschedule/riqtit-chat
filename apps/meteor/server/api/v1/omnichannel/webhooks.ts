@@ -1,6 +1,6 @@
-import { Logger } from '@rocket.chat/logger';
-import type { ExtendedFetchOptions } from '@rocket.chat/server-fetch';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
+import { Logger } from '@riqtit/logger';
+import type { ExtendedFetchOptions } from '@riqtit/server-fetch';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
 
 import { API } from '../..';
 import { settings } from '../../../settings';
@@ -60,7 +60,7 @@ API.v1.addRoute(
 			const options = {
 				method: 'POST',
 				headers: {
-					'X-RocketChat-Livechat-Token': settings.get<string>('Livechat_secret_token'),
+					'X-Riqtit-Livechat-Token': settings.get<string>('Livechat_secret_token'),
 					'Accept': 'application/json',
 				},
 				body: sampleData,

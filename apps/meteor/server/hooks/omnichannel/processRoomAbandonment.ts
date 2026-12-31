@@ -1,6 +1,6 @@
-import type { IOmnichannelRoom, IMessage, IBusinessHourWorkHour, ILivechatDepartment } from '@rocket.chat/core-typings';
-import { isOmnichannelRoom } from '@rocket.chat/core-typings';
-import { LivechatBusinessHours, LivechatDepartment, Messages, LivechatRooms } from '@rocket.chat/models';
+import type { IOmnichannelRoom, IMessage, IBusinessHourWorkHour, ILivechatDepartment } from '@riqtit/core-typings';
+import { isOmnichannelRoom } from '@riqtit/core-typings';
+import { LivechatBusinessHours, LivechatDepartment, Messages, LivechatRooms } from '@riqtit/models';
 import moment from 'moment';
 
 import { callbacks } from '../../lib/callbacks';

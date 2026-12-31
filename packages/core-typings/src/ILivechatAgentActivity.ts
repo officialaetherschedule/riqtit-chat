@@ -1,6 +1,6 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 
-export interface ILivechatAgentActivity extends IRocketChatRecord {
+export interface ILivechatAgentActivity extends IRiqtitRecord {
 	agentId: string;
 	date: number;
 	lastStartedAt: Date;

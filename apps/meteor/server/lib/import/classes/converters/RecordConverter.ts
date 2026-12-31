@@ -1,7 +1,7 @@
-import type { IImportRecord } from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
-import { ImportData } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
+import type { IImportRecord } from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
+import { ImportData } from '@riqtit/models';
+import { Random } from '@riqtit/random';
 import { type FindCursor, ObjectId } from 'mongodb';
 
 import { ConverterCache } from './ConverterCache';

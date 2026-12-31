@@ -1,5 +1,5 @@
-import type { ExtendedFetchOptions, Response } from '@rocket.chat/server-fetch';
-import { serverFetch } from '@rocket.chat/server-fetch';
+import type { ExtendedFetchOptions, Response } from '@riqtit/server-fetch';
+import { serverFetch } from '@riqtit/server-fetch';
 
 import { ExchangeError } from '../errors';
 import { logger } from '../logger';

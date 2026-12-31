@@ -1,4 +1,4 @@
-import { ajv } from '@rocket.chat/rest-typings';
+import { ajv } from '@riqtit/rest-typings';
 import mem from 'mem';
 
 const customFieldsValidate = mem(

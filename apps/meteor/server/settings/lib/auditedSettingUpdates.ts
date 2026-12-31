@@ -4,8 +4,8 @@ import type {
 	IAuditServerUserActor,
 	ISetting,
 	SettingValue,
-} from '@rocket.chat/core-typings';
-import { ServerEvents } from '@rocket.chat/models';
+} from '@riqtit/core-typings';
+import { ServerEvents } from '@riqtit/models';
 
 import { settings } from '../cached';
 

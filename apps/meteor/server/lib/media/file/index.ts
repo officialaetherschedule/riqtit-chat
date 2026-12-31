@@ -1,3 +1,3 @@
-import { RocketChatFile } from './file.server';
+import { RiqtitFile } from './file.server';
 
-export { RocketChatFile };
+export { RiqtitFile };

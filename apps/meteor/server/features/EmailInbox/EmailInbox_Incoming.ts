@@ -4,11 +4,11 @@ import type {
 	VideoAttachmentProps,
 	ImageAttachmentProps,
 	AudioAttachmentProps,
-} from '@rocket.chat/core-typings';
-import { OmnichannelSourceType } from '@rocket.chat/core-typings';
-import { LivechatVisitors, LivechatRooms, Messages } from '@rocket.chat/models';
-import { registerGuest } from '@rocket.chat/omni-core';
-import { Random } from '@rocket.chat/random';
+} from '@riqtit/core-typings';
+import { OmnichannelSourceType } from '@riqtit/core-typings';
+import { LivechatVisitors, LivechatRooms, Messages } from '@riqtit/models';
+import { registerGuest } from '@riqtit/omni-core';
+import { Random } from '@riqtit/random';
 import type { ParsedMail, Attachment } from 'mailparser';
 import { stripHtml } from 'string-strip-html';
 

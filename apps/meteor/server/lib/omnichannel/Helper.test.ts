@@ -1,7 +1,7 @@
 import { before, beforeEach, describe, it } from 'node:test';
 
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { mockModel } from '@rocket.chat/models/testing';
+import { ClientSafeError } from '@riqtit/core-services';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
@@ -68,14 +68,14 @@ const routingManager = {
 };
 
 const { forwardRoomToDepartment } = proxyquire.noCallThru().load('./Helper', {
-	'@rocket.chat/apps': { Apps: { self: undefined }, AppEvents: {} },
-	'@rocket.chat/core-services': {
+	'@riqtit/apps': { Apps: { self: undefined }, AppEvents: {} },
+	'@riqtit/core-services': {
 		api: { broadcast },
 		Message: { saveSystemMessage },
 		Omnichannel: { isWithinMACLimit },
 		ClientSafeError,
 	},
-	'@rocket.chat/logger': { Logger: MockLogger },
+	'@riqtit/logger': { Logger: MockLogger },
 	'./QueueManager': { queueInquiry, saveQueueInquiry: sinon.stub() },
 	'./RoutingManager': { RoutingManager: routingManager },
 	'./contacts/isVerifiedChannelInSource': { isVerifiedChannelInSource: sinon.stub() },

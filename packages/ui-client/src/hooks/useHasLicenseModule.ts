@@ -1,4 +1,4 @@
-import type { LicenseModule } from '@rocket.chat/core-typings';
+import type { LicenseModule } from '@riqtit/core-typings';
 
 import { useLicenseBase } from './useLicense';
 

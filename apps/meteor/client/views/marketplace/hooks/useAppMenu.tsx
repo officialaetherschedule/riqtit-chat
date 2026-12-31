@@ -1,7 +1,7 @@
-import { AppStatus } from '@rocket.chat/apps-engine/definition/AppStatus';
-import type { App, AppPermission } from '@rocket.chat/core-typings';
-import type { Keys as IconName } from '@rocket.chat/icons';
-import { useHasLicenseModule, useIsEnterprise } from '@rocket.chat/ui-client';
+import { AppStatus } from '@riqtit/apps-engine/definition/AppStatus';
+import type { App, AppPermission } from '@riqtit/core-typings';
+import type { Keys as IconName } from '@riqtit/icons';
+import { useHasLicenseModule, useIsEnterprise } from '@riqtit/ui-client';
 import {
 	useSetModal,
 	useEndpoint,
@@ -10,7 +10,7 @@ import {
 	useToastMessageDispatch,
 	usePermission,
 	useRouter,
-} from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-contexts';
 import type { MouseEvent, ReactNode } from 'react';
 import { useMemo, useCallback, useState } from 'react';
 import semver from 'semver';

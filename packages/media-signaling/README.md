@@ -1,19 +1,19 @@
-# `@rocket.chat/media-signaling`
+# `@riqtit/media-signaling`
 
-> The client side of Rocket.Chat media calls: it exchanges call signals with the server and drives the WebRTC connection.
+> The client side of Riqtit media calls: it exchanges call signals with the server and drives the WebRTC connection.
 
-[![npm](https://img.shields.io/npm/v/@rocket.chat/media-signaling?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/media-signaling) [![downloads](https://img.shields.io/npm/dw/@rocket.chat/media-signaling?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/media-signaling)
+[![npm](https://img.shields.io/npm/v/@riqtit/media-signaling?style=flat-square)](https://www.npmjs.com/package/@riqtit/media-signaling) [![downloads](https://img.shields.io/npm/dw/@riqtit/media-signaling?style=flat-square)](https://www.npmjs.com/package/@riqtit/media-signaling)
 
-A `MediaSignalingSession` represents one client (a browser tab, a desktop app, a mobile device) of one user. It registers with the server, places and receives calls, and keeps each call's state in sync with the server. Calls between Rocket.Chat users and calls to SIP extensions both go through it.
+A `MediaSignalingSession` represents one client (a browser tab, a desktop app, a mobile device) of one user. It registers with the server, places and receives calls, and keeps each call's state in sync with the server. Calls between Riqtit users and calls to SIP extensions both go through it.
 
-The package does not open any network connection itself. You give it a function that sends signals to the server, and you feed it the signals the server sends back. This keeps it independent of the transport, so the same code runs in the Rocket.Chat web client and in other apps.
+The package does not open any network connection itself. You give it a function that sends signals to the server, and you feed it the signals the server sends back. This keeps it independent of the transport, so the same code runs in the Riqtit web client and in other apps.
 
 It also exports the signal types and their JSON schemas, which the server uses to validate what clients send.
 
 ## Installation
 
 ```sh
-npm install @rocket.chat/media-signaling
+npm install @riqtit/media-signaling
 ```
 
 There are no peer dependencies. The package needs browser media APIs (`RTCPeerConnection`, `MediaStream`) to place calls. The build in `dist/` uses ES module syntax and ships TypeScript declarations, so it is meant to be consumed through a bundler.
@@ -23,13 +23,13 @@ There are no peer dependencies. The package needs browser media APIs (`RTCPeerCo
 ### Creating a session
 
 ```ts
-import { MediaCallWebRTCProcessor, MediaSignalingSession } from '@rocket.chat/media-signaling';
-import type { ClientMediaSignal, ServerMediaSignal } from '@rocket.chat/media-signaling';
+import { MediaCallWebRTCProcessor, MediaSignalingSession } from '@riqtit/media-signaling';
+import type { ClientMediaSignal, ServerMediaSignal } from '@riqtit/media-signaling';
 
 const session = new MediaSignalingSession({
 	userId: 'my-user-id',
 	transport: (signal: ClientMediaSignal) => {
-		// Send the signal to the Rocket.Chat server.
+		// Send the signal to the Riqtit server.
 		sendToServer(JSON.stringify(signal));
 	},
 	processorFactories: {
@@ -52,14 +52,14 @@ onServerSignal((signal: ServerMediaSignal) => {
 });
 ```
 
-The session registers with the server as soon as it is created. In the Rocket.Chat web client, signals go out on the `notify-user` stream as `<userId>/media-calls` and come in on `<userId>/media-signal`.
+The session registers with the server as soon as it is created. In the Riqtit web client, signals go out on the `notify-user` stream as `<userId>/media-calls` and come in on `<userId>/media-signal`.
 
 Call `session.endSession()` when the user logs out or the client stops handling calls.
 
 ### Placing a call
 
 ```ts
-// Call another Rocket.Chat user...
+// Call another Riqtit user...
 await session.startCall('user', 'callee-user-id');
 
 // ...or a SIP extension.
@@ -134,7 +134,7 @@ session.on('newCall', ({ call }) => {
 | `micless`                                              | Set to `true` when a placeholder stream is used because no microphone is available. |
 | `endSession()`                                         | Stops the session and ignores all its calls.                                        |
 
-The session is an `Emitter` from [`@rocket.chat/emitter`](https://www.npmjs.com/package/@rocket.chat/emitter). Events: `sessionStateChange`, `newCall`, `acceptedCall`, `endedCall`, `droppedCall`, `hiddenCall`, `registered` and `outOfSync`.
+The session is an `Emitter` from [`@riqtit/emitter`](https://www.npmjs.com/package/@riqtit/emitter). Events: `sessionStateChange`, `newCall`, `acceptedCall`, `endedCall`, `droppedCall`, `hiddenCall`, `registered` and `outOfSync`.
 
 ### `IClientMediaCall`
 
@@ -155,18 +155,18 @@ The call objects the session hands out. Main members:
 
 ## Development
 
-This package lives in the [Rocket.Chat monorepo](https://github.com/RocketChat/Rocket.Chat/tree/develop/packages/media-signaling). From the repository root:
+This package lives in the [Riqtit monorepo](https://github.com/officialaetherschedule/riqtit-chat/tree/develop/packages/media-signaling). From the repository root:
 
 ```sh
-yarn workspace @rocket.chat/media-signaling build
-yarn workspace @rocket.chat/media-signaling dev        # rebuild on change
-yarn workspace @rocket.chat/media-signaling testunit
-yarn workspace @rocket.chat/media-signaling lint
-yarn workspace @rocket.chat/media-signaling typecheck
+yarn workspace @riqtit/media-signaling build
+yarn workspace @riqtit/media-signaling dev        # rebuild on change
+yarn workspace @riqtit/media-signaling testunit
+yarn workspace @riqtit/media-signaling lint
+yarn workspace @riqtit/media-signaling typecheck
 ```
 
 Other scripts: `test` (same as `testunit`), `lint:fix` and `build-preview`.
 
 ## License
 
-MIT — see [LICENSE](https://github.com/RocketChat/Rocket.Chat/blob/develop/LICENSE).
+MIT — see [LICENSE](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/LICENSE).

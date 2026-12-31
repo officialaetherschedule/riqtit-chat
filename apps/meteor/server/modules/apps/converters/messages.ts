@@ -1,9 +1,9 @@
-import type { IAppMessagesConverter, IAppServerOrchestrator, IAppsMessage, IAppsMesssageRaw } from '@rocket.chat/apps';
-import { isMessageFromVisitor } from '@rocket.chat/core-typings';
-import type { IMessage } from '@rocket.chat/core-typings';
-import { Messages, Rooms, Users } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
-import { removeEmpty } from '@rocket.chat/tools';
+import type { IAppMessagesConverter, IAppServerOrchestrator, IAppsMessage, IAppsMesssageRaw } from '@riqtit/apps';
+import { isMessageFromVisitor } from '@riqtit/core-typings';
+import type { IMessage } from '@riqtit/core-typings';
+import { Messages, Rooms, Users } from '@riqtit/models';
+import { Random } from '@riqtit/random';
+import { removeEmpty } from '@riqtit/tools';
 
 import { cachedFunction } from './cachedFunction';
 import { mappedDecodeAsync } from './codecs/mappedData';

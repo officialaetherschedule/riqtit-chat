@@ -1,4 +1,4 @@
-import type { IContactPublic } from '@rocket.chat/core-typings';
+import type { IContactPublic } from '@riqtit/core-typings';
 import type { JSONSchemaType } from 'ajv';
 
 import { ajv, ajvQuery } from './Ajv';

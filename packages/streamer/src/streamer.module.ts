@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { StreamNames } from '@rocket.chat/ddp-client';
-import { Logger } from '@rocket.chat/logger';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { StreamNames } from '@riqtit/ddp-client';
+import { Logger } from '@riqtit/logger';
 import { EventEmitter } from 'eventemitter3';
 
 import type {

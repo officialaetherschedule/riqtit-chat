@@ -1,6 +1,6 @@
-import { Team } from '@rocket.chat/core-services';
-import type { AtLeast, IRoom } from '@rocket.chat/core-typings';
-import { isRoomFederated, isRoomNativeFederated, isRoomXMPPFederated, TeamType } from '@rocket.chat/core-typings';
+import { Team } from '@riqtit/core-services';
+import type { AtLeast, IRoom } from '@riqtit/core-typings';
+import { isRoomFederated, isRoomNativeFederated, isRoomXMPPFederated, TeamType } from '@riqtit/core-typings';
 
 import type { IRoomTypeServerDirectives } from '../../../../definition/IRoomTypeConfig';
 import { RoomSettingsEnum, RoomMemberActions } from '../../../../definition/IRoomTypeConfig';

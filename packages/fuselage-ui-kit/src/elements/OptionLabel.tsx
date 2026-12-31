@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import * as UiKit from '@rocket.chat/ui-kit';
+import { Box } from '@riqtit/fuselage';
+import * as UiKit from '@riqtit/ui-kit';
 import type { ReactElement } from 'react';
 
 type OptionLabelProps = {

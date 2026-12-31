@@ -1,7 +1,7 @@
-import type { ILivechatAgent, ILivechatAgentStatus, ILivechatDepartmentAgents } from '@rocket.chat/core-typings';
-import { Field, FieldLabel, FieldGroup, FieldRow, TextInput, Button, Box, Icon, Select, ButtonGroup } from '@rocket.chat/fuselage';
-import type { SelectOption } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
+import type { ILivechatAgent, ILivechatAgentStatus, ILivechatDepartmentAgents } from '@riqtit/core-typings';
+import { Field, FieldLabel, FieldGroup, FieldRow, TextInput, Button, Box, Icon, Select, ButtonGroup } from '@riqtit/fuselage';
+import type { SelectOption } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
 import {
 	ContextualbarClose,
 	ContextualbarFooter,
@@ -9,8 +9,8 @@ import {
 	ContextualbarScrollableContent,
 	ContextualbarTitle,
 	UserInfoAvatar,
-} from '@rocket.chat/ui-client';
-import { useToastMessageDispatch, useEndpoint, useRouter } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useToastMessageDispatch, useEndpoint, useRouter } from '@riqtit/ui-contexts';
 import { useQueryClient } from '@tanstack/react-query';
 import { useId, useMemo } from 'react';
 import { useForm, Controller, FormProvider } from 'react-hook-form';

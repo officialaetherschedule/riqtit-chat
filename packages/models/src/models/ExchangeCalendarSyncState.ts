@@ -1,5 +1,5 @@
-import type { IExchangeCalendarSyncState, IUser } from '@rocket.chat/core-typings';
-import type { ExchangeCalendarSyncIdentity, IExchangeCalendarSyncStateModel } from '@rocket.chat/model-typings';
+import type { IExchangeCalendarSyncState, IUser } from '@riqtit/core-typings';
+import type { ExchangeCalendarSyncIdentity, IExchangeCalendarSyncStateModel } from '@riqtit/model-typings';
 import type { Db, DeleteResult, IndexDescription, UpdateResult } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';

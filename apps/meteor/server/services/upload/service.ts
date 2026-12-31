@@ -1,14 +1,14 @@
 import fs from 'node:fs';
 import type Stream from 'node:stream';
 
-import type { IUploadDetails } from '@rocket.chat/apps-engine/definition/uploads/IUploadDetails';
-import { api, ServiceClassInternal } from '@rocket.chat/core-services';
-import type { ISendFileLivechatMessageParams, ISendFileMessageParams, IUploadFileParams, IUploadService } from '@rocket.chat/core-services';
-import type { IUpload, IUser, FilesAndAttachments, IMessage, AtLeast } from '@rocket.chat/core-typings';
-import { isFileAttachment } from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
-import { Uploads, Users } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
+import type { IUploadDetails } from '@riqtit/apps-engine/definition/uploads/IUploadDetails';
+import { api, ServiceClassInternal } from '@riqtit/core-services';
+import type { ISendFileLivechatMessageParams, ISendFileMessageParams, IUploadFileParams, IUploadService } from '@riqtit/core-services';
+import type { IUpload, IUser, FilesAndAttachments, IMessage, AtLeast } from '@riqtit/core-typings';
+import { isFileAttachment } from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
+import { Uploads, Users } from '@riqtit/models';
+import { Random } from '@riqtit/random';
 import sharp from 'sharp';
 
 import { NOTIFICATION_ATTACHMENT_COLOR } from '../../../lib/constants';

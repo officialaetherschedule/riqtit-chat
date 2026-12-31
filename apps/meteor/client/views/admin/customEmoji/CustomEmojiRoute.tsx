@@ -1,4 +1,4 @@
-import { Button } from '@rocket.chat/fuselage';
+import { Button } from '@riqtit/fuselage';
 import {
 	ContextualbarHeader,
 	ContextualbarClose,
@@ -7,8 +7,8 @@ import {
 	Page,
 	PageHeader,
 	PageContent,
-} from '@rocket.chat/ui-client';
-import { useRoute, useRouteParameter, usePermission } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useRoute, useRouteParameter, usePermission } from '@riqtit/ui-contexts';
 import { useCallback, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 

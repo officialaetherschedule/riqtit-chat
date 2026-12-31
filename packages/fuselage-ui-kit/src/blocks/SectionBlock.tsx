@@ -1,6 +1,6 @@
-import { Box } from '@rocket.chat/fuselage';
-import { toCanonicalElementType } from '@rocket.chat/ui-kit';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { Box } from '@riqtit/fuselage';
+import { toCanonicalElementType } from '@riqtit/ui-kit';
+import type * as UiKit from '@riqtit/ui-kit';
 import { memo, useMemo } from 'react';
 
 import Fields from './SectionBlock.Fields';

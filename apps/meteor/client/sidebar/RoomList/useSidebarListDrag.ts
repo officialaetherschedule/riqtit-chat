@@ -1,5 +1,5 @@
-import { useIsEnterprise } from '@rocket.chat/ui-client';
-import { useSetting } from '@rocket.chat/ui-contexts';
+import { useIsEnterprise } from '@riqtit/ui-client';
+import { useSetting } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import { getRoomDropTarget } from './getRoomDropTarget';

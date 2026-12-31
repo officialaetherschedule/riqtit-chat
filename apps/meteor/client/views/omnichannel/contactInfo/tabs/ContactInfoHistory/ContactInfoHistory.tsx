@@ -1,9 +1,9 @@
-import type { ILivechatContact, Serialized } from '@rocket.chat/core-typings';
-import { OmnichannelSourceType } from '@rocket.chat/core-typings';
-import { Box, Select, States, StatesIcon, StatesTitle, Text, Throbber } from '@rocket.chat/fuselage';
-import { useLocalStorage } from '@rocket.chat/fuselage-hooks';
-import { VirtualizedScrollbars, ContextualbarContent, ContextualbarEmptyContent, useHasLicenseModule } from '@rocket.chat/ui-client';
-import { useEndpoint, useSetModal } from '@rocket.chat/ui-contexts';
+import type { ILivechatContact, Serialized } from '@riqtit/core-typings';
+import { OmnichannelSourceType } from '@riqtit/core-typings';
+import { Box, Select, States, StatesIcon, StatesTitle, Text, Throbber } from '@riqtit/fuselage';
+import { useLocalStorage } from '@riqtit/fuselage-hooks';
+import { VirtualizedScrollbars, ContextualbarContent, ContextualbarEmptyContent, useHasLicenseModule } from '@riqtit/ui-client';
+import { useEndpoint, useSetModal } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import type { Key } from 'react';
 import { useMemo } from 'react';

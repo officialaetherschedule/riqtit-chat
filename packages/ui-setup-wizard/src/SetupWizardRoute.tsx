@@ -1,6 +1,6 @@
-import { useBreakpoints } from '@rocket.chat/fuselage-hooks';
-import { DarkModeProvider } from '@rocket.chat/layout';
-import { ModalRegion } from '@rocket.chat/ui-client';
+import { useBreakpoints } from '@riqtit/fuselage-hooks';
+import { DarkModeProvider } from '@riqtit/layout';
+import { ModalRegion } from '@riqtit/ui-client';
 
 import SetupWizardPage from './SetupWizardPage';
 import { useBodyPosition } from './hooks/useBodyPosition';

@@ -1,4 +1,4 @@
-import { CallHistory, Users } from '@rocket.chat/models';
+import { CallHistory, Users } from '@riqtit/models';
 
 import { addMigration } from '../../lib/migrations';
 

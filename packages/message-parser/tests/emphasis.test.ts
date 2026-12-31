@@ -51,10 +51,10 @@ test.each([
 	['___Hello___', [paragraph([plain('_'), italic([plain('Hello')]), plain('_')])]],
 	['___Hello__', [paragraph([plain('_'), italic([plain('Hello')])])]],
 	['_Hello_ this is dog', [paragraph([italic([plain('Hello')]), plain(` this is dog`)])]],
-	['Rocket cat says _Hello_', [paragraph([plain(`Rocket cat says `), italic([plain('Hello')])])]],
+	['Riqtit cat says _Hello_', [paragraph([plain(`Riqtit cat says `), italic([plain('Hello')])])]],
 	['He said _Hello_ to her', [paragraph([plain(`He said `), italic([plain('Hello')]), plain(` to her`)])]],
 	['__Hello__ this is dog', [paragraph([italic([plain('Hello')]), plain(` this is dog`)])]],
-	['Rocket cat says __Hello__', [paragraph([plain(`Rocket cat says `), italic([plain('Hello')])])]],
+	['Riqtit cat says __Hello__', [paragraph([plain(`Riqtit cat says `), italic([plain('Hello')])])]],
 	['He said __Hello__ to her', [paragraph([plain(`He said `), italic([plain('Hello')]), plain(` to her`)])]],
 	['text_hello_text', [paragraph([plain('text_hello_text')])]],
 	['_hello_text', [paragraph([plain('_hello_text')])]],
@@ -67,16 +67,16 @@ test.each([
 	['_9797.76_', [paragraph([italic([plain('9797.76')])])]],
 	['_3.14_', [paragraph([italic([plain('3.14')])])]],
 	['_example.com_', [paragraph([italic([plain('example.com')])])]],
-	['_rocket.chat_', [paragraph([italic([plain('rocket.chat')])])]],
+	['_riqtit_', [paragraph([italic([plain('riqtit')])])]],
 	['_example.com', [paragraph([plain('_example.com')])]],
 	[
-		'**reference link inside [emphasis with more [references](https://rocket.chat)](https://rocket.chat)**',
+		'**reference link inside [emphasis with more [references](https://github.com/officialaetherschedule/riqtit-chat)](https://github.com/officialaetherschedule/riqtit-chat)**',
 		[
 			paragraph([
 				bold([
 					plain('reference link inside '),
-					link('https://rocket.chat', [plain('emphasis with more [references')]),
-					plain('](https://rocket.chat)'),
+					link('https://github.com/officialaetherschedule/riqtit-chat', [plain('emphasis with more [references')]),
+					plain('](https://github.com/officialaetherschedule/riqtit-chat)'),
 				]),
 			]),
 		],

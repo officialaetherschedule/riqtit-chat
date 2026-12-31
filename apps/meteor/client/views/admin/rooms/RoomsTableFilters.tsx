@@ -1,5 +1,5 @@
-import type { OptionProp } from '@rocket.chat/ui-client';
-import { MultiSelectCustom } from '@rocket.chat/ui-client';
+import type { OptionProp } from '@riqtit/ui-client';
+import { MultiSelectCustom } from '@riqtit/ui-client';
 import { useCallback, useMemo, useState } from 'react';
 import type { ChangeEvent, Dispatch, SetStateAction } from 'react';
 import { useTranslation } from 'react-i18next';

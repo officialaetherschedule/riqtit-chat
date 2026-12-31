@@ -1,9 +1,9 @@
 import { VisuallyHidden } from '@react-aria/visually-hidden';
-import { Badge } from '@rocket.chat/fuselage';
-import type { BadgeProps } from '@rocket.chat/fuselage';
-import { HeaderToolbarAction } from '@rocket.chat/ui-client';
-import { useSetting } from '@rocket.chat/ui-contexts';
-import type { RoomToolboxActionConfig } from '@rocket.chat/ui-contexts';
+import { Badge } from '@riqtit/fuselage';
+import type { BadgeProps } from '@riqtit/fuselage';
+import { HeaderToolbarAction } from '@riqtit/ui-client';
+import { useSetting } from '@riqtit/ui-contexts';
+import type { RoomToolboxActionConfig } from '@riqtit/ui-contexts';
 import { Fragment, lazy, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

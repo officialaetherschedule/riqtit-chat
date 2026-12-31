@@ -1,5 +1,5 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useRole, useRoute, useSetModal } from '@rocket.chat/ui-contexts';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useRole, useRoute, useSetModal } from '@riqtit/ui-contexts';
 
 import CustomUserStatusDisabledModal from '../CustomUserStatusDisabledModal';
 

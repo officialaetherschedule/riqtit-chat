@@ -1,6 +1,6 @@
-import type { RoomAccessValidator } from '@rocket.chat/core-services';
-import { Authorization } from '@rocket.chat/core-services';
-import { Subscriptions, Users } from '@rocket.chat/models';
+import type { RoomAccessValidator } from '@riqtit/core-services';
+import { Authorization } from '@riqtit/core-services';
+import { Subscriptions, Users } from '@riqtit/models';
 
 import { canAccessRoom, isPartialUser } from './canAccessRoom';
 

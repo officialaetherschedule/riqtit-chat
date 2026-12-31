@@ -1,5 +1,5 @@
-import type { IRoom, ISubscription, IUser } from '@rocket.chat/core-typings';
-import type { OffCallbackHandler } from '@rocket.chat/emitter';
+import type { IRoom, ISubscription, IUser } from '@riqtit/core-typings';
+import type { OffCallbackHandler } from '@riqtit/emitter';
 import type { ObjectId, Filter, FindOptions as MongoFindOptions, Document } from 'mongodb';
 import { createContext } from 'react';
 

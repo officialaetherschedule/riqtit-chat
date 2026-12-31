@@ -1,5 +1,5 @@
-import type { ILivechatAgent, IUser, Serialized } from '@rocket.chat/core-typings';
-import { createTransformFromUpdateFilter } from '@rocket.chat/mongo-adapter';
+import type { ILivechatAgent, IUser, Serialized } from '@riqtit/core-typings';
+import { createTransformFromUpdateFilter } from '@riqtit/mongo-adapter';
 import { create } from 'zustand';
 
 import { sdk } from './SDKClient';

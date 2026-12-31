@@ -1,4 +1,4 @@
-import { PageSkeleton, useHasLicenseModule } from '@rocket.chat/ui-client';
+import { PageSkeleton, useHasLicenseModule } from '@riqtit/ui-client';
 
 import MonitorsPage from './MonitorsPage';
 import NotAuthorizedPage from '../../notAuthorized/NotAuthorizedPage';

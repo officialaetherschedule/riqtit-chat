@@ -40,7 +40,7 @@ const objectShapedLikeElement = (text: string) => ({
 
 // `postMessage` clones with the structured clone algorithm, which keeps properties whose value is `undefined`.
 const receive = async (fn: string, ...args: unknown[]) => {
-	const data = deserialize(serialize({ src: 'rocketchat', fn, args }));
+	const data = deserialize(serialize({ src: 'riqtit', fn, args }));
 	window.dispatchEvent(new MessageEvent('message', { data, source: host.contentWindow, origin }));
 	await Promise.resolve();
 };
@@ -133,7 +133,7 @@ describe('messages received from other windows', () => {
 
 	it('ignores unrelated senders and a different origin on the expected window', () => {
 		const before = store.state;
-		const data = { src: 'rocketchat', fn: 'setTheme', args: [{ title: 'Ignored' }] };
+		const data = { src: 'riqtit', fn: 'setTheme', args: [{ title: 'Ignored' }] };
 		const other = document.body.appendChild(document.createElement('iframe'));
 		window.dispatchEvent(new MessageEvent('message', { data, origin, source: other.contentWindow }));
 		other.remove();
@@ -174,7 +174,7 @@ describe('messages received from other windows', () => {
 	it('ignores a message whose arguments are not a list', async () => {
 		const before = store.state;
 
-		const data = { src: 'rocketchat', fn: 'setTheme', args: { title: 'Ignored' } };
+		const data = { src: 'riqtit', fn: 'setTheme', args: { title: 'Ignored' } };
 		window.dispatchEvent(new MessageEvent('message', { data, origin, source: host.contentWindow }));
 		await Promise.resolve();
 

@@ -1,4 +1,4 @@
-import type { LayoutBlock } from '@rocket.chat/ui-kit';
+import type { LayoutBlock } from '@riqtit/ui-kit';
 
 const week = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'];
 

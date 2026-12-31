@@ -1,4 +1,4 @@
-import { usePrefersReducedMotion } from '@rocket.chat/fuselage-hooks';
+import { usePrefersReducedMotion } from '@riqtit/fuselage-hooks';
 import type { ReactNode } from 'react';
 import { useContext } from 'react';
 

@@ -1,5 +1,5 @@
-import { useDebouncedCallback } from '@rocket.chat/fuselage-hooks';
-import { CustomVirtuaScrollbars } from '@rocket.chat/ui-client';
+import { useDebouncedCallback } from '@riqtit/fuselage-hooks';
+import { CustomVirtuaScrollbars } from '@riqtit/ui-client';
 import type { UseInfiniteQueryResult } from '@tanstack/react-query';
 import type { ReactNode } from 'react';
 import { useCallback, useLayoutEffect, useRef } from 'react';

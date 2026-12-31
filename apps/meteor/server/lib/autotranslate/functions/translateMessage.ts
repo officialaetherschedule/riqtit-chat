@@ -1,5 +1,5 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { Rooms } from '@rocket.chat/models';
+import type { IMessage } from '@riqtit/core-typings';
+import { Rooms } from '@riqtit/models';
 
 import { TranslationProviderRegistry } from '../index';
 

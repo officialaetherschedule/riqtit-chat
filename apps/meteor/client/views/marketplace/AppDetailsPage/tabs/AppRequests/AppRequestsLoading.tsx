@@ -1,4 +1,4 @@
-import { Skeleton } from '@rocket.chat/fuselage';
+import { Skeleton } from '@riqtit/fuselage';
 
 import AppRequestRow from './layout/AppRequestRow';
 

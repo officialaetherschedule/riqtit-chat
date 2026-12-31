@@ -1,6 +1,6 @@
-import { AppClientManager } from '@rocket.chat/apps/dist/client/AppClientManager';
-import { AppsEngineUIHost } from '@rocket.chat/apps/dist/client/AppsEngineUIHost';
-import type { IExternalComponentRoomInfo } from '@rocket.chat/apps/dist/client/definition/IExternalComponentRoomInfo';
+import { AppClientManager } from '@riqtit/apps/dist/client/AppClientManager';
+import { AppsEngineUIHost } from '@riqtit/apps/dist/client/AppsEngineUIHost';
+import type { IExternalComponentRoomInfo } from '@riqtit/apps/dist/client/definition/IExternalComponentRoomInfo';
 import type { ReactNode } from 'react';
 
 import { AppsContext, type IAppsOrchestrator } from '../../../client/contexts/AppsContext';

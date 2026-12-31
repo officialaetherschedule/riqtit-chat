@@ -1,6 +1,6 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box } from '@rocket.chat/fuselage';
-import { useToastBarDispatch } from '@rocket.chat/fuselage-toastbar';
+import { css } from '@riqtit/css-in-js';
+import { Box } from '@riqtit/fuselage';
+import { useToastBarDispatch } from '@riqtit/fuselage-toastbar';
 import { useContext } from 'react';
 
 import MenuItem from './MenuItem';
@@ -73,7 +73,7 @@ const Menu = ({ isOpen }: MenuProps) => {
 						});
 					}}
 				/>
-				<MenuItem name='Send to RocketChat' />
+				<MenuItem name='Send to Riqtit' />
 			</Wrapper>
 		</Box>
 	);

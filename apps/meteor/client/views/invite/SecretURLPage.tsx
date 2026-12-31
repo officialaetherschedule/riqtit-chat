@@ -1,5 +1,5 @@
-import { useUserId, useRouter } from '@rocket.chat/ui-contexts';
-import RegistrationPageRouter from '@rocket.chat/ui-registration';
+import { useUserId, useRouter } from '@riqtit/ui-contexts';
+import RegistrationPageRouter from '@riqtit/ui-registration';
 import { useEffect } from 'react';
 
 const SecretURLPage = () => {

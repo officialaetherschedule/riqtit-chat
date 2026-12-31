@@ -1,5 +1,5 @@
-import { Box, Button, ButtonGroup, Divider } from '@rocket.chat/fuselage';
-import { useLoginServices, useSetting } from '@rocket.chat/ui-contexts';
+import { Box, Button, ButtonGroup, Divider } from '@riqtit/fuselage';
+import { useLoginServices, useSetting } from '@riqtit/ui-contexts';
 import { useMemo, type Dispatch, type SetStateAction } from 'react';
 import { useTranslation } from 'react-i18next';
 
@@ -15,7 +15,7 @@ const LoginServices = ({ disabled, setError }: LoginServicesProps) => {
 	const services = useLoginServices();
 	const showFormLogin = useSetting('Accounts_ShowFormLogin');
 
-	const isDesktopApp = !!window.RocketChatDesktop?.openInBrowser;
+	const isDesktopApp = !!window.RiqtitDesktop?.openInBrowser;
 
 	const servicesToShow = useMemo(
 		() => (isDesktopApp ? services.filter(({ service }) => servicesToBeShownOnDesktop.includes(service)) : services),
@@ -34,7 +34,7 @@ const LoginServices = ({ disabled, setError }: LoginServicesProps) => {
 		const redirectUrl = new URL(window.location.href);
 		redirectUrl.searchParams.set('loginClient', 'desktop');
 
-		window.RocketChatDesktop?.openInBrowser(redirectUrl.toString());
+		window.RiqtitDesktop?.openInBrowser(redirectUrl.toString());
 	};
 
 	return (

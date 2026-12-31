@@ -1,6 +1,6 @@
-import type { IIntegration, Serialized } from '@rocket.chat/core-typings';
-import { Text } from '@rocket.chat/fuselage';
-import { GenericTableCell, GenericTableRow, useFormatDateAndTime } from '@rocket.chat/ui-client';
+import type { IIntegration, Serialized } from '@riqtit/core-typings';
+import { Text } from '@riqtit/fuselage';
+import { GenericTableCell, GenericTableRow, useFormatDateAndTime } from '@riqtit/ui-client';
 
 export type IntegrationRowProps = {
 	integration: Serialized<IIntegration>;

@@ -1,7 +1,7 @@
-import type { ISetting, ISettingGroup, Optional, SettingValue } from '@rocket.chat/core-typings';
-import { isSettingEnterprise } from '@rocket.chat/core-typings';
-import { Emitter } from '@rocket.chat/emitter';
-import type { ISettingsModel } from '@rocket.chat/model-typings';
+import type { ISetting, ISettingGroup, Optional, SettingValue } from '@riqtit/core-typings';
+import { isSettingEnterprise } from '@riqtit/core-typings';
+import { Emitter } from '@riqtit/emitter';
+import type { ISettingsModel } from '@riqtit/model-typings';
 import { isEqual } from 'underscore';
 
 import type { ICachedSettings } from './CachedSettings';

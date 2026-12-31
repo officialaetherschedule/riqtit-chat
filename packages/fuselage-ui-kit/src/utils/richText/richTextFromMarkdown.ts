@@ -1,6 +1,6 @@
-import { parse } from '@rocket.chat/message-parser';
-import type * as MessageParser from '@rocket.chat/message-parser';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { parse } from '@riqtit/message-parser';
+import type * as MessageParser from '@riqtit/message-parser';
+import type * as UiKit from '@riqtit/ui-kit';
 
 type Style = UiKit.RichTextStyle;
 

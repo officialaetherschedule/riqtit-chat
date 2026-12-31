@@ -1,4 +1,4 @@
-import { Button, type ButtonProps } from '@rocket.chat/fuselage';
+import { Button, type ButtonProps } from '@riqtit/fuselage';
 import { memo } from 'react';
 
 import { useExternalLink } from '../../../../hooks/useExternalLink';

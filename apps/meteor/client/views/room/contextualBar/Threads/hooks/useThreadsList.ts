@@ -1,6 +1,6 @@
-import type { IThreadMainMessage, IMessage, ISubscription } from '@rocket.chat/core-typings';
-import { escapeRegExp } from '@rocket.chat/tools';
-import { useEndpoint, useUserId } from '@rocket.chat/ui-contexts';
+import type { IThreadMainMessage, IMessage, ISubscription } from '@riqtit/core-typings';
+import { escapeRegExp } from '@riqtit/tools';
+import { useEndpoint, useUserId } from '@riqtit/ui-contexts';
 import { useInfiniteQuery } from '@tanstack/react-query';
 
 import { useInfiniteMessageQueryUpdates } from '../../../../../hooks/useInfiniteMessageQueryUpdates';

@@ -1,5 +1,5 @@
-import { LayoutLogoImage, VerticalWizardLayout } from '@rocket.chat/layout';
-import { useAssetWithDarkModePath, useSetting } from '@rocket.chat/ui-contexts';
+import { LayoutLogoImage, VerticalWizardLayout } from '@riqtit/layout';
+import { useAssetWithDarkModePath, useSetting } from '@riqtit/ui-contexts';
 import type { ReactNode } from 'react';
 
 export type LayoutProps = {

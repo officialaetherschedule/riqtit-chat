@@ -1,4 +1,4 @@
-import { useRouteParameter, useRouter } from '@rocket.chat/ui-contexts';
+import { useRouteParameter, useRouter } from '@riqtit/ui-contexts';
 import { useCallback } from 'react';
 
 import CallHistoryPage from './CallHistoryPage';

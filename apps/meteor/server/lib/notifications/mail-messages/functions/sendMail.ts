@@ -1,7 +1,7 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import { Users } from '@rocket.chat/models';
-import { escapeHTML } from '@rocket.chat/tools';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import { Users } from '@riqtit/models';
+import { escapeHTML } from '@riqtit/tools';
 import EJSON from 'ejson';
 import type { Filter } from 'mongodb';
 

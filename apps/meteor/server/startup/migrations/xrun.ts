@@ -1,4 +1,4 @@
-import { Permissions, Roles, Settings, Users } from '@rocket.chat/models';
+import { Permissions, Roles, Settings, Users } from '@riqtit/models';
 import type { UpdateResult } from 'mongodb';
 
 import { gateCustomOAuthSettings } from '../../ee-stubs/server/lib/oauth/gateCustomOAuthSettings';

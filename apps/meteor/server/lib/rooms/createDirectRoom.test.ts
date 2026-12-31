@@ -1,8 +1,8 @@
 import { beforeEach, describe, it } from 'node:test';
 
-import { AppsEngineException } from '@rocket.chat/apps-engine/definition/exceptions';
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { mockModel } from '@rocket.chat/models/testing';
+import { AppsEngineException } from '@riqtit/apps-engine/definition/exceptions';
+import { ClientSafeError } from '@riqtit/core-services';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import p from 'proxyquire';
 import sinon from 'sinon';
@@ -27,8 +27,8 @@ const AppEvents = {
 };
 
 const { createDirectRoom } = p.noCallThru().load('./createDirectRoom.ts', {
-	'@rocket.chat/apps': { Apps: { self: { triggerEvent } }, AppEvents },
-	'@rocket.chat/core-services': { ClientSafeError },
+	'@riqtit/apps': { Apps: { self: { triggerEvent } }, AppEvents },
+	'@riqtit/core-services': { ClientSafeError },
 	'../../settings': { settings: { get: settingsGet } },
 	'../callbacks': { callbacks: { run: callbacksRun } },
 	'../notifyListener': { notifyOnRoomChangedById, notifyOnSubscriptionChangedByRoomIdAndUserId },
@@ -169,7 +169,7 @@ describe('createDirectRoom', () => {
 		const error = await createDirectRoom(['bob', 'alice'], {}, {}).catch((e: unknown) => e);
 
 		expect(error).to.be.instanceOf(ClientSafeError);
-		expect(error).to.include({ error: 'error-app-prevented', reason: 'A Rocket.Chat App prevented the room creation.' });
+		expect(error).to.include({ error: 'error-app-prevented', reason: 'A Riqtit App prevented the room creation.' });
 		expect(Rooms.insertOne.called).to.be.false;
 	});
 

@@ -1,6 +1,6 @@
-import type { IMessage, MessageAttachmentAction } from '@rocket.chat/core-typings';
-import { Button } from '@rocket.chat/fuselage';
-import { useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import type { IMessage, MessageAttachmentAction } from '@riqtit/core-typings';
+import { Button } from '@riqtit/fuselage';
+import { useToastMessageDispatch } from '@riqtit/ui-contexts';
 import type { ReactNode } from 'react';
 
 import { usePerformActionMutation } from './hooks/usePerformActionMutation';

@@ -1,5 +1,5 @@
-import type { IServiceMetrics } from '@rocket.chat/core-services';
-import { ClientSafeError } from '@rocket.chat/core-services';
+import type { IServiceMetrics } from '@riqtit/core-services';
+import { ClientSafeError } from '@riqtit/core-services';
 import WebSocket from 'ws';
 
 import { Publication } from './Publication';
@@ -7,7 +7,7 @@ import type { RemoteMethodCall } from './Server';
 import { Server } from './Server';
 import { makeSession, makePacket, makeSubscription, sentPackets } from './__tests__/helpers';
 
-jest.mock('@rocket.chat/logger', () => ({
+jest.mock('@riqtit/logger', () => ({
 	Logger: jest.fn().mockReturnValue({
 		error: jest.fn(),
 	}),
@@ -362,7 +362,7 @@ describe('Server subscriptions', () => {
 
 		const subscription = server.subscribe(session, makeSubscription());
 
-		expect(metrics.timer).toHaveBeenCalledWith('rocketchat_subscription', { subscription: 'messages' });
+		expect(metrics.timer).toHaveBeenCalledWith('riqtit_subscription', { subscription: 'messages' });
 		expect(handler).toHaveBeenCalledTimes(1);
 		expect(jest.mocked(metrics.timer).mock.invocationCallOrder[0]).toBeLessThan(handler.mock.invocationCallOrder[0]);
 		expect(end).not.toHaveBeenCalled();

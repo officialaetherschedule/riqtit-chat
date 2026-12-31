@@ -1,7 +1,7 @@
-import { Badge, Stack, Text } from '@rocket.chat/fuselage';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
-import { useFormatDateAndTime } from '@rocket.chat/ui-client';
-import { usePermission } from '@rocket.chat/ui-contexts';
+import { Badge, Stack, Text } from '@riqtit/fuselage';
+import { UserAvatar } from '@riqtit/ui-avatar';
+import { useFormatDateAndTime } from '@riqtit/ui-client';
+import { usePermission } from '@riqtit/ui-contexts';
 
 import AppRequestRow from './layout/AppRequestRow';
 

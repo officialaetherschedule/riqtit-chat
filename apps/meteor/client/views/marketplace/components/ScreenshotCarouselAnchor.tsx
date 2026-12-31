@@ -1,6 +1,6 @@
-import type { AppScreenshot } from '@rocket.chat/core-typings';
-import { Icon, Text } from '@rocket.chat/fuselage';
-import { ImageGalleryContext } from '@rocket.chat/ui-client';
+import type { AppScreenshot } from '@riqtit/core-typings';
+import { Icon, Text } from '@riqtit/fuselage';
+import { ImageGalleryContext } from '@riqtit/ui-client';
 import { useContext, useEffect, useState } from 'react';
 
 import ScreenshotPreview from './layout/ScreenshotPreview';

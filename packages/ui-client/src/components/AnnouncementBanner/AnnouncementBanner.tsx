@@ -1,5 +1,5 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box, Palette } from '@rocket.chat/fuselage';
+import { css } from '@riqtit/css-in-js';
+import { Box, Palette } from '@riqtit/fuselage';
 import type { AllHTMLAttributes, ReactNode, MouseEvent } from 'react';
 
 export type AnnouncementBannerProps = {

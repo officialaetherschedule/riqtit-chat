@@ -1,6 +1,6 @@
-import type { IContactPublic, Serialized } from '@rocket.chat/core-typings';
-import { Button, ButtonGroup, Divider, Icon, IconButton, Stack, Text } from '@rocket.chat/fuselage';
-import { Field, FieldError, FieldGroup, FieldLabel, FieldRow, TextInput } from '@rocket.chat/fuselage-forms';
+import type { IContactPublic, Serialized } from '@riqtit/core-typings';
+import { Button, ButtonGroup, Divider, Icon, IconButton, Stack, Text } from '@riqtit/fuselage';
+import { Field, FieldError, FieldGroup, FieldLabel, FieldRow, TextInput } from '@riqtit/fuselage-forms';
 import {
 	ContextualbarClose,
 	ContextualbarDialog,
@@ -9,8 +9,8 @@ import {
 	ContextualbarIcon,
 	ContextualbarScrollableContent,
 	ContextualbarTitle,
-} from '@rocket.chat/ui-client';
-import { useEndpoint, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useEndpoint, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { useId } from 'react';
 import { useFieldArray, useForm } from 'react-hook-form';

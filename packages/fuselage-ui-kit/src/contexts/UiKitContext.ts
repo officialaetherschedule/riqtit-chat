@@ -1,4 +1,4 @@
-import type { ActionableElement, BlockSuggestionResponse, InputElementDispatchAction } from '@rocket.chat/ui-kit';
+import type { ActionableElement, BlockSuggestionResponse, InputElementDispatchAction } from '@riqtit/ui-kit';
 import type { MouseEventHandler } from 'react';
 import { createContext } from 'react';
 

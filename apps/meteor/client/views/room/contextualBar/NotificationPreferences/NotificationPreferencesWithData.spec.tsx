@@ -1,4 +1,4 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 
@@ -8,8 +8,8 @@ const mockPlay = jest.fn();
 const mockCloseTab = jest.fn();
 const mockUseRoomSubscription = jest.fn();
 
-jest.mock('@rocket.chat/ui-contexts', () => ({
-	...jest.requireActual('@rocket.chat/ui-contexts'),
+jest.mock('@riqtit/ui-contexts', () => ({
+	...jest.requireActual('@riqtit/ui-contexts'),
 	useCustomSound: () => ({ play: mockPlay, list: [] }),
 	useRoomToolbox: () => ({ closeTab: mockCloseTab }),
 	useToastMessageDispatch: () => jest.fn(),
@@ -20,8 +20,8 @@ jest.mock('../../contexts/RoomContext', () => ({
 	useRoomSubscription: () => mockUseRoomSubscription(),
 }));
 
-jest.mock('@rocket.chat/ui-client', () => ({
-	...jest.requireActual('@rocket.chat/ui-client'),
+jest.mock('@riqtit/ui-client', () => ({
+	...jest.requireActual('@riqtit/ui-client'),
 	useEndpointMutation: () => ({ mutateAsync: jest.fn() }),
 }));
 

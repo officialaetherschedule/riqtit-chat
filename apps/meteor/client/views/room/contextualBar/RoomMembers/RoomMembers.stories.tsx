@@ -1,6 +1,6 @@
-import { UserStatus } from '@rocket.chat/core-typings';
-import { Box } from '@rocket.chat/fuselage';
-import { Contextualbar } from '@rocket.chat/ui-client';
+import { UserStatus } from '@riqtit/core-typings';
+import { Box } from '@riqtit/fuselage';
+import { Contextualbar } from '@riqtit/ui-client';
 import type { Meta } from '@storybook/react';
 import { action } from 'storybook/actions';
 
@@ -37,13 +37,13 @@ export const Default = {
 		isSuccess: true,
 		members: [
 			{
-				_id: 'rocket.cat',
-				username: 'rocket.cat',
+				_id: 'riqtit.bot',
+				username: 'riqtit.bot',
 				status: UserStatus.ONLINE,
-				name: 'Rocket.Cat',
+				name: 'Riqtit Bot',
 				roles: ['user'],
 				subscription: {
-					_id: 'sub-rocket.cat',
+					_id: 'sub-riqtit.bot',
 					ts: '2025-01-01T00:00:00Z',
 				},
 			},
@@ -62,13 +62,13 @@ export const WithABACRoom = {
 		isSuccess: true,
 		members: [
 			{
-				_id: 'rocket.cat',
-				username: 'rocket.cat',
+				_id: 'riqtit.bot',
+				username: 'riqtit.bot',
 				status: UserStatus.ONLINE,
-				name: 'Rocket.Cat',
+				name: 'Riqtit Bot',
 				roles: ['user'],
 				subscription: {
-					_id: 'sub-rocket.cat',
+					_id: 'sub-riqtit.bot',
 					ts: '2025-01-01T00:00:00Z',
 				},
 			},
@@ -82,13 +82,13 @@ export const WithLockedABACRoom = {
 		isSuccess: true,
 		members: [
 			{
-				_id: 'rocket.cat',
-				username: 'rocket.cat',
+				_id: 'riqtit.bot',
+				username: 'riqtit.bot',
 				status: UserStatus.ONLINE,
-				name: 'Rocket.Cat',
+				name: 'Riqtit Bot',
 				roles: ['user'],
 				subscription: {
-					_id: 'sub-rocket.cat',
+					_id: 'sub-riqtit.bot',
 					ts: '2025-01-01T00:00:00Z',
 				},
 			},
@@ -104,15 +104,15 @@ export const WithInvitedMember = {
 		isSuccess: true,
 		members: [
 			{
-				_id: 'rocket.cat',
-				username: 'rocket.cat',
+				_id: 'riqtit.bot',
+				username: 'riqtit.bot',
 				roles: ['user'],
 				subscription: {
-					_id: 'sub-rocket.cat',
+					_id: 'sub-riqtit.bot',
 					status: 'INVITED',
 					ts: '2025-01-01T00:00:00Z',
 				},
-				name: 'Rocket.Cat',
+				name: 'Riqtit Bot',
 			},
 		],
 	},

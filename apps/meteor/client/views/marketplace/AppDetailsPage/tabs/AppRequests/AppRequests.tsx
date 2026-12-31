@@ -1,6 +1,6 @@
-import type { App } from '@rocket.chat/core-typings';
-import { Pagination, Stack, States, StatesSubtitle, StatesTitle } from '@rocket.chat/fuselage';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import type { App } from '@riqtit/core-typings';
+import { Pagination, Stack, States, StatesSubtitle, StatesTitle } from '@riqtit/fuselage';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import type { SetStateAction } from 'react';
 import { useState, useEffect } from 'react';

@@ -1,6 +1,6 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box, Palette } from '@rocket.chat/fuselage';
-import { CallTimer } from '@rocket.chat/ui-client';
+import { css } from '@riqtit/css-in-js';
+import { Box, Palette } from '@riqtit/fuselage';
+import { CallTimer } from '@riqtit/ui-client';
 
 const callHeaderStyles = css`
 	display: inline-flex;

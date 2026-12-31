@@ -1,5 +1,5 @@
-import type { IAuditLog, IMessage } from '@rocket.chat/core-typings';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import type { IAuditLog, IMessage } from '@riqtit/core-typings';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useMutation } from '@tanstack/react-query';
 
 import type { AuditFields } from './useAuditForm';

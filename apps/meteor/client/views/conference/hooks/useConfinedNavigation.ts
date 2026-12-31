@@ -1,5 +1,5 @@
-import type { RouterContextValue, To } from '@rocket.chat/ui-contexts';
-import { useRouter } from '@rocket.chat/ui-contexts';
+import type { RouterContextValue, To } from '@riqtit/ui-contexts';
+import { useRouter } from '@riqtit/ui-contexts';
 import { useEffect, useRef } from 'react';
 
 import { _relativeToSiteRootUrl } from '../../../lib/absoluteUrl';

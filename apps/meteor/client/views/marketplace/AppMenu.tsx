@@ -1,6 +1,6 @@
-import type { App } from '@rocket.chat/core-typings';
-import { MenuItem, MenuItemContent, MenuItemIcon, MenuSection, Menu, Skeleton, Text } from '@rocket.chat/fuselage';
-import { useHandleMenuAction } from '@rocket.chat/ui-client';
+import type { App } from '@riqtit/core-typings';
+import { MenuItem, MenuItemContent, MenuItemIcon, MenuSection, Menu, Skeleton, Text } from '@riqtit/fuselage';
+import { useHandleMenuAction } from '@riqtit/ui-client';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';
 

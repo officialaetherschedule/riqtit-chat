@@ -1,4 +1,4 @@
-import { usePermission } from '@rocket.chat/ui-contexts';
+import { usePermission } from '@riqtit/ui-contexts';
 
 import OmnichannelDirectoryPage from './OmnichannelDirectoryPage';
 import NotAuthorizedPage from '../../notAuthorized/NotAuthorizedPage';

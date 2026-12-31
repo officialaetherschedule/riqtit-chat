@@ -1,5 +1,5 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { EmojiPickerContext } from '@rocket.chat/ui-emoji-picker';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { EmojiPickerContext } from '@riqtit/ui-emoji-picker';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import type { ComponentProps, ContextType } from 'react';
@@ -25,7 +25,7 @@ const emojiPicker = {
 	addRecentEmoji,
 	handlePreview: jest.fn(),
 	handleRemovePreview: jest.fn(),
-	quickReactions: ['smile', 'heart', 'rocket', 'tada'].map((emoji) => ({ emoji, image: '<span>emoji</span>' })),
+	quickReactions: ['smile', 'heart', 'riqtit', 'tada'].map((emoji) => ({ emoji, image: '<span>emoji</span>' })),
 } as unknown as ContextType<typeof EmojiPickerContext>;
 
 const defaultProps = () => ({
@@ -64,7 +64,7 @@ describe('ReactionMessageAction', () => {
 		renderAction();
 
 		expect(screen.getByTitle('smile')).toBeInTheDocument();
-		expect(screen.getByTitle('rocket')).toBeInTheDocument();
+		expect(screen.getByTitle('riqtit')).toBeInTheDocument();
 		expect(screen.queryByTitle('tada')).not.toBeInTheDocument();
 		expect(screen.getByRole('button', { name: 'Add_Reaction' })).toBeInTheDocument();
 	});

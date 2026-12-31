@@ -55,7 +55,7 @@ body {
 	}
 }
 
-#rocket-chat {
+#riqtit {
 	position: relative;
 	display: flex;
 	overflow: hidden;
@@ -79,7 +79,7 @@ body {
 }
 
 @media print {
-	#rocket-chat.menu-nav,
+	#riqtit.menu-nav,
 	.messages-container .wrapper {
 		position: relative !important; /* 1 */
 	}

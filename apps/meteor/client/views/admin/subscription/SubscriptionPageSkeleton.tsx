@@ -1,4 +1,4 @@
-import { CardGrid, CardGridItem, Skeleton } from '@rocket.chat/fuselage';
+import { CardGrid, CardGridItem, Skeleton } from '@riqtit/fuselage';
 import { memo } from 'react';
 
 const SubscriptionPageSkeleton = () => (

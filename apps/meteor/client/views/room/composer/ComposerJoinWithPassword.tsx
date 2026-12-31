@@ -1,6 +1,6 @@
-import { PasswordInput } from '@rocket.chat/fuselage';
-import { MessageFooterCallout, MessageFooterCalloutAction, MessageFooterCalloutContent } from '@rocket.chat/ui-composer';
-import { useEndpoint, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import { PasswordInput } from '@riqtit/fuselage';
+import { MessageFooterCallout, MessageFooterCalloutAction, MessageFooterCalloutContent } from '@riqtit/ui-composer';
+import { useEndpoint, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { Controller, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 

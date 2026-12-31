@@ -1,7 +1,7 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { Box, MessageDivider, Throbber } from '@rocket.chat/fuselage';
-import type { Keys as IconName } from '@rocket.chat/icons';
-import { MessageTypes } from '@rocket.chat/message-types';
+import type { IMessage } from '@riqtit/core-typings';
+import { Box, MessageDivider, Throbber } from '@riqtit/fuselage';
+import type { Keys as IconName } from '@riqtit/icons';
+import { MessageTypes } from '@riqtit/message-types';
 import {
 	VirtualizedScrollbars,
 	ContextualbarContent,
@@ -11,8 +11,8 @@ import {
 	ContextualbarClose,
 	ContextualbarEmptyContent,
 	ContextualbarDialog,
-} from '@rocket.chat/ui-client';
-import { useUserPreference, useRoomToolbox } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useUserPreference, useRoomToolbox } from '@riqtit/ui-contexts';
 import type { UseQueryResult } from '@tanstack/react-query';
 import type { ReactNode } from 'react';
 import { useCallback } from 'react';

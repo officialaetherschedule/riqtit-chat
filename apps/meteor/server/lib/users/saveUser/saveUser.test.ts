@@ -1,8 +1,8 @@
 import { afterEach, beforeEach, describe, it } from 'node:test';
 
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { UpdaterImpl } from '@rocket.chat/models';
-import { mockModel } from '@rocket.chat/models/testing';
+import { ClientSafeError } from '@riqtit/core-services';
+import { UpdaterImpl } from '@riqtit/models';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import { set, unset } from 'lodash';
 import proxyquire from 'proxyquire';
@@ -33,8 +33,8 @@ const setEmail = sinon.stub();
 
 const loadSaveUser = () =>
 	proxyquire.noCallThru().load('./saveUser', {
-		'@rocket.chat/apps': { Apps: { self: { triggerEvent } }, AppEvents: { IPostUserUpdated: 'IPostUserUpdated' } },
-		'@rocket.chat/core-services': {
+		'@riqtit/apps': { Apps: { self: { triggerEvent } }, AppEvents: { IPostUserUpdated: 'IPostUserUpdated' } },
+		'@riqtit/core-services': {
 			ClientSafeError,
 			Presence: { setStatus },
 			StatusVisibility: { isPresenceDisabledFor, invalidate, refresh },

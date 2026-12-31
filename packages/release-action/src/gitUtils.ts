@@ -1,8 +1,8 @@
 import { exec, getExecOutput } from '@actions/exec';
 
 export async function setupGitUser() {
-	await exec('git', ['config', 'user.name', '"rocketchat-github-ci"']);
-	await exec('git', ['config', 'user.email', '"buildmaster@rocket.chat"']);
+	await exec('git', ['config', 'user.name', '"riqtit-github-ci"']);
+	await exec('git', ['config', 'user.email', '"buildmaster@riqtit.chat"']);
 }
 
 export async function createBranch(newBranch: string) {

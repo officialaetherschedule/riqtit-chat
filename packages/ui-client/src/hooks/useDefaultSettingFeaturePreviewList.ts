@@ -1,4 +1,4 @@
-import { useSetting } from '@rocket.chat/ui-contexts';
+import { useSetting } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 
 import { parseSetting, useFeaturePreviewList } from './useFeaturePreviewList';

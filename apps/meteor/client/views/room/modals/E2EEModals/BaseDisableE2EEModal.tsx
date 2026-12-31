@@ -1,4 +1,4 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
 import { useState } from 'react';
 
 import DisableE2EEModal from './DisableE2EEModal';

@@ -1,6 +1,6 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { MessageToolbarWrapper } from '@rocket.chat/fuselage';
-import { useIsVisible } from '@rocket.chat/ui-client';
+import type { IMessage } from '@riqtit/core-typings';
+import { MessageToolbarWrapper } from '@riqtit/fuselage';
+import { useIsVisible } from '@riqtit/ui-client';
 import { useQuery } from '@tanstack/react-query';
 import { Suspense, lazy, memo, useState } from 'react';
 

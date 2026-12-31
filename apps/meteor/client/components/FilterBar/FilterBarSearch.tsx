@@ -1,5 +1,5 @@
-import { Box, Icon, TextInput } from '@rocket.chat/fuselage';
-import { useAutoFocus, useMergedRefs } from '@rocket.chat/fuselage-hooks';
+import { Box, Icon, TextInput } from '@riqtit/fuselage';
+import { useAutoFocus, useMergedRefs } from '@riqtit/fuselage-hooks';
 import type { ChangeEvent, ComponentProps } from 'react';
 import { useTranslation } from 'react-i18next';
 

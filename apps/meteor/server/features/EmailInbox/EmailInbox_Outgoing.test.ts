@@ -1,7 +1,7 @@
 import { before, beforeEach, describe, it } from 'node:test';
 
-import type { IMessage } from '@rocket.chat/core-typings';
-import { mockModel } from '@rocket.chat/models/testing';
+import type { IMessage } from '@riqtit/core-typings';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
@@ -36,7 +36,7 @@ const { sendTestEmailToInbox } = proxyquire.noCallThru().load('./EmailInbox_Outg
 const [, replyByEmail] = callbacksAdd.firstCall.args;
 const [{ callback: sendEmailAttachment }] = slashCommandsAdd.firstCall.args;
 
-const rocketCat = createFakeUser({ _id: 'rocket.cat', username: 'rocket.cat' });
+const riqtitBot = createFakeUser({ _id: 'riqtit.bot', username: 'riqtit.bot' });
 const agent = { _id: 'agent1', username: 'agent' };
 
 const room = {
@@ -58,7 +58,7 @@ const resetStubs = () => {
 		stub.reset();
 	}
 	inboxes.clear();
-	models.Users.findOneById.withArgs('rocket.cat').resolves(rocketCat);
+	models.Users.findOneById.withArgs('riqtit.bot').resolves(riqtitBot);
 };
 
 describe('EmailInbox_Outgoing', () => {
@@ -92,7 +92,7 @@ describe('EmailInbox_Outgoing', () => {
 			expect(models.Users.findOneById.called).to.be.false;
 		});
 
-		it('should leave the message unchanged when the rocket.cat user does not exist', async () => {
+		it('should leave the message unchanged when the riqtit.bot user does not exist', async () => {
 			models.Users.findOneById.reset();
 			const message = createFakeMessage({ msg: quote('original', 'Hi'), u: agent });
 
@@ -117,16 +117,16 @@ describe('EmailInbox_Outgoing', () => {
 			await replyByEmail(message, { room });
 
 			const [sender, offer, offerRoom, options] = sendMessage.firstCall.args;
-			expect(sender).to.equal(rocketCat);
+			expect(sender).to.equal(riqtitBot);
 			expect(offer.attachments[0].actions[0]).to.include({ msg: '/sendEmailAttachment withFiles', msg_processing_type: 'sendMessage' });
 			expect(offerRoom).to.equal(room);
 			expect(options).to.deep.equal({ upsert: true });
 		});
 
-		it('should not offer to send the files that rocket.cat posted', async () => {
+		it('should not offer to send the files that riqtit.bot posted', async () => {
 			const message = createFakeMessage({
 				files: [{ _id: 'f1', name: 'a.pdf', type: 'application/pdf', format: 'PDF', size: 10 }],
-				u: { _id: 'rocket.cat', username: 'rocket.cat' },
+				u: { _id: 'riqtit.bot', username: 'riqtit.bot' },
 			});
 
 			await replyByEmail(message, { room });
@@ -182,7 +182,7 @@ describe('EmailInbox_Outgoing', () => {
 			expect(await replyByEmail(structuredClone(message), { room })).to.deep.equal(message);
 
 			const [sender, errorMessage, target] = sendMessage.firstCall.args;
-			expect(sender).to.equal(rocketCat);
+			expect(sender).to.equal(riqtitBot);
 			expect(errorMessage).to.include({
 				rid: 'room1',
 				msg: '@agent something went wrong when replying email, sorry. **Error:**: Email inbox support@test not found or disabled.',
@@ -255,7 +255,7 @@ describe('EmailInbox_Outgoing', () => {
 			expect(update.$set.blocks[0].elements[0].text).to.equal('**To:** jane@test\n**Subject:** Order');
 			expect(update.$pull).to.deep.equal({ attachments: { 'actions.0.type': 'button' } });
 			expect(notifyOnMessageChange.calledOnceWith({ id: 'fileMsg' })).to.be.true;
-			expect(sendMessage.firstCall.args[0]).to.equal(rocketCat);
+			expect(sendMessage.firstCall.args[0]).to.equal(riqtitBot);
 			expect(sendMessage.firstCall.args[1]).to.include({ rid: 'room1', msg: '@agent Attachment was sent successfully' });
 		});
 

@@ -1,4 +1,4 @@
-import { Box } from '@rocket.chat/fuselage';
+import { Box } from '@riqtit/fuselage';
 import DOMPurify from 'dompurify';
 
 type SanitizeProps = {

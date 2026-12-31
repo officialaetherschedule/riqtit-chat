@@ -1,5 +1,5 @@
-import { Tabs, TabsItem } from '@rocket.chat/fuselage';
-import { Page, PageContent } from '@rocket.chat/ui-client';
+import { Tabs, TabsItem } from '@riqtit/fuselage';
+import { Page, PageContent } from '@riqtit/ui-client';
 import type { ReactNode } from 'react';
 import { useId } from 'react';
 import { useTranslation } from 'react-i18next';

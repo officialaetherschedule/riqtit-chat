@@ -1,6 +1,6 @@
-import type { IEmoji } from '@rocket.chat/core-typings';
-import { escapeRegExp } from '@rocket.chat/tools';
-import { removeFromRecent } from '@rocket.chat/ui-emoji-picker';
+import type { IEmoji } from '@riqtit/core-typings';
+import { escapeRegExp } from '@riqtit/tools';
+import { removeFromRecent } from '@riqtit/ui-emoji-picker';
 
 import { emoji, replaceEmojiInRecent } from './emoji';
 import { getURL } from './getURL';
@@ -30,9 +30,9 @@ export const updateEmojiCustom = (emojiData: IEmoji) => {
 	}
 
 	if (previousExists && emojiData.name !== emojiData.previousName) {
-		const arrayIndex = emoji.packages.emojiCustom.emojisByCategory.rocket.indexOf(emojiData.previousName);
+		const arrayIndex = emoji.packages.emojiCustom.emojisByCategory.riqtit.indexOf(emojiData.previousName);
 		if (arrayIndex !== -1) {
-			emoji.packages.emojiCustom.emojisByCategory.rocket.splice(arrayIndex, 1);
+			emoji.packages.emojiCustom.emojisByCategory.riqtit.splice(arrayIndex, 1);
 		}
 		const arrayIndexList = emoji.packages.emojiCustom.list?.indexOf(`:${emojiData.previousName}:`) ?? -1;
 		if (arrayIndexList !== -1) {
@@ -41,9 +41,9 @@ export const updateEmojiCustom = (emojiData: IEmoji) => {
 		delete emoji.list[`:${emojiData.previousName}:`];
 	}
 
-	const categoryIndex = emoji.packages.emojiCustom.emojisByCategory.rocket.indexOf(`${emojiData.name}`);
+	const categoryIndex = emoji.packages.emojiCustom.emojisByCategory.riqtit.indexOf(`${emojiData.name}`);
 	if (categoryIndex === -1) {
-		emoji.packages.emojiCustom.emojisByCategory.rocket.push(`${emojiData.name}`);
+		emoji.packages.emojiCustom.emojisByCategory.riqtit.push(`${emojiData.name}`);
 		emoji.packages.emojiCustom.list?.push(`:${emojiData.name}:`);
 	}
 	// Don't inherit fields from a native emoji being overridden (e.g. its unicode), or the pick would output the native emoji
@@ -71,9 +71,9 @@ export const updateEmojiCustom = (emojiData: IEmoji) => {
 
 export const deleteEmojiCustom = (emojiData: IEmoji) => {
 	delete emoji.list[`:${emojiData.name}:`];
-	const arrayIndex = emoji.packages.emojiCustom.emojisByCategory.rocket.indexOf(emojiData.name);
+	const arrayIndex = emoji.packages.emojiCustom.emojisByCategory.riqtit.indexOf(emojiData.name);
 	if (arrayIndex !== -1) {
-		emoji.packages.emojiCustom.emojisByCategory.rocket.splice(arrayIndex, 1);
+		emoji.packages.emojiCustom.emojisByCategory.riqtit.splice(arrayIndex, 1);
 	}
 	const arrayIndexList = emoji.packages.emojiCustom.list?.indexOf(`:${emojiData.name}:`) ?? -1;
 	if (arrayIndexList !== -1) {

@@ -1,9 +1,9 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { useLocalStorage } from '@rocket.chat/fuselage-hooks';
-import type { ChannelMention, UserMention } from '@rocket.chat/gazzodown';
-import { MarkupInteractionContext } from '@rocket.chat/gazzodown';
-import { escapeRegExp } from '@rocket.chat/tools';
-import { useLayout, useRouter, useUserPreference, useUserId, useUserCard } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import { useLocalStorage } from '@riqtit/fuselage-hooks';
+import type { ChannelMention, UserMention } from '@riqtit/gazzodown';
+import { MarkupInteractionContext } from '@riqtit/gazzodown';
+import { escapeRegExp } from '@riqtit/tools';
+import { useLayout, useRouter, useUserPreference, useUserId, useUserCard } from '@riqtit/ui-contexts';
 import type { UIEvent, ReactNode } from 'react';
 import { useCallback, memo, useMemo } from 'react';
 

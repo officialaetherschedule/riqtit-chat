@@ -1,5 +1,5 @@
-import type { Serialized, ILivechatMonitor } from '@rocket.chat/core-typings';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import type { Serialized, ILivechatMonitor } from '@riqtit/core-typings';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useInfiniteQuery } from '@tanstack/react-query';
 
 type MonitorsListOptions = {

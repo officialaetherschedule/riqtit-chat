@@ -1,7 +1,7 @@
-import type { Serialized } from '@rocket.chat/core-typings';
-import { TableRow, TableCell } from '@rocket.chat/fuselage';
-import { useFormatDateAndTime } from '@rocket.chat/ui-client';
-import { useRouter } from '@rocket.chat/ui-contexts';
+import type { Serialized } from '@riqtit/core-typings';
+import { TableRow, TableCell } from '@riqtit/fuselage';
+import { useFormatDateAndTime } from '@riqtit/ui-client';
+import { useRouter } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

@@ -1,7 +1,7 @@
-import type { CustomFieldMetadata } from '@rocket.chat/core-typings';
-import type { SelectOption } from '@rocket.chat/fuselage';
-import { Field, FieldLabel, FieldRow, FieldError, Select, TextInput, FieldGroup } from '@rocket.chat/fuselage';
-import type { TranslationKey } from '@rocket.chat/ui-contexts';
+import type { CustomFieldMetadata } from '@riqtit/core-typings';
+import type { SelectOption } from '@riqtit/fuselage';
+import { Field, FieldLabel, FieldRow, FieldError, Select, TextInput, FieldGroup } from '@riqtit/fuselage';
+import type { TranslationKey } from '@riqtit/ui-contexts';
 import { useCallback, useId, useMemo } from 'react';
 import type { Control, FieldValues, FieldError as RHFFieldError } from 'react-hook-form';
 import { Controller, useFormState, get } from 'react-hook-form';

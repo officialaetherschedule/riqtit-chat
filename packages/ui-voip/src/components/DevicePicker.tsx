@@ -1,6 +1,6 @@
-import { useSelectedDevices } from '@rocket.chat/ui-contexts';
-import type { DeviceSelection } from '@rocket.chat/ui-media';
-import { DeviceMenu, DeviceMenuButton, DeviceSelectionProvider, useMediaDevices, useRevealDeviceLabels } from '@rocket.chat/ui-media';
+import { useSelectedDevices } from '@riqtit/ui-contexts';
+import type { DeviceSelection } from '@riqtit/ui-media';
+import { DeviceMenu, DeviceMenuButton, DeviceSelectionProvider, useMediaDevices, useRevealDeviceLabels } from '@riqtit/ui-media';
 import { useTranslation } from 'react-i18next';
 
 import { useMediaCallView } from '../context/MediaCallViewContext';

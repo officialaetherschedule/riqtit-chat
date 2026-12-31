@@ -1,5 +1,5 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { MessageTypes } from '@rocket.chat/message-types';
+import type { IMessage } from '@riqtit/core-typings';
+import { MessageTypes } from '@riqtit/message-types';
 
 import { dispatchToastMessage } from '../../toast';
 import type { ChatAPI } from '../ChatAPI';

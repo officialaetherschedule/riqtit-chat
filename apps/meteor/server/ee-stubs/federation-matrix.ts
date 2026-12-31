@@ -1,4 +1,4 @@
-// Riqtit CE: no-op stub replacing Rocket.Chat EE module "@rocket.chat/federation-matrix"
+// Riqtit CE: no-op stub replacing Riqtit EE module "@riqtit/federation-matrix"
 import { randomBytes } from 'node:crypto';
 
 /**

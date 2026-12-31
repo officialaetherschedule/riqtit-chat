@@ -1,7 +1,7 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { isQuoteAttachment, isE2EEMessage } from '@rocket.chat/core-typings';
-import { PreviewMarkup } from '@rocket.chat/gazzodown';
-import type { Root } from '@rocket.chat/message-parser';
+import type { IMessage } from '@riqtit/core-typings';
+import { isQuoteAttachment, isE2EEMessage } from '@riqtit/core-typings';
+import { PreviewMarkup } from '@riqtit/gazzodown';
+import type { Root } from '@riqtit/message-parser';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';
 

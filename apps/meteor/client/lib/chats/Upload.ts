@@ -1,4 +1,4 @@
-import type { IUpload } from '@rocket.chat/core-typings';
+import type { IUpload } from '@riqtit/core-typings';
 
 export type NonEncryptedUpload = {
 	readonly id: string;

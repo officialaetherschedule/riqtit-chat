@@ -1,5 +1,5 @@
-// Riqtit CE: no-op stub replacing Rocket.Chat EE module "ee/server/hooks/messages/BeforeSaveCannedResponse"
-import type { IMessage, IRoom, IUser } from '@rocket.chat/core-typings';
+// Riqtit CE: no-op stub replacing Riqtit EE module "ee/server/hooks/messages/BeforeSaveCannedResponse"
+import type { IMessage, IRoom, IUser } from '@riqtit/core-typings';
 
 export class BeforeSaveCannedResponse {
 	public async replacePlaceholders({

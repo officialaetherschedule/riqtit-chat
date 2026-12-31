@@ -1,9 +1,9 @@
 import dns from 'node:dns';
 import * as util from 'node:util';
 
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { ILivechatVisitor, AtLeast, IMessage, IUser, IOmnichannelRoomInfo, SelectedAgent } from '@rocket.chat/core-typings';
-import { LivechatDepartment, Messages } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { ILivechatVisitor, AtLeast, IMessage, IUser, IOmnichannelRoomInfo, SelectedAgent } from '@riqtit/core-typings';
+import { LivechatDepartment, Messages } from '@riqtit/models';
 
 import type { ILivechatMessage } from './localTypes';
 import { getRoom } from './rooms';

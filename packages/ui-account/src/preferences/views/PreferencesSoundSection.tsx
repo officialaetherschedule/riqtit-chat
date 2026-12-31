@@ -1,7 +1,7 @@
-import type { SelectOption } from '@rocket.chat/fuselage';
-import { AccordionItem, Box } from '@rocket.chat/fuselage';
-import { Field, FieldGroup, FieldHint, FieldLabel, FieldRow, Select, ToggleSwitch, Slider } from '@rocket.chat/fuselage-forms';
-import { useCustomSound } from '@rocket.chat/ui-contexts';
+import type { SelectOption } from '@riqtit/fuselage';
+import { AccordionItem, Box } from '@riqtit/fuselage';
+import { Field, FieldGroup, FieldHint, FieldLabel, FieldRow, Select, ToggleSwitch, Slider } from '@riqtit/fuselage-forms';
+import { useCustomSound } from '@riqtit/ui-contexts';
 import { Controller, useFormContext } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 

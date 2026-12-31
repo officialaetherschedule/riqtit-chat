@@ -1,8 +1,8 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { ISession, ISessionDevice, IUser } from '@rocket.chat/core-typings';
-import { cronJobs } from '@rocket.chat/cron';
-import { Logger } from '@rocket.chat/logger';
-import { Sessions, Users, aggregates } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { ISession, ISessionDevice, IUser } from '@riqtit/core-typings';
+import { cronJobs } from '@riqtit/cron';
+import { Logger } from '@riqtit/logger';
+import { Sessions, Users, aggregates } from '@riqtit/models';
 import mem from 'mem';
 import UAParser from 'ua-parser-js';
 

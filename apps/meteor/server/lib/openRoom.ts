@@ -1,4 +1,4 @@
-import { Subscriptions } from '@rocket.chat/models';
+import { Subscriptions } from '@riqtit/models';
 
 import { notifyOnSubscriptionChangedByRoomIdAndUserId } from './notifyListener';
 

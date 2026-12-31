@@ -1,6 +1,6 @@
 import { describe, it } from 'node:test';
 
-import { escapeHTML } from '@rocket.chat/tools';
+import { escapeHTML } from '@riqtit/tools';
 import { expect } from 'chai';
 
 import { Markdown, original, filtered } from '../../tests/mocks/lib/markdown/client.mocks';
@@ -40,10 +40,10 @@ const bold = {
 	'***Hello***': `*${boldWrapper('Hello')}*`,
 	'***Hello**': `*${boldWrapper('Hello')}`,
 	'*Hello* this is dog': `${boldWrapper('Hello')} this is dog`,
-	'Rocket cat says *Hello*': `Rocket cat says ${boldWrapper('Hello')}`,
+	'Riqtit cat says *Hello*': `Riqtit cat says ${boldWrapper('Hello')}`,
 	'He said *Hello* to her': `He said ${boldWrapper('Hello')} to her`,
 	'**Hello** this is dog': `${boldWrapper('Hello')} this is dog`,
-	'Rocket cat says **Hello**': `Rocket cat says ${boldWrapper('Hello')}`,
+	'Riqtit cat says **Hello**': `Riqtit cat says ${boldWrapper('Hello')}`,
 	'He said **Hello** to her': `He said ${boldWrapper('Hello')} to her`,
 	'He was a**nn**oyed': `He was a${boldWrapper('nn')}oyed`,
 	'There are two o in f*oo*tball': `There are two o in f${boldWrapper('oo')}tball`,
@@ -72,10 +72,10 @@ const italic = {
 	'___Hello___': `_${italicWrapper('Hello')}_`,
 	'___Hello__': `_${italicWrapper('Hello')}`,
 	'_Hello_ this is dog': `${italicWrapper('Hello')} this is dog`,
-	'Rocket cat says _Hello_': `Rocket cat says ${italicWrapper('Hello')}`,
+	'Riqtit cat says _Hello_': `Riqtit cat says ${italicWrapper('Hello')}`,
 	'He said _Hello_ to her': `He said ${italicWrapper('Hello')} to her`,
 	'__Hello__ this is dog': `${italicWrapper('Hello')} this is dog`,
-	'Rocket cat says __Hello__': `Rocket cat says ${italicWrapper('Hello')}`,
+	'Riqtit cat says __Hello__': `Riqtit cat says ${italicWrapper('Hello')}`,
 	'He said __Hello__ to her': `He said ${italicWrapper('Hello')} to her`,
 };
 
@@ -102,19 +102,19 @@ const strike = {
 	'~~~Hello~~~': `~${strikeWrapper('Hello')}~`,
 	'~~~Hello~~': `~${strikeWrapper('Hello')}`,
 	'~Hello~ this is dog': `${strikeWrapper('Hello')} this is dog`,
-	'Rocket cat says ~Hello~': `Rocket cat says ${strikeWrapper('Hello')}`,
+	'Riqtit cat says ~Hello~': `Riqtit cat says ${strikeWrapper('Hello')}`,
 	'He said ~Hello~ to her': `He said ${strikeWrapper('Hello')} to her`,
 	'~~Hello~~ this is dog': `${strikeWrapper('Hello')} this is dog`,
-	'Rocket cat says ~~Hello~~': `Rocket cat says ${strikeWrapper('Hello')}`,
+	'Riqtit cat says ~~Hello~~': `Riqtit cat says ${strikeWrapper('Hello')}`,
 	'He said ~~Hello~~ to her': `He said ${strikeWrapper('Hello')} to her`,
 };
 
 const headersLevel1 = {
 	'# Hello': headerWrapper('Hello', 1),
-	'# Rocket.Cat': headerWrapper('Rocket.Cat', 1),
+	'# Riqtit Bot': headerWrapper('Riqtit Bot', 1),
 	'# Hi': headerWrapper('Hi', 1),
 	'# Hello this is dog': headerWrapper('Hello this is dog', 1),
-	'# Rocket cat says Hello': headerWrapper('Rocket cat says Hello', 1),
+	'# Riqtit cat says Hello': headerWrapper('Riqtit cat says Hello', 1),
 	'# He said Hello to her': headerWrapper('He said Hello to her', 1),
 	'#Hello': '#Hello',
 	'#Hello#': '#Hello#',
@@ -123,10 +123,10 @@ const headersLevel1 = {
 
 const headersLevel2 = {
 	'## Hello': headerWrapper('Hello', 2),
-	'## Rocket.Cat': headerWrapper('Rocket.Cat', 2),
+	'## Riqtit Bot': headerWrapper('Riqtit Bot', 2),
 	'## Hi': headerWrapper('Hi', 2),
 	'## Hello this is dog': headerWrapper('Hello this is dog', 2),
-	'## Rocket cat says Hello': headerWrapper('Rocket cat says Hello', 2),
+	'## Riqtit cat says Hello': headerWrapper('Riqtit cat says Hello', 2),
 	'## He said Hello to her': headerWrapper('He said Hello to her', 2),
 	'##Hello': '##Hello',
 	'##Hello##': '##Hello##',
@@ -135,10 +135,10 @@ const headersLevel2 = {
 
 const headersLevel3 = {
 	'### Hello': headerWrapper('Hello', 3),
-	'### Rocket.Cat': headerWrapper('Rocket.Cat', 3),
+	'### Riqtit Bot': headerWrapper('Riqtit Bot', 3),
 	'### Hi': headerWrapper('Hi', 3),
 	'### Hello this is dog': headerWrapper('Hello this is dog', 3),
-	'### Rocket cat says Hello': headerWrapper('Rocket cat says Hello', 3),
+	'### Riqtit cat says Hello': headerWrapper('Riqtit cat says Hello', 3),
 	'### He said Hello to her': headerWrapper('He said Hello to her', 3),
 	'###Hello': '###Hello',
 	'###Hello###': '###Hello###',
@@ -147,10 +147,10 @@ const headersLevel3 = {
 
 const headersLevel4 = {
 	'#### Hello': headerWrapper('Hello', 4),
-	'#### Rocket.Cat': headerWrapper('Rocket.Cat', 4),
+	'#### Riqtit Bot': headerWrapper('Riqtit Bot', 4),
 	'#### Hi': headerWrapper('Hi', 4),
 	'#### Hello this is dog': headerWrapper('Hello this is dog', 4),
-	'#### Rocket cat says Hello': headerWrapper('Rocket cat says Hello', 4),
+	'#### Riqtit cat says Hello': headerWrapper('Riqtit cat says Hello', 4),
 	'#### He said Hello to her': headerWrapper('He said Hello to her', 4),
 	'####Hello': '####Hello',
 	'####Hello####': '####Hello####',
@@ -159,26 +159,26 @@ const headersLevel4 = {
 
 const quote = {
 	'&gt;Hello': escapeHTML('&gt;Hello'),
-	'&gt;Rocket.Cat': escapeHTML('&gt;Rocket.Cat'),
+	'&gt;Riqtit Bot': escapeHTML('&gt;Riqtit Bot'),
 	'&gt;Hi': escapeHTML('&gt;Hi'),
 	'&gt; Hello this is dog': escapeHTML('&gt; Hello this is dog'),
-	'&gt; Rocket cat says Hello': escapeHTML('&gt; Rocket cat says Hello'),
+	'&gt; Riqtit cat says Hello': escapeHTML('&gt; Riqtit cat says Hello'),
 	'&gt; He said Hello to her': escapeHTML('&gt; He said Hello to her'),
 	'&gt; He said Hello to her ': escapeHTML('&gt; He said Hello to her '),
 	'&lt;Hello': escapeHTML('&lt;Hello'),
-	'&lt;Rocket.Cat&gt;': escapeHTML('&lt;Rocket.Cat&gt;'),
+	'&lt;Riqtit Bot&gt;': escapeHTML('&lt;Riqtit Bot&gt;'),
 	' &gt;Hi': escapeHTML(' &gt;Hi'),
 	'Hello &gt; this is dog': escapeHTML('Hello &gt; this is dog'),
 	'Roc&gt;ket cat says Hello': escapeHTML('Roc&gt;ket cat says Hello'),
 	'He said Hello to her&gt;': escapeHTML('He said Hello to her&gt;'),
 	'>Hello': quoteWrapper('Hello'),
-	'>Rocket.Cat': quoteWrapper('Rocket.Cat'),
+	'>Riqtit Bot': quoteWrapper('Riqtit Bot'),
 	'>Hi': quoteWrapper('Hi'),
 	'> Hello this is dog': quoteWrapper(' Hello this is dog'),
-	'> Rocket cat says Hello': quoteWrapper(' Rocket cat says Hello'),
+	'> Riqtit cat says Hello': quoteWrapper(' Riqtit cat says Hello'),
 	'> He said Hello to her': quoteWrapper(' He said Hello to her'),
 	'<Hello': escapeHTML('<Hello'),
-	'<Rocket.Cat>': escapeHTML('<Rocket.Cat>'),
+	'<Riqtit Bot>': escapeHTML('<Riqtit Bot>'),
 	' >Hi': escapeHTML(' >Hi'),
 	'Hello > this is dog': escapeHTML('Hello > this is dog'),
 	'Roc>ket cat says Hello': escapeHTML('Roc>ket cat says Hello'),
@@ -187,68 +187,68 @@ const quote = {
 
 const link = {
 	'&lt;http://link|Text&gt;': escapeHTML('&lt;http://link|Text&gt;'),
-	'&lt;https://open.rocket.chat/|Open Site For Rocket.Chat&gt;': escapeHTML('&lt;https://open.rocket.chat/|Open Site For Rocket.Chat&gt;'),
-	'&lt;https://open.rocket.chat/ | Open Site For Rocket.Chat&gt;': escapeHTML(
-		'&lt;https://open.rocket.chat/ | Open Site For Rocket.Chat&gt;',
+	'&lt;https://github.com/officialaetherschedule/riqtit-chat/|Open Site For Riqtit&gt;': escapeHTML('&lt;https://github.com/officialaetherschedule/riqtit-chat/|Open Site For Riqtit&gt;'),
+	'&lt;https://github.com/officialaetherschedule/riqtit-chat/ | Open Site For Riqtit&gt;': escapeHTML(
+		'&lt;https://github.com/officialaetherschedule/riqtit-chat/ | Open Site For Riqtit&gt;',
 	),
-	'&lt;https://rocket.chat/|Rocket.Chat Site&gt;': '&amp;lt;https://rocket.chat/|Rocket.Chat Site&amp;gt;',
-	'&lt;https://rocket.chat/docs/developer-guides/testing/#testing|Testing Entry on Rocket.Chat Docs Site&gt;': escapeHTML(
-		'&lt;https://rocket.chat/docs/developer-guides/testing/#testing|Testing Entry on Rocket.Chat Docs Site&gt;',
+	'&lt;https://github.com/officialaetherschedule/riqtit-chat/|Riqtit Site&gt;': '&amp;lt;https://github.com/officialaetherschedule/riqtit-chat/|Riqtit Site&amp;gt;',
+	'&lt;https://github.com/officialaetherschedule/riqtit-chat/docs/developer-guides/testing/#testing|Testing Entry on Riqtit Docs Site&gt;': escapeHTML(
+		'&lt;https://github.com/officialaetherschedule/riqtit-chat/docs/developer-guides/testing/#testing|Testing Entry on Riqtit Docs Site&gt;',
 	),
 	'&lt;http://linkText&gt;': escapeHTML('&lt;http://linkText&gt;'),
-	'&lt;https:open.rocket.chat/ | Open Site For Rocket.Chat&gt;': escapeHTML('&lt;https:open.rocket.chat/ | Open Site For Rocket.Chat&gt;'),
-	'https://open.rocket.chat/|Open Site For Rocket.Chat': escapeHTML('https://open.rocket.chat/|Open Site For Rocket.Chat'),
-	'&lt;www.open.rocket.chat/|Open Site For Rocket.Chat&gt;': escapeHTML('&lt;www.open.rocket.chat/|Open Site For Rocket.Chat&gt;'),
-	'&lt;htps://rocket.chat/|Rocket.Chat Site&gt;': escapeHTML('&lt;htps://rocket.chat/|Rocket.Chat Site&gt;'),
-	'&lt;ttps://rocket.chat/|Rocket.Chat Site&gt;': escapeHTML('&lt;ttps://rocket.chat/|Rocket.Chat Site&gt;'),
-	'&lt;tps://rocket.chat/|Rocket.Chat Site&gt;': escapeHTML('&lt;tps://rocket.chat/|Rocket.Chat Site&gt;'),
-	'&lt;open.rocket.chat/|Open Site For Rocket.Chat&gt;': escapeHTML('&lt;open.rocket.chat/|Open Site For Rocket.Chat&gt;'),
-	'&lt;htts://rocket.chat/docs/developer-guides/testing/#testing|Testing Entry on Rocket.Chat Docs Site&gt;': escapeHTML(
-		'&lt;htts://rocket.chat/docs/developer-guides/testing/#testing|Testing Entry on Rocket.Chat Docs Site&gt;',
+	'&lt;https:open.riqtit/ | Open Site For Riqtit&gt;': escapeHTML('&lt;https:open.riqtit/ | Open Site For Riqtit&gt;'),
+	'https://github.com/officialaetherschedule/riqtit-chat/|Open Site For Riqtit': escapeHTML('https://github.com/officialaetherschedule/riqtit-chat/|Open Site For Riqtit'),
+	'&lt;www.open.riqtit/|Open Site For Riqtit&gt;': escapeHTML('&lt;www.open.riqtit/|Open Site For Riqtit&gt;'),
+	'&lt;htps://riqtit/|Riqtit Site&gt;': escapeHTML('&lt;htps://riqtit/|Riqtit Site&gt;'),
+	'&lt;ttps://riqtit/|Riqtit Site&gt;': escapeHTML('&lt;ttps://riqtit/|Riqtit Site&gt;'),
+	'&lt;tps://riqtit/|Riqtit Site&gt;': escapeHTML('&lt;tps://riqtit/|Riqtit Site&gt;'),
+	'&lt;open.riqtit/|Open Site For Riqtit&gt;': escapeHTML('&lt;open.riqtit/|Open Site For Riqtit&gt;'),
+	'&lt;htts://riqtit/docs/developer-guides/testing/#testing|Testing Entry on Riqtit Docs Site&gt;': escapeHTML(
+		'&lt;htts://riqtit/docs/developer-guides/testing/#testing|Testing Entry on Riqtit Docs Site&gt;',
 	),
 
 	'<http://invalid link|Text>': escapeHTML('<http://invalid link|Text>'),
 	'<http://link|Text>': linkWrapped('http://link', 'Text'),
-	'<https://open.rocket.chat/|Open Site For Rocket.Chat>': linkWrapped('https://open.rocket.chat/', 'Open Site For Rocket.Chat'),
-	'<https://open.rocket.chat/ | Open Site For Rocket.Chat>': linkWrapped(
-		encodeURI('https://open.rocket.chat/ '),
-		' Open Site For Rocket.Chat',
+	'<https://github.com/officialaetherschedule/riqtit-chat/|Open Site For Riqtit>': linkWrapped('https://github.com/officialaetherschedule/riqtit-chat/', 'Open Site For Riqtit'),
+	'<https://github.com/officialaetherschedule/riqtit-chat/ | Open Site For Riqtit>': linkWrapped(
+		encodeURI('https://github.com/officialaetherschedule/riqtit-chat/ '),
+		' Open Site For Riqtit',
 	),
-	'<https://rocket.chat/|Rocket.Chat Site>': linkWrapped('https://rocket.chat/', 'Rocket.Chat Site'),
-	'<https://rocket.chat/docs/developer-guides/testing/#testing|Testing Entry on Rocket.Chat Docs Site>': linkWrapped(
-		'https://rocket.chat/docs/developer-guides/testing/#testing',
-		'Testing Entry on Rocket.Chat Docs Site',
+	'<https://github.com/officialaetherschedule/riqtit-chat/|Riqtit Site>': linkWrapped('https://github.com/officialaetherschedule/riqtit-chat/', 'Riqtit Site'),
+	'<https://github.com/officialaetherschedule/riqtit-chat/docs/developer-guides/testing/#testing|Testing Entry on Riqtit Docs Site>': linkWrapped(
+		'https://github.com/officialaetherschedule/riqtit-chat/docs/developer-guides/testing/#testing',
+		'Testing Entry on Riqtit Docs Site',
 	),
 	'<http://linkText>': escapeHTML('<http://linkText>'),
-	'<https:open.rocket.chat/ | Open Site For Rocket.Chat>': escapeHTML('<https:open.rocket.chat/ | Open Site For Rocket.Chat>'),
-	'<www.open.rocket.chat/|Open Site For Rocket.Chat>': escapeHTML('<www.open.rocket.chat/|Open Site For Rocket.Chat>'),
-	'<htps://rocket.chat/|Rocket.Chat Site>': escapeHTML('<htps://rocket.chat/|Rocket.Chat Site>'),
-	'<ttps://rocket.chat/|Rocket.Chat Site>': escapeHTML('<ttps://rocket.chat/|Rocket.Chat Site>'),
-	'<tps://rocket.chat/|Rocket.Chat Site>': escapeHTML('<tps://rocket.chat/|Rocket.Chat Site>'),
-	'<open.rocket.chat/|Open Site For Rocket.Chat>': escapeHTML('<open.rocket.chat/|Open Site For Rocket.Chat>'),
-	'<htts://rocket.chat/docs/developer-guides/testing/#testing|Testing Entry on Rocket.Chat Docs Site>': escapeHTML(
-		'<htts://rocket.chat/docs/developer-guides/testing/#testing|Testing Entry on Rocket.Chat Docs Site>',
+	'<https:open.riqtit/ | Open Site For Riqtit>': escapeHTML('<https:open.riqtit/ | Open Site For Riqtit>'),
+	'<www.open.riqtit/|Open Site For Riqtit>': escapeHTML('<www.open.riqtit/|Open Site For Riqtit>'),
+	'<htps://riqtit/|Riqtit Site>': escapeHTML('<htps://riqtit/|Riqtit Site>'),
+	'<ttps://riqtit/|Riqtit Site>': escapeHTML('<ttps://riqtit/|Riqtit Site>'),
+	'<tps://riqtit/|Riqtit Site>': escapeHTML('<tps://riqtit/|Riqtit Site>'),
+	'<open.riqtit/|Open Site For Riqtit>': escapeHTML('<open.riqtit/|Open Site For Riqtit>'),
+	'<htts://riqtit/docs/developer-guides/testing/#testing|Testing Entry on Riqtit Docs Site>': escapeHTML(
+		'<htts://riqtit/docs/developer-guides/testing/#testing|Testing Entry on Riqtit Docs Site>',
 	),
 
 	'[Text](http://invalid link)': '[Text](http://invalid link)',
 	'[Text](http://link)': linkWrapped('http://link', 'Text'),
-	'[Open Site For Rocket.Chat](https://open.rocket.chat/)': linkWrapped('https://open.rocket.chat/', 'Open Site For Rocket.Chat'),
-	'[ Open Site For Rocket.Chat ](https://open.rocket.chat/)': linkWrapped('https://open.rocket.chat/', ' Open Site For Rocket.Chat '),
-	'[Rocket.Chat Site](https://rocket.chat/)': linkWrapped('https://rocket.chat/', 'Rocket.Chat Site'),
-	'[Testing Entry on Rocket.Chat Docs Site](https://rocket.chat/docs/developer-guides/testing/#testing)': linkWrapped(
-		'https://rocket.chat/docs/developer-guides/testing/#testing',
-		'Testing Entry on Rocket.Chat Docs Site',
+	'[Open Site For Riqtit](https://github.com/officialaetherschedule/riqtit-chat/)': linkWrapped('https://github.com/officialaetherschedule/riqtit-chat/', 'Open Site For Riqtit'),
+	'[ Open Site For Riqtit ](https://github.com/officialaetherschedule/riqtit-chat/)': linkWrapped('https://github.com/officialaetherschedule/riqtit-chat/', ' Open Site For Riqtit '),
+	'[Riqtit Site](https://github.com/officialaetherschedule/riqtit-chat/)': linkWrapped('https://github.com/officialaetherschedule/riqtit-chat/', 'Riqtit Site'),
+	'[Testing Entry on Riqtit Docs Site](https://github.com/officialaetherschedule/riqtit-chat/docs/developer-guides/testing/#testing)': linkWrapped(
+		'https://github.com/officialaetherschedule/riqtit-chat/docs/developer-guides/testing/#testing',
+		'Testing Entry on Riqtit Docs Site',
 	),
 	'[](http://linkText)': '[](http://linkText)',
 	'[text]': '[text]',
-	'[Open Site For Rocket.Chat](https:open.rocket.chat/)': '[Open Site For Rocket.Chat](https:open.rocket.chat/)',
-	'[Open Site For Rocket.Chat](www.open.rocket.chat/)': '[Open Site For Rocket.Chat](www.open.rocket.chat/)',
-	'[Rocket.Chat Site](htps://rocket.chat/)': '[Rocket.Chat Site](htps://rocket.chat/)',
-	'[Rocket.Chat Site](ttps://rocket.chat/)': '[Rocket.Chat Site](ttps://rocket.chat/)',
-	'[Rocket.Chat Site](tps://rocket.chat/)': '[Rocket.Chat Site](tps://rocket.chat/)',
-	'[Open Site For Rocket.Chat](open.rocket.chat/)': '[Open Site For Rocket.Chat](open.rocket.chat/)',
-	'[Testing Entry on Rocket.Chat Docs Site](htts://rocket.chat/docs/developer-guides/testing/#testing)':
-		'[Testing Entry on Rocket.Chat Docs Site](htts://rocket.chat/docs/developer-guides/testing/#testing)',
+	'[Open Site For Riqtit](https:open.riqtit/)': '[Open Site For Riqtit](https:open.riqtit/)',
+	'[Open Site For Riqtit](www.open.riqtit/)': '[Open Site For Riqtit](www.open.riqtit/)',
+	'[Riqtit Site](htps://riqtit/)': '[Riqtit Site](htps://riqtit/)',
+	'[Riqtit Site](ttps://riqtit/)': '[Riqtit Site](ttps://riqtit/)',
+	'[Riqtit Site](tps://riqtit/)': '[Riqtit Site](tps://riqtit/)',
+	'[Open Site For Riqtit](open.riqtit/)': '[Open Site For Riqtit](open.riqtit/)',
+	'[Testing Entry on Riqtit Docs Site](htts://riqtit/docs/developer-guides/testing/#testing)':
+		'[Testing Entry on Riqtit Docs Site](htts://riqtit/docs/developer-guides/testing/#testing)',
 	'[Text](http://link?param1=1&param2=2)': linkWrapped('http://link?param1=1&amp;param2=2', 'Text'),
 	'[Testing Double parentheses](https://en.wikipedia.org/wiki/Disambiguation_(disambiguation))': linkWrapped(
 		'https://en.wikipedia.org/wiki/Disambiguation_(disambiguation)',
@@ -375,9 +375,9 @@ const quoteFiltered = {
 
 const linkFiltered = {
 	'[Text](http://link)': 'Text',
-	'[Open Site For Rocket.Chat](https://open.rocket.chat/)': 'Open Site For Rocket.Chat',
-	'[ Open Site For Rocket.Chat](https://open.rocket.chat/ )': ' Open Site For Rocket.Chat',
-	'[Rocket.Chat Site](https://rocket.chat/)': 'Rocket.Chat Site',
+	'[Open Site For Riqtit](https://github.com/officialaetherschedule/riqtit-chat/)': 'Open Site For Riqtit',
+	'[ Open Site For Riqtit](https://github.com/officialaetherschedule/riqtit-chat/ )': ' Open Site For Riqtit',
+	'[Riqtit Site](https://github.com/officialaetherschedule/riqtit-chat/)': 'Riqtit Site',
 	'<http://link|Text>': 'Text',
 	'<http://link|Text for test>': 'Text for test',
 };

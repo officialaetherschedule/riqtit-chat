@@ -1,6 +1,6 @@
-import { UserStatus } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import type { SubscriptionWithRoom } from '@rocket.chat/ui-contexts';
+import { UserStatus } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import type { SubscriptionWithRoom } from '@riqtit/ui-contexts';
 import { render, screen } from '@testing-library/react';
 
 import RoomTopic from './RoomTopic';

@@ -8,9 +8,9 @@ import {
 	SidebarItemRow,
 	SidebarItemTimestamp,
 	SidebarItemTitle,
-} from '@rocket.chat/fuselage';
-import { useShortTimeAgo } from '@rocket.chat/ui-client';
-import { useLayout } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { useShortTimeAgo } from '@riqtit/ui-client';
+import { useLayout } from '@riqtit/ui-contexts';
 import type { ReactNode } from 'react';
 import { memo, useState } from 'react';
 

@@ -1,10 +1,10 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import { ILivechatAgentStatus, isOmnichannelRoom } from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
-import { LivechatContacts, LivechatRooms } from '@rocket.chat/models';
-import { registerGuest } from '@rocket.chat/omni-core';
-import { validateEmail, wrapExceptions } from '@rocket.chat/tools';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import { ILivechatAgentStatus, isOmnichannelRoom } from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
+import { LivechatContacts, LivechatRooms } from '@riqtit/models';
+import { registerGuest } from '@riqtit/omni-core';
+import { validateEmail, wrapExceptions } from '@riqtit/tools';
 import { Accounts } from 'meteor/accounts-base';
 
 import { businessHourManager } from './business-hour';

@@ -1,5 +1,5 @@
-import type { IIntegration, IUser } from '@rocket.chat/core-typings';
-import { Integrations } from '@rocket.chat/models';
+import type { IIntegration, IUser } from '@riqtit/core-typings';
+import { Integrations } from '@riqtit/models';
 
 import { hasPermissionAsync } from '../../lib/authorization/hasPermission';
 

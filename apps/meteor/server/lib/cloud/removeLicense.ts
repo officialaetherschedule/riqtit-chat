@@ -1,4 +1,4 @@
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
 
 import { CloudWorkspaceAccessTokenEmptyError, getWorkspaceAccessToken } from './getWorkspaceAccessToken';
 import { retrieveRegistrationStatus } from './retrieveRegistrationStatus';
@@ -33,9 +33,9 @@ export async function removeLicense() {
 		if (!response.ok) {
 			try {
 				const { error } = await response.json();
-				throw new CloudWorkspaceConnectionError(`Failed to connect to Rocket.Chat Cloud: ${error}`);
+				throw new CloudWorkspaceConnectionError(`Failed to connect to Riqtit Cloud: ${error}`);
 			} catch (error) {
-				throw new CloudWorkspaceConnectionError(`Failed to connect to Rocket.Chat Cloud: ${response.statusText}`);
+				throw new CloudWorkspaceConnectionError(`Failed to connect to Riqtit Cloud: ${response.statusText}`);
 			}
 		}
 

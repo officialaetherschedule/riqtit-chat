@@ -1,4 +1,4 @@
-import type * as UiKit from '@rocket.chat/ui-kit';
+import type * as UiKit from '@riqtit/ui-kit';
 import { Fragment } from 'react';
 
 import { FuselageMessageSurfaceRenderer } from './FuselageMessageSurfaceRenderer';
@@ -18,7 +18,7 @@ const topLevelBlocks = (blocks: readonly UiKit.LayoutBlock[], conditions: UiKit.
 
 /** Draws a message's blocks, capping each top-level block to the message block width unless it sizes itself. */
 export const UiKitMessage = (blocks: readonly UiKit.LayoutBlock[], conditions: UiKit.Conditions = {}) => {
-	const allConditions: UiKit.Conditions = { engine: 'rocket.chat', ...conditions };
+	const allConditions: UiKit.Conditions = { engine: 'riqtit', ...conditions };
 
 	return (
 		<MessageSurface>

@@ -1,5 +1,5 @@
-import { ContextualbarDialog, ContextualbarSkeleton } from '@rocket.chat/ui-client';
-import { useRoomToolbox } from '@rocket.chat/ui-contexts';
+import { ContextualbarDialog, ContextualbarSkeleton } from '@riqtit/ui-client';
+import { useRoomToolbox } from '@riqtit/ui-contexts';
 
 import AbacAttributesInfo from './AbacAttributesInfo';
 import AbacAttributesManage from './AbacAttributesManage';

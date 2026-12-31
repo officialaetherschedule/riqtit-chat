@@ -1,4 +1,4 @@
-import { Box } from '@rocket.chat/fuselage';
+import { Box } from '@riqtit/fuselage';
 import type { MouseEvent, ComponentProps, ReactNode, AnchorHTMLAttributes } from 'react';
 import { useCallback } from 'react';
 

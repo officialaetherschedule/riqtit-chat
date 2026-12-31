@@ -1,7 +1,7 @@
-import { schemas } from '@rocket.chat/core-typings';
-import type { Route } from '@rocket.chat/http-router';
-import { getSharedSchemas, openAPIErrorComponents, withOperationIds } from '@rocket.chat/http-router';
-import { ajv, isOpenAPIJSONEndpoint } from '@rocket.chat/rest-typings';
+import { schemas } from '@riqtit/core-typings';
+import type { Route } from '@riqtit/http-router';
+import { getSharedSchemas, openAPIErrorComponents, withOperationIds } from '@riqtit/http-router';
+import { ajv, isOpenAPIJSONEndpoint } from '@riqtit/rest-typings';
 import express from 'express';
 import { WebApp } from 'meteor/webapp';
 import swaggerUi from 'swagger-ui-express';
@@ -71,8 +71,8 @@ const makeOpenAPIResponse = (paths: Record<string, Record<string, Route>>) => ({
 		version: getTrimmedServerVersion(),
 	},
 	externalDocs: {
-		url: 'https://developer.rocket.chat/apidocs',
-		description: 'Rocket.Chat developer documentation',
+		url: 'https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs/apidocs',
+		description: 'Riqtit developer documentation',
 	},
 	// trailing slash would make every path in the document resolve with a double one, and a Server
 	// Object without a url is invalid, so an unset `Site_Url` means no `servers` at all

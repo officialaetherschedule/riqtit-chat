@@ -1,6 +1,6 @@
-import { Button, ButtonGroup } from '@rocket.chat/fuselage';
-import { Page, PageHeader, PageContent } from '@rocket.chat/ui-client';
-import { useRouteParameter, useRouter } from '@rocket.chat/ui-contexts';
+import { Button, ButtonGroup } from '@riqtit/fuselage';
+import { Page, PageHeader, PageContent } from '@riqtit/ui-client';
+import { useRouteParameter, useRouter } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import IntegrationsTable from './IntegrationsTable';

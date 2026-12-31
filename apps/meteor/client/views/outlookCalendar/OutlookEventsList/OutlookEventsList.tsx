@@ -1,5 +1,5 @@
-import { Box, States, StatesIcon, StatesTitle, StatesSubtitle, ButtonGroup, Button, Throbber, Callout, Stack } from '@rocket.chat/fuselage';
-import { useMergedRefs, useResizeObserver } from '@rocket.chat/fuselage-hooks';
+import { Box, States, StatesIcon, StatesTitle, StatesSubtitle, ButtonGroup, Button, Throbber, Callout, Stack } from '@riqtit/fuselage';
+import { useMergedRefs, useResizeObserver } from '@riqtit/fuselage-hooks';
 import {
 	VirtualizedScrollbars,
 	ContextualbarHeader,
@@ -9,8 +9,8 @@ import {
 	ContextualbarContent,
 	ContextualbarFooter,
 	ContextualbarDialog,
-} from '@rocket.chat/ui-client';
-import { useSetting, useUser } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useSetting, useUser } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 import { Virtuoso } from 'react-virtuoso';
 

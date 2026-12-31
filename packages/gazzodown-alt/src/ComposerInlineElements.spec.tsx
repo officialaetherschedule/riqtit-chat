@@ -1,4 +1,4 @@
-import type * as MessageParser from '@rocket.chat/message-parser';
+import type * as MessageParser from '@riqtit/message-parser';
 
 import { mountInline } from './testUtils.js';
 
@@ -56,7 +56,7 @@ describe('mentions', () => {
 	it.each([
 		['all', 'relevant'],
 		['here', 'relevant'],
-		['rocket.cat', 'other'],
+		['riqtit.bot', 'other'],
 	])('highlights @%s as %s', (mention, variant) => {
 		const input = mountInline([{ type: 'MENTION_USER', value: plain(mention) }]);
 
@@ -72,10 +72,10 @@ describe('mentions', () => {
 	});
 
 	it('renders a mention as the typed text while resolution is unimplemented', () => {
-		const resolveUserMention = jest.fn(() => ({ _id: 'u1', username: 'rocket.cat', name: 'Rocket Cat' }));
-		const input = mountInline([{ type: 'MENTION_USER', value: plain('rocket.cat') }], { resolveUserMention });
+		const resolveUserMention = jest.fn(() => ({ _id: 'u1', username: 'riqtit.bot', name: 'Riqtit Bot' }));
+		const input = mountInline([{ type: 'MENTION_USER', value: plain('riqtit.bot') }], { resolveUserMention });
 
-		expect(input.textContent).toBe('@rocket.cat');
+		expect(input.textContent).toBe('@riqtit.bot');
 		expect(resolveUserMention).not.toHaveBeenCalled();
 	});
 });
@@ -87,15 +87,15 @@ describe('links', () => {
 	});
 
 	it('keeps the typed markup as the anchor text and only adds the href', () => {
-		const input = mountInline([link('https://rocket.chat/docs', plain('the docs'))]);
+		const input = mountInline([link('https://github.com/officialaetherschedule/riqtit-chat/docs', plain('the docs'))]);
 		const anchor = input.querySelector('a');
 
-		expect(anchor?.textContent).toBe('[the docs](https://rocket.chat/docs)');
-		expect(anchor?.getAttribute('href')).toBe('https://rocket.chat/docs');
+		expect(anchor?.textContent).toBe('[the docs](https://github.com/officialaetherschedule/riqtit-chat/docs)');
+		expect(anchor?.getAttribute('href')).toBe('https://github.com/officialaetherschedule/riqtit-chat/docs');
 	});
 
 	it('opens external targets safely', () => {
-		const input = mountInline([link('https://rocket.chat', plain('https://rocket.chat'))]);
+		const input = mountInline([link('https://github.com/officialaetherschedule/riqtit-chat', plain('https://github.com/officialaetherschedule/riqtit-chat'))]);
 
 		expect(input.querySelector('a')?.getAttribute('rel')).toBe('noopener noreferrer');
 	});
@@ -121,11 +121,11 @@ describe('nodes routed through the source fallback', () => {
 	it('prints an image as the markup it was parsed from, never as an image element', () => {
 		const node: MessageParser.Image = {
 			type: 'IMAGE',
-			value: { src: plain('https://rocket.chat/a.png'), label: plain('alt') },
+			value: { src: plain('https://github.com/officialaetherschedule/riqtit-chat/a.png'), label: plain('alt') },
 		};
 		const input = mountInline([node]);
 
-		expect(input.textContent).toBe('![alt](https://rocket.chat/a.png)');
+		expect(input.textContent).toBe('![alt](https://github.com/officialaetherschedule/riqtit-chat/a.png)');
 		expect(input.querySelector('img')).toBeNull();
 	});
 

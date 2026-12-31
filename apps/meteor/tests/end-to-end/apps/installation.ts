@@ -1,7 +1,7 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import type { IUser } from '@rocket.chat/core-typings';
+import type { Credentials } from '@riqtit/api-client';
+import type { IUser } from '@riqtit/core-typings';
 import { expect } from 'chai';
 
 import { getCredentials, request, credentials, api } from '../../data/api-data';
@@ -13,7 +13,7 @@ import type { TestUser } from '../../data/users.helper';
 import { createUser, deleteUser, getUserByUsername, login } from '../../data/users.helper';
 import { IS_EE } from '../../e2e/config/constants';
 
-const APP_USERNAME = 'appsrocketchattester.bot';
+const APP_USERNAME = 'appsriqtittester.bot';
 
 describe('Apps - Installation', () => {
 	before((_t, done) => getCredentials(done));

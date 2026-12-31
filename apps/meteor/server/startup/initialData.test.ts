@@ -1,6 +1,6 @@
 import { after, before, beforeEach, describe, it } from 'node:test';
 
-import { mockModel } from '@rocket.chat/models/testing';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
@@ -36,7 +36,7 @@ const avatarStore = {
 };
 
 const { insertAdminUserFromEnv, insertInitialData } = proxyquire.noCallThru().load('./initialData', {
-	'@rocket.chat/account-utils': {
+	'@riqtit/account-utils': {
 		hashPassword: async (password: string) => `hashed=${password}`,
 	},
 	'meteor/meteor': {
@@ -55,7 +55,7 @@ const { insertAdminUserFromEnv, insertInitialData } = proxyquire.noCallThru().lo
 	'../settings': {
 		settings: { get: settingsGet },
 	},
-	'@rocket.chat/tools': {
+	'@riqtit/tools': {
 		validateEmail,
 	},
 	'../lib/roles/addUserRoles': {
@@ -297,14 +297,14 @@ describe('initial data startup', () => {
 		expect(models.Rooms.createWithIdTypeAndNameIfNotExists.calledOnceWith('GENERAL', 'c', 'general', { default: true })).to.be.true;
 	});
 
-	it('should set up rocket.cat only on the instance that created it', async () => {
+	it('should set up riqtit.bot only on the instance that created it', async () => {
 		await runStartup();
 
-		expect(addUserRolesAsync.calledOnceWith('rocket.cat', ['bot'])).to.be.true;
+		expect(addUserRolesAsync.calledOnceWith('riqtit.bot', ['bot'])).to.be.true;
 		expect(avatarStore.insert.calledOnce).to.be.true;
 	});
 
-	it('should not set up rocket.cat when another instance created it first', async () => {
+	it('should not set up riqtit.bot when another instance created it first', async () => {
 		models.Users.createIfNotExists.resolves({ upsertedCount: 0 });
 
 		await runStartup();
@@ -313,9 +313,9 @@ describe('initial data startup', () => {
 		expect(avatarStore.insert.called).to.be.false;
 	});
 
-	it('should not write the GENERAL room or rocket.cat when they already exist', async () => {
+	it('should not write the GENERAL room or riqtit.bot when they already exist', async () => {
 		models.Rooms.findOneById.resolves({ _id: 'GENERAL' });
-		models.Users.findOneById.resolves({ _id: 'rocket.cat' });
+		models.Users.findOneById.resolves({ _id: 'riqtit.bot' });
 
 		await runStartup();
 

@@ -1,5 +1,5 @@
-import { Field } from '@rocket.chat/fuselage';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { Field } from '@riqtit/fuselage';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import type { Meta } from '@storybook/react';
 import { action } from 'storybook/actions';
 

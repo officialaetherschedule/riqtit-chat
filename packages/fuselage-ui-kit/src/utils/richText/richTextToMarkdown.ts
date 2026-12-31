@@ -1,4 +1,4 @@
-import * as UiKit from '@rocket.chat/ui-kit';
+import * as UiKit from '@riqtit/ui-kit';
 
 import type { MentionNames } from './richTextToAst';
 import { messageHref } from './richTextToAst';

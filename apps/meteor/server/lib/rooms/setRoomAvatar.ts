@@ -1,15 +1,15 @@
-import { api, Message, ClientSafeError } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import { isRegisterUser } from '@rocket.chat/core-typings';
-import { Avatars, Rooms } from '@rocket.chat/models';
+import { api, Message, ClientSafeError } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import { isRegisterUser } from '@riqtit/core-typings';
+import { Avatars, Rooms } from '@riqtit/models';
 
-import { RocketChatFile } from '../media/file';
+import { RiqtitFile } from '../media/file';
 import { FileUpload } from '../media/file-upload';
 
 export const setRoomAvatar = async function (rid: string, dataURI: string, user: IUser): Promise<void> {
 	if (!isRegisterUser(user)) {
 		throw new ClientSafeError('invalid-user', 'Invalid user', {
-			function: 'RocketChat.setRoomAvatar',
+			function: 'Riqtit.setRoomAvatar',
 		});
 	}
 
@@ -25,7 +25,7 @@ export const setRoomAvatar = async function (rid: string, dataURI: string, user:
 		return;
 	}
 
-	const fileData = RocketChatFile.dataURIParse(dataURI);
+	const fileData = RiqtitFile.dataURIParse(dataURI);
 
 	const buffer = Buffer.from(fileData.image, 'base64');
 

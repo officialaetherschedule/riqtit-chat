@@ -198,7 +198,7 @@ const parser = new TestParser();
 const parse = uiKitMessage(parser);
 
 const conditionalParse = uiKitMessage(parser, {
-	engine: 'rocket.chat',
+	engine: 'riqtit',
 });
 
 describe('divider', () => {
@@ -1325,7 +1325,7 @@ describe('conditional', () => {
 			{
 				type: 'conditional',
 				when: {
-					engine: ['rocket.chat'],
+					engine: ['riqtit'],
 				},
 				render: [
 					{
@@ -1367,7 +1367,7 @@ describe('conditional', () => {
 			{
 				type: 'conditional',
 				when: {
-					engine: ['rocket.chat'],
+					engine: ['riqtit'],
 				},
 				render: [
 					{

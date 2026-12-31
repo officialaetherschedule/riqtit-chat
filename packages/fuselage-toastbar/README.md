@@ -1,10 +1,10 @@
-# `@rocket.chat/fuselage-toastbar`
+# `@riqtit/fuselage-toastbar`
 
 > A toast notification queue for React apps built with Fuselage.
 
-[![npm](https://img.shields.io/npm/v/@rocket.chat/fuselage-toastbar?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/fuselage-toastbar) [![downloads](https://img.shields.io/npm/dw/@rocket.chat/fuselage-toastbar?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/fuselage-toastbar)
+[![npm](https://img.shields.io/npm/v/@riqtit/fuselage-toastbar?style=flat-square)](https://www.npmjs.com/package/@riqtit/fuselage-toastbar) [![downloads](https://img.shields.io/npm/dw/@riqtit/fuselage-toastbar?style=flat-square)](https://www.npmjs.com/package/@riqtit/fuselage-toastbar)
 
-`@rocket.chat/fuselage` provides the `ToastBar` component; this package manages a list of them. Wrap your app in `ToastBarProvider`, then call `useToastBarDispatch()` from any component to show a toast.
+`@riqtit/fuselage` provides the `ToastBar` component; this package manages a list of them. Wrap your app in `ToastBarProvider`, then call `useToastBarDispatch()` from any component to show a toast.
 
 - Toasts render in a portal attached to `document.body`, in one of four corners.
 - Timed toasts have a close button, close themselves after a few seconds, and pause while the pointer is over them.
@@ -14,10 +14,10 @@
 ## Installation
 
 ```sh
-npm install @rocket.chat/fuselage-toastbar @rocket.chat/fuselage @rocket.chat/styled react react-dom
+npm install @riqtit/fuselage-toastbar @riqtit/fuselage @riqtit/styled react react-dom
 ```
 
-`@rocket.chat/fuselage`, `@rocket.chat/styled`, `react` and `react-dom` are peer dependencies. `@rocket.chat/fuselage` has its own peer dependencies and stylesheet; see its README.
+`@riqtit/fuselage`, `@riqtit/styled`, `react` and `react-dom` are peer dependencies. `@riqtit/fuselage` has its own peer dependencies and stylesheet; see its README.
 
 The package ships CommonJS and ES module builds with TypeScript declarations.
 
@@ -26,7 +26,7 @@ The package ships CommonJS and ES module builds with TypeScript declarations.
 Render `ToastBarProvider` once, near the root of your app:
 
 ```tsx
-import { ToastBarProvider } from '@rocket.chat/fuselage-toastbar';
+import { ToastBarProvider } from '@riqtit/fuselage-toastbar';
 import type { ReactNode } from 'react';
 
 export function AppProviders({ children }: { children: ReactNode }) {
@@ -37,8 +37,8 @@ export function AppProviders({ children }: { children: ReactNode }) {
 Then dispatch toasts from any component inside it:
 
 ```tsx
-import { Button } from '@rocket.chat/fuselage';
-import { useToastBarDispatch } from '@rocket.chat/fuselage-toastbar';
+import { Button } from '@riqtit/fuselage';
+import { useToastBarDispatch } from '@riqtit/fuselage-toastbar';
 
 function SaveButton({ save }: { save: () => Promise<void> }) {
 	const dispatchToastMessage = useToastBarDispatch();
@@ -93,29 +93,29 @@ Returns `dismiss(id)`, which removes the toast with that `id`. Timed toasts call
 
 ### Other exports
 
-- `ToastBar` and `ToastBarProps` — re-exported from `@rocket.chat/fuselage`.
+- `ToastBar` and `ToastBarProps` — re-exported from `@riqtit/fuselage`.
 - `ToastBarPortal` — the portal the provider renders into. It adds a `#toastBarRoot` element to `document.body` and removes it when the last portal unmounts.
 - `ToastBarContext`, and the types `ToastBarPayload`, `ToastBarContextValue`, `ToastBarProviderProps` and `ToastBarPortalProps` — for custom providers and tests.
 
 ## Development
 
-This package lives in the [Rocket.Chat monorepo](https://github.com/RocketChat/Rocket.Chat/tree/develop/packages/fuselage-toastbar). From the repository root:
+This package lives in the [Riqtit monorepo](https://github.com/officialaetherschedule/riqtit-chat/tree/develop/packages/fuselage-toastbar). From the repository root:
 
 ```sh
-yarn workspace @rocket.chat/fuselage-toastbar build
-yarn workspace @rocket.chat/fuselage-toastbar testunit
-yarn workspace @rocket.chat/fuselage-toastbar typecheck
-yarn workspace @rocket.chat/fuselage-toastbar lint
-yarn workspace @rocket.chat/fuselage-toastbar lint:fix
+yarn workspace @riqtit/fuselage-toastbar build
+yarn workspace @riqtit/fuselage-toastbar testunit
+yarn workspace @riqtit/fuselage-toastbar typecheck
+yarn workspace @riqtit/fuselage-toastbar lint
+yarn workspace @riqtit/fuselage-toastbar lint:fix
 ```
 
 Run Storybook to try the toasts interactively:
 
 ```sh
-yarn workspace @rocket.chat/fuselage-toastbar storybook
-yarn workspace @rocket.chat/fuselage-toastbar build-storybook
+yarn workspace @riqtit/fuselage-toastbar storybook
+yarn workspace @riqtit/fuselage-toastbar build-storybook
 ```
 
 ## License
 
-MIT — see [LICENSE](https://github.com/RocketChat/Rocket.Chat/blob/develop/LICENSE).
+MIT — see [LICENSE](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/LICENSE).

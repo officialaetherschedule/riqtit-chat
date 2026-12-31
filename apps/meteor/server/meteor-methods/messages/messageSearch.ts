@@ -1,7 +1,7 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { ISubscription } from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
-import { Messages, Subscriptions, Users } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { ISubscription } from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
+import { Messages, Subscriptions, Users } from '@riqtit/models';
 
 import { readSecondaryPreferred } from '../../database/readSecondaryPreferred';
 import { canAccessRoomIdAsync } from '../../lib/authorization/canAccessRoom';

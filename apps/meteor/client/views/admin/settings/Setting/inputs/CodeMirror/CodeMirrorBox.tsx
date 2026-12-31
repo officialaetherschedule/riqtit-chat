@@ -1,5 +1,5 @@
-import { Box, Button, ButtonGroup, FieldError } from '@rocket.chat/fuselage';
-import { useToggle } from '@rocket.chat/fuselage-hooks';
+import { Box, Button, ButtonGroup, FieldError } from '@riqtit/fuselage';
+import { useToggle } from '@riqtit/fuselage-hooks';
 import { useId, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';

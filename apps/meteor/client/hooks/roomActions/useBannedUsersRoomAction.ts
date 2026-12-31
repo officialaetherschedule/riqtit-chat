@@ -1,5 +1,5 @@
-import type { RoomToolboxActionConfig } from '@rocket.chat/ui-contexts';
-import { usePermission } from '@rocket.chat/ui-contexts';
+import type { RoomToolboxActionConfig } from '@riqtit/ui-contexts';
+import { usePermission } from '@riqtit/ui-contexts';
 import { lazy, useMemo } from 'react';
 
 import { useRoom } from '../../views/room/contexts/RoomContext';

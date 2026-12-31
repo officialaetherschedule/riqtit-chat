@@ -1,4 +1,4 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { composeStories } from '@storybook/react';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
@@ -15,9 +15,9 @@ describe('RoomInvite', () => {
 	const onAccept = jest.fn();
 	const onReject = jest.fn();
 	const inviter = {
-		username: 'rocket.cat',
-		name: 'Rocket Cat',
-		_id: 'rocket.cat',
+		username: 'riqtit.bot',
+		name: 'Riqtit Bot',
+		_id: 'riqtit.bot',
 	};
 
 	beforeEach(() => {

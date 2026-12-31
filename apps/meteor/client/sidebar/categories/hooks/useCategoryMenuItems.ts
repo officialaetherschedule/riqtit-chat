@@ -1,4 +1,4 @@
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
 
 import { useRoomCategoryItems } from './useRoomCategoryItems';
 

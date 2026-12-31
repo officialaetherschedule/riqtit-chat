@@ -1,4 +1,4 @@
-import { MessageGenericPreviewCoverImage } from '@rocket.chat/fuselage';
+import { MessageGenericPreviewCoverImage } from '@riqtit/fuselage';
 
 import OEmbedCollapsible from './OEmbedCollapsible';
 import type { OEmbedPreviewMetadata } from './OEmbedPreviewMetadata';

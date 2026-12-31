@@ -1,6 +1,6 @@
-import { MockedServerContext } from '@rocket.chat/mock-providers';
-import type { UsersSelectElement as UsersSelectElementType } from '@rocket.chat/ui-kit';
-import { BlockContext } from '@rocket.chat/ui-kit';
+import { MockedServerContext } from '@riqtit/mock-providers';
+import type { UsersSelectElement as UsersSelectElementType } from '@riqtit/ui-kit';
+import { BlockContext } from '@riqtit/ui-kit';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 

@@ -1,6 +1,6 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 
-export interface ILivechatUnitMonitor extends IRocketChatRecord {
+export interface ILivechatUnitMonitor extends IRiqtitRecord {
 	monitorId: string;
 	unitId: string;
 	username: string;

@@ -1,7 +1,7 @@
-import type { IIncomingIntegration, Serialized } from '@rocket.chat/core-typings';
-import { Button, ButtonGroup, Tabs, TabsItem } from '@rocket.chat/fuselage';
-import { GenericModal, Page, PageHeader, PageScrollableContentWithShadow, PageFooter } from '@rocket.chat/ui-client';
-import { useSetModal, useRouter, useRouteParameter } from '@rocket.chat/ui-contexts';
+import type { IIncomingIntegration, Serialized } from '@riqtit/core-typings';
+import { Button, ButtonGroup, Tabs, TabsItem } from '@riqtit/fuselage';
+import { GenericModal, Page, PageHeader, PageScrollableContentWithShadow, PageFooter } from '@riqtit/ui-client';
+import { useSetModal, useRouter, useRouteParameter } from '@riqtit/ui-contexts';
 import { useId, useCallback } from 'react';
 import { FormProvider, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

@@ -1,6 +1,6 @@
-import { Message } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import { Rooms } from '@rocket.chat/models';
+import { Message } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import { Rooms } from '@riqtit/models';
 import type { UpdateResult } from 'mongodb';
 
 export const saveRoomAnnouncement = async function (

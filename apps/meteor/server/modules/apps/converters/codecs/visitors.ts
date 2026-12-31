@@ -1,11 +1,11 @@
-import type { IAppsVisitor } from '@rocket.chat/apps';
-import type { ILivechatVisitor } from '@rocket.chat/core-typings';
+import type { IAppsVisitor } from '@riqtit/apps';
+import type { ILivechatVisitor } from '@riqtit/core-typings';
 import * as z from 'zod';
 
 import { mappedDecode } from './mappedData';
 
 /**
- * Rocket.Chat `ILivechatVisitor` <-> Apps-Engine `IAppsVisitor`.
+ * Riqtit `ILivechatVisitor` <-> Apps-Engine `IAppsVisitor`.
  *
  * `decode` is a plain field-rename with an `_unmappedProperties_` bucket (mirrors the legacy
  * `convertVisitor`). `encode` is bespoke: it mirrors `convertAppVisitor`, which defaults `status`,

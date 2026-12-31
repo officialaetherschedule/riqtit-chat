@@ -1,5 +1,5 @@
-import { Badge } from '@rocket.chat/fuselage';
-import type { TranslationKey } from '@rocket.chat/ui-contexts';
+import { Badge } from '@riqtit/fuselage';
+import type { TranslationKey } from '@riqtit/ui-contexts';
 import type { ComponentProps } from 'react';
 import { useTranslation } from 'react-i18next';
 

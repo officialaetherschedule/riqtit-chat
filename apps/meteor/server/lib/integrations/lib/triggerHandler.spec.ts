@@ -1,7 +1,7 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IOutgoingIntegration, IUser } from '@rocket.chat/core-typings';
-import { mockModel } from '@rocket.chat/models/testing';
-import { serverFetch } from '@rocket.chat/server-fetch';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IOutgoingIntegration, IUser } from '@riqtit/core-typings';
+import { mockModel } from '@riqtit/models/testing';
+import { serverFetch } from '@riqtit/server-fetch';
 import { Response } from 'node-fetch';
 
 import { triggerHandler as sharedTriggerHandler } from './triggerHandler';
@@ -24,7 +24,7 @@ const registerModels = () => {
 	mockModel('Messages', messagesModel);
 };
 
-jest.mock('@rocket.chat/server-fetch', () => ({ serverFetch: jest.fn() }));
+jest.mock('@riqtit/server-fetch', () => ({ serverFetch: jest.fn() }));
 jest.mock('./isolated-vm/isolated-vm', () => ({
 	IsolatedVMScriptEngine: class {
 		public prepareOutgoingRequest = jest.fn();
@@ -38,7 +38,7 @@ jest.mock('../../messages/processWebhookMessage', () => ({ processWebhookMessage
 jest.mock('../../notifyListener', () => ({ notifyOnIntegrationChangedById: jest.fn() }));
 jest.mock('../../rooms/getRoomByNameOrIdWithOptionToJoin', () => ({ getRoomByNameOrIdWithOptionToJoin: jest.fn() }));
 
-const SITE_URL = 'https://rocket.example';
+const SITE_URL = 'https://riqtit.example';
 
 // executeTriggerUrl never awaits its fetch(...).then(...) chain, so tests must drain it explicitly.
 const settle = async () => {
@@ -59,7 +59,7 @@ beforeEach(() => {
 	engine = jest.mocked(triggerHandler.getEngine(undefined), { shallow: false });
 
 	jest.mocked(settings.get).mockImplementation((key: string) => (key === 'Site_Url' ? SITE_URL : undefined));
-	usersModel.findOneByUsernameIgnoringCase.mockResolvedValue(makeUser({ _id: 'bot-user', username: 'rocket.cat' }));
+	usersModel.findOneByUsernameIgnoringCase.mockResolvedValue(makeUser({ _id: 'bot-user', username: 'riqtit.bot' }));
 	jest.mocked(processWebhookMessage).mockResolvedValue([{ channel: '#room-1', message: { _id: 'sent-1' } }] as any);
 	engine.prepareOutgoingRequest.mockImplementation(async ({ url, data }) => ({
 		params: {},
@@ -67,7 +67,7 @@ beforeEach(() => {
 		url,
 		data,
 		auth: undefined,
-		headers: { 'User-Agent': 'rocket.chat-test' },
+		headers: { 'User-Agent': 'riqtit-test' },
 	}));
 	jest
 		.mocked(serverFetch)
@@ -453,13 +453,13 @@ describe('sendMessage', () => {
 		usersModel.findOneByUsernameIgnoringCase.mockResolvedValueOnce(null);
 
 		const result = await triggerHandler.sendMessage({
-			trigger: makeIntegration({ impersonateUser: true, username: 'rocket.cat' }),
+			trigger: makeIntegration({ impersonateUser: true, username: 'riqtit.bot' }),
 			room: makeRoom(),
 			message: outgoing(),
 			data: { bot: false, user_name: 'ghost' },
 		});
 
-		expect(usersModel.findOneByUsernameIgnoringCase.mock.calls).toEqual([['ghost'], ['rocket.cat']]);
+		expect(usersModel.findOneByUsernameIgnoringCase.mock.calls).toEqual([['ghost'], ['riqtit.bot']]);
 		expect(result).toEqual([{ channel: '#room-1', message: { _id: 'sent-1' } }]);
 	});
 

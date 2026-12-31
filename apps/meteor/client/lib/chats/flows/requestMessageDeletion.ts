@@ -1,5 +1,5 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { imperativeModal } from '@rocket.chat/ui-client';
+import type { IMessage } from '@riqtit/core-typings';
+import { imperativeModal } from '@riqtit/ui-client';
 
 import { t } from '../../../../lib/i18n';
 import DeleteMessageConfirmModal from '../../../views/room/modals/DeleteMessageConfirmModal';

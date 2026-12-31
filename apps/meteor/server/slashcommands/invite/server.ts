@@ -1,9 +1,9 @@
-import { api, FederationMatrix, isClientSafeError, ClientSafeError } from '@rocket.chat/core-services';
-import type { IUser, SlashCommandCallbackParams } from '@rocket.chat/core-typings';
-import { isBannedSubscription } from '@rocket.chat/core-typings';
+import { api, FederationMatrix, isClientSafeError, ClientSafeError } from '@riqtit/core-services';
+import type { IUser, SlashCommandCallbackParams } from '@riqtit/core-typings';
+import { isBannedSubscription } from '@riqtit/core-typings';
 import { validateFederatedUsername } from '../../ee-stubs/federation-matrix';
-import { Logger } from '@rocket.chat/logger';
-import { Subscriptions, Users, Rooms } from '@rocket.chat/models';
+import { Logger } from '@riqtit/logger';
+import { Subscriptions, Users, Rooms } from '@riqtit/models';
 
 import { i18n } from '../../lib/i18n';
 import { slashCommands } from '../../lib/utils/slashCommand';

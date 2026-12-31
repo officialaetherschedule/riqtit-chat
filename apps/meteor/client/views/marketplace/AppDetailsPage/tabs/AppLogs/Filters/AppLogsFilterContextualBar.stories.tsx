@@ -1,6 +1,6 @@
-import { Box } from '@rocket.chat/fuselage';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { Contextualbar } from '@rocket.chat/ui-client';
+import { Box } from '@riqtit/fuselage';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { Contextualbar } from '@riqtit/ui-client';
 import type { Meta } from '@storybook/react';
 import { FormProvider, useForm } from 'react-hook-form';
 import { action } from 'storybook/actions';

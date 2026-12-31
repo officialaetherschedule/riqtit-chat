@@ -1,5 +1,5 @@
-import { escapeRegExp, validateEmail } from '@rocket.chat/tools';
-import { useSetting, usePasswordPolicy, usePasswordPolicyOptions, useVerifyPassword } from '@rocket.chat/ui-contexts';
+import { escapeRegExp, validateEmail } from '@riqtit/tools';
+import { useSetting, usePasswordPolicy, usePasswordPolicyOptions, useVerifyPassword } from '@riqtit/ui-contexts';
 import { useCallback, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

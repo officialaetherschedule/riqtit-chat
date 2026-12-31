@@ -1,6 +1,6 @@
-import { GenericMenu } from '@rocket.chat/ui-client';
-import { CallHistoryTableRow } from '@rocket.chat/ui-voip';
-import type { CallHistoryTableRowProps, CallHistoryUnknownContact } from '@rocket.chat/ui-voip';
+import { GenericMenu } from '@riqtit/ui-client';
+import { CallHistoryTableRow } from '@riqtit/ui-voip';
+import type { CallHistoryTableRowProps, CallHistoryUnknownContact } from '@riqtit/ui-voip';
 import { useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 

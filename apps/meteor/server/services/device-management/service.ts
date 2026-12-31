@@ -1,6 +1,6 @@
-import type { IDeviceManagementService } from '@rocket.chat/core-services';
-import { ServiceClassInternal } from '@rocket.chat/core-services';
-import { getHeader } from '@rocket.chat/tools';
+import type { IDeviceManagementService } from '@riqtit/core-services';
+import { ServiceClassInternal } from '@riqtit/core-services';
+import { getHeader } from '@riqtit/tools';
 
 import { deviceManagementEvents } from './events';
 

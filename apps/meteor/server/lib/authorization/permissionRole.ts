@@ -1,6 +1,6 @@
-import { AuthorizationUtils } from '@rocket.chat/authorization/dist/AuthorizationUtils';
-import { License, ClientSafeError } from '@rocket.chat/core-services';
-import { Permissions, Roles } from '@rocket.chat/models';
+import { AuthorizationUtils } from '@riqtit/authorization/dist/AuthorizationUtils';
+import { License, ClientSafeError } from '@riqtit/core-services';
+import { Permissions, Roles } from '@riqtit/models';
 
 import { hasPermissionAsync } from './hasPermission';
 import { CONSTANTS } from '../../../lib/authorization';

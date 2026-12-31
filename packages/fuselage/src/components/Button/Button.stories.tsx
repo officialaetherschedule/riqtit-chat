@@ -188,7 +188,7 @@ export const Compact: Story = {
 export const AsLink: Story = {
 	args: {
 		is: 'a',
-		href: 'https://rocket.chat',
+		href: 'https://github.com/officialaetherschedule/riqtit-chat',
 		external: true,
 		children: 'Button',
 	},

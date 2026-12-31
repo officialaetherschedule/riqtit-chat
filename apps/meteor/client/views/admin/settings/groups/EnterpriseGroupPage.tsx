@@ -1,6 +1,6 @@
-import { Accordion, Box } from '@rocket.chat/fuselage';
-import { PageScrollableContentWithShadow } from '@rocket.chat/ui-client';
-import { useRouter } from '@rocket.chat/ui-contexts';
+import { Accordion, Box } from '@riqtit/fuselage';
+import { PageScrollableContentWithShadow } from '@riqtit/ui-client';
+import { useRouter } from '@riqtit/ui-contexts';
 import { useCallback } from 'react';
 import type { MouseEvent } from 'react';
 import { Trans, useTranslation } from 'react-i18next';

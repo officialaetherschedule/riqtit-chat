@@ -1,4 +1,4 @@
-import { Box, TableCell } from '@rocket.chat/fuselage';
+import { Box, TableCell } from '@riqtit/fuselage';
 import type { ComponentProps } from 'react';
 import { useCallback } from 'react';
 

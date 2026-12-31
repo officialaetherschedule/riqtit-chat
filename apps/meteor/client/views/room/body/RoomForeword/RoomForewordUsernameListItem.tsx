@@ -1,6 +1,6 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { Icon, Tag, Skeleton } from '@rocket.chat/fuselage';
-import { useUserDisplayName } from '@rocket.chat/ui-client';
+import type { IUser } from '@riqtit/core-typings';
+import { Icon, Tag, Skeleton } from '@riqtit/fuselage';
+import { useUserDisplayName } from '@riqtit/ui-client';
 
 import { useUserInfoQuery } from '../../../../hooks/useUserInfoQuery';
 

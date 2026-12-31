@@ -1,6 +1,6 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { LoginServiceConfiguration } from '@rocket.chat/models';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
+import type { IUser } from '@riqtit/core-typings';
+import { LoginServiceConfiguration } from '@riqtit/models';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
 
 import { settings } from '../../settings';
 

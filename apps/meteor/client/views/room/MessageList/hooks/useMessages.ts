@@ -1,7 +1,7 @@
-import type { IRoom, IMessage, MessageTypesValues } from '@rocket.chat/core-typings';
-import { useStableArray } from '@rocket.chat/fuselage-hooks';
-import { createPredicateFromFilter } from '@rocket.chat/mongo-adapter';
-import { useSetting, useUserPreference } from '@rocket.chat/ui-contexts';
+import type { IRoom, IMessage, MessageTypesValues } from '@riqtit/core-typings';
+import { useStableArray } from '@riqtit/fuselage-hooks';
+import { createPredicateFromFilter } from '@riqtit/mongo-adapter';
+import { useSetting, useUserPreference } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 import { useShallow } from 'zustand/shallow';
 

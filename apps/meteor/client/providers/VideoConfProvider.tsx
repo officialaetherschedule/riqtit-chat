@@ -1,6 +1,6 @@
-import { useCurrentRoutePath, useRouter, useToastMessageDispatch, useSetting } from '@rocket.chat/ui-contexts';
-import type { VideoConfPopupPayload, VideoConfContextValue } from '@rocket.chat/ui-video-conf';
-import { VideoConfContext } from '@rocket.chat/ui-video-conf';
+import { useCurrentRoutePath, useRouter, useToastMessageDispatch, useSetting } from '@riqtit/ui-contexts';
+import type { VideoConfPopupPayload, VideoConfContextValue } from '@riqtit/ui-video-conf';
+import { VideoConfContext } from '@riqtit/ui-video-conf';
 import type { ReactNode } from 'react';
 import { useState, useMemo, useEffect, useCallback } from 'react';
 import { useTranslation } from 'react-i18next';

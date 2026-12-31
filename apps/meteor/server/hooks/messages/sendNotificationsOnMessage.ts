@@ -6,8 +6,8 @@ import {
 	type NotificationItem,
 	isEditedMessage,
 	type AtLeast,
-} from '@rocket.chat/core-typings';
-import { Subscriptions, Users } from '@rocket.chat/models';
+} from '@riqtit/core-typings';
+import { Subscriptions, Users } from '@riqtit/models';
 import moment from 'moment';
 import type { RootFilterOperators } from 'mongodb';
 

@@ -1,5 +1,5 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useWizardContext, WizardActions, WizardNextButton } from '@rocket.chat/ui-client';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useWizardContext, WizardActions, WizardNextButton } from '@riqtit/ui-client';
 
 import type { RecipientFormData, RecipientFormSubmitPayload } from '../forms/RecipientForm';
 import RecipientForm from '../forms/RecipientForm';

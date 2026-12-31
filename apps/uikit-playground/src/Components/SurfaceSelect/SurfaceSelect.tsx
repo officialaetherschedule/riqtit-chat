@@ -1,4 +1,4 @@
-import { Select } from '@rocket.chat/fuselage';
+import { Select } from '@riqtit/fuselage';
 import { useContext } from 'react';
 
 import options from './options';

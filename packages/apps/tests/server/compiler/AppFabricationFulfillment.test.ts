@@ -1,9 +1,9 @@
 import * as assert from 'node:assert';
 import { describe, it } from 'node:test';
 
-import { AppStatus } from '@rocket.chat/apps-engine/definition/AppStatus';
-import type { IAppInfo } from '@rocket.chat/apps-engine/definition/metadata';
-import { AppInterface } from '@rocket.chat/apps-engine/definition/metadata';
+import { AppStatus } from '@riqtit/apps-engine/definition/AppStatus';
+import type { IAppInfo } from '@riqtit/apps-engine/definition/metadata';
+import { AppInterface } from '@riqtit/apps-engine/definition/metadata';
 
 import type { AppManager } from '../../../src/server/AppManager';
 import { ProxiedApp } from '../../../src/server/ProxiedApp';
@@ -18,13 +18,13 @@ describe('AppFabricationFulfillment', () => {
 			id: '614055e2-3dba-41fb-be48-c1ff146f5932',
 			name: 'Testing App',
 			nameSlug: 'testing-app',
-			description: 'A Rocket.Chat Application used to test out the various features.',
+			description: 'A Riqtit Application used to test out the various features.',
 			version: '0.0.8',
 			requiredApiVersion: '>=0.9.6',
 			author: {
 				name: 'Bradley Hilton',
-				homepage: 'https://github.com/RocketChat/Rocket.Chat.Apps-ts-definitions',
-				support: 'https://github.com/RocketChat/Rocket.Chat.Apps-ts-definitions/issues',
+				homepage: 'https://github.com/officialaetherschedule/riqtit-chat.Apps-ts-definitions',
+				support: 'https://github.com/officialaetherschedule/riqtit-chat.Apps-ts-definitions/issues',
 			},
 			classFile: 'TestingApp.ts',
 			iconFile: 'testing.jpg',

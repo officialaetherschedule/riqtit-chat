@@ -1,8 +1,8 @@
-import { Authorization, License, Abac, Settings } from '@rocket.chat/core-services';
-import type { RoomAccessValidator } from '@rocket.chat/core-services';
-import { TeamType, AbacAccessOperation, AbacObjectType } from '@rocket.chat/core-typings';
-import type { IUser, ITeam, IRoom } from '@rocket.chat/core-typings';
-import { Subscriptions, Rooms, TeamMember, Team, Users } from '@rocket.chat/models';
+import { Authorization, License, Abac, Settings } from '@riqtit/core-services';
+import type { RoomAccessValidator } from '@riqtit/core-services';
+import { TeamType, AbacAccessOperation, AbacObjectType } from '@riqtit/core-typings';
+import type { IUser, ITeam, IRoom } from '@riqtit/core-typings';
+import { Subscriptions, Rooms, TeamMember, Team, Users } from '@riqtit/models';
 
 import { canAccessRoomLivechat } from './canAccessRoomLivechat';
 

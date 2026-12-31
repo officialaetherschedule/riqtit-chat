@@ -1,6 +1,6 @@
-import { nodeHandler } from '@rocket.chat/http-router';
-import { Logger } from '@rocket.chat/logger';
-import { Users } from '@rocket.chat/models';
+import { nodeHandler } from '@riqtit/http-router';
+import { Logger } from '@riqtit/logger';
+import { Users } from '@riqtit/models';
 import bodyParser from 'body-parser';
 import MongoStore from 'connect-mongo';
 import express from 'express';
@@ -38,7 +38,7 @@ export const configurePassport = (settings: ICachedSettings) => {
 			proxy: true,
 			store: MongoStore.create({
 				client,
-				collectionName: 'rocketchat_oauth_sessions',
+				collectionName: 'riqtit_oauth_sessions',
 				ttl: 5 * 60,
 				autoRemove: 'native',
 			}),

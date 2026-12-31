@@ -1,4 +1,4 @@
-import type { IRoom } from '@rocket.chat/core-typings';
+import type { IRoom } from '@riqtit/core-typings';
 
 import { normalizeMessagesForUser } from '../../lib/utils/lib/normalizeMessagesForUser';
 

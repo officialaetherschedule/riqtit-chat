@@ -1,4 +1,4 @@
-import { useLoginWithSamlToken, useRouter, useToastMessageDispatch, useSearchParameter } from '@rocket.chat/ui-contexts';
+import { useLoginWithSamlToken, useRouter, useToastMessageDispatch, useSearchParameter } from '@riqtit/ui-contexts';
 import { useEffect, useRef } from 'react';
 
 import { buildSamlDeepLinkURL } from '../../lib/buildAuthDeeplinkURL';

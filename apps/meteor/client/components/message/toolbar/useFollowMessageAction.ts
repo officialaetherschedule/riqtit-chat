@@ -1,6 +1,6 @@
-import type { IMessage, IRoom } from '@rocket.chat/core-typings';
-import { isOmnichannelRoom } from '@rocket.chat/core-typings';
-import { useSetting, useToastMessageDispatch, useUser } from '@rocket.chat/ui-contexts';
+import type { IMessage, IRoom } from '@riqtit/core-typings';
+import { isOmnichannelRoom } from '@riqtit/core-typings';
+import { useSetting, useToastMessageDispatch, useUser } from '@riqtit/ui-contexts';
 
 import { t } from '../../../../lib/i18n';
 import type { MessageActionContext, MessageActionConfig } from '../../../lib/MessageAction';

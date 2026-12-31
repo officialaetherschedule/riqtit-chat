@@ -1,7 +1,7 @@
-import { Button, Stack } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useEndpointMutation } from '@rocket.chat/ui-client';
-import { useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import { Button, Stack } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useEndpointMutation } from '@riqtit/ui-client';
+import { useToastMessageDispatch } from '@riqtit/ui-contexts';
 import type { AriaAttributes } from 'react';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';

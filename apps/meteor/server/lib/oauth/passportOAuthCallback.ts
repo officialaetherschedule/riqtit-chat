@@ -1,9 +1,9 @@
 import crypto from 'crypto';
 
-import { isClientSafeError } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
-import { LoginCodes } from '@rocket.chat/models';
+import { isClientSafeError } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
+import { LoginCodes } from '@riqtit/models';
 import type { NextFunction, Request, Response } from 'express';
 
 import { doesUserRequire2FA } from './twoFactorAuth';

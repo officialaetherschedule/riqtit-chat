@@ -14,7 +14,7 @@ export const getParentWindowTarget = (): Window | null => {
 
 export const parentCall = (method: string, ...args: any[]) => {
 	const data = {
-		src: 'rocketchat',
+		src: 'riqtit',
 		fn: method,
 		args,
 	};

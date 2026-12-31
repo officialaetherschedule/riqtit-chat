@@ -1,5 +1,5 @@
-import type { IExchangeSyncLease, IUser } from '@rocket.chat/core-typings';
-import type { IExchangeSyncLeaseModel } from '@rocket.chat/model-typings';
+import type { IExchangeSyncLease, IUser } from '@riqtit/core-typings';
+import type { IExchangeSyncLeaseModel } from '@riqtit/model-typings';
 import type { Db, DeleteResult, IndexDescription, UpdateResult } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';

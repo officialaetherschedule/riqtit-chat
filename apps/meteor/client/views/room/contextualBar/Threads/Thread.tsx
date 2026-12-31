@@ -1,7 +1,7 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { css } from '@rocket.chat/css-in-js';
-import { Box, ModalBackdrop, Skeleton } from '@rocket.chat/fuselage';
-import { useLocalStorage } from '@rocket.chat/fuselage-hooks';
+import type { IMessage } from '@riqtit/core-typings';
+import { css } from '@riqtit/css-in-js';
+import { Box, ModalBackdrop, Skeleton } from '@riqtit/fuselage';
+import { useLocalStorage } from '@riqtit/fuselage-hooks';
 import {
 	ContextualbarHeader,
 	ContextualbarAction,
@@ -10,14 +10,14 @@ import {
 	ContextualbarBack,
 	ContextualbarInnerContent,
 	ContextualbarDialog,
-} from '@rocket.chat/ui-client';
+} from '@riqtit/ui-client';
 import {
 	useLayoutContextualBarExpanded,
 	useToastMessageDispatch,
 	useTranslation,
 	useUserId,
 	useRoomToolbox,
-} from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-contexts';
 import { createPortal } from 'react-dom';
 
 import ThreadChat from './components/ThreadChat';

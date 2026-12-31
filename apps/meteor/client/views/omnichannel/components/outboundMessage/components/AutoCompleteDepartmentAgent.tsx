@@ -1,7 +1,7 @@
-import type { ILivechatDepartmentAgents, Serialized } from '@rocket.chat/core-typings';
-import { AutoComplete, Box, Chip, Option, OptionAvatar, OptionContent } from '@rocket.chat/fuselage';
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
-import { ITEM_MEDIA_SIZE, UserAvatar } from '@rocket.chat/ui-avatar';
+import type { ILivechatDepartmentAgents, Serialized } from '@riqtit/core-typings';
+import { AutoComplete, Box, Chip, Option, OptionAvatar, OptionContent } from '@riqtit/fuselage';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
+import { ITEM_MEDIA_SIZE, UserAvatar } from '@riqtit/ui-avatar';
 import type { AllHTMLAttributes } from 'react';
 import { useMemo, useState } from 'react';
 

@@ -4,9 +4,9 @@ import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
 
-type Env = { TEST_MODE?: string; ROCKET_CHAT_DEPRECATION_THROW_ERRORS_FOR_VERSIONS_UNDER?: string };
+type Env = { TEST_MODE?: string; RIQTIT_DEPRECATION_THROW_ERRORS_FOR_VERSIONS_UNDER?: string };
 
-const ENV_KEYS = ['TEST_MODE', 'ROCKET_CHAT_DEPRECATION_THROW_ERRORS_FOR_VERSIONS_UNDER'] as const;
+const ENV_KEYS = ['TEST_MODE', 'RIQTIT_DEPRECATION_THROW_ERRORS_FOR_VERSIONS_UNDER'] as const;
 
 const setEnv = (env: Env) => {
 	for (const key of ENV_KEYS) {
@@ -31,7 +31,7 @@ const loadLogger = (env: Env = {}) => {
 	setEnv(env);
 	try {
 		const module = proxyquire.noCallThru().load('./deprecationWarningLogger', {
-			'@rocket.chat/logger': {
+			'@riqtit/logger': {
 				Logger: class {
 					section(name: string) {
 						warn[name] = sinon.stub();
@@ -333,8 +333,8 @@ describe('deprecationWarningLogger', () => {
 		});
 	});
 
-	describe('when ROCKET_CHAT_DEPRECATION_THROW_ERRORS_FOR_VERSIONS_UNDER is set', () => {
-		const withThreshold = (threshold: string) => loadLogger({ ROCKET_CHAT_DEPRECATION_THROW_ERRORS_FOR_VERSIONS_UNDER: threshold });
+	describe('when RIQTIT_DEPRECATION_THROW_ERRORS_FOR_VERSIONS_UNDER is set', () => {
+		const withThreshold = (threshold: string) => loadLogger({ RIQTIT_DEPRECATION_THROW_ERRORS_FOR_VERSIONS_UNDER: threshold });
 
 		it('should warn when the removal version is above the threshold', () => {
 			const logger = withThreshold('8.0.0');

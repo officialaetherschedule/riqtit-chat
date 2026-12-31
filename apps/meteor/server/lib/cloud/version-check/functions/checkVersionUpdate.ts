@@ -1,6 +1,6 @@
-import type { IUser } from '@rocket.chat/core-typings';
+import type { IUser } from '@riqtit/core-typings';
 import { License } from '../../../../ee-stubs/license';
-import { Users } from '@rocket.chat/models';
+import { Users } from '@riqtit/models';
 
 import { i18n } from '../../../i18n';
 import { sendMessagesToAdmins } from '../../../sendMessagesToAdmins';
@@ -26,7 +26,7 @@ const getMessagesToSendToAdmins = async (
 			continue;
 		}
 		msgs.push({
-			msg: `*${i18n.t('Rocket_Chat_Alert', { ...(adminUser.language && { lng: adminUser.language }) })}:*\n\n*${i18n.t(alert.title, {
+			msg: `*${i18n.t('Riqtit_Alert', { ...(adminUser.language && { lng: adminUser.language }) })}:*\n\n*${i18n.t(alert.title, {
 				...(adminUser.language && { lng: adminUser.language }),
 			})}*\n${i18n.t(alert.text, {
 				...(adminUser.language && { lng: adminUser.language }),

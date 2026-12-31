@@ -1,4 +1,4 @@
-import type { IOmnichannelRoom, Serialized } from '@rocket.chat/core-typings';
+import type { IOmnichannelRoom, Serialized } from '@riqtit/core-typings';
 import { formatDistance } from 'date-fns/formatDistance';
 
 export const formatQueuedAt = (room: Serialized<IOmnichannelRoom> | undefined) => {

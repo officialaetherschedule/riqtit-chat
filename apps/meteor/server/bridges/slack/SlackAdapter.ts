@@ -7,8 +7,8 @@ import http from 'node:http';
 import https from 'node:https';
 import url from 'node:url';
 
-import { Message, ClientSafeError } from '@rocket.chat/core-services';
-import { Messages, Rooms, Users } from '@rocket.chat/models';
+import { Message, ClientSafeError } from '@riqtit/core-services';
+import { Messages, Rooms, Users } from '@riqtit/models';
 import { App as SlackApp } from '@slack/bolt';
 import { RTMClient } from '@slack/rtm-api';
 
@@ -36,9 +36,9 @@ export default class SlackAdapter {
 		this.apiToken = {}; // Slack API Token passed in via Connect
 		this.slackApp = {};
 		this.appCredential = {};
-		// On Slack, a rocket integration bot will be added to slack channels, this is the list of those channels, key is Rocket Ch ID
-		this.slackChannelRocketBotMembershipMap = new Map(); // Key=RocketChannelID, Value=SlackChannel
-		this.rocket = {};
+		// On Slack, a riqtit integration bot will be added to slack channels, this is the list of those channels, key is Riqtit Ch ID
+		this.slackChannelRiqtitBotMembershipMap = new Map(); // Key=RiqtitChannelID, Value=SlackChannel
+		this.riqtit = {};
 		this.messagesBeingSent = [];
 		this.slackBotId = false;
 
@@ -136,8 +136,8 @@ export default class SlackAdapter {
 		}
 	}
 
-	setRocket(rocket) {
-		this.rocket = rocket;
+	setRiqtit(riqtit) {
+		this.riqtit = riqtit;
 	}
 
 	registerForEvents() {
@@ -516,26 +516,26 @@ export default class SlackAdapter {
 			if (!this.slackBridge.isReactionsEnabled) {
 				return;
 			}
-			const rocketUser = await this.rocket.getUser(slackReactionMsg.user);
-			// Lets find our Rocket originated message
-			let rocketMsg = await Messages.findOneBySlackTs(slackReactionMsg.item.ts);
+			const riqtitUser = await this.riqtit.getUser(slackReactionMsg.user);
+			// Lets find our Riqtit originated message
+			let riqtitMsg = await Messages.findOneBySlackTs(slackReactionMsg.item.ts);
 
-			if (!rocketMsg) {
+			if (!riqtitMsg) {
 				// Must have originated from Slack
-				const rocketID = this.rocket.createRocketID(slackReactionMsg.item.channel, slackReactionMsg.item.ts);
-				rocketMsg = await Messages.findOneById(rocketID);
+				const riqtitID = this.riqtit.createRiqtitID(slackReactionMsg.item.channel, slackReactionMsg.item.ts);
+				riqtitMsg = await Messages.findOneById(riqtitID);
 			}
 
-			if (rocketMsg && rocketUser) {
-				const rocketReaction = `:${slackReactionMsg.reaction}:`;
-				const theReaction = (rocketMsg.reactions || {})[rocketReaction];
+			if (riqtitMsg && riqtitUser) {
+				const riqtitReaction = `:${slackReactionMsg.reaction}:`;
+				const theReaction = (riqtitMsg.reactions || {})[riqtitReaction];
 
-				// If the Rocket user has already been removed, then this is an echo back from slack
-				if (rocketMsg.reactions && theReaction) {
-					if (rocketUser.roles.includes('bot')) {
+				// If the Riqtit user has already been removed, then this is an echo back from slack
+				if (riqtitMsg.reactions && theReaction) {
+					if (riqtitUser.roles.includes('bot')) {
 						return;
 					}
-					if (theReaction.usernames.indexOf(rocketUser.username) === -1) {
+					if (theReaction.usernames.indexOf(riqtitUser.username) === -1) {
 						return; // Reaction already removed
 					}
 				} else {
@@ -544,9 +544,9 @@ export default class SlackAdapter {
 				}
 
 				// Stash this away to key off it later so we don't send it back to Slack
-				this.slackBridge.reactionsMap.set(`unset${rocketMsg._id}${rocketReaction}`, rocketUser);
+				this.slackBridge.reactionsMap.set(`unset${riqtitMsg._id}${riqtitReaction}`, riqtitUser);
 				slackLogger.debug('Removing reaction from Slack');
-				await executeSetReaction(rocketUser._id, rocketReaction, rocketMsg._id);
+				await executeSetReaction(riqtitUser._id, riqtitReaction, riqtitMsg._id);
 			}
 		}
 	}
@@ -559,38 +559,38 @@ export default class SlackAdapter {
 			if (!this.slackBridge.isReactionsEnabled) {
 				return;
 			}
-			const rocketUser = await this.rocket.getUser(slackReactionMsg.user);
+			const riqtitUser = await this.riqtit.getUser(slackReactionMsg.user);
 
-			if (rocketUser.roles.includes('bot')) {
+			if (riqtitUser.roles.includes('bot')) {
 				return;
 			}
 
-			// Lets find our Rocket originated message
-			let rocketMsg = await Messages.findOneBySlackTs(slackReactionMsg.item.ts);
+			// Lets find our Riqtit originated message
+			let riqtitMsg = await Messages.findOneBySlackTs(slackReactionMsg.item.ts);
 
-			if (!rocketMsg) {
+			if (!riqtitMsg) {
 				// Must have originated from Slack
-				const rocketID = this.rocket.createRocketID(slackReactionMsg.item.channel, slackReactionMsg.item.ts);
-				rocketMsg = await Messages.findOneById(rocketID);
+				const riqtitID = this.riqtit.createRiqtitID(slackReactionMsg.item.channel, slackReactionMsg.item.ts);
+				riqtitMsg = await Messages.findOneById(riqtitID);
 			}
 
-			if (rocketMsg && rocketUser) {
-				const rocketReaction = `:${slackReactionMsg.reaction}:`;
+			if (riqtitMsg && riqtitUser) {
+				const riqtitReaction = `:${slackReactionMsg.reaction}:`;
 
-				// If the Rocket user has already reacted, then this is Slack echoing back to us
-				if (rocketMsg.reactions) {
-					const theReaction = rocketMsg.reactions[rocketReaction];
+				// If the Riqtit user has already reacted, then this is Slack echoing back to us
+				if (riqtitMsg.reactions) {
+					const theReaction = riqtitMsg.reactions[riqtitReaction];
 					if (theReaction) {
-						if (theReaction.usernames.indexOf(rocketUser.username) !== -1) {
+						if (theReaction.usernames.indexOf(riqtitUser.username) !== -1) {
 							return; // Already reacted
 						}
 					}
 				}
 
 				// Stash this away to key off it later so we don't send it back to Slack
-				this.slackBridge.reactionsMap.set(`set${rocketMsg._id}${rocketReaction}`, rocketUser);
+				this.slackBridge.reactionsMap.set(`set${riqtitMsg._id}${riqtitReaction}`, riqtitUser);
 				slackLogger.debug('Adding reaction from Slack');
-				await executeSetReaction(rocketUser._id, rocketReaction, rocketMsg._id);
+				await executeSetReaction(riqtitUser._id, riqtitReaction, riqtitMsg._id);
 			}
 		}
 	}
@@ -600,7 +600,7 @@ export default class SlackAdapter {
 	}
 
 	/**
-	 * We have received a message from slack and we need to save/delete/update it into rocket
+	 * We have received a message from slack and we need to save/delete/update it into riqtit
 	 * https://api.slack.com/events/message
 	 */
 	async onMessage(slackMessage, isImporting) {
@@ -630,12 +630,12 @@ export default class SlackAdapter {
 		}
 	}
 
-	async postFindChannel(rocketChannelName) {
-		slackLogger.debug({ msg: 'Searching for Slack channel or group', rocketChannelName });
+	async postFindChannel(riqtitChannelName) {
+		slackLogger.debug({ msg: 'Searching for Slack channel or group', riqtitChannelName });
 		const channels = await this.slackAPI.getChannels();
 		if (channels && channels.length > 0) {
 			for (const channel of channels) {
-				if (channel.name === rocketChannelName && channel.is_member === true) {
+				if (channel.name === riqtitChannelName && channel.is_member === true) {
 					return channel;
 				}
 			}
@@ -643,7 +643,7 @@ export default class SlackAdapter {
 		const groups = await this.slackAPI.getGroups();
 		if (groups && groups.length > 0) {
 			for (const group of groups) {
-				if (group.name === rocketChannelName) {
+				if (group.name === riqtitChannelName) {
 					return group;
 				}
 			}
@@ -651,39 +651,39 @@ export default class SlackAdapter {
 	}
 
 	/**
-	 * Retrieves the Slack TS from a Rocket msg that originated from Slack
-	 * @param rocketMsg
+	 * Retrieves the Slack TS from a Riqtit msg that originated from Slack
+	 * @param riqtitMsg
 	 * @returns Slack TS or undefined if not a message that originated from slack
 	 * @private
 	 */
-	getTimeStamp(rocketMsg) {
+	getTimeStamp(riqtitMsg) {
 		// slack-G3KJGGE15-1483081061-000169
 		let slackTS;
-		let index = rocketMsg._id.indexOf('slack-');
+		let index = riqtitMsg._id.indexOf('slack-');
 		if (index === 0) {
 			// This is a msg that originated from Slack
-			slackTS = rocketMsg._id.substr(6, rocketMsg._id.length);
+			slackTS = riqtitMsg._id.substr(6, riqtitMsg._id.length);
 			index = slackTS.indexOf('-');
 			slackTS = slackTS.substr(index + 1, slackTS.length);
 			slackTS = slackTS.replace('-', '.');
 		} else {
-			// This probably originated as a Rocket msg, but has been sent to Slack
-			slackTS = rocketMsg.slackTs;
+			// This probably originated as a Riqtit msg, but has been sent to Slack
+			slackTS = riqtitMsg.slackTs;
 		}
 
 		return slackTS;
 	}
 
 	/**
-	 * Adds a slack channel to our collection that the rocketbot is a member of on slack
-	 * @param rocketChID
+	 * Adds a slack channel to our collection that the riqtitbot is a member of on slack
+	 * @param riqtitChID
 	 * @param slackChID
 	 */
-	addSlackChannel(rocketChID, slackChID) {
-		const ch = this.getSlackChannel(rocketChID);
+	addSlackChannel(riqtitChID, slackChID) {
+		const ch = this.getSlackChannel(riqtitChID);
 		if (ch == null) {
-			slackLogger.debug({ msg: 'Added channel', rocketChID, slackChID });
-			this.slackChannelRocketBotMembershipMap.set(rocketChID, {
+			slackLogger.debug({ msg: 'Added channel', riqtitChID, slackChID });
+			this.slackChannelRiqtitBotMembershipMap.set(riqtitChID, {
 				id: slackChID,
 				family: slackChID.charAt(0) === 'C' ? 'channels' : 'groups',
 			});
@@ -691,21 +691,21 @@ export default class SlackAdapter {
 	}
 
 	removeSlackChannel(slackChID) {
-		const keys = this.slackChannelRocketBotMembershipMap.keys();
+		const keys = this.slackChannelRiqtitBotMembershipMap.keys();
 		let slackChannel;
 		let key;
 		while ((key = keys.next().value) != null) {
-			slackChannel = this.slackChannelRocketBotMembershipMap.get(key);
+			slackChannel = this.slackChannelRiqtitBotMembershipMap.get(key);
 			if (slackChannel.id === slackChID) {
 				// Found it, need to delete it
-				this.slackChannelRocketBotMembershipMap.delete(key);
+				this.slackChannelRiqtitBotMembershipMap.delete(key);
 				break;
 			}
 		}
 	}
 
-	getSlackChannel(rocketChID) {
-		return this.slackChannelRocketBotMembershipMap.get(rocketChID);
+	getSlackChannel(riqtitChID) {
+		return this.slackChannelRiqtitBotMembershipMap.get(riqtitChID);
 	}
 
 	async populateMembershipChannelMapByChannels() {
@@ -715,11 +715,11 @@ export default class SlackAdapter {
 		}
 
 		for await (const slackChannel of channels) {
-			const rocketchat_room =
+			const riqtit_room =
 				(await Rooms.findOneByName(slackChannel.name, { projection: { _id: 1 } })) ||
 				(await Rooms.findOneByImportId(slackChannel.id, { projection: { _id: 1 } }));
-			if (rocketchat_room && slackChannel.is_member) {
-				this.addSlackChannel(rocketchat_room._id, slackChannel.id);
+			if (riqtit_room && slackChannel.is_member) {
+				this.addSlackChannel(riqtit_room._id, slackChannel.id);
 			}
 		}
 	}
@@ -731,11 +731,11 @@ export default class SlackAdapter {
 		}
 
 		for await (const slackGroup of groups) {
-			const rocketchat_room =
+			const riqtit_room =
 				(await Rooms.findOneByName(slackGroup.name, { projection: { _id: 1 } })) ||
 				(await Rooms.findOneByImportId(slackGroup.id, { projection: { _id: 1 } }));
-			if (rocketchat_room && slackGroup.is_member) {
-				this.addSlackChannel(rocketchat_room._id, slackGroup.id);
+			if (riqtit_room && slackGroup.is_member) {
+				this.addSlackChannel(riqtit_room._id, slackGroup.id);
 			}
 		}
 	}
@@ -784,14 +784,14 @@ export default class SlackAdapter {
 		}
 	}
 
-	async postDeleteMessage(rocketMessage) {
-		if (rocketMessage) {
-			const slackChannel = this.getSlackChannel(rocketMessage.rid);
+	async postDeleteMessage(riqtitMessage) {
+		if (riqtitMessage) {
+			const slackChannel = this.getSlackChannel(riqtitMessage.rid);
 
 			if (slackChannel != null) {
 				const data = {
-					ts: this.getTimeStamp(rocketMessage),
-					channel: this.getSlackChannel(rocketMessage.rid).id,
+					ts: this.getTimeStamp(riqtitMessage),
+					channel: this.getSlackChannel(riqtitMessage.rid).id,
 					as_user: true,
 				};
 
@@ -837,20 +837,20 @@ export default class SlackAdapter {
 		return `slack${channelId ? `-${channelId}` : ''}-${ts.replace(/\./g, '-')}`;
 	}
 
-	async postMessage(slackChannel, rocketMessage) {
+	async postMessage(slackChannel, riqtitMessage) {
 		if (slackChannel?.id) {
-			const username = rocketMessage.u?.username;
+			const username = riqtitMessage.u?.username;
 			const iconUrl = username != null ? getWorkspaceURL(`/avatar/${encodeURIComponent(username)}`) : undefined;
 			const data = {
-				text: rocketMessage.msg,
+				text: riqtitMessage.msg,
 				channel: slackChannel.id,
-				username: rocketMessage.u?.username,
+				username: riqtitMessage.u?.username,
 				icon_url: iconUrl,
 				link_names: 1,
 			};
 
-			if (rocketMessage.tmid) {
-				const tmessage = await Messages.findOneById(rocketMessage.tmid);
+			if (riqtitMessage.tmid) {
+				const tmessage = await Messages.findOneById(riqtitMessage.tmid);
 				if (tmessage?.slackTs) {
 					data.thread_ts = tmessage.slackTs;
 				}
@@ -858,22 +858,22 @@ export default class SlackAdapter {
 			slackLogger.debug({ msg: 'Post Message To Slack', data });
 
 			// If we don't have the bot id yet and we have multiple slack bridges, we need to keep track of the messages that are being sent
-			if (!this.slackBotId && this.rocket.slackAdapters && this.rocket.slackAdapters.length >= 2) {
+			if (!this.slackBotId && this.riqtit.slackAdapters && this.riqtit.slackAdapters.length >= 2) {
 				this.storeMessageBeingSent(data);
 			}
 
 			const postResult = await this.slackAPI.sendMessage(data);
 
-			if (!this.slackBotId && this.rocket.slackAdapters && this.rocket.slackAdapters.length >= 2) {
+			if (!this.slackBotId && this.riqtit.slackAdapters && this.riqtit.slackAdapters.length >= 2) {
 				this.removeMessageBeingSent(data);
 			}
 
 			if (postResult?.message?.bot_id && postResult.message.ts) {
 				this.slackBotId = postResult.message.bot_id;
-				await Messages.setSlackBotIdAndSlackTs(rocketMessage._id, postResult.message.bot_id, postResult.message.ts);
+				await Messages.setSlackBotIdAndSlackTs(riqtitMessage._id, postResult.message.bot_id, postResult.message.ts);
 				slackLogger.debug({
 					msg: 'Message posted to Slack',
-					rocketMessageId: rocketMessage._id,
+					riqtitMessageId: riqtitMessage._id,
 					slackMessageId: postResult.message.ts,
 					slackBotId: postResult.message.bot_id,
 				});
@@ -884,12 +884,12 @@ export default class SlackAdapter {
 	/*
 	 https://api.slack.com/methods/chat.update
 	 */
-	async postMessageUpdate(slackChannel, rocketMessage) {
+	async postMessageUpdate(slackChannel, riqtitMessage) {
 		if (slackChannel?.id) {
 			const data = {
-				ts: this.getTimeStamp(rocketMessage),
+				ts: this.getTimeStamp(riqtitMessage),
 				channel: slackChannel.id,
-				text: rocketMessage.msg,
+				text: riqtitMessage.msg,
 				as_user: true,
 			};
 			slackLogger.debug({ msg: 'Post UpdateMessage To Slack', data });
@@ -902,21 +902,21 @@ export default class SlackAdapter {
 
 	async processMemberJoinChannel(event, context) {
 		slackLogger.debug({ msg: 'Member join channel', channel: event.channel });
-		const rocketCh = await this.rocket.getChannel({ channel: event.channel });
-		if (rocketCh != null) {
-			this.addSlackChannel(rocketCh._id, event.channel);
+		const riqtitCh = await this.riqtit.getChannel({ channel: event.channel });
+		if (riqtitCh != null) {
+			this.addSlackChannel(riqtitCh._id, event.channel);
 			if (context?.botUserId !== event?.user) {
-				const rocketChatUser = await this.rocket.getUser(event.user);
-				await addUserToRoom(rocketCh._id, rocketChatUser);
+				const riqtitChatUser = await this.riqtit.getUser(event.user);
+				await addUserToRoom(riqtitCh._id, riqtitChatUser);
 			}
 		}
 	}
 
 	async processChannelJoin(slackMessage) {
 		slackLogger.debug({ msg: 'Channel join', channelId: slackMessage.channel.id });
-		const rocketCh = await this.rocket.addChannel(slackMessage.channel);
-		if (rocketCh != null) {
-			this.addSlackChannel(rocketCh._id, slackMessage.channel);
+		const riqtitCh = await this.riqtit.addChannel(slackMessage.channel);
+		if (riqtitCh != null) {
+			this.addSlackChannel(riqtitCh._id, slackMessage.channel);
 		}
 	}
 
@@ -927,13 +927,13 @@ export default class SlackAdapter {
 		const file = slackMessage.files[0];
 
 		if (file?.url_private_download !== undefined) {
-			const rocketChannel = await this.rocket.getChannel(slackMessage);
-			const rocketUser = await this.rocket.getUser(slackMessage.user);
+			const riqtitChannel = await this.riqtit.getChannel(slackMessage);
+			const riqtitUser = await this.riqtit.getUser(slackMessage.user);
 
 			// Hack to notify that a file was attempted to be uploaded
 			delete slackMessage.subtype;
 
-			// If the text includes the file link, simply use the same text for the rocket message.
+			// If the text includes the file link, simply use the same text for the riqtit message.
 			// If the link was not included, then use it instead of the message.
 
 			if (slackMessage.text.indexOf(file.permalink) < 0) {
@@ -942,12 +942,12 @@ export default class SlackAdapter {
 
 			const ts = new Date(parseInt(slackMessage.ts.split('.')[0]) * 1000);
 			const msgDataDefaults = {
-				_id: this.rocket.createRocketID(slackMessage.channel, slackMessage.ts),
+				_id: this.riqtit.createRiqtitID(slackMessage.channel, slackMessage.ts),
 				ts,
 				updatedBySlack: true,
 			};
 
-			await this.rocket.createAndSaveMessage(rocketChannel, rocketUser, slackMessage, msgDataDefaults, false);
+			await this.riqtit.createAndSaveMessage(riqtitChannel, riqtitUser, slackMessage, msgDataDefaults, false);
 		}
 	}
 
@@ -956,25 +956,25 @@ export default class SlackAdapter {
 	 */
 	async processMessageDeleted(slackMessage) {
 		if (slackMessage.previous_message) {
-			const rocketChannel = await this.rocket.getChannel(slackMessage);
-			const rocketUser = await Users.findOneById('rocket.cat', { projection: { username: 1 } });
+			const riqtitChannel = await this.riqtit.getChannel(slackMessage);
+			const riqtitUser = await Users.findOneById('riqtit.bot', { projection: { username: 1 } });
 
-			if (rocketChannel && rocketUser) {
-				// Find the Rocket message to delete
-				let rocketMsgObj = await Messages.findOneBySlackBotIdAndSlackTs(
+			if (riqtitChannel && riqtitUser) {
+				// Find the Riqtit message to delete
+				let riqtitMsgObj = await Messages.findOneBySlackBotIdAndSlackTs(
 					slackMessage.previous_message.bot_id,
 					slackMessage.previous_message.ts,
 				);
 
-				if (!rocketMsgObj) {
+				if (!riqtitMsgObj) {
 					// Must have been a Slack originated msg
-					const _id = this.rocket.createRocketID(slackMessage.channel, slackMessage.previous_message.ts);
-					rocketMsgObj = await Messages.findOneById(_id);
+					const _id = this.riqtit.createRiqtitID(slackMessage.channel, slackMessage.previous_message.ts);
+					riqtitMsgObj = await Messages.findOneById(_id);
 				}
 
-				if (rocketMsgObj) {
-					await deleteMessage(rocketMsgObj, rocketUser);
-					slackLogger.debug('Rocket message deleted by Slack');
+				if (riqtitMsgObj) {
+					await deleteMessage(riqtitMsgObj, riqtitUser);
+					slackLogger.debug('Riqtit message deleted by Slack');
 				}
 			}
 		}
@@ -985,26 +985,26 @@ export default class SlackAdapter {
 	 */
 	async processMessageChanged(slackMessage) {
 		if (slackMessage.previous_message) {
-			const currentMsg = await Messages.findOneById(this.rocket.createRocketID(slackMessage.channel, slackMessage.message.ts));
+			const currentMsg = await Messages.findOneById(this.riqtit.createRiqtitID(slackMessage.channel, slackMessage.message.ts));
 
-			// Only process this change, if its an actual update (not just Slack repeating back our Rocket original change)
+			// Only process this change, if its an actual update (not just Slack repeating back our Riqtit original change)
 			if (currentMsg && slackMessage.message.text !== currentMsg.msg) {
-				const rocketChannel = await this.rocket.getChannel(slackMessage);
-				const rocketUser = slackMessage.previous_message.user
-					? (await this.rocket.findUser(slackMessage.previous_message.user)) ||
-						(await this.rocket.addUser(slackMessage.previous_message.user))
+				const riqtitChannel = await this.riqtit.getChannel(slackMessage);
+				const riqtitUser = slackMessage.previous_message.user
+					? (await this.riqtit.findUser(slackMessage.previous_message.user)) ||
+						(await this.riqtit.addUser(slackMessage.previous_message.user))
 					: null;
 
-				const rocketMsgObj = {
+				const riqtitMsgObj = {
 					// @TODO _id
-					_id: this.rocket.createRocketID(slackMessage.channel, slackMessage.previous_message.ts),
-					rid: rocketChannel._id,
-					msg: await this.rocket.convertSlackMsgTxtToRocketTxtFormat(slackMessage.message.text),
+					_id: this.riqtit.createRiqtitID(slackMessage.channel, slackMessage.previous_message.ts),
+					rid: riqtitChannel._id,
+					msg: await this.riqtit.convertSlackMsgTxtToRiqtitTxtFormat(slackMessage.message.text),
 					updatedBySlack: true, // We don't want to notify slack about this change since Slack initiated it
 				};
 
-				await updateMessage(rocketMsgObj, rocketUser);
-				slackLogger.debug('Rocket message updated by Slack');
+				await updateMessage(riqtitMsgObj, riqtitUser);
+				slackLogger.debug('Riqtit message updated by Slack');
 			}
 		}
 	}
@@ -1013,25 +1013,25 @@ export default class SlackAdapter {
 	 This method will get refactored and broken down into single responsibilities
 	 */
 	async processNewMessage(slackMessage, isImporting) {
-		const rocketChannel = await this.rocket.getChannel(slackMessage);
-		let rocketUser;
+		const riqtitChannel = await this.riqtit.getChannel(slackMessage);
+		let riqtitUser;
 		if (slackMessage.subtype === 'bot_message') {
-			rocketUser = await Users.findOneById('rocket.cat', { projection: { username: 1 } });
+			riqtitUser = await Users.findOneById('riqtit.bot', { projection: { username: 1 } });
 		} else {
-			rocketUser = slackMessage.user
-				? (await this.rocket.findUser(slackMessage.user)) || (await this.rocket.addUser(slackMessage.user))
+			riqtitUser = slackMessage.user
+				? (await this.riqtit.findUser(slackMessage.user)) || (await this.riqtit.addUser(slackMessage.user))
 				: null;
 		}
-		if (rocketChannel && rocketUser) {
+		if (riqtitChannel && riqtitUser) {
 			const msgDataDefaults = {
-				_id: this.rocket.createRocketID(slackMessage.channel, slackMessage.ts),
+				_id: this.riqtit.createRiqtitID(slackMessage.channel, slackMessage.ts),
 				ts: new Date(parseInt(slackMessage.ts.split('.')[0]) * 1000),
 			};
 			if (isImporting) {
 				msgDataDefaults.imported = 'slackbridge';
 			}
 			try {
-				await this.rocket.createAndSaveMessage(rocketChannel, rocketUser, slackMessage, msgDataDefaults, isImporting, this);
+				await this.riqtit.createAndSaveMessage(riqtitChannel, riqtitUser, slackMessage, msgDataDefaults, isImporting, this);
 			} catch (e) {
 				// http://www.mongodb.org/about/contributors/error-codes/
 				// 11000 == duplicate key error
@@ -1044,7 +1044,7 @@ export default class SlackAdapter {
 		}
 	}
 
-	async processBotMessage(rocketChannel, slackMessage) {
+	async processBotMessage(riqtitChannel, slackMessage) {
 		const excludeBotNames = settings.get('SlackBridge_ExcludeBotnames');
 		if (slackMessage.username !== undefined && excludeBotNames && slackMessage.username.match(excludeBotNames)) {
 			return;
@@ -1055,137 +1055,137 @@ export default class SlackAdapter {
 				return;
 			}
 		} else {
-			const slackChannel = this.getSlackChannel(rocketChannel._id);
+			const slackChannel = this.getSlackChannel(riqtitChannel._id);
 			if (this.isMessageBeingSent(slackMessage.username || slackMessage.bot_id, slackChannel.id)) {
 				return;
 			}
 		}
 
-		const rocketMsgObj = {
-			msg: await this.rocket.convertSlackMsgTxtToRocketTxtFormat(slackMessage.text),
-			rid: rocketChannel._id,
+		const riqtitMsgObj = {
+			msg: await this.riqtit.convertSlackMsgTxtToRiqtitTxtFormat(slackMessage.text),
+			rid: riqtitChannel._id,
 			bot: true,
 			attachments: slackMessage.attachments,
 			username: slackMessage.username || slackMessage.bot_id,
 		};
-		this.rocket.addAliasToMsg(slackMessage.username || slackMessage.bot_id, rocketMsgObj);
+		this.riqtit.addAliasToMsg(slackMessage.username || slackMessage.bot_id, riqtitMsgObj);
 		if (slackMessage.icons) {
-			rocketMsgObj.emoji = slackMessage.icons.emoji;
+			riqtitMsgObj.emoji = slackMessage.icons.emoji;
 		}
-		return rocketMsgObj;
+		return riqtitMsgObj;
 	}
 
-	async processMeMessage(rocketUser, slackMessage) {
-		return this.rocket.addAliasToMsg(rocketUser.username, {
-			msg: `_${await this.rocket.convertSlackMsgTxtToRocketTxtFormat(slackMessage.text)}_`,
+	async processMeMessage(riqtitUser, slackMessage) {
+		return this.riqtit.addAliasToMsg(riqtitUser.username, {
+			msg: `_${await this.riqtit.convertSlackMsgTxtToRiqtitTxtFormat(slackMessage.text)}_`,
 		});
 	}
 
-	async processChannelJoinMessage(rocketChannel, rocketUser, slackMessage, isImporting) {
+	async processChannelJoinMessage(riqtitChannel, riqtitUser, slackMessage, isImporting) {
 		if (isImporting) {
-			await Message.saveSystemMessage('uj', rocketChannel._id, rocketUser.username, rocketUser, {
+			await Message.saveSystemMessage('uj', riqtitChannel._id, riqtitUser.username, riqtitUser, {
 				ts: new Date(parseInt(slackMessage.ts.split('.')[0]) * 1000),
 				imported: 'slackbridge',
 			});
 		} else {
-			await addUserToRoom(rocketChannel._id, rocketUser);
+			await addUserToRoom(riqtitChannel._id, riqtitUser);
 		}
 	}
 
-	async processGroupJoinMessage(rocketChannel, rocketUser, slackMessage, isImporting) {
+	async processGroupJoinMessage(riqtitChannel, riqtitUser, slackMessage, isImporting) {
 		if (slackMessage.inviter) {
 			const inviter = slackMessage.inviter
-				? (await this.rocket.findUser(slackMessage.inviter)) || (await this.rocket.addUser(slackMessage.inviter))
+				? (await this.riqtit.findUser(slackMessage.inviter)) || (await this.riqtit.addUser(slackMessage.inviter))
 				: null;
 			if (isImporting) {
-				await Message.saveSystemMessage('au', rocketChannel._id, rocketUser.username, inviter, {
+				await Message.saveSystemMessage('au', riqtitChannel._id, riqtitUser.username, inviter, {
 					ts: new Date(parseInt(slackMessage.ts.split('.')[0]) * 1000),
 					imported: 'slackbridge',
 				});
 			} else {
-				await addUserToRoom(rocketChannel._id, rocketUser, inviter);
+				await addUserToRoom(riqtitChannel._id, riqtitUser, inviter);
 			}
 		}
 	}
 
-	async processLeaveMessage(rocketChannel, rocketUser, slackMessage, isImporting) {
+	async processLeaveMessage(riqtitChannel, riqtitUser, slackMessage, isImporting) {
 		if (isImporting) {
-			await Message.saveSystemMessage('ul', rocketChannel._id, rocketUser.username, rocketUser, {
+			await Message.saveSystemMessage('ul', riqtitChannel._id, riqtitUser.username, riqtitUser, {
 				ts: new Date(parseInt(slackMessage.ts.split('.')[0]) * 1000),
 				imported: 'slackbridge',
 			});
 		} else {
-			await removeUserFromRoom(rocketChannel._id, rocketUser);
+			await removeUserFromRoom(riqtitChannel._id, riqtitUser);
 		}
 	}
 
-	async processTopicMessage(rocketChannel, rocketUser, slackMessage, isImporting) {
+	async processTopicMessage(riqtitChannel, riqtitUser, slackMessage, isImporting) {
 		if (isImporting) {
-			await Message.saveSystemMessage('room_changed_topic', rocketChannel._id, slackMessage.topic, rocketUser, {
+			await Message.saveSystemMessage('room_changed_topic', riqtitChannel._id, slackMessage.topic, riqtitUser, {
 				ts: new Date(parseInt(slackMessage.ts.split('.')[0]) * 1000),
 				imported: 'slackbridge',
 			});
 		} else {
-			await saveRoomTopic(rocketChannel._id, slackMessage.topic, rocketUser, false);
+			await saveRoomTopic(riqtitChannel._id, slackMessage.topic, riqtitUser, false);
 		}
 	}
 
-	async processPurposeMessage(rocketChannel, rocketUser, slackMessage, isImporting) {
+	async processPurposeMessage(riqtitChannel, riqtitUser, slackMessage, isImporting) {
 		if (isImporting) {
-			await Message.saveSystemMessage('room_changed_topic', rocketChannel._id, slackMessage.purpose, rocketUser, {
+			await Message.saveSystemMessage('room_changed_topic', riqtitChannel._id, slackMessage.purpose, riqtitUser, {
 				ts: new Date(parseInt(slackMessage.ts.split('.')[0]) * 1000),
 				imported: 'slackbridge',
 			});
 		} else {
-			await saveRoomTopic(rocketChannel._id, slackMessage.purpose, rocketUser, false);
+			await saveRoomTopic(riqtitChannel._id, slackMessage.purpose, riqtitUser, false);
 		}
 	}
 
-	async processNameMessage(rocketChannel, rocketUser, slackMessage, isImporting) {
+	async processNameMessage(riqtitChannel, riqtitUser, slackMessage, isImporting) {
 		if (isImporting) {
-			await Message.saveSystemMessage('r', rocketChannel._id, slackMessage.name, rocketUser, {
+			await Message.saveSystemMessage('r', riqtitChannel._id, slackMessage.name, riqtitUser, {
 				ts: new Date(parseInt(slackMessage.ts.split('.')[0]) * 1000),
 				imported: 'slackbridge',
 			});
 		} else {
-			await saveRoomName(rocketChannel._id, slackMessage.name, rocketUser, false);
+			await saveRoomName(riqtitChannel._id, slackMessage.name, riqtitUser, false);
 		}
 	}
 
-	async processShareMessage(rocketChannel, rocketUser, slackMessage, isImporting) {
+	async processShareMessage(riqtitChannel, riqtitUser, slackMessage, isImporting) {
 		if (slackMessage.file?.url_private_download !== undefined) {
 			const details = {
 				message_id: this.createSlackMessageId(slackMessage.ts),
 				name: slackMessage.file.name,
 				size: slackMessage.file.size,
 				type: slackMessage.file.mimetype,
-				rid: rocketChannel._id,
+				rid: riqtitChannel._id,
 			};
 			return this.uploadFileFromSlack(
 				details,
 				slackMessage.file.url_private_download,
-				rocketUser,
-				rocketChannel,
+				riqtitUser,
+				riqtitChannel,
 				new Date(parseInt(slackMessage.ts.split('.')[0]) * 1000),
 				isImporting,
 			);
 		}
 	}
 
-	async processPinnedItemMessage(rocketChannel, rocketUser, slackMessage, isImporting) {
+	async processPinnedItemMessage(riqtitChannel, riqtitUser, slackMessage, isImporting) {
 		if (slackMessage.attachments?.[0]?.text) {
 			// TODO: refactor this logic to use the service to send this system message instead of using sendMessage
-			const rocketMsgObj = {
-				rid: rocketChannel._id,
+			const riqtitMsgObj = {
+				rid: riqtitChannel._id,
 				t: 'message_pinned',
 				msg: '',
 				u: {
-					_id: rocketUser._id,
-					username: rocketUser.username,
+					_id: riqtitUser._id,
+					username: riqtitUser.username,
 				},
 				attachments: [
 					{
-						text: await this.rocket.convertSlackMsgTxtToRocketTxtFormat(slackMessage.attachments[0].text),
+						text: await this.riqtit.convertSlackMsgTxtToRiqtitTxtFormat(slackMessage.attachments[0].text),
 						author_name: slackMessage.attachments[0].author_subname,
 						author_icon: getUserAvatarURL(slackMessage.attachments[0].author_subname),
 						ts: new Date(parseInt(slackMessage.attachments[0].ts.split('.')[0]) * 1000),
@@ -1195,50 +1195,50 @@ export default class SlackAdapter {
 
 			if (!isImporting && slackMessage.attachments[0].channel_id && slackMessage.attachments[0].ts) {
 				const messageId = this.createSlackMessageId(slackMessage.attachments[0].ts, slackMessage.attachments[0].channel_id);
-				await Messages.setPinnedByIdAndUserId(messageId, rocketMsgObj.u, true, new Date(parseInt(slackMessage.ts.split('.')[0]) * 1000));
+				await Messages.setPinnedByIdAndUserId(messageId, riqtitMsgObj.u, true, new Date(parseInt(slackMessage.ts.split('.')[0]) * 1000));
 			}
 
-			return rocketMsgObj;
+			return riqtitMsgObj;
 		}
 		slackLogger.error('Pinned item with no attachment');
 	}
 
-	async processSubtypedMessage(rocketChannel, rocketUser, slackMessage, isImporting) {
+	async processSubtypedMessage(riqtitChannel, riqtitUser, slackMessage, isImporting) {
 		switch (slackMessage.subtype) {
 			case 'bot_message':
-				return this.processBotMessage(rocketChannel, slackMessage);
+				return this.processBotMessage(riqtitChannel, slackMessage);
 			case 'me_message':
-				return this.processMeMessage(rocketUser, slackMessage);
+				return this.processMeMessage(riqtitUser, slackMessage);
 			case 'channel_join':
-				return this.processChannelJoinMessage(rocketChannel, rocketUser, slackMessage, isImporting);
+				return this.processChannelJoinMessage(riqtitChannel, riqtitUser, slackMessage, isImporting);
 			case 'group_join':
-				return this.processGroupJoinMessage(rocketChannel, rocketUser, slackMessage, isImporting);
+				return this.processGroupJoinMessage(riqtitChannel, riqtitUser, slackMessage, isImporting);
 			case 'channel_leave':
 			case 'group_leave':
-				return this.processLeaveMessage(rocketChannel, rocketUser, slackMessage, isImporting);
+				return this.processLeaveMessage(riqtitChannel, riqtitUser, slackMessage, isImporting);
 			case 'channel_topic':
 			case 'group_topic':
-				return this.processTopicMessage(rocketChannel, rocketUser, slackMessage, isImporting);
+				return this.processTopicMessage(riqtitChannel, riqtitUser, slackMessage, isImporting);
 			case 'channel_purpose':
 			case 'group_purpose':
-				return this.processPurposeMessage(rocketChannel, rocketUser, slackMessage, isImporting);
+				return this.processPurposeMessage(riqtitChannel, riqtitUser, slackMessage, isImporting);
 			case 'channel_name':
 			case 'group_name':
-				return this.processNameMessage(rocketChannel, rocketUser, slackMessage, isImporting);
+				return this.processNameMessage(riqtitChannel, riqtitUser, slackMessage, isImporting);
 			case 'channel_archive':
 			case 'group_archive':
 				if (!isImporting) {
-					await archiveRoom(rocketChannel, rocketUser);
+					await archiveRoom(riqtitChannel, riqtitUser);
 				}
 				return;
 			case 'channel_unarchive':
 			case 'group_unarchive':
 				if (!isImporting) {
-					await unarchiveRoom(rocketChannel);
+					await unarchiveRoom(riqtitChannel);
 				}
 				return;
 			case 'file_share':
-				return this.processShareMessage(rocketChannel, rocketUser, slackMessage, isImporting);
+				return this.processShareMessage(riqtitChannel, riqtitUser, slackMessage, isImporting);
 			case 'file_comment':
 				slackLogger.error('File comment not implemented');
 				return;
@@ -1246,7 +1246,7 @@ export default class SlackAdapter {
 				slackLogger.error('File mentioned not implemented');
 				return;
 			case 'pinned_item':
-				return this.processPinnedItemMessage(rocketChannel, rocketUser, slackMessage, isImporting);
+				return this.processPinnedItemMessage(riqtitChannel, riqtitUser, slackMessage, isImporting);
 			case 'unpinned_item':
 				slackLogger.error('Unpinned item not implemented');
 		}
@@ -1256,12 +1256,12 @@ export default class SlackAdapter {
 	Uploads the file to the storage.
 	@param [Object] details an object with details about the upload. name, size, type, and rid
 	@param [String] fileUrl url of the file to download/import
-	@param [Object] user the Rocket.Chat user
-	@param [Object] room the Rocket.Chat room
+	@param [Object] user the Riqtit user
+	@param [Object] room the Riqtit room
 	@param [Date] timeStamp the timestamp the file was uploaded
 	**/
-	// details, slackMessage.file.url_private_download, rocketUser, rocketChannel, new Date(parseInt(slackMessage.ts.split('.')[0]) * 1000), isImporting);
-	async uploadFileFromSlack(details, slackFileURL, rocketUser, rocketChannel, timeStamp, isImporting) {
+	// details, slackMessage.file.url_private_download, riqtitUser, riqtitChannel, new Date(parseInt(slackMessage.ts.split('.')[0]) * 1000), isImporting);
+	async uploadFileFromSlack(details, slackFileURL, riqtitUser, riqtitChannel, timeStamp, isImporting) {
 		const requestModule = /https/i.test(slackFileURL) ? https : http;
 		const parsedUrl = url.parse(slackFileURL, true);
 		parsedUrl.headers = { Authorization: `Bearer ${this.apiToken}` };
@@ -1312,7 +1312,7 @@ export default class SlackAdapter {
 				msg._id = details.message_id;
 			}
 
-			void sendMessage(rocketUser, msg, rocketChannel, { upsert: true });
+			void sendMessage(riqtitUser, msg, riqtitChannel, { upsert: true });
 		});
 	}
 
@@ -1334,13 +1334,13 @@ export default class SlackAdapter {
 	}
 
 	async copyChannelInfo(rid, channelMap) {
-		slackLogger.debug({ msg: 'Copying users from Slack channel to Rocket.Chat', channelId: channelMap.id, rid });
+		slackLogger.debug({ msg: 'Copying users from Slack channel to Riqtit', channelId: channelMap.id, rid });
 		const channel = await this.slackAPI.getRoomInfo(channelMap.id);
 		if (channel) {
 			const members = await this.slackAPI.getMembers(channelMap.id);
 			if (members && Array.isArray(members) && members.length) {
 				for (const member of members) {
-					const user = (await this.rocket.findUser(member)) || (await this.rocket.addUser(member));
+					const user = (await this.riqtit.findUser(member)) || (await this.riqtit.addUser(member));
 					if (user) {
 						slackLogger.debug({ msg: 'Adding user to room', username: user.username, rid });
 						await addUserToRoom(rid, user, null, { skipSystemMessage: true });
@@ -1370,7 +1370,7 @@ export default class SlackAdapter {
 			}
 
 			if (topic) {
-				const creator = (await this.rocket.findUser(topic_creator)) || (await this.rocket.addUser(topic_creator));
+				const creator = (await this.riqtit.findUser(topic_creator)) || (await this.riqtit.addUser(topic_creator));
 				slackLogger.debug({ msg: 'Setting room topic', rid, topic, username: creator.username });
 				await saveRoomTopic(rid, topic, creator, false);
 			}
@@ -1382,7 +1382,7 @@ export default class SlackAdapter {
 		if (items && Array.isArray(items) && items.length) {
 			for (const pin of items) {
 				if (pin.message) {
-					const user = await this.rocket.findUser(pin.message.user);
+					const user = await this.riqtit.findUser(pin.message.user);
 					// TODO: send this system message to the room as well (using the service)
 					const msgObj = {
 						rid,
@@ -1394,7 +1394,7 @@ export default class SlackAdapter {
 						},
 						attachments: [
 							{
-								text: await this.rocket.convertSlackMsgTxtToRocketTxtFormat(pin.message.text),
+								text: await this.riqtit.convertSlackMsgTxtToRiqtitTxtFormat(pin.message.text),
 								author_name: user.username,
 								author_icon: getUserAvatarURL(user.username),
 								ts: new Date(parseInt(pin.message.ts.split('.')[0]) * 1000),
@@ -1411,12 +1411,12 @@ export default class SlackAdapter {
 
 	async importMessages(rid, callback) {
 		slackLogger.info({ msg: 'importMessages', rid });
-		const rocketchat_room = await Rooms.findOneById(rid);
-		if (rocketchat_room) {
+		const riqtit_room = await Rooms.findOneById(rid);
+		if (riqtit_room) {
 			if (this.getSlackChannel(rid)) {
 				await this.copyChannelInfo(rid, this.getSlackChannel(rid));
 
-				slackLogger.debug({ msg: 'Importing messages from Slack to Rocket.Chat', slackChannel: this.getSlackChannel(rid), rid });
+				slackLogger.debug({ msg: 'Importing messages from Slack to Riqtit', slackChannel: this.getSlackChannel(rid), rid });
 
 				let results = await this.importFromHistory({
 					channel: this.getSlackChannel(rid).id,
@@ -1429,20 +1429,20 @@ export default class SlackAdapter {
 					});
 				}
 
-				slackLogger.debug({ msg: 'Pinning Slack channel messages to Rocket.Chat', slackChannel: this.getSlackChannel(rid), rid });
+				slackLogger.debug({ msg: 'Pinning Slack channel messages to Riqtit', slackChannel: this.getSlackChannel(rid), rid });
 				await this.copyPins(rid, this.getSlackChannel(rid));
 
 				return callback();
 			}
-			const slack_room = await this.postFindChannel(rocketchat_room.name);
+			const slack_room = await this.postFindChannel(riqtit_room.name);
 			if (slack_room) {
 				this.addSlackChannel(rid, slack_room.id);
 				return this.importMessages(rid, callback);
 			}
-			slackLogger.error({ msg: 'Could not find Slack room with specified name', roomName: rocketchat_room.name });
+			slackLogger.error({ msg: 'Could not find Slack room with specified name', roomName: riqtit_room.name });
 			return callback(new ClientSafeError('error-slack-room-not-found', 'Could not find Slack room with specified name'));
 		}
-		slackLogger.error({ msg: 'Could not find Rocket.Chat room with specified id', rid });
+		slackLogger.error({ msg: 'Could not find Riqtit room with specified id', rid });
 		return callback(new ClientSafeError('error-invalid-room', 'Invalid room'));
 	}
 }

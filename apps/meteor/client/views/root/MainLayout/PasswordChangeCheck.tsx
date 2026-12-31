@@ -1,11 +1,11 @@
-import { useUser } from '@rocket.chat/ui-contexts';
+import { useUser } from '@riqtit/ui-contexts';
 import type { ReactNode } from 'react';
 import { lazy } from 'react';
 
 import TwoFactorAuthSetupCheck from './TwoFactorAuthSetupCheck';
 
 const ResetPasswordPage = lazy(() =>
-	import('@rocket.chat/ui-registration').then(({ ResetPasswordPage }) => ({ default: ResetPasswordPage })),
+	import('@riqtit/ui-registration').then(({ ResetPasswordPage }) => ({ default: ResetPasswordPage })),
 );
 
 export type PasswordChangeCheckProps = { children: ReactNode };

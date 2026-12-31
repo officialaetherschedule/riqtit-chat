@@ -1,5 +1,5 @@
-import type { AbacRoomPreviewMember, IAbacRoomMembershipPreview } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import type { AbacRoomPreviewMember, IAbacRoomMembershipPreview } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { act, renderHook, waitFor } from '@testing-library/react';
 
 import { useRoomMembershipPreview } from './useRoomMembershipPreview';

@@ -1,5 +1,5 @@
-// import * as UiKit from '@rocket.chat/ui-kit';
-import type { PreviewBlock } from '@rocket.chat/ui-kit';
+// import * as UiKit from '@riqtit/ui-kit';
+import type { PreviewBlock } from '@riqtit/ui-kit';
 
 import img from './img';
 
@@ -60,6 +60,6 @@ export const previewWithExternalUrl: PreviewBlock[] = [
 				},
 			],
 		},
-		externalUrl: 'https://rocketchat.github.io/Rocket.Chat.Fuselage/?path=/story/*',
+		externalUrl: 'https://riqtit.github.io/Riqtit.Fuselage/?path=/story/*',
 	},
 ];

@@ -1,7 +1,7 @@
 import { after, before, beforeEach, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import { TeamType, type IIntegration, type IMessage, type IRoom, type ITeam, type IUser } from '@rocket.chat/core-typings';
+import type { Credentials } from '@riqtit/api-client';
+import { TeamType, type IIntegration, type IMessage, type IRoom, type ITeam, type IUser } from '@riqtit/core-typings';
 import { assert, expect } from 'chai';
 
 import { getCredentials, api, request, credentials, apiPrivateChannelName } from '../../data/api-data';
@@ -702,7 +702,7 @@ describe('[Groups]', () => {
 				.set(credentials)
 				.query({
 					roomId: testGroup._id,
-					starredIds: 'rocketchat.internal.admin.test',
+					starredIds: 'riqtit.internal.admin.test',
 				})
 				.expect('Content-Type', 'application/json')
 				.expect(200)
@@ -730,7 +730,7 @@ describe('[Groups]', () => {
 					expect(res.body.messages).to.have.lengthOf(1);
 					expect(res.body.messages[0]).to.have.nested.property('pinned').that.is.an('boolean').and.to.be.true;
 					expect(res.body.messages[0]).to.have.nested.property('pinnedBy').that.is.an('object');
-					expect(res.body.messages[0].pinnedBy).to.have.property('_id', 'rocketchat.internal.admin.test');
+					expect(res.body.messages[0].pinnedBy).to.have.property('_id', 'riqtit.internal.admin.test');
 					expect(res.body).to.have.property('count', 1);
 					expect(res.body).to.have.property('total', 1);
 				});
@@ -860,7 +860,7 @@ describe('[Groups]', () => {
 				.set(credentials)
 				.send({
 					roomId: group._id,
-					userId: 'rocket.cat',
+					userId: 'riqtit.bot',
 				})
 				.expect('Content-Type', 'application/json')
 				.expect(200)
@@ -881,7 +881,7 @@ describe('[Groups]', () => {
 				.set(credentials)
 				.send({
 					roomId: group._id,
-					userId: 'rocket.cat',
+					userId: 'riqtit.bot',
 				})
 				.expect('Content-Type', 'application/json')
 				.expect(200);
@@ -897,7 +897,7 @@ describe('[Groups]', () => {
 				.set(credentials)
 				.send({
 					roomId: group._id,
-					userId: 'rocket.cat',
+					userId: 'riqtit.bot',
 				})
 				.expect('Content-Type', 'application/json')
 				.expect(200);
@@ -913,7 +913,7 @@ describe('[Groups]', () => {
 				.set(credentials)
 				.send({
 					roomId: group._id,
-					userId: 'rocket.cat',
+					userId: 'riqtit.bot',
 				})
 				.expect('Content-Type', 'application/json')
 				.expect(200);
@@ -929,7 +929,7 @@ describe('[Groups]', () => {
 				.set(credentials)
 				.send({
 					roomId: group._id,
-					userId: 'rocket.cat',
+					userId: 'riqtit.bot',
 				})
 				.expect('Content-Type', 'application/json')
 				.expect(200);
@@ -945,7 +945,7 @@ describe('[Groups]', () => {
 				.set(credentials)
 				.send({
 					roomId: group._id,
-					userId: 'rocket.cat',
+					userId: 'riqtit.bot',
 				})
 				.expect('Content-Type', 'application/json')
 				.expect(200);
@@ -961,7 +961,7 @@ describe('[Groups]', () => {
 				.set(credentials)
 				.send({
 					roomId: group._id,
-					userId: 'rocket.cat',
+					userId: 'riqtit.bot',
 				})
 				.expect('Content-Type', 'application/json')
 				.expect(200);
@@ -1908,7 +1908,7 @@ describe('[Groups]', () => {
 					name: 'Incoming test',
 					enabled: true,
 					alias: 'test',
-					username: 'rocket.cat',
+					username: 'riqtit.bot',
 					scriptEnabled: false,
 					overrideDestinationChannelEnabled: true,
 					channel: `#${createdGroup.name}`,
@@ -2572,7 +2572,7 @@ describe('[Groups]', () => {
 				.set(credentials)
 				.send({
 					roomId: testGroup._id,
-					userId: 'rocket.cat',
+					userId: 'riqtit.bot',
 				})
 				.expect(200);
 
@@ -2584,7 +2584,7 @@ describe('[Groups]', () => {
 				.set(credentials)
 				.send({
 					roomId: testGroup._id,
-					userId: 'rocket.cat',
+					userId: 'riqtit.bot',
 				})
 				.expect(200);
 
@@ -2596,7 +2596,7 @@ describe('[Groups]', () => {
 				.set(credentials)
 				.send({
 					roomId: testGroup._id,
-					userId: 'rocket.cat',
+					userId: 'riqtit.bot',
 				})
 				.expect(200);
 
@@ -2664,7 +2664,7 @@ describe('[Groups]', () => {
 				.set(credentials)
 				.send({
 					roomId: testGroup._id,
-					userId: 'rocket.cat',
+					userId: 'riqtit.bot',
 				})
 				.expect(200);
 
@@ -2676,13 +2676,13 @@ describe('[Groups]', () => {
 				.set(credentials)
 				.send({
 					roomId: testGroup._id,
-					userId: 'rocket.cat',
+					userId: 'riqtit.bot',
 				})
 				.expect(200);
 
 			expect(res.body).to.have.property('success', true);
 		});
-		it('should return an array of moderators with rocket.cat as a moderator', async () => {
+		it('should return an array of moderators with riqtit.bot as a moderator', async () => {
 			const res = await request
 				.get(api('groups.moderators'))
 				.set(credentials)
@@ -2694,7 +2694,7 @@ describe('[Groups]', () => {
 
 			expect(res.body).to.have.a.property('success', true);
 			expect(res.body).to.have.a.property('moderators').that.is.an('array').that.has.lengthOf(1);
-			expect(res.body.moderators[0].username).to.be.equal('rocket.cat');
+			expect(res.body.moderators[0].username).to.be.equal('riqtit.bot');
 		});
 	});
 
@@ -2912,7 +2912,7 @@ describe('[Groups]', () => {
 			const { group } = res.body;
 
 			expect(group._id).to.be.equal(realNameGroup._id);
-			expect(group).to.have.nested.property('lastMessage.u.name', 'RocketChat Internal Admin Test');
+			expect(group).to.have.nested.property('lastMessage.u.name', 'Riqtit Internal Admin Test');
 		});
 	});
 });

@@ -3,7 +3,7 @@
 #   docker compose up -d
 #   open http://localhost:3000
 #
-# The app image is the Rocket.Chat Community Edition build of the same
+# The app image is the Riqtit Community Edition build of the same
 # upstream version this fork is based on (see CREDITS.md). To run your own
 # build from this source instead, see DEPLOYMENT.md ("Building your own image").
 
@@ -14,7 +14,7 @@ services:
     volumes:
       - mongodb-data:/bitnami/mongodb
     environment:
-      # Rocket.Chat requires a replica set (for the oplog)
+      # Riqtit requires a replica set (for the oplog)
       MONGO_REPLICA_SET_NAME: rs0
       MONGO_ADVERTISED_HOSTNAME: mongodb
     healthcheck:
@@ -24,7 +24,7 @@ services:
       retries: 5
 
   riqtit:
-    image: registry.rocket.chat/rocketchat/rocket.chat:9.1.2
+    image: ghcr.io/officialaetherschedule/riqtit-chat:9.1.2
     restart: always
     depends_on:
       mongodb:

@@ -1,6 +1,6 @@
-import type { IServiceMetrics } from '@rocket.chat/core-services';
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { Logger } from '@rocket.chat/logger';
+import type { IServiceMetrics } from '@riqtit/core-services';
+import { ClientSafeError } from '@riqtit/core-services';
+import { Logger } from '@riqtit/logger';
 import { v1 as uuidv1 } from 'uuid';
 import WebSocket from 'ws';
 
@@ -106,7 +106,7 @@ export class Server {
 
 			this.checkCall(session, 'subscription', packet.name);
 
-			const end = this.metrics?.timer('rocketchat_subscription', { subscription: packet.name });
+			const end = this.metrics?.timer('riqtit_subscription', { subscription: packet.name });
 
 			publication = new Publication(session, packet);
 			const [eventName, options] = packet.params;

@@ -4,8 +4,8 @@ import {
 	registerAccountMethods,
 	registerAutoupdatePublication,
 	registerLoginServiceConfigurationPublication,
-} from '@rocket.chat/ddp-server';
-import { Users } from '@rocket.chat/models';
+} from '@riqtit/ddp-server';
+import { Users } from '@riqtit/models';
 
 import { announceConnection } from './meteorConnection';
 import { callMeteorMethod } from './meteorMethods';

@@ -1,7 +1,7 @@
-import type { IUIActionButton, IUActionButtonWhen } from '@rocket.chat/apps-engine/definition/ui/IUIActionButtonDescriptor';
-import type { UserStatus } from '@rocket.chat/core-typings';
-import type { Keys as IconName } from '@rocket.chat/icons';
-import type { TranslationKey, LocationPathname } from '@rocket.chat/ui-contexts';
+import type { IUIActionButton, IUActionButtonWhen } from '@riqtit/apps-engine/definition/ui/IUIActionButtonDescriptor';
+import type { UserStatus } from '@riqtit/core-typings';
+import type { Keys as IconName } from '@riqtit/icons';
+import type { TranslationKey, LocationPathname } from '@riqtit/ui-contexts';
 
 import { sdk } from './SDKClient';
 

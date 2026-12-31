@@ -4,8 +4,8 @@ import {
 	ContextualbarTitle,
 	ContextualbarClose,
 	ContextualbarDialog,
-} from '@rocket.chat/ui-client';
-import { useRoute, useRouteParameter, useRoomToolbox } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useRoute, useRouteParameter, useRoomToolbox } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

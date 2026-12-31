@@ -1,5 +1,5 @@
-import type { IRoom, IRoomAbacRedaction, RoomAdminFieldsType } from '@rocket.chat/core-typings';
-import { isPrivateRoom, isPublicRoom, isRoomFederated } from '@rocket.chat/core-typings';
+import type { IRoom, IRoomAbacRedaction, RoomAdminFieldsType } from '@riqtit/core-typings';
+import { isPrivateRoom, isPublicRoom, isRoomFederated } from '@riqtit/core-typings';
 import {
 	Box,
 	Button,
@@ -12,10 +12,10 @@ import {
 	ToggleSwitch,
 	TextAreaInput,
 	FieldError,
-} from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { ContextualbarScrollableContent, ContextualbarFooter, GenericModal, getDirtyFields } from '@rocket.chat/ui-client';
-import { useEndpoint, useSetModal, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { ContextualbarScrollableContent, ContextualbarFooter, GenericModal, getDirtyFields } from '@riqtit/ui-client';
+import { useEndpoint, useSetModal, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useId } from 'react';
 import { useForm, Controller } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

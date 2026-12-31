@@ -1,6 +1,6 @@
-import type { VideoAttachmentProps } from '@rocket.chat/core-typings';
-import { Box, MessageBlock, MessageGenericPreview } from '@rocket.chat/fuselage';
-import { useMediaUrl } from '@rocket.chat/ui-contexts';
+import type { VideoAttachmentProps } from '@riqtit/core-typings';
+import { Box, MessageBlock, MessageGenericPreview } from '@riqtit/fuselage';
+import { useMediaUrl } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 
 import { useReloadOnError } from './hooks/useReloadOnError';

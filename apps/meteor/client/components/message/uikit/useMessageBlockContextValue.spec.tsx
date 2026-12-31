@@ -1,7 +1,7 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { ActionManagerContext, ModalContext, RoomToolboxContext } from '@rocket.chat/ui-contexts';
-import { VideoConfContext } from '@rocket.chat/ui-video-conf';
-import type { VideoConfContextValue } from '@rocket.chat/ui-video-conf';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { ActionManagerContext, ModalContext, RoomToolboxContext } from '@riqtit/ui-contexts';
+import { VideoConfContext } from '@riqtit/ui-video-conf';
+import type { VideoConfContextValue } from '@riqtit/ui-video-conf';
 import { act, renderHook } from '@testing-library/react';
 import type { ContextType } from 'react';
 

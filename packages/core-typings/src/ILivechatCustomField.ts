@@ -1,6 +1,6 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 
-export interface ILivechatCustomField extends IRocketChatRecord {
+export interface ILivechatCustomField extends IRiqtitRecord {
 	label: string;
 	scope: 'visitor' | 'room';
 	visibility: string;

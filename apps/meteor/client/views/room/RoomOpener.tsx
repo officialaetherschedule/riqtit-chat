@@ -1,6 +1,6 @@
-import type { RoomType } from '@rocket.chat/core-typings';
-import { Box, States, StatesIcon, StatesSubtitle, StatesTitle } from '@rocket.chat/fuselage';
-import { Header } from '@rocket.chat/ui-client';
+import type { RoomType } from '@riqtit/core-typings';
+import { Box, States, StatesIcon, StatesSubtitle, StatesTitle } from '@riqtit/fuselage';
+import { Header } from '@riqtit/ui-client';
 import { lazy, Suspense } from 'react';
 import { useTranslation } from 'react-i18next';
 

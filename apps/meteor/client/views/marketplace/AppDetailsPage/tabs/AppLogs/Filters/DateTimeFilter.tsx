@@ -1,4 +1,4 @@
-import { InputBox, Stack } from '@rocket.chat/fuselage';
+import { InputBox, Stack } from '@riqtit/fuselage';
 import type { Control } from 'react-hook-form';
 import { Controller } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

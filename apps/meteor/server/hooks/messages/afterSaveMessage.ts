@@ -1,7 +1,7 @@
-import { Message } from '@rocket.chat/core-services';
-import type { IMessage, IUser, IRoom } from '@rocket.chat/core-typings';
-import type { Updater } from '@rocket.chat/models';
-import { Rooms } from '@rocket.chat/models';
+import { Message } from '@riqtit/core-services';
+import type { IMessage, IUser, IRoom } from '@riqtit/core-typings';
+import type { Updater } from '@riqtit/models';
+import { Rooms } from '@riqtit/models';
 
 import { callbacks } from '../../lib/callbacks';
 import type { SendMessageOptions } from '../../lib/messages/sendMessage';

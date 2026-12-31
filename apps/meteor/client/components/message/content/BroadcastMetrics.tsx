@@ -1,5 +1,5 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { MessageBlock, MessageMetrics, MessageMetricsReply } from '@rocket.chat/fuselage';
+import type { IMessage } from '@riqtit/core-typings';
+import { MessageBlock, MessageMetrics, MessageMetricsReply } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 import { useChat } from '../../../views/room/contexts/ChatContext';

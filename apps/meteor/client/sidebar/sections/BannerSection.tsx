@@ -1,5 +1,5 @@
-import { useSessionStorage } from '@rocket.chat/fuselage-hooks';
-import { useRole, useSetting } from '@rocket.chat/ui-contexts';
+import { useSessionStorage } from '@riqtit/fuselage-hooks';
+import { useRole, useSetting } from '@riqtit/ui-contexts';
 
 import AirGappedRestrictionBanner from './AirGappedRestrictionBanner/AirGappedRestrictionBanner';
 import StatusDisabledBanner from './StatusDisabledBanner';

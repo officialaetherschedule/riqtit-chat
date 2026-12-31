@@ -1,6 +1,6 @@
-import { MessageToolbarItem as FuselageMessageToolbarItem } from '@rocket.chat/fuselage';
-import type { Keys as IconName } from '@rocket.chat/icons';
-import { useLayoutHiddenActions } from '@rocket.chat/ui-contexts';
+import { MessageToolbarItem as FuselageMessageToolbarItem } from '@riqtit/fuselage';
+import type { Keys as IconName } from '@riqtit/icons';
+import { useLayoutHiddenActions } from '@riqtit/ui-contexts';
 import type { MouseEventHandler } from 'react';
 
 export type MessageToolbarItemProps = {

@@ -1,5 +1,5 @@
-import type { VideoConferenceChatAccessMode } from '@rocket.chat/core-typings';
-import { getUserDisplayName } from '@rocket.chat/core-typings';
+import type { VideoConferenceChatAccessMode } from '@riqtit/core-typings';
+import { getUserDisplayName } from '@riqtit/core-typings';
 import {
 	Box,
 	Button,
@@ -16,9 +16,9 @@ import {
 	ItemGroup,
 	ItemMedia,
 	ItemTitle,
-} from '@rocket.chat/fuselage';
-import { ITEM_MEDIA_SIZE, UserAvatar } from '@rocket.chat/ui-avatar';
-import { useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { ITEM_MEDIA_SIZE, UserAvatar } from '@riqtit/ui-avatar';
+import { useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useId, useState } from 'react';
 import { Trans, useTranslation } from 'react-i18next';
 

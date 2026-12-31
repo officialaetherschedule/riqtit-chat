@@ -1,6 +1,6 @@
-import type { SelectOption } from '@rocket.chat/fuselage';
-import { Select } from '@rocket.chat/fuselage';
-import { useSetModal } from '@rocket.chat/ui-contexts';
+import type { SelectOption } from '@riqtit/fuselage';
+import { Select } from '@riqtit/fuselage';
+import { useSetModal } from '@riqtit/ui-contexts';
 import { endOfDay } from 'date-fns/endOfDay';
 import { endOfWeek } from 'date-fns/endOfWeek';
 import { format } from 'date-fns/format';

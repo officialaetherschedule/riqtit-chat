@@ -1,6 +1,6 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { HoverCardPopover, useHoverCard } from '@rocket.chat/ui-client';
-import { useRoomToolbox, UserCardContext } from '@rocket.chat/ui-contexts';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { HoverCardPopover, useHoverCard } from '@riqtit/ui-client';
+import { useRoomToolbox, UserCardContext } from '@riqtit/ui-contexts';
 import type { ReactNode } from 'react';
 import { lazy, useMemo } from 'react';
 

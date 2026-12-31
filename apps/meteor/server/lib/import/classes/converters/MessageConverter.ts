@@ -1,6 +1,6 @@
-import type { IImportMessageRecord, IMessage as IDBMessage, IImportMessage, IImportMessageReaction } from '@rocket.chat/core-typings';
-import { Rooms } from '@rocket.chat/models';
-import { removeEmpty } from '@rocket.chat/tools';
+import type { IImportMessageRecord, IMessage as IDBMessage, IImportMessage, IImportMessageReaction } from '@riqtit/core-typings';
+import { Rooms } from '@riqtit/models';
+import { removeEmpty } from '@riqtit/tools';
 import limax from 'limax';
 
 import type { UserIdentification, MentionedChannel } from './ConverterCache';

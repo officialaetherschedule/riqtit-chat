@@ -1,6 +1,6 @@
-import type { StreamNames } from '@rocket.chat/ddp-client';
-import { Streamer } from '@rocket.chat/streamer';
-import type { DDPSubscription, Connection, StreamerOptions, TransformMessage } from '@rocket.chat/streamer';
+import type { StreamNames } from '@riqtit/ddp-client';
+import { Streamer } from '@riqtit/streamer';
+import type { DDPSubscription, Connection, StreamerOptions, TransformMessage } from '@riqtit/streamer';
 import WebSocket from 'ws';
 
 import type { Server } from '../Server';

@@ -1,4 +1,4 @@
-import { Box, Skeleton, Callout } from '@rocket.chat/fuselage';
+import { Box, Skeleton, Callout } from '@riqtit/fuselage';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
@@ -27,7 +27,7 @@ const NewZapier = ({ ...props }) => {
 	useEffect(() => {
 		const importZapier = async () => {
 			const scriptEl = await blogSpotStyleScriptImport(
-				'https://zapier.com/apps/embed/widget.js?services=rocketchat&html_id=zapier-goes-here',
+				'https://zapier.com/apps/embed/widget.js?services=riqtit&html_id=zapier-goes-here',
 			);
 
 			setScript(scriptEl as HTMLScriptElement);

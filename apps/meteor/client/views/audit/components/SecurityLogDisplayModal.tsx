@@ -1,7 +1,7 @@
-import type { IAuditServerUserActor, IAuditServerSystemActor, IAuditServerAppActor } from '@rocket.chat/core-typings';
-import { Box } from '@rocket.chat/fuselage';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
-import { GenericModal } from '@rocket.chat/ui-client';
+import type { IAuditServerUserActor, IAuditServerSystemActor, IAuditServerAppActor } from '@riqtit/core-typings';
+import { Box } from '@riqtit/fuselage';
+import { UserAvatar } from '@riqtit/ui-avatar';
+import { GenericModal } from '@riqtit/ui-client';
 import { format } from 'date-fns/format';
 import { useTranslation } from 'react-i18next';
 

@@ -1,6 +1,6 @@
-import { Box, ButtonGroup } from '@rocket.chat/fuselage';
-import { useResizeObserver } from '@rocket.chat/fuselage-hooks';
-import { ActionButton, ToggleButton } from '@rocket.chat/ui-media';
+import { Box, ButtonGroup } from '@riqtit/fuselage';
+import { useResizeObserver } from '@riqtit/fuselage-hooks';
+import { ActionButton, ToggleButton } from '@riqtit/ui-media';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';
 

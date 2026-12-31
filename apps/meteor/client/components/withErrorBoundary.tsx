@@ -1,4 +1,4 @@
-import { GenericError } from '@rocket.chat/ui-client';
+import { GenericError } from '@riqtit/ui-client';
 import type { ComponentType, ReactNode, ComponentProps } from 'react';
 
 import ReportableErrorBoundary from './ErrorReport/ReportableErrorBoundary';

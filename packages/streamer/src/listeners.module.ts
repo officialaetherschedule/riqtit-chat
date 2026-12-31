@@ -1,12 +1,12 @@
-import type { AppStatus } from '@rocket.chat/apps-engine/definition/AppStatus';
-import type { ISetting as AppsSetting } from '@rocket.chat/apps-engine/definition/settings';
-import type { IServiceClass } from '@rocket.chat/core-services';
-import { EnterpriseSettings, StatusVisibility } from '@rocket.chat/core-services';
-import { isSettingColor, isSettingEnterprise, UserStatus } from '@rocket.chat/core-typings';
-import type { IUser, IRoom, IRole, VideoConference, ISetting, PresenceStatusCode, SettingValue } from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
-import type { ServerMediaSignal } from '@rocket.chat/media-signaling';
-import { parse } from '@rocket.chat/message-parser';
+import type { AppStatus } from '@riqtit/apps-engine/definition/AppStatus';
+import type { ISetting as AppsSetting } from '@riqtit/apps-engine/definition/settings';
+import type { IServiceClass } from '@riqtit/core-services';
+import { EnterpriseSettings, StatusVisibility } from '@riqtit/core-services';
+import { isSettingColor, isSettingEnterprise, UserStatus } from '@riqtit/core-typings';
+import type { IUser, IRoom, IRole, VideoConference, ISetting, PresenceStatusCode, SettingValue } from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
+import type { ServerMediaSignal } from '@riqtit/media-signaling';
+import { parse } from '@riqtit/message-parser';
 
 import { statusVisibilityGate } from './StatusVisibilityGate';
 import { refreshVisibility } from './StreamPresence';
@@ -81,8 +81,8 @@ export class ListenersModule {
 			notifications.notifyUserInThisInstance(uid, 'message', {
 				groupable: false,
 				u: {
-					_id: 'rocket.cat',
-					username: 'rocket.cat',
+					_id: 'riqtit.bot',
+					username: 'riqtit.bot',
 				},
 				private: true,
 				_id: message._id || crypto.randomUUID(),

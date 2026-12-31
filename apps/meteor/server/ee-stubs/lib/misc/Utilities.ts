@@ -1,4 +1,4 @@
-// Riqtit CE: no-op stub replacing Rocket.Chat EE module "ee/lib/misc/Utilities"
+// Riqtit CE: no-op stub replacing Riqtit EE module "ee/lib/misc/Utilities"
 type CurlArgs = {
 	url: string;
 	method: string;

@@ -1,8 +1,8 @@
 /* oxlint-disable @typescript-eslint/no-non-null-assertion */
 import { after, before, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import type { ILivechatDepartment, IUser } from '@rocket.chat/core-typings';
+import type { Credentials } from '@riqtit/api-client';
+import type { ILivechatDepartment, IUser } from '@riqtit/core-typings';
 import { expect } from 'chai';
 
 import { getCredentials, api, request, credentials } from '../../data/api-data';
@@ -33,7 +33,7 @@ type TestUser = { user: IUser; credentials: Credentials };
 	before(async () => {
 		await updateSetting('Livechat_enabled', true);
 		await updateSetting('Livechat_accept_chats_with_no_agents', true);
-		await setUserActiveStatus('rocketchat.internal.admin.test', true);
+		await setUserActiveStatus('riqtit.internal.admin.test', true);
 		await createAgent();
 		await makeAgentAvailable();
 	});
@@ -268,7 +268,7 @@ type TestUser = { user: IUser; credentials: Credentials };
 				.set(monitor.credentials)
 				.send({
 					roomId: room._id,
-					userId: 'rocketchat.internal.admin.test',
+					userId: 'riqtit.internal.admin.test',
 				})
 				.expect('Content-Type', 'application/json')
 				.expect(200);
@@ -278,7 +278,7 @@ type TestUser = { user: IUser; credentials: Credentials };
 			const room2 = await getLivechatRoomInfo(room._id);
 
 			expect(room2).to.have.property('servedBy').that.is.an('object');
-			expect(room2.servedBy).to.have.property('_id', 'rocketchat.internal.admin.test');
+			expect(room2.servedBy).to.have.property('_id', 'riqtit.internal.admin.test');
 		});
 		it('should successfully forward a room to a department', async () => {
 			const visitor = await createVisitor(noUnitDepartment._id);

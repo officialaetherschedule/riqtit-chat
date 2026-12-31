@@ -1,6 +1,6 @@
-import { isIntelligentSearchErrorCode, type IntelligentSearchErrorCode } from '@rocket.chat/ai-search';
-import { Button, Callout, type CalloutProps } from '@rocket.chat/fuselage';
-import { useRouter, type TranslationKey } from '@rocket.chat/ui-contexts';
+import { isIntelligentSearchErrorCode, type IntelligentSearchErrorCode } from '@riqtit/ai-search';
+import { Button, Callout, type CalloutProps } from '@riqtit/fuselage';
+import { useRouter, type TranslationKey } from '@riqtit/ui-contexts';
 import type { ReactElement } from 'react';
 import { useTranslation } from 'react-i18next';
 

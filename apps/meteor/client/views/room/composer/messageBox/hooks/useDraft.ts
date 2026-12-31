@@ -1,4 +1,4 @@
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useCallback, useEffect, useRef } from 'react';
 
 export const useDraft = (rid: string, serverDraft?: string, tmid?: string, threadExists = true) => {

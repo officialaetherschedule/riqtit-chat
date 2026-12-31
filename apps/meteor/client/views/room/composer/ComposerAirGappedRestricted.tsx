@@ -1,5 +1,5 @@
-import { Box, Icon, Stack } from '@rocket.chat/fuselage';
-import { MessageFooterCallout } from '@rocket.chat/ui-composer';
+import { Box, Icon, Stack } from '@riqtit/fuselage';
+import { MessageFooterCallout } from '@riqtit/ui-composer';
 import { Trans } from 'react-i18next';
 
 const ComposerAirGappedRestricted = () => {

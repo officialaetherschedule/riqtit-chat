@@ -1,6 +1,6 @@
 import { beforeEach, describe, it } from 'node:test';
 
-import { mockModel } from '@rocket.chat/models/testing';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
@@ -16,7 +16,7 @@ const isAdminHidingAllowed = sinon.stub();
 const isUserHidingAllowed = sinon.stub();
 
 const { getFullUserDataByUniqueSearchTerm, defaultFields, fullFields } = proxyquire.noCallThru().load('./getFullUserData', {
-	'@rocket.chat/logger': {
+	'@riqtit/logger': {
 		Logger: class {
 			warn = loggerWarn;
 		},

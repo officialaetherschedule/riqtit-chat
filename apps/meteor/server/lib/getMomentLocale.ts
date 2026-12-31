@@ -1,4 +1,4 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
+import { ClientSafeError } from '@riqtit/core-services';
 
 import { readPrivateAssetText } from './privateAssets';
 

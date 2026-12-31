@@ -1,5 +1,5 @@
-import type { MarkedEventResult, PatchPhantomKey } from '@rocket.chat/apps-engine/definition/eventResult';
-import type { DistributiveOmit } from '@rocket.chat/core-typings';
+import type { MarkedEventResult, PatchPhantomKey } from '@riqtit/apps-engine/definition/eventResult';
+import type { DistributiveOmit } from '@riqtit/core-typings';
 
 /**
  * Drops the marker and the patch phantom. The phantom exists to type-check an app

@@ -1,5 +1,5 @@
-import { Button, ButtonGroup, Box } from '@rocket.chat/fuselage';
-import { useSessionDispatch } from '@rocket.chat/ui-contexts';
+import { Button, ButtonGroup, Box } from '@riqtit/fuselage';
+import { useSessionDispatch } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 const ComposerAnonymous = () => {

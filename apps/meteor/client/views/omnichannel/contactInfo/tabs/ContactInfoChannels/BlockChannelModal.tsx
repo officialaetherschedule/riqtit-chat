@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import { GenericModal } from '@rocket.chat/ui-client';
+import { Box } from '@riqtit/fuselage';
+import { GenericModal } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 export type BlockChannelModalProps = {

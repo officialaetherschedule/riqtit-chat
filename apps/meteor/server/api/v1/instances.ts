@@ -1,5 +1,5 @@
-import { InstanceStatus } from '@rocket.chat/models';
-import { ajv, validateUnauthorizedErrorResponse, validateForbiddenErrorResponse } from '@rocket.chat/rest-typings';
+import { InstanceStatus } from '@riqtit/models';
+import { ajv, validateUnauthorizedErrorResponse, validateForbiddenErrorResponse } from '@riqtit/rest-typings';
 
 import { isRunningMs } from '../../lib/isRunningMs';
 import { API } from '../api';

@@ -1,7 +1,7 @@
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { useFeaturePreview } from '@rocket.chat/ui-client';
-import { useLayout, useSetting } from '@rocket.chat/ui-contexts';
-import type { RoomToolboxActionConfig, RoomToolboxContextValue } from '@rocket.chat/ui-contexts';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { useFeaturePreview } from '@riqtit/ui-client';
+import { useLayout, useSetting } from '@riqtit/ui-contexts';
+import type { RoomToolboxActionConfig, RoomToolboxContextValue } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

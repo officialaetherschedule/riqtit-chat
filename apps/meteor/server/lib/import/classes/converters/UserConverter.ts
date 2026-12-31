@@ -1,7 +1,7 @@
-import { hashPassword } from '@rocket.chat/account-utils';
-import type { IImportUser, IImportUserRecord, IUser, IUserEmail } from '@rocket.chat/core-typings';
-import { Users } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
+import { hashPassword } from '@riqtit/account-utils';
+import type { IImportUser, IImportUserRecord, IUser, IUserEmail } from '@riqtit/core-typings';
+import { Users } from '@riqtit/models';
+import { Random } from '@riqtit/random';
 import { Accounts } from 'meteor/accounts-base';
 
 import { RecordConverter, type RecordConverterOptions } from './RecordConverter';
@@ -321,7 +321,7 @@ export class UserConverter extends RecordConverter<IImportUserRecord, UserConver
 			this._cache.addUser(userData.importIds[0], existingUser._id, existingUser.username || userData.username);
 		}
 
-		// Deleted users are 'inactive' users in Rocket.Chat
+		// Deleted users are 'inactive' users in Riqtit
 		if (userData.deleted && existingUser?.active) {
 			await setUserActiveStatus(_id, false, true);
 		} else if (userData.deleted === false && existingUser?.active === false) {

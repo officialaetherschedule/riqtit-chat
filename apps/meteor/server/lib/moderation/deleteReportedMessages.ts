@@ -1,6 +1,6 @@
-import { api } from '@rocket.chat/core-services';
-import type { IUser, IMessage } from '@rocket.chat/core-typings';
-import { Messages, Uploads, ReadReceipts, ReadReceiptsArchive } from '@rocket.chat/models';
+import { api } from '@riqtit/core-services';
+import type { IUser, IMessage } from '@riqtit/core-typings';
+import { Messages, Uploads, ReadReceipts, ReadReceiptsArchive } from '@riqtit/models';
 
 import { settings } from '../../settings';
 import { FileUpload } from '../media/file-upload';

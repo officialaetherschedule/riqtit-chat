@@ -1,5 +1,5 @@
-import { AppStatus } from '@rocket.chat/apps-engine/definition/AppStatus';
-import type { IJobContext, IOnetimeSchedule, IProcessor, IRecurringSchedule } from '@rocket.chat/apps-engine/definition/scheduler';
+import { AppStatus } from '@riqtit/apps-engine/definition/AppStatus';
+import type { IJobContext, IOnetimeSchedule, IProcessor, IRecurringSchedule } from '@riqtit/apps-engine/definition/scheduler';
 
 import type { AppManager } from '../AppManager';
 import type { IInternalSchedulerBridge } from '../bridges/IInternalSchedulerBridge';

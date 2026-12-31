@@ -1,5 +1,5 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IUser, OAuthConfiguration } from '@rocket.chat/core-typings';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IUser, OAuthConfiguration } from '@riqtit/core-typings';
 import type { Accounts } from 'meteor/accounts-base';
 import type { OAuth2 } from 'oauth';
 
@@ -91,9 +91,9 @@ function setup() {
 
 	jest.isolateModules(() => {
 		jest.doMock('meteor/accounts-base', () => ({ Accounts: accounts }), { virtual: true });
-		jest.doMock('@rocket.chat/core-services', () => ({ LDAP: { loginAuthenticatedUserRequest: ldapLogin }, ClientSafeError }));
-		jest.doMock('@rocket.chat/logger', () => ({ Logger: jest.fn(() => ({ debug: jest.fn() })) }));
-		const { mockModel } = jest.requireActual<typeof import('@rocket.chat/models/testing')>('@rocket.chat/models/testing');
+		jest.doMock('@riqtit/core-services', () => ({ LDAP: { loginAuthenticatedUserRequest: ldapLogin }, ClientSafeError }));
+		jest.doMock('@riqtit/logger', () => ({ Logger: jest.fn(() => ({ debug: jest.fn() })) }));
+		const { mockModel } = jest.requireActual<typeof import('@riqtit/models/testing')>('@riqtit/models/testing');
 		mockModel('Users', users);
 		jest.doMock('../../../database/utils', () => ({ client: { startSession } }));
 		jest.doMock('../../../settings/cached', () => ({ settings }));

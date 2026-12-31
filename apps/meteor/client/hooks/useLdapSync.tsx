@@ -1,6 +1,6 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { GenericModal } from '@rocket.chat/ui-client';
-import { useSetModal, useToastMessageDispatch, useEndpoint } from '@rocket.chat/ui-contexts';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { GenericModal } from '@riqtit/ui-client';
+import { useSetModal, useToastMessageDispatch, useEndpoint } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 export const useLdapSync = () => {

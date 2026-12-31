@@ -1,5 +1,5 @@
-import type { Keys as IconName } from '@rocket.chat/icons';
-import { ContextualbarActions, ContextualbarClose, GenericMenu } from '@rocket.chat/ui-client';
+import type { Keys as IconName } from '@riqtit/icons';
+import { ContextualbarActions, ContextualbarClose, GenericMenu } from '@riqtit/ui-client';
 import type { TFunction } from 'i18next';
 import { useTranslation } from 'react-i18next';
 

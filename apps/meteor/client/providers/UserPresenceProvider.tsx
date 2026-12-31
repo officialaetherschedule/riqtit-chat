@@ -1,5 +1,5 @@
-import type { UserPresenceContextValue } from '@rocket.chat/ui-contexts';
-import { useConnectionStatus, useSetting, UserPresenceContext } from '@rocket.chat/ui-contexts';
+import type { UserPresenceContextValue } from '@riqtit/ui-contexts';
+import { useConnectionStatus, useSetting, UserPresenceContext } from '@riqtit/ui-contexts';
 import type { ReactNode } from 'react';
 import { useMemo, useEffect } from 'react';
 

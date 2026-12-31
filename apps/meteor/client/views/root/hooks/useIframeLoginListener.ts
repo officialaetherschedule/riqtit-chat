@@ -1,4 +1,4 @@
-import { useUnstoreLoginToken } from '@rocket.chat/ui-contexts';
+import { useUnstoreLoginToken } from '@riqtit/ui-contexts';
 import { useEffect } from 'react';
 
 import { useIframe } from './useIframe';

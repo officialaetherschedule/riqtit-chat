@@ -1,5 +1,5 @@
-import type { AppPricingPlan, PurchaseType } from '@rocket.chat/core-typings';
-import { Tag, Text } from '@rocket.chat/fuselage';
+import type { AppPricingPlan, PurchaseType } from '@riqtit/core-typings';
+import { Tag, Text } from '@riqtit/fuselage';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

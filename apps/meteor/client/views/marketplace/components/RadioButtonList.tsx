@@ -1,4 +1,4 @@
-import { Option, OptionTitle, PopoverSurface, RadioButton } from '@rocket.chat/fuselage';
+import { Option, OptionTitle, PopoverSurface, RadioButton } from '@riqtit/fuselage';
 
 import type { RadioDropDownProps } from '../definitions/RadioDropDownDefinitions';
 

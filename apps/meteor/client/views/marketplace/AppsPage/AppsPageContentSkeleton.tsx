@@ -1,4 +1,4 @@
-import { Skeleton, Stack } from '@rocket.chat/fuselage';
+import { Skeleton, Stack } from '@riqtit/fuselage';
 
 const AppsPageContentSkeleton = () => {
 	const loadingSection = (

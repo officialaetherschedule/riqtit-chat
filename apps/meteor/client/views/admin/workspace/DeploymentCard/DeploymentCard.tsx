@@ -1,14 +1,14 @@
-import type { IWorkspaceInfo, IStats } from '@rocket.chat/core-typings';
-import { Button, Card, CardBody, CardControls, Text } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import type { IInstance } from '@rocket.chat/rest-typings';
-import { useFormatDateAndTime } from '@rocket.chat/ui-client';
-import { useSetModal } from '@rocket.chat/ui-contexts';
+import type { IWorkspaceInfo, IStats } from '@riqtit/core-typings';
+import { Button, Card, CardBody, CardControls, Text } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import type { IInstance } from '@riqtit/rest-typings';
+import { useFormatDateAndTime } from '@riqtit/ui-client';
+import { useSetModal } from '@riqtit/ui-contexts';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import InstancesModal from './components/InstancesModal';
-import { Info } from '../../../../../rocketchat.info';
+import { Info } from '../../../../../riqtit.info';
 import WorkspaceCardDetail from '../components/WorkspaceCardDetail';
 import WorkspaceCardSectionTitle from '../components/WorkspaceCardSectionTitle';
 import WorkspaceCardDetails from '../layout/WorkspaceCardDetails';

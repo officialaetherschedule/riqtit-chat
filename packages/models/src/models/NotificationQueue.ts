@@ -1,11 +1,11 @@
-import type { INotification, RocketChatRecordDeleted } from '@rocket.chat/core-typings';
-import type { INotificationQueueModel } from '@rocket.chat/model-typings';
+import type { INotification, RiqtitRecordDeleted } from '@riqtit/core-typings';
+import type { INotificationQueueModel } from '@riqtit/model-typings';
 import type { Collection, Db, Document, IndexDescription, UpdateResult } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';
 
 export class NotificationQueueRaw extends BaseRaw<INotification> implements INotificationQueueModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<INotification>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<INotification>>) {
 		super(db, 'notification_queue', trash);
 	}
 

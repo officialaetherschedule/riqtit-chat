@@ -1,4 +1,4 @@
-import type { IRole } from '@rocket.chat/core-typings';
+import type { IRole } from '@riqtit/core-typings';
 
 import { parseCSV } from '../../../../lib/utils/parseCSV';
 import { settings } from '../../../settings';

@@ -1,7 +1,7 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import type { IOmnichannelRoom, IUser } from '@rocket.chat/core-typings';
+import type { Credentials } from '@riqtit/api-client';
+import type { IOmnichannelRoom, IUser } from '@riqtit/core-typings';
 import { expect } from 'chai';
 
 import { getCredentials, api, request, credentials } from '../../data/api-data';
@@ -292,7 +292,7 @@ import { IS_EE } from '../../e2e/config/constants';
 			expect(messages).to.be.an('array');
 			expect(messages[0]).to.not.be.undefined;
 			expect(messages[0]).to.have.property('t', 'omnichannel_on_hold_chat_resumed');
-			expect(messages[0]).to.have.property('comment', 'The chat was manually resumed from on hold by RocketChat Internal Admin Test');
+			expect(messages[0]).to.have.property('comment', 'The chat was manually resumed from on hold by Riqtit Internal Admin Test');
 		});
 		it('should resume chat automatically if visitor sent a message', async () => {
 			const { room, visitor } = await startANewLivechatRoomAndTakeIt();

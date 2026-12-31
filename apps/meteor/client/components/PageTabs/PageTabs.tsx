@@ -1,4 +1,4 @@
-import { Box, Tabs, TabsItem } from '@rocket.chat/fuselage';
+import { Box, Tabs, TabsItem } from '@riqtit/fuselage';
 import type { ReactNode } from 'react';
 
 export type PageTabsItem<TId extends string> = {

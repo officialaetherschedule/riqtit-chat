@@ -1,5 +1,5 @@
-import type { ILivechatContact } from '@rocket.chat/core-typings';
-import { LivechatContacts } from '@rocket.chat/models';
+import type { ILivechatContact } from '@riqtit/core-typings';
+import { LivechatContacts } from '@riqtit/models';
 
 export const patchContact = async (
 	contactId: ILivechatContact['_id'],

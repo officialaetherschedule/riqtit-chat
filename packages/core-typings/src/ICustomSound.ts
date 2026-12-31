@@ -1,6 +1,6 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 
-export interface ICustomSound extends IRocketChatRecord {
+export interface ICustomSound extends IRiqtitRecord {
 	name: string;
 	extension: string;
 	src?: string;

@@ -1,4 +1,4 @@
-import { Box } from '@rocket.chat/fuselage';
+import { Box } from '@riqtit/fuselage';
 import type { ComponentProps } from 'react';
 
 const MessageComposerFileGroup = ({ children, style, ...props }: ComponentProps<typeof Box>) => {

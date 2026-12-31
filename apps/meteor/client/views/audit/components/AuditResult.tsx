@@ -1,5 +1,5 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { GenericNoResults } from '@rocket.chat/ui-client';
+import type { IMessage } from '@riqtit/core-typings';
+import { GenericNoResults } from '@riqtit/ui-client';
 import { memo } from 'react';
 
 import AuditMessageList from './AuditMessageList';

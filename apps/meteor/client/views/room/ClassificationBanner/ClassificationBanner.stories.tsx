@@ -1,5 +1,5 @@
-import type { ClassificationBannerPayload, IRoom } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import type { ClassificationBannerPayload, IRoom } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import type { Meta, StoryObj } from '@storybook/react';
 
 import ClassificationBanner from './ClassificationBanner';

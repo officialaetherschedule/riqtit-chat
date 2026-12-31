@@ -1,8 +1,8 @@
 import { after, before, beforeEach, describe, it } from 'node:test';
 
-import { LocalBroker, ServiceClass, api } from '@rocket.chat/core-services';
-import type { IAuthorization } from '@rocket.chat/core-services';
-import { mockModel } from '@rocket.chat/models/testing';
+import { LocalBroker, ServiceClass, api } from '@riqtit/core-services';
+import type { IAuthorization } from '@riqtit/core-services';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';

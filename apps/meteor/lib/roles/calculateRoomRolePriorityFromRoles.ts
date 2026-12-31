@@ -1,5 +1,5 @@
-import type { IRole } from '@rocket.chat/core-typings';
-import { ROOM_ROLE_PRIORITY_MAP } from '@rocket.chat/core-typings';
+import type { IRole } from '@riqtit/core-typings';
+import { ROOM_ROLE_PRIORITY_MAP } from '@riqtit/core-typings';
 
 /**
  * Retrieves the role priority for a given role.

@@ -113,7 +113,7 @@ export class OmnichannelTriggers extends OmnichannelAdmin {
 			description: 'Updating the existing trigger',
 			condition,
 			sender: 'custom',
-			agentName: 'Rocket.cat',
+			agentName: 'Riqtit.cat',
 			triggerMessage,
 		});
 		await this.editTrigger.save();

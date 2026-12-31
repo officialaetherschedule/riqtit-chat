@@ -1,4 +1,4 @@
-import type { ExtractDataToParams, IAuditServerActor, IServerEvent, IServerEvents } from '@rocket.chat/core-typings';
+import type { ExtractDataToParams, IAuditServerActor, IServerEvent, IServerEvents } from '@riqtit/core-typings';
 
 import type { IBaseModel } from './IBaseModel';
 

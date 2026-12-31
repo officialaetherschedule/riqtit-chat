@@ -1,5 +1,5 @@
-import { Presence } from '@rocket.chat/core-services';
-import { UserStatus } from '@rocket.chat/core-typings';
+import { Presence } from '@riqtit/core-services';
+import { UserStatus } from '@riqtit/core-typings';
 
 import type { Server } from '../Server';
 

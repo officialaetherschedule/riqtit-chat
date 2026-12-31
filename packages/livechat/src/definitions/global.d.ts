@@ -3,7 +3,7 @@ export {};
 declare global {
 	interface Window {
 		SERVER_URL: string;
-		RocketChat: {
+		Riqtit: {
 			// TODO: Discover what the hell does "_" do
 			_: any;
 			url?: string;
@@ -44,7 +44,7 @@ declare global {
 				onServiceOffline;
 			};
 		};
-		initRocket?: string[];
+		initRiqtit?: string[];
 	}
 
 	interface Document {

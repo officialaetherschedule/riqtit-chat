@@ -1,25 +1,25 @@
-import type { ILivechatMessageBuilder } from '@rocket.chat/apps-engine/definition/accessors/ILivechatMessageBuilder';
-import type { IMessageBuilder } from '@rocket.chat/apps-engine/definition/accessors/IMessageBuilder';
-import type { ILivechatMessage as EngineLivechatMessage } from '@rocket.chat/apps-engine/definition/livechat/ILivechatMessage';
-import type { IVisitor } from '@rocket.chat/apps-engine/definition/livechat/IVisitor';
-import type { IMessage } from '@rocket.chat/apps-engine/definition/messages/IMessage';
-import type { IMessageAttachment } from '@rocket.chat/apps-engine/definition/messages/IMessageAttachment';
-import { RocketChatAssociationModel } from '@rocket.chat/apps-engine/definition/metadata/RocketChatAssociations';
-import type { IRoom } from '@rocket.chat/apps-engine/definition/rooms/IRoom';
-import { RoomType } from '@rocket.chat/apps-engine/definition/rooms/RoomType';
-import type { IUser } from '@rocket.chat/apps-engine/definition/users/IUser';
+import type { ILivechatMessageBuilder } from '@riqtit/apps-engine/definition/accessors/ILivechatMessageBuilder';
+import type { IMessageBuilder } from '@riqtit/apps-engine/definition/accessors/IMessageBuilder';
+import type { ILivechatMessage as EngineLivechatMessage } from '@riqtit/apps-engine/definition/livechat/ILivechatMessage';
+import type { IVisitor } from '@riqtit/apps-engine/definition/livechat/IVisitor';
+import type { IMessage } from '@riqtit/apps-engine/definition/messages/IMessage';
+import type { IMessageAttachment } from '@riqtit/apps-engine/definition/messages/IMessageAttachment';
+import { RiqtitAssociationModel } from '@riqtit/apps-engine/definition/metadata/RiqtitAssociations';
+import type { IRoom } from '@riqtit/apps-engine/definition/rooms/IRoom';
+import { RoomType } from '@riqtit/apps-engine/definition/rooms/RoomType';
+import type { IUser } from '@riqtit/apps-engine/definition/users/IUser';
 
 import { MessageBuilder } from './MessageBuilder';
 
 export interface ILivechatMessage extends EngineLivechatMessage, IMessage {}
 
 export class LivechatMessageBuilder implements ILivechatMessageBuilder {
-	public kind: RocketChatAssociationModel.LIVECHAT_MESSAGE;
+	public kind: RiqtitAssociationModel.LIVECHAT_MESSAGE;
 
 	private msg: ILivechatMessage;
 
 	constructor(message?: ILivechatMessage) {
-		this.kind = RocketChatAssociationModel.LIVECHAT_MESSAGE;
+		this.kind = RiqtitAssociationModel.LIVECHAT_MESSAGE;
 		this.msg = message || ({} as ILivechatMessage);
 	}
 

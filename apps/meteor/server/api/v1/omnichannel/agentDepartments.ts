@@ -1,4 +1,4 @@
-import { isGETLivechatAgentsAgentIdDepartmentsParams } from '@rocket.chat/rest-typings';
+import { isGETLivechatAgentsAgentIdDepartmentsParams } from '@riqtit/rest-typings';
 
 import { API } from '../..';
 import { findAgentDepartments } from './lib/agents';

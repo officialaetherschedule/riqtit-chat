@@ -1,5 +1,5 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import type { RouterContextValue } from '@rocket.chat/ui-contexts';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import type { RouterContextValue } from '@riqtit/ui-contexts';
 import { act, render, waitFor } from '@testing-library/react';
 
 import { STATUS_SETTING_IDS } from './SettingsTab';

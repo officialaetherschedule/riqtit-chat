@@ -8,7 +8,7 @@ import {
 	ModalHeader,
 	ModalIcon,
 	ModalTitle,
-} from '@rocket.chat/fuselage';
+} from '@riqtit/fuselage';
 import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 

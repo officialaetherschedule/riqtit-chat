@@ -1,4 +1,4 @@
-import { Select } from '@rocket.chat/fuselage';
+import { Select } from '@riqtit/fuselage';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

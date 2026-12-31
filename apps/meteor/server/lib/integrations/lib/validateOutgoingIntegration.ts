@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IUser, INewOutgoingIntegration, IOutgoingIntegration, IUpdateOutgoingIntegration } from '@rocket.chat/core-typings';
-import { Subscriptions, Users, Rooms } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IUser, INewOutgoingIntegration, IOutgoingIntegration, IUpdateOutgoingIntegration } from '@riqtit/core-typings';
+import { Subscriptions, Users, Rooms } from '@riqtit/models';
 
 import { isScriptEngineFrozen } from './validateScriptEngine';
 import { validateScriptSyntax } from './validateScriptSyntax';
@@ -139,7 +139,7 @@ export const validateOutgoingIntegration = async function (
 	const user = await Users.findOne({ username: integration.username });
 
 	if (!user) {
-		throw new ClientSafeError('error-invalid-user', 'Invalid user (did you delete the `rocket.cat` user?)', {
+		throw new ClientSafeError('error-invalid-user', 'Invalid user (did you delete the `riqtit.bot` user?)', {
 			function: 'validateOutgoing',
 		});
 	}

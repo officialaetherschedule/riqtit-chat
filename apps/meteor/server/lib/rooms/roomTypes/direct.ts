@@ -1,6 +1,6 @@
-import type { AtLeast } from '@rocket.chat/core-typings';
-import { isRoomFederated, isRoomNativeFederated } from '@rocket.chat/core-typings';
-import { Subscriptions } from '@rocket.chat/models';
+import type { AtLeast } from '@riqtit/core-typings';
+import { isRoomFederated, isRoomNativeFederated } from '@riqtit/core-typings';
+import { Subscriptions } from '@riqtit/models';
 
 import type { IRoomTypeServerDirectives } from '../../../../definition/IRoomTypeConfig';
 import { RoomSettingsEnum, RoomMemberActions } from '../../../../definition/IRoomTypeConfig';

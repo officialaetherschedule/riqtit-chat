@@ -1,5 +1,5 @@
-import type { IInstanceStatus } from '@rocket.chat/core-typings';
-import type { IInstanceStatusModel } from '@rocket.chat/model-typings';
+import type { IInstanceStatus } from '@riqtit/core-typings';
+import type { IInstanceStatusModel } from '@riqtit/model-typings';
 import type { Db, UpdateResult, DeleteResult, ChangeStream } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';

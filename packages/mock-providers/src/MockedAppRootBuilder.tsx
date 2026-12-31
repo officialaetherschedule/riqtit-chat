@@ -8,7 +8,7 @@ import type {
 	ProviderCapabilities,
 	Serialized,
 	SettingValue,
-} from '@rocket.chat/core-typings';
+} from '@riqtit/core-typings';
 import type {
 	ServerMethodName,
 	ServerMethodParameters,
@@ -18,11 +18,11 @@ import type {
 	StreamerEvents,
 	StreamKeys,
 	StreamNames,
-} from '@rocket.chat/ddp-client';
-import { Emitter } from '@rocket.chat/emitter';
-import languages from '@rocket.chat/i18n/dist/languages';
-import { createPredicateFromFilter } from '@rocket.chat/mongo-adapter';
-import type { Method, OperationParams, OperationResult, PathPattern, UrlParams } from '@rocket.chat/rest-typings';
+} from '@riqtit/ddp-client';
+import { Emitter } from '@riqtit/emitter';
+import languages from '@riqtit/i18n/dist/languages';
+import { createPredicateFromFilter } from '@riqtit/mongo-adapter';
+import type { Method, OperationParams, OperationResult, PathPattern, UrlParams } from '@riqtit/rest-typings';
 import type {
 	ConnectionStatusContextValue,
 	Device,
@@ -34,7 +34,7 @@ import type {
 	SubscriptionWithRoom,
 	ToastMessagesContextValue,
 	TranslationKey,
-} from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-contexts';
 import {
 	AuthorizationContext,
 	ConnectionStatusContext,
@@ -48,9 +48,9 @@ import {
 	UserPresenceContext,
 	AuthenticationContext,
 	ToastMessagesContext,
-} from '@rocket.chat/ui-contexts';
-import type { VideoConfPopupPayload } from '@rocket.chat/ui-video-conf';
-import { VideoConfContext } from '@rocket.chat/ui-video-conf';
+} from '@riqtit/ui-contexts';
+import type { VideoConfPopupPayload } from '@riqtit/ui-video-conf';
+import { VideoConfContext } from '@riqtit/ui-video-conf';
 import type { Decorator } from '@storybook/react';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { createInstance } from 'i18next';

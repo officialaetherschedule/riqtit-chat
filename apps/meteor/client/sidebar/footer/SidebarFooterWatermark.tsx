@@ -1,5 +1,5 @@
-import { Box, SidebarFooterContent as FooterContent } from '@rocket.chat/fuselage';
-import { links, useLicense, useLicenseName } from '@rocket.chat/ui-client';
+import { Box, SidebarFooterContent as FooterContent } from '@riqtit/fuselage';
+import { links, useLicense, useLicenseName } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 export const SidebarFooterWatermark = () => {
@@ -25,9 +25,9 @@ export const SidebarFooterWatermark = () => {
 
 	return (
 		<FooterContent>
-			<Box is='a' href={links.rocketChat} target='_blank' rel='noopener noreferrer'>
+			<Box is='a' href={links.riqtitChat} target='_blank' rel='noopener noreferrer'>
 				<Box color='hint' paddingBlockEnd={4}>
-					{t('Powered_by_RocketChat')}
+					{t('Powered_by_Riqtit')}
 				</Box>
 				<Box color='pure-white' paddingBlockEnd={12}>
 					{licenseName.data}

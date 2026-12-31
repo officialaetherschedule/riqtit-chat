@@ -1,6 +1,6 @@
-import { isOmnichannelRoom } from '@rocket.chat/core-typings';
-import type { ISubscription, IMessage, IRoom } from '@rocket.chat/core-typings';
-import { useRouter, useUser } from '@rocket.chat/ui-contexts';
+import { isOmnichannelRoom } from '@riqtit/core-typings';
+import type { ISubscription, IMessage, IRoom } from '@riqtit/core-typings';
+import { useRouter, useUser } from '@riqtit/ui-contexts';
 
 import type { MessageActionConfig } from '../../../lib/MessageAction';
 import { useMarkAsUnreadMutation } from '../hooks/useMarkAsUnreadMutation';

@@ -1,6 +1,6 @@
-import { Box } from '@rocket.chat/fuselage';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { links } from '@rocket.chat/ui-client';
+import { Box } from '@riqtit/fuselage';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { links } from '@riqtit/ui-client';
 import type { StoryObj, Meta } from '@storybook/react';
 
 import InviteUsers from './InviteUsers';

@@ -4,7 +4,7 @@ import {
 	VerticalWizardLayoutTitle,
 	VerticalWizardLayoutForm,
 	VerticalWizardLayoutFooter,
-} from '@rocket.chat/layout';
+} from '@riqtit/layout';
 import type { SubmitHandler } from 'react-hook-form';
 import { Trans, useTranslation } from 'react-i18next';
 

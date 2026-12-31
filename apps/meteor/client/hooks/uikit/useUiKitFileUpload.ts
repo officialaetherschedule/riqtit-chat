@@ -1,4 +1,4 @@
-import type { UiKitContext } from '@rocket.chat/fuselage-ui-kit';
+import type { UiKitContext } from '@riqtit/fuselage-ui-kit';
 import { useCallback, useMemo, useState } from 'react';
 import type { ContextType } from 'react';
 

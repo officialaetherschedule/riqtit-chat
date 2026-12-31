@@ -1,4 +1,4 @@
-import { ClientSafeError, isClientSafeError } from '@rocket.chat/core-services';
+import { ClientSafeError, isClientSafeError } from '@riqtit/core-services';
 import ejson from 'ejson';
 import WebSocket from 'ws';
 

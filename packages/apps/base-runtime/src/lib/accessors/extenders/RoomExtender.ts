@@ -1,15 +1,15 @@
-import type { IRoomExtender } from '@rocket.chat/apps-engine/definition/accessors/IRoomExtender';
-import { RocketChatAssociationModel } from '@rocket.chat/apps-engine/definition/metadata/RocketChatAssociations';
-import type { IRoom } from '@rocket.chat/apps-engine/definition/rooms/IRoom';
-import type { IUser } from '@rocket.chat/apps-engine/definition/users/IUser';
+import type { IRoomExtender } from '@riqtit/apps-engine/definition/accessors/IRoomExtender';
+import { RiqtitAssociationModel } from '@riqtit/apps-engine/definition/metadata/RiqtitAssociations';
+import type { IRoom } from '@riqtit/apps-engine/definition/rooms/IRoom';
+import type { IUser } from '@riqtit/apps-engine/definition/users/IUser';
 
 export class RoomExtender implements IRoomExtender {
-	public kind: RocketChatAssociationModel.ROOM;
+	public kind: RiqtitAssociationModel.ROOM;
 
 	private members: Array<IUser>;
 
 	constructor(private room: IRoom) {
-		this.kind = RocketChatAssociationModel.ROOM;
+		this.kind = RiqtitAssociationModel.ROOM;
 		this.members = [];
 	}
 

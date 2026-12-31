@@ -1,4 +1,4 @@
-import { isRecord } from '@rocket.chat/tools';
+import { isRecord } from '@riqtit/tools';
 
 import { removeDangerousProps } from './cleanQuery';
 

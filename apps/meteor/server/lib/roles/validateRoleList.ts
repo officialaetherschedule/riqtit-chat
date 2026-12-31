@@ -1,5 +1,5 @@
-import type { IRole } from '@rocket.chat/core-typings';
-import { Roles } from '@rocket.chat/models';
+import type { IRole } from '@riqtit/core-typings';
+import { Roles } from '@riqtit/models';
 
 export const validateRoleList = async (roleIds: IRole['_id'][]): Promise<boolean> => {
 	const options = {

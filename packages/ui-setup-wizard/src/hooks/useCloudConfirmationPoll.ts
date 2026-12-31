@@ -1,4 +1,4 @@
-import { useEndpoint, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import { useEndpoint, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useCallback, useEffect } from 'react';
 
 import { useSetupWizardContext } from '../contexts/SetupWizardContext';

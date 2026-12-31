@@ -1,9 +1,9 @@
-import type { IAppServerOrchestrator } from '@rocket.chat/apps';
-import type { IHttpBridgeRequestInfo } from '@rocket.chat/apps/dist/server/bridges/HttpBridge';
-import { HttpBridge } from '@rocket.chat/apps/dist/server/bridges/HttpBridge';
-import type { IHttpResponse } from '@rocket.chat/apps-engine/definition/accessors';
-import { serverFetch as fetch, type ExtendedFetchOptions } from '@rocket.chat/server-fetch';
-import { censorUrl } from '@rocket.chat/tools';
+import type { IAppServerOrchestrator } from '@riqtit/apps';
+import type { IHttpBridgeRequestInfo } from '@riqtit/apps/dist/server/bridges/HttpBridge';
+import { HttpBridge } from '@riqtit/apps/dist/server/bridges/HttpBridge';
+import type { IHttpResponse } from '@riqtit/apps-engine/definition/accessors';
+import { serverFetch as fetch, type ExtendedFetchOptions } from '@riqtit/server-fetch';
+import { censorUrl } from '@riqtit/tools';
 
 import { settings } from '../../../settings';
 

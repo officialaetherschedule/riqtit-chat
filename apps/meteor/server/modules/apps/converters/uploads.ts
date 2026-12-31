@@ -1,6 +1,6 @@
-import type { IAppServerOrchestrator, IAppUploadsConverter, IAppsUpload } from '@rocket.chat/apps';
-import type { IUpload } from '@rocket.chat/core-typings';
-import { Uploads } from '@rocket.chat/models';
+import type { IAppServerOrchestrator, IAppUploadsConverter, IAppsUpload } from '@riqtit/apps';
+import type { IUpload } from '@riqtit/core-typings';
+import { Uploads } from '@riqtit/models';
 import * as z from 'zod';
 
 import { createUploadsCodec } from './codecs/uploads';
@@ -33,13 +33,13 @@ export class AppUploadsConverter implements IAppUploadsConverter {
 		return z.decodeAsync(this.codec, upload);
 	}
 
-	convertToRocketChat(upload: undefined | null): undefined;
+	convertToRiqtit(upload: undefined | null): undefined;
 
-	convertToRocketChat(upload: IAppsUpload): IUpload;
+	convertToRiqtit(upload: IAppsUpload): IUpload;
 
-	convertToRocketChat(upload: IAppsUpload | undefined | null): IUpload | undefined;
+	convertToRiqtit(upload: IAppsUpload | undefined | null): IUpload | undefined;
 
-	convertToRocketChat(upload: IAppsUpload | undefined | null): IUpload | undefined {
+	convertToRiqtit(upload: IAppsUpload | undefined | null): IUpload | undefined {
 		if (!upload) {
 			return undefined;
 		}

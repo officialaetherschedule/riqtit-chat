@@ -1,4 +1,4 @@
-import { useSetModal } from '@rocket.chat/ui-contexts';
+import { useSetModal } from '@riqtit/ui-contexts';
 import { useEffect } from 'react';
 
 import { useRequire2faSetup } from '../../../hooks/useRequire2faSetup';

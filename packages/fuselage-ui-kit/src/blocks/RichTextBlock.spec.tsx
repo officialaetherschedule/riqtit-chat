@@ -1,5 +1,5 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import type * as UiKit from '@riqtit/ui-kit';
 import { render, screen, waitFor } from '@testing-library/react';
 
 import { messageParser } from '../surfaces';
@@ -27,7 +27,7 @@ it('renders styled text, lists, quotes and code, and resolves mentions by id', a
 								{ type: 'text', text: ' in ' },
 								{ type: 'channel', channel_id: 'c1' },
 								{ type: 'text', text: ' ' },
-								{ type: 'link', url: 'https://docs.rocket.chat', text: 'docs' },
+								{ type: 'link', url: 'https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs', text: 'docs' },
 							],
 						},
 						{
@@ -54,7 +54,7 @@ it('renders styled text, lists, quotes and code, and resolves mentions by id', a
 	expect(screen.getAllByRole('listitem').map((item) => item.textContent)).toEqual(['first', 'second']);
 	expect(screen.getByText('quoted')).toBeInTheDocument();
 	expect(document.querySelector('pre code')).toHaveTextContent('let a = 1');
-	expect(screen.getByRole('link')).toHaveAttribute('href', 'https://docs.rocket.chat/');
+	expect(screen.getByRole('link')).toHaveAttribute('href', 'https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs/');
 });
 
 it('shows the id of a mention until its name loads', () => {

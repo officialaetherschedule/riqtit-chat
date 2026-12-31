@@ -8,7 +8,7 @@ const releaseLease = jest.fn();
 const countActiveLeases = jest.fn();
 const sleep = jest.fn();
 
-jest.mock('@rocket.chat/models', () => ({
+jest.mock('@riqtit/models', () => ({
 	ExchangeSyncLease: {
 		acquireLease: (...args: unknown[]) => acquireLease(...args),
 		renewLease: (...args: unknown[]) => renewLease(...args),

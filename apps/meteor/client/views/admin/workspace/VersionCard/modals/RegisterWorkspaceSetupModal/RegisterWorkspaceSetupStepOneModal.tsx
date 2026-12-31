@@ -16,9 +16,9 @@ import {
 	Stack,
 	Text,
 	TextInput,
-} from '@rocket.chat/fuselage';
-import { ExternalLink, links } from '@rocket.chat/ui-client';
-import { useEndpoint, useSetModal, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { ExternalLink, links } from '@riqtit/ui-client';
+import { useEndpoint, useSetModal, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useId } from 'react';
 import { useTranslation, Trans } from 'react-i18next';
 

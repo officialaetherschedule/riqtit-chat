@@ -1,7 +1,7 @@
-import type { IRoom, Serialized } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useEndpointMutation } from '@rocket.chat/ui-client';
-import { useRouter, useSetModal, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import type { IRoom, Serialized } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useEndpointMutation } from '@riqtit/ui-client';
+import { useRouter, useSetModal, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import LeaveTeam from './LeaveTeam';

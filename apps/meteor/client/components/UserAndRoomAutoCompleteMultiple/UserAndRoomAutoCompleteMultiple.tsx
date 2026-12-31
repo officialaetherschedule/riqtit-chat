@@ -1,10 +1,10 @@
-import { type RoomType, isDirectMessageRoom } from '@rocket.chat/core-typings';
-import { AutoComplete, Box, Option, OptionAvatar, OptionContent, Chip } from '@rocket.chat/fuselage';
-import { useDebouncedValue, useStableArray } from '@rocket.chat/fuselage-hooks';
-import { escapeRegExp } from '@rocket.chat/tools';
-import { ITEM_MEDIA_SIZE, RoomAvatar } from '@rocket.chat/ui-avatar';
-import type { SubscriptionWithRoom } from '@rocket.chat/ui-contexts';
-import { useUser, useUserSubscriptions } from '@rocket.chat/ui-contexts';
+import { type RoomType, isDirectMessageRoom } from '@riqtit/core-typings';
+import { AutoComplete, Box, Option, OptionAvatar, OptionContent, Chip } from '@riqtit/fuselage';
+import { useDebouncedValue, useStableArray } from '@riqtit/fuselage-hooks';
+import { escapeRegExp } from '@riqtit/tools';
+import { ITEM_MEDIA_SIZE, RoomAvatar } from '@riqtit/ui-avatar';
+import type { SubscriptionWithRoom } from '@riqtit/ui-contexts';
+import { useUser, useUserSubscriptions } from '@riqtit/ui-contexts';
 import type { ComponentProps } from 'react';
 import { memo, useMemo, useState } from 'react';
 

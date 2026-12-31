@@ -1,5 +1,5 @@
-import { Pagination, type TableColumnWidth } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
+import { Pagination, type TableColumnWidth } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
 import {
 	GenericTable,
 	GenericTableHeader,
@@ -11,8 +11,8 @@ import {
 	GenericNoResults,
 	links,
 	GenericError,
-} from '@rocket.chat/ui-client';
-import { useEndpoint, useRouter } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useEndpoint, useRouter } from '@riqtit/ui-contexts';
 import { hashKey } from '@tanstack/react-query';
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';

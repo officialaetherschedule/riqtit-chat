@@ -1,5 +1,5 @@
-import { Callout } from '@rocket.chat/fuselage';
-import { GenericModal } from '@rocket.chat/ui-client';
+import { Callout } from '@riqtit/fuselage';
+import { GenericModal } from '@riqtit/ui-client';
 import type { Meta, StoryObj } from '@storybook/react';
 
 import ModalCalloutContent from './ModalCalloutContent';

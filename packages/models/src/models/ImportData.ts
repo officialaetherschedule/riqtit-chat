@@ -3,15 +3,15 @@ import type {
 	IImportRecord,
 	IImportUserRecord,
 	IImportContactRecord,
-	RocketChatRecordDeleted,
-} from '@rocket.chat/core-typings';
-import type { IImportDataModel } from '@rocket.chat/model-typings';
+	RiqtitRecordDeleted,
+} from '@riqtit/core-typings';
+import type { IImportDataModel } from '@riqtit/model-typings';
 import type { Collection, Db, IndexDescription } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';
 
 export class ImportDataRaw extends BaseRaw<IImportRecord> implements IImportDataModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<IImportRecord>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<IImportRecord>>) {
 		super(db, 'import_data', trash);
 	}
 

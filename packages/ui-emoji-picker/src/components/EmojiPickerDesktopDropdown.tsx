@@ -1,5 +1,5 @@
-import { Box, PopoverSurface } from '@rocket.chat/fuselage';
-import { useMergedRefs, usePosition, usePreventScrollOutside } from '@rocket.chat/fuselage-hooks';
+import { Box, PopoverSurface } from '@riqtit/fuselage';
+import { useMergedRefs, usePosition, usePreventScrollOutside } from '@riqtit/fuselage-hooks';
 import type { ReactNode, Ref, RefObject } from 'react';
 import { useMemo, useRef, forwardRef } from 'react';
 

@@ -1,8 +1,8 @@
 import Bugsnag from '@bugsnag/js';
-import { Logger } from '@rocket.chat/logger';
+import { Logger } from '@riqtit/logger';
 import { Meteor } from 'meteor/meteor';
 
-import { Info } from '../../rocketchat.info';
+import { Info } from '../../riqtit.info';
 import { settings } from '../settings';
 
 const logger = new Logger('bugsnag');

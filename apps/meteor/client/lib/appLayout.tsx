@@ -1,11 +1,11 @@
-import { Emitter } from '@rocket.chat/emitter';
+import { Emitter } from '@riqtit/emitter';
 import type { ReactNode } from 'react';
 
 import { preloadedLazy } from './preloadedLazy';
 
 const ConnectionStatusBar = preloadedLazy(() => import('../components/connectionStatus/ConnectionStatusBar'));
 const BannerRegion = preloadedLazy(() => import('../views/banners/BannerRegion'));
-const ModalRegion = preloadedLazy(() => import('@rocket.chat/ui-client').then(({ ModalRegion }) => ({ default: ModalRegion })));
+const ModalRegion = preloadedLazy(() => import('@riqtit/ui-client').then(({ ModalRegion }) => ({ default: ModalRegion })));
 const ActionManagerBusyState = preloadedLazy(() => import('../components/ActionManagerBusyState'));
 const AppLayoutThemeWrapper = preloadedLazy(() => import('../components/AppLayoutThemeWrapper'));
 const CloudAnnouncementsRegion = preloadedLazy(() => import('../views/cloud/CloudAnnouncementsRegion'));
@@ -31,7 +31,7 @@ class AppLayoutSubscription extends Emitter<{ update: void }> {
 	 * workspace with something rendered inside it. Those omit the app-level chrome, so an admin announcement or
 	 * an E2E password prompt doesn't appear over a call.
 	 *
-	 * Deliberately not called `embedded`: that already means Rocket.Chat rendered inside someone else's page
+	 * Deliberately not called `embedded`: that already means Riqtit rendered inside someone else's page
 	 * (`layout=embedded`), which is still the workspace and still wants its banners. Embedded chats reach this
 	 * through the ordinary room route and never pass this option.
 	 */

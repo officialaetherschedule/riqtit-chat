@@ -1,6 +1,6 @@
-import { ServiceClassInternal, Settings } from '@rocket.chat/core-services';
-import type { IOmnichannelIntegrationService } from '@rocket.chat/core-services';
-import type { ISMSProviderConstructor, ISMSProvider } from '@rocket.chat/core-typings';
+import { ServiceClassInternal, Settings } from '@riqtit/core-services';
+import type { IOmnichannelIntegrationService } from '@riqtit/core-services';
+import type { ISMSProviderConstructor, ISMSProvider } from '@riqtit/core-typings';
 
 import { registerSmsProviders } from './providers';
 

@@ -61,7 +61,7 @@ if (args.report) {
 		logLevel: 'warn',
 		plugins: [
 			{
-				name: 'rocketchat-size-report',
+				name: 'riqtit-size-report',
 				generateBundle(_options, bundle) {
 					// Counted from the output itself: `dist/bundle` also receives whatever `public/bundle` holds.
 					for (const chunk of Object.values(bundle)) {

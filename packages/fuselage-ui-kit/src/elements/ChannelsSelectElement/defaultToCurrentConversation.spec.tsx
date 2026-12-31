@@ -1,5 +1,5 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import type * as UiKit from '@riqtit/ui-kit';
 import { render, screen } from '@testing-library/react';
 
 import { UiKitContext } from '../../contexts/UiKitContext';

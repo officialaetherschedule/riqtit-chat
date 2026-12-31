@@ -1,6 +1,6 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 
-interface IAnalyticsBase extends IRocketChatRecord {
+interface IAnalyticsBase extends IRiqtitRecord {
 	type: 'messages' | 'users' | 'seat-request';
 	date: number;
 }

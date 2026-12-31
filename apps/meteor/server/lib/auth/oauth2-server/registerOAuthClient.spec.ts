@@ -1,5 +1,5 @@
 import { License } from '../../../ee-stubs/license';
-import { mockModel } from '@rocket.chat/models/testing';
+import { mockModel } from '@riqtit/models/testing';
 
 import { registerOAuthClient } from './registerOAuthClient';
 import { settings } from '../../../settings/cached';
@@ -53,7 +53,7 @@ describe('registerOAuthClient', () => {
 	it('checks the AI license module', async () => {
 		await registerOAuthClient(claude);
 
-		expect(License.hasModule).toHaveBeenCalledWith('chat.rocket.rc-ai');
+		expect(License.hasModule).toHaveBeenCalledWith('riqtit.ai-search');
 	});
 
 	it('creates an active OAuth app and returns its credentials', async () => {

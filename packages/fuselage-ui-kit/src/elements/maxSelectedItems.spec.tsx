@@ -1,11 +1,11 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 
 import { modalParser } from '../surfaces';
 
 const users = [
-	{ _id: 'u1', username: 'rocket.cat', name: 'Rocket Cat' },
+	{ _id: 'u1', username: 'riqtit.bot', name: 'Riqtit Bot' },
 	{ _id: 'u2', username: 'john.doe', name: 'John Doe' },
 ];
 
@@ -21,7 +21,7 @@ it('stops offering users once max_selected_items are selected', async () => {
 						appId: 'app',
 						blockId: 'block',
 						actionId: 'owners',
-						initial_users: ['rocket.cat'],
+						initial_users: ['riqtit.bot'],
 						max_selected_items: 1,
 					},
 				},
@@ -34,7 +34,7 @@ it('stops offering users once max_selected_items are selected', async () => {
 		},
 	);
 
-	expect(await screen.findByText('Rocket Cat')).toBeInTheDocument();
+	expect(await screen.findByText('Riqtit Bot')).toBeInTheDocument();
 	await userEvent.click(screen.getByRole('textbox'));
 
 	expect(screen.queryByRole('option', { name: 'John Doe' })).not.toBeInTheDocument();

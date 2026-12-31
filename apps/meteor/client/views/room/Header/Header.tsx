@@ -1,6 +1,6 @@
-import { isInviteSubscription } from '@rocket.chat/core-typings';
-import type { IRoom, ISubscription } from '@rocket.chat/core-typings';
-import { useLayout, useSetting } from '@rocket.chat/ui-contexts';
+import { isInviteSubscription } from '@riqtit/core-typings';
+import type { IRoom, ISubscription } from '@riqtit/core-typings';
+import { useLayout, useSetting } from '@riqtit/ui-contexts';
 import { lazy, memo } from 'react';
 
 const RoomInviteHeader = lazy(() => import('./RoomInviteHeader'));

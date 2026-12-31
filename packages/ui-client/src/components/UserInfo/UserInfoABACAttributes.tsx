@@ -1,5 +1,5 @@
-import type { IAbacAttributeDefinition } from '@rocket.chat/core-typings';
-import { Box } from '@rocket.chat/fuselage';
+import type { IAbacAttributeDefinition } from '@riqtit/core-typings';
+import { Box } from '@riqtit/fuselage';
 
 import UserInfoABACAttribute from './UserInfoABACAttribute';
 

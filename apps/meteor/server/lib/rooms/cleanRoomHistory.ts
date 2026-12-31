@@ -1,7 +1,7 @@
-import { api } from '@rocket.chat/core-services';
-import type { IRoom, MessageAttachment } from '@rocket.chat/core-typings';
-import { Messages, Rooms, Subscriptions, ReadReceipts, ReadReceiptsArchive } from '@rocket.chat/models';
-import { escapeRegExp } from '@rocket.chat/tools';
+import { api } from '@riqtit/core-services';
+import type { IRoom, MessageAttachment } from '@riqtit/core-typings';
+import { Messages, Rooms, Subscriptions, ReadReceipts, ReadReceiptsArchive } from '@riqtit/models';
+import { escapeRegExp } from '@riqtit/tools';
 
 import { deleteRoom } from './deleteRoom';
 import { NOTIFICATION_ATTACHMENT_COLOR } from '../../../lib/constants';

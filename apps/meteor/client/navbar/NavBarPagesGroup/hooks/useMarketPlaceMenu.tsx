@@ -1,6 +1,6 @@
-import { Badge, Skeleton } from '@rocket.chat/fuselage';
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { usePermission, useRouter } from '@rocket.chat/ui-contexts';
+import { Badge, Skeleton } from '@riqtit/fuselage';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { usePermission, useRouter } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import { useAppRequestStats } from '../../../views/marketplace/hooks/useAppRequestStats';

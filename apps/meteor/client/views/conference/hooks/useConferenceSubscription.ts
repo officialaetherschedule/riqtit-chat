@@ -1,5 +1,5 @@
-import type { ISubscription } from '@rocket.chat/core-typings';
-import { useStream, useUserId } from '@rocket.chat/ui-contexts';
+import type { ISubscription } from '@riqtit/core-typings';
+import { useStream, useUserId } from '@riqtit/ui-contexts';
 import { useEffect } from 'react';
 
 import { useRoomSubscriptionQuery } from './useRoomSubscriptionQuery';

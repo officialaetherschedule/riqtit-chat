@@ -1,4 +1,4 @@
-import { ModalContext } from '@rocket.chat/ui-contexts';
+import { ModalContext } from '@riqtit/ui-contexts';
 import { render } from '@testing-library/react';
 import type { ContextType, ReactNode } from 'react';
 

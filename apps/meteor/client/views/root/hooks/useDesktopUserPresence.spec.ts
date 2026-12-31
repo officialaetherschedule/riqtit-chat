@@ -1,9 +1,9 @@
-import { UserStatus } from '@rocket.chat/core-typings';
-import type { IUser } from '@rocket.chat/core-typings';
-import type { IRocketChatDesktop } from '@rocket.chat/desktop-api';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { clientCallbacks } from '@rocket.chat/ui-client';
-import { AuthenticationContext, UserContext } from '@rocket.chat/ui-contexts';
+import { UserStatus } from '@riqtit/core-typings';
+import type { IUser } from '@riqtit/core-typings';
+import type { IRiqtitDesktop } from '@riqtit/desktop-api';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { clientCallbacks } from '@riqtit/ui-client';
+import { AuthenticationContext, UserContext } from '@riqtit/ui-contexts';
 import { QueryClient } from '@tanstack/react-query';
 import { act, renderHook, waitFor } from '@testing-library/react';
 import { createElement, useContext } from 'react';
@@ -28,11 +28,11 @@ beforeEach(() => {
 	runCallbacks.mockClear();
 	setUserPresenceState.mockClear();
 	setUserStatusChangeHandler.mockClear();
-	window.RocketChatDesktop = { setUserPresenceState, setUserStatusChangeHandler } as unknown as IRocketChatDesktop;
+	window.RiqtitDesktop = { setUserPresenceState, setUserStatusChangeHandler } as unknown as IRiqtitDesktop;
 });
 
 afterAll(() => {
-	delete window.RocketChatDesktop;
+	delete window.RiqtitDesktop;
 });
 
 const lastPresence = () => setUserPresenceState.mock.lastCall?.[0];
@@ -156,7 +156,7 @@ describe('useDesktopUserPresence', () => {
 
 	it('leaves a desktop app without the presence contract untouched', () => {
 		const olderDesktopSetUserPresence = jest.fn();
-		window.RocketChatDesktop = { setUserPresence: olderDesktopSetUserPresence } as unknown as IRocketChatDesktop;
+		window.RiqtitDesktop = { setUserPresence: olderDesktopSetUserPresence } as unknown as IRiqtitDesktop;
 
 		renderHook(() => useDesktopUserPresence(), { wrapper: mockAppRoot().withUser(user).build() });
 
@@ -168,9 +168,9 @@ describe('useDesktopUserPresence', () => {
 		['a desktop app without the presence contract', { setUserPresence: jest.fn() }],
 	])('does not load the custom statuses in %s', async (_name, bridge) => {
 		if (bridge) {
-			window.RocketChatDesktop = bridge as unknown as IRocketChatDesktop;
+			window.RiqtitDesktop = bridge as unknown as IRiqtitDesktop;
 		} else {
-			delete window.RocketChatDesktop;
+			delete window.RiqtitDesktop;
 		}
 		const listStatuses = jest.fn(customStatuses);
 
@@ -183,7 +183,7 @@ describe('useDesktopUserPresence', () => {
 	});
 
 	it('runs in a browser without the desktop bridge', () => {
-		delete window.RocketChatDesktop;
+		delete window.RiqtitDesktop;
 
 		let session: ReturnType<typeof renderWithUserRecord> | undefined;
 		expect(() => {
@@ -197,13 +197,13 @@ describe('useDesktopUserPresence', () => {
 		(member) => {
 			const desktopError = new Error('desktop bridge failure');
 			const warn = jest.spyOn(console, 'warn').mockImplementation(() => undefined);
-			window.RocketChatDesktop = {
+			window.RiqtitDesktop = {
 				setUserPresenceState,
 				setUserStatusChangeHandler,
 				[member]: jest.fn(() => {
 					throw desktopError;
 				}),
-			} as unknown as IRocketChatDesktop;
+			} as unknown as IRiqtitDesktop;
 
 			try {
 				expect(() => renderHook(() => useDesktopUserPresence(), { wrapper: mockAppRoot().withUser(user).build() })).not.toThrow();

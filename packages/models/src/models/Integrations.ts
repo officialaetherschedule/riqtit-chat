@@ -1,17 +1,17 @@
-import type { IIntegration, IUser, RocketChatRecordDeleted } from '@rocket.chat/core-typings';
+import type { IIntegration, IUser, RiqtitRecordDeleted } from '@riqtit/core-typings';
 import type {
 	IBaseModel,
 	IIntegrationsModel,
 	IntegrationsStatistics,
 	DocumentWithProjection,
 	FindOptionsWithProjection,
-} from '@rocket.chat/model-typings';
+} from '@riqtit/model-typings';
 import type { AggregateOptions, Collection, Db, FindCursor, IndexDescription, Document } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';
 
 export class IntegrationsRaw extends BaseRaw<IIntegration> implements IIntegrationsModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<IIntegration>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<IIntegration>>) {
 		super(db, 'integrations', trash);
 	}
 

@@ -1,6 +1,6 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { App, IMessage, IRoom } from '@rocket.chat/core-typings';
+import type { App, IMessage, IRoom } from '@riqtit/core-typings';
 import { expect } from 'chai';
 
 import { getCredentials, request, credentials } from '../../data/api-data';
@@ -103,7 +103,7 @@ import { IS_EE } from '../../e2e/config/constants';
 				dmRoom = (
 					await createRoom({
 						type: 'd',
-						username: 'rocket.cat',
+						username: 'riqtit.bot',
 					})
 				).body.room;
 			});

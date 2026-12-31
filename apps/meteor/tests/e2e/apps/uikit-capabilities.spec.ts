@@ -47,7 +47,7 @@ test.describe.serial('Apps > UIKit capabilities', () => {
 
 		await test.step('rich_text renders its styles, list, quote and code', async () => {
 			await expect(message.getByText('Release', { exact: true })).toBeVisible();
-			await expect(message.getByRole('link', { name: 'release notes' })).toHaveAttribute('href', /docs\.rocket\.chat/);
+			await expect(message.getByRole('link', { name: 'release notes' })).toHaveAttribute('href', /docs\.riqtit\.chat/);
 			await expect(message.getByText('Faster search')).toBeVisible();
 			await expect(message.getByText('Ship it.')).toBeVisible();
 		});
@@ -72,7 +72,7 @@ test.describe.serial('Apps > UIKit capabilities', () => {
 		await expect(modal.getByText('New release — step 1 of 2')).toBeVisible();
 
 		await test.step('external selects list the options the app suggests for the query', async () => {
-			await pickSuggestion(page, modal.getByPlaceholder('Search projects'), 'rock', 'Rocket.Chat');
+			await pickSuggestion(page, modal.getByPlaceholder('Search projects'), 'rock', 'Riqtit');
 			await pickSuggestion(page, modal.getByPlaceholder('Search people'), 'ada', 'Ada Lovelace');
 		});
 
@@ -97,7 +97,7 @@ test.describe.serial('Apps > UIKit capabilities', () => {
 			expect(JSON.parse(metadata?.args[1] ?? '{}')).toMatchObject({ seed });
 
 			const state = JSON.parse(submitLog?.entries.find((entry) => entry.args[0] === 'view_submit_state')?.args[1] ?? '{}');
-			expect(state).toMatchObject({ project: { project: 'rocketchat' }, reviewers: { reviewers: ['ada'] } });
+			expect(state).toMatchObject({ project: { project: 'riqtit' }, reviewers: { reviewers: ['ada'] } });
 			expect(state.notes.notes).toMatchObject({ type: 'rich_text' });
 		});
 
@@ -107,7 +107,7 @@ test.describe.serial('Apps > UIKit capabilities', () => {
 			await interactionResponse;
 
 			await expect(page.getByRole('dialog', { name: 'New release' })).toHaveCount(0);
-			await expect(poHomeChannel.content.lastUserMessage.getByText('Release of rocketchat')).toBeVisible();
+			await expect(poHomeChannel.content.lastUserMessage.getByText('Release of riqtit')).toBeVisible();
 		});
 	});
 
@@ -118,7 +118,7 @@ test.describe.serial('Apps > UIKit capabilities', () => {
 		await expect(message.getByText('The agent is working on your request.')).toBeVisible();
 		await expect(message.getByText('Fix the login bug')).toBeVisible();
 		await expect(message.getByText('In progress')).toHaveCount(1);
-		await expect(message.getByRole('link', { name: 'Rocket.Chat docs' })).toBeVisible();
+		await expect(message.getByRole('link', { name: 'Riqtit docs' })).toBeVisible();
 
 		await message.getByRole('button', { name: 'Next step' }).click();
 
@@ -130,7 +130,7 @@ test.describe.serial('Apps > UIKit capabilities', () => {
 		await poHomeChannel.content.dispatchSlashCommand('/uikit-capabilities-test cards');
 
 		const message = poHomeChannel.content.lastUserMessage;
-		await expect(message.getByText('Rocket Cat')).toBeVisible();
+		await expect(message.getByText('Riqtit Bot')).toBeVisible();
 		await expect(message.getByRole('group', { name: 'Carousel' })).toBeVisible();
 		await expect(message.getByRole('group', { name: '4 of 4' })).toBeAttached();
 		await expect(message.getByRole('button', { name: 'Open' })).toHaveCount(5);

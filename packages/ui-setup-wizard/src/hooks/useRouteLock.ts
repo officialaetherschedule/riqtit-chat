@@ -1,5 +1,5 @@
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
-import { useUserId, useUser, useSetting, useRole, useRouter } from '@rocket.chat/ui-contexts';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
+import { useUserId, useUser, useSetting, useRole, useRouter } from '@riqtit/ui-contexts';
 import { useEffect, useState } from 'react';
 
 export const useRouteLock = (): boolean => {

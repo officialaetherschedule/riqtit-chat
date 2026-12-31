@@ -1,4 +1,4 @@
-import type * as uikit from '@rocket.chat/ui-kit';
+import type * as uikit from '@riqtit/ui-kit';
 
 import Block from '../Block';
 import { cx } from './helpers';

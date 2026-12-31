@@ -1,6 +1,6 @@
-import type { ISubscription } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useEndpoint, useRouter, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import type { ISubscription } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useEndpoint, useRouter, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useQueryClient } from '@tanstack/react-query';
 
 import { useMarkAsUnreadMutation } from '../../components/message/hooks/useMarkAsUnreadMutation';

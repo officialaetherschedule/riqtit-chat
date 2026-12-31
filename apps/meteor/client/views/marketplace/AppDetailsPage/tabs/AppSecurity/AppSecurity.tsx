@@ -1,6 +1,6 @@
-import type { AppPermission } from '@rocket.chat/core-typings';
-import { Stack, Text } from '@rocket.chat/fuselage';
-import { ExternalLink } from '@rocket.chat/ui-client';
+import type { AppPermission } from '@riqtit/core-typings';
+import { Stack, Text } from '@riqtit/fuselage';
+import { ExternalLink } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import AppSecurityLabel from './AppSecurityLabel';

@@ -1,5 +1,5 @@
-import type { IRoom, IUser, IUpload } from '@rocket.chat/core-typings';
-import { useSetting, usePermission } from '@rocket.chat/ui-contexts';
+import type { IRoom, IUser, IUpload } from '@riqtit/core-typings';
+import { useSetting, usePermission } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 
 import { getDifference, MINUTES } from '../lib/getDifference';

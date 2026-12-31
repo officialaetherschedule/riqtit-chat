@@ -3,8 +3,8 @@ import * as fs from 'node:fs/promises';
 import * as path from 'node:path';
 import { describe, it, before, after } from 'node:test';
 
-import { AppStatus } from '@rocket.chat/apps-engine/definition/AppStatus';
-import { RoomType } from '@rocket.chat/apps-engine/definition/rooms';
+import { AppStatus } from '@riqtit/apps-engine/definition/AppStatus';
+import { RoomType } from '@riqtit/apps-engine/definition/rooms';
 
 import { kSecureFields } from '../../../src/lib/SecureFields';
 import type { AppManager } from '../../../src/server/AppManager';

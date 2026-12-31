@@ -1,7 +1,7 @@
 import { VisuallyHidden } from '@react-aria/visually-hidden';
-import { css } from '@rocket.chat/css-in-js';
-import type { SelectOption } from '@rocket.chat/fuselage';
-import { Accordion, AccordionItem, Box, Button, ButtonGroup, useStyle } from '@rocket.chat/fuselage';
+import { css } from '@riqtit/css-in-js';
+import type { SelectOption } from '@riqtit/fuselage';
+import { Accordion, AccordionItem, Box, Button, ButtonGroup, useStyle } from '@riqtit/fuselage';
 import {
 	FieldDescription,
 	Field,
@@ -12,7 +12,7 @@ import {
 	RadioButton,
 	Select,
 	ToggleSwitch,
-} from '@rocket.chat/fuselage-forms';
+} from '@riqtit/fuselage-forms';
 import {
 	ExternalLink,
 	Page,
@@ -23,8 +23,8 @@ import {
 	links,
 	useCreateFontStyleElement,
 	useThemePreview,
-} from '@rocket.chat/ui-client';
-import { useLocationHash } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useLocationHash } from '@riqtit/ui-contexts';
 import { useId, useMemo } from 'react';
 import { Controller, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

@@ -1,6 +1,6 @@
-import { isSetting, isSettingColor } from '@rocket.chat/core-typings';
-import { AccordionItem, Button, ButtonGroup, FieldGroup, Stack, Text } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
+import { isSetting, isSettingColor } from '@riqtit/core-typings';
+import { AccordionItem, Button, ButtonGroup, FieldGroup, Stack, Text } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
 import type { ReactNode } from 'react';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';

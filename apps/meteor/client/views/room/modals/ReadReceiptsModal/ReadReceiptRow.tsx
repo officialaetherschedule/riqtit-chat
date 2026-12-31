@@ -1,7 +1,7 @@
-import type { IReadReceiptWithUser } from '@rocket.chat/core-typings';
-import { Box, Text } from '@rocket.chat/fuselage';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
-import { useUserDisplayName, useFormatDateAndTime } from '@rocket.chat/ui-client';
+import type { IReadReceiptWithUser } from '@riqtit/core-typings';
+import { Box, Text } from '@riqtit/fuselage';
+import { UserAvatar } from '@riqtit/ui-avatar';
+import { useUserDisplayName, useFormatDateAndTime } from '@riqtit/ui-client';
 
 const ReadReceiptRow = ({ user, ts }: IReadReceiptWithUser) => {
 	const displayName = useUserDisplayName(user || {});

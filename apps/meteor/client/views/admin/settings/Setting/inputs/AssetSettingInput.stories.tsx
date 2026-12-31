@@ -1,4 +1,4 @@
-import { Field } from '@rocket.chat/fuselage';
+import { Field } from '@riqtit/fuselage';
 import type { Meta } from '@storybook/react';
 
 import AssetSettingInput from './AssetSettingInput';
@@ -27,7 +27,7 @@ export const WithValue = {
 	args: {
 		_id: 'setting_id',
 		label: 'Label',
-		value: { url: 'https://rocket.chat/images/logo.svg' },
+		value: { url: 'https://github.com/officialaetherschedule/riqtit-chat/images/logo.svg' },
 	},
 };
 

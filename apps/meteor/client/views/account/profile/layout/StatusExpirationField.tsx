@@ -1,6 +1,6 @@
-import type { SelectOption } from '@rocket.chat/fuselage';
-import { InputBox, Stack } from '@rocket.chat/fuselage';
-import { Field, FieldError, FieldHint, FieldLabel, FieldRow, Select } from '@rocket.chat/fuselage-forms';
+import type { SelectOption } from '@riqtit/fuselage';
+import { InputBox, Stack } from '@riqtit/fuselage';
+import { Field, FieldError, FieldHint, FieldLabel, FieldRow, Select } from '@riqtit/fuselage-forms';
 import type { ChangeEvent } from 'react';
 import { Controller, useFormContext } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

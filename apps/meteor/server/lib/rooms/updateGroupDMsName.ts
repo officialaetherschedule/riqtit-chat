@@ -1,6 +1,6 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { isNotUndefined } from '@rocket.chat/core-typings';
-import { Rooms, Subscriptions, Users } from '@rocket.chat/models';
+import type { IUser } from '@riqtit/core-typings';
+import { isNotUndefined } from '@riqtit/core-typings';
+import { Rooms, Subscriptions, Users } from '@riqtit/models';
 import type { ClientSession } from 'mongodb';
 
 import { notifyOnSubscriptionChangedByRoomId } from '../notifyListener';

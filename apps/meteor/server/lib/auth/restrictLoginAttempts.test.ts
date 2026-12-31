@@ -1,6 +1,6 @@
 import { before, beforeEach, describe, it } from 'node:test';
 
-import { mockModel } from '@rocket.chat/models/testing';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import p from 'proxyquire';
 import sinon from 'sinon';
@@ -29,7 +29,7 @@ const { isValidLoginAttemptByIp, isValidAttemptByUser } = p.noCallThru().load('.
 });
 
 const lastFailedAt = new Date('2026-11-04T10:00:00.000Z');
-const rocketCat = { _id: 'rocket.cat', username: 'rocket.cat' };
+const riqtitBot = { _id: 'riqtit.bot', username: 'riqtit.bot' };
 const alertRoom = { _id: 'security-room', name: 'security' };
 
 const loginAs = (username?: string) => ({ methodArguments: [{ user: username ? { username } : undefined }] }) as ILoginAttempt;
@@ -60,7 +60,7 @@ describe('restrictLoginAttempts', () => {
 		ServerEvents.findLastSuccessfulAttemptByUsername.resolves(null);
 		ServerEvents.countFailedAttemptsByUsernameSince.resolves(5);
 		Rooms.findOneByNameOrFname.resolves(alertRoom);
-		Users.findOneById.resolves(rocketCat);
+		Users.findOneById.resolves(riqtitBot);
 	});
 
 	describe('by IP', () => {
@@ -78,7 +78,7 @@ describe('restrictLoginAttempts', () => {
 			expect(await isValidLoginAttemptByIp('203.0.113.7')).to.be.true;
 		});
 
-		it('should alert the configured channel as rocket.cat when it blocks an address', async () => {
+		it('should alert the configured channel as riqtit.bot when it blocks an address', async () => {
 			settingValues.set('Block_Multiple_Failed_Logins_Notify_Failed', true);
 			settingValues.set('Block_Multiple_Failed_Logins_Notify_Failed_Channel', 'security');
 
@@ -87,7 +87,7 @@ describe('restrictLoginAttempts', () => {
 			expect(Rooms.findOneByNameOrFname.calledOnceWith('security')).to.be.true;
 			expect(sendMessage.calledOnce).to.be.true;
 			const [sender, message, room] = sendMessage.firstCall.args;
-			expect(sender).to.equal(rocketCat);
+			expect(sender).to.equal(riqtitBot);
 			expect(room).to.equal(alertRoom);
 			expect(message.attachments[0].fields[0].value).to.equal(
 				`User or IP: 203.0.113.7\nBlocked until: ${new Date('2026-11-04T10:10:00.000Z')}\nFailed Attempts: 5`,

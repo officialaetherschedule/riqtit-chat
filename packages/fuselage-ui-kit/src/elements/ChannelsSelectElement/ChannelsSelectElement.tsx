@@ -1,7 +1,7 @@
-import { AutoComplete, Box, Chip, Option } from '@rocket.chat/fuselage';
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
-import { ITEM_MEDIA_SIZE, RoomAvatar } from '@rocket.chat/ui-avatar';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { AutoComplete, Box, Chip, Option } from '@riqtit/fuselage';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
+import { ITEM_MEDIA_SIZE, RoomAvatar } from '@riqtit/ui-avatar';
+import type * as UiKit from '@riqtit/ui-kit';
 import { memo, useCallback, useState } from 'react';
 
 import { useChannelsData } from './hooks/useChannelsData';

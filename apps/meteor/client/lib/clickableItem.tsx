@@ -1,6 +1,6 @@
-import { css } from '@rocket.chat/css-in-js';
-import type { Box } from '@rocket.chat/fuselage';
-import { Palette } from '@rocket.chat/fuselage';
+import { css } from '@riqtit/css-in-js';
+import type { Box } from '@riqtit/fuselage';
+import { Palette } from '@riqtit/fuselage';
 import type { ComponentPropsWithoutRef, ComponentType, KeyboardEvent } from 'react';
 
 const activateWithKeyboard = (event: KeyboardEvent<HTMLElement>) => {

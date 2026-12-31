@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { Settings } from '@rocket.chat/models';
-import { capitalize } from '@rocket.chat/tools';
+import { ClientSafeError } from '@riqtit/core-services';
+import { Settings } from '@riqtit/models';
+import { capitalize } from '@riqtit/tools';
 
 import { notifyOnSettingChangedById } from '../../lib/notifyListener';
 

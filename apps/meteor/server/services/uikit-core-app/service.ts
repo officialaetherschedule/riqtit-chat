@@ -1,11 +1,11 @@
-import { ServiceClassInternal } from '@rocket.chat/core-services';
+import { ServiceClassInternal } from '@riqtit/core-services';
 import type {
 	IUiKitCoreApp,
 	IUiKitCoreAppService,
 	UiKitCoreAppBlockActionPayload,
 	UiKitCoreAppViewClosedPayload,
 	UiKitCoreAppViewSubmitPayload,
-} from '@rocket.chat/core-services';
+} from '@riqtit/core-services';
 
 const registeredApps = new Map<string, IUiKitCoreApp>();
 

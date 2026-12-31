@@ -1,9 +1,9 @@
-import type { AppsVideoConference } from '@rocket.chat/apps';
-import type { VideoConference } from '@rocket.chat/core-typings';
+import type { AppsVideoConference } from '@riqtit/apps';
+import type { VideoConference } from '@riqtit/core-typings';
 import * as z from 'zod';
 
 /**
- * Rocket.Chat `VideoConference` <-> Apps-Engine `AppsVideoConference`.
+ * Riqtit `VideoConference` <-> Apps-Engine `AppsVideoConference`.
  *
  * Both directions are a shallow pass-through clone, matching the legacy converter. Endpoints are
  * typed with `z.custom` so no runtime validation is added yet.

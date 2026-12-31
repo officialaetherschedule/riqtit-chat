@@ -1,6 +1,6 @@
-import type { AppliedFilter } from '@rocket.chat/ai-search';
-import { formatAppliedFilter, getSearchFilterConfig } from '@rocket.chat/ai-search';
-import { Box, Chip, Icon } from '@rocket.chat/fuselage';
+import type { AppliedFilter } from '@riqtit/ai-search';
+import { formatAppliedFilter, getSearchFilterConfig } from '@riqtit/ai-search';
+import { Box, Chip, Icon } from '@riqtit/fuselage';
 import type { ReactElement } from 'react';
 import { useTranslation } from 'react-i18next';
 

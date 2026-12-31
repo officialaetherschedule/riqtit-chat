@@ -1,10 +1,10 @@
 import { createHash } from 'node:crypto';
 
-import type { INPSService, NPSVotePayload, NPSCreatePayload } from '@rocket.chat/core-services';
-import { ServiceClassInternal, Banner, NPS, Settings } from '@rocket.chat/core-services';
-import type { INpsVote, INps } from '@rocket.chat/core-typings';
-import { NPSStatus, INpsVoteStatus } from '@rocket.chat/core-typings';
-import { Nps, NpsVote } from '@rocket.chat/models';
+import type { INPSService, NPSVotePayload, NPSCreatePayload } from '@riqtit/core-services';
+import { ServiceClassInternal, Banner, NPS, Settings } from '@riqtit/core-services';
+import type { INpsVote, INps } from '@riqtit/core-typings';
+import { NPSStatus, INpsVoteStatus } from '@riqtit/core-typings';
+import { Nps, NpsVote } from '@riqtit/models';
 
 import { getBannerForAdmins, notifyAdmins } from './notification';
 import { sendNpsResults } from './sendNpsResults';

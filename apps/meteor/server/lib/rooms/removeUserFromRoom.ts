@@ -1,8 +1,8 @@
-import { Apps, AppEvents } from '@rocket.chat/apps';
-import { AppsEngineException } from '@rocket.chat/apps-engine/definition/exceptions';
-import { Message, Team, Room, ClientSafeError } from '@rocket.chat/core-services';
-import type { IRoom, IUser, MessageTypesValues } from '@rocket.chat/core-typings';
-import { Subscriptions, Rooms } from '@rocket.chat/models';
+import { Apps, AppEvents } from '@riqtit/apps';
+import { AppsEngineException } from '@riqtit/apps-engine/definition/exceptions';
+import { Message, Team, Room, ClientSafeError } from '@riqtit/core-services';
+import type { IRoom, IUser, MessageTypesValues } from '@riqtit/core-typings';
+import { Subscriptions, Rooms } from '@riqtit/models';
 
 import { settings } from '../../settings';
 import { afterLeaveRoomCallback } from '../callbacks/afterLeaveRoomCallback';

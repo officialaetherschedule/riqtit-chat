@@ -1,5 +1,5 @@
-import type { IRoom, IUser, RoomType } from '@rocket.chat/core-typings';
-import { Rooms } from '@rocket.chat/models';
+import type { IRoom, IUser, RoomType } from '@riqtit/core-typings';
+import { Rooms } from '@riqtit/models';
 
 export const getRoomData = async (
 	roomId: IRoom['_id'],

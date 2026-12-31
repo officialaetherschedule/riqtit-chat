@@ -1,6 +1,6 @@
 import { describe, it } from 'node:test';
 
-import type { IVideoConferenceUser } from '@rocket.chat/core-typings';
+import type { IVideoConferenceUser } from '@riqtit/core-typings';
 import { expect } from 'chai';
 
 import {

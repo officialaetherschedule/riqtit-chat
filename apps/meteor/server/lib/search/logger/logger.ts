@@ -1,3 +1,3 @@
-import { Logger } from '@rocket.chat/logger';
+import { Logger } from '@riqtit/logger';
 
 export const SearchLogger = new Logger('Search Logger');

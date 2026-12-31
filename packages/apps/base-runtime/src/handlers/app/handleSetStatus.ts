@@ -1,5 +1,5 @@
-import type { App } from '@rocket.chat/apps-engine/definition/App';
-import { AppStatus } from '@rocket.chat/apps-engine/definition/AppStatus';
+import type { App } from '@riqtit/apps-engine/definition/App';
+import { AppStatus } from '@riqtit/apps-engine/definition/AppStatus';
 
 import { AppObjectRegistry } from '../../AppObjectRegistry';
 import type { RequestContext } from '../../lib/requestContext';

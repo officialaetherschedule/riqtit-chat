@@ -1,7 +1,7 @@
-import { isActionSettingWithEndpoint } from '@rocket.chat/core-typings';
-import type { ServerMethods } from '@rocket.chat/ddp-client';
-import type { PathPattern, Method } from '@rocket.chat/rest-typings';
-import type { TranslationKey } from '@rocket.chat/ui-contexts';
+import { isActionSettingWithEndpoint } from '@riqtit/core-typings';
+import type { ServerMethods } from '@riqtit/ddp-client';
+import type { PathPattern, Method } from '@riqtit/rest-typings';
+import type { TranslationKey } from '@riqtit/ui-contexts';
 
 import EndpointActionInput from './EndpointActionInput';
 import MethodActionInput from './MethodActionInput';

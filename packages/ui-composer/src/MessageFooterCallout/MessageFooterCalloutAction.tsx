@@ -1,4 +1,4 @@
-import { Box, Button } from '@rocket.chat/fuselage';
+import { Box, Button } from '@riqtit/fuselage';
 import type { ComponentProps } from 'react';
 import { forwardRef } from 'react';
 

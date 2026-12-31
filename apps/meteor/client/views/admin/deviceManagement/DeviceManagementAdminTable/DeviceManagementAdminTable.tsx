@@ -1,8 +1,8 @@
-import type { DeviceManagementPopulatedSession, DeviceManagementSession, Serialized } from '@rocket.chat/core-typings';
-import type { TableColumnWidth } from '@rocket.chat/fuselage';
-import { useDebouncedValue, useMediaQuery } from '@rocket.chat/fuselage-hooks';
-import { GenericTableHeaderCell, usePagination, useSort } from '@rocket.chat/ui-client';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import type { DeviceManagementPopulatedSession, DeviceManagementSession, Serialized } from '@riqtit/core-typings';
+import type { TableColumnWidth } from '@riqtit/fuselage';
+import { useDebouncedValue, useMediaQuery } from '@riqtit/fuselage-hooks';
+import { GenericTableHeaderCell, usePagination, useSort } from '@riqtit/ui-client';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useState, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';

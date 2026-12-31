@@ -1,6 +1,6 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useEmbeddedLayout } from '@rocket.chat/ui-client';
-import { useLayout, useSession } from '@rocket.chat/ui-contexts';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useEmbeddedLayout } from '@riqtit/ui-client';
+import { useLayout, useSession } from '@riqtit/ui-contexts';
 import { memo } from 'react';
 
 import SidebarTogglerButton from './SidebarTogglerButton';

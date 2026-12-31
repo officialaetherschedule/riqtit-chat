@@ -1,6 +1,6 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 
-export interface IOAuthApps extends IRocketChatRecord {
+export interface IOAuthApps extends IRiqtitRecord {
 	name: string;
 	active: boolean;
 	clientId: string;

@@ -1,12 +1,12 @@
-import type { IMessageExtender } from '@rocket.chat/apps-engine/definition/accessors/IMessageExtender';
-import type { IModifyExtender } from '@rocket.chat/apps-engine/definition/accessors/IModifyExtender';
-import type { IRoomExtender } from '@rocket.chat/apps-engine/definition/accessors/IRoomExtender';
-import type { IVideoConferenceExtender } from '@rocket.chat/apps-engine/definition/accessors/IVideoConferenceExtend';
-import type { IMessage } from '@rocket.chat/apps-engine/definition/messages/IMessage';
-import { RocketChatAssociationModel } from '@rocket.chat/apps-engine/definition/metadata/RocketChatAssociations';
-import type { IRoom } from '@rocket.chat/apps-engine/definition/rooms/IRoom';
-import type { IUser } from '@rocket.chat/apps-engine/definition/users/IUser';
-import type { VideoConference } from '@rocket.chat/apps-engine/definition/videoConferences/IVideoConference';
+import type { IMessageExtender } from '@riqtit/apps-engine/definition/accessors/IMessageExtender';
+import type { IModifyExtender } from '@riqtit/apps-engine/definition/accessors/IModifyExtender';
+import type { IRoomExtender } from '@riqtit/apps-engine/definition/accessors/IRoomExtender';
+import type { IVideoConferenceExtender } from '@riqtit/apps-engine/definition/accessors/IVideoConferenceExtend';
+import type { IMessage } from '@riqtit/apps-engine/definition/messages/IMessage';
+import { RiqtitAssociationModel } from '@riqtit/apps-engine/definition/metadata/RiqtitAssociations';
+import type { IRoom } from '@riqtit/apps-engine/definition/rooms/IRoom';
+import type { IUser } from '@riqtit/apps-engine/definition/users/IUser';
+import type { VideoConference } from '@riqtit/apps-engine/definition/videoConferences/IVideoConference';
 
 import { bridgeCall } from '../../bridges/bridgeCall';
 import type * as Messenger from '../../messenger';
@@ -48,10 +48,10 @@ export class ModifyExtender implements IModifyExtender {
 
 	public async finish(extender: IMessageExtender | IRoomExtender | IVideoConferenceExtender): Promise<void> {
 		switch (extender.kind) {
-			case RocketChatAssociationModel.MESSAGE:
+			case RiqtitAssociationModel.MESSAGE:
 				await bridgeCall(this.senderFn, 'getMessageBridge', 'doUpdate', (extender as IMessageExtender).getMessage(), 'APP_ID');
 				break;
-			case RocketChatAssociationModel.ROOM:
+			case RiqtitAssociationModel.ROOM:
 				await bridgeCall(
 					this.senderFn,
 					'getRoomBridge',
@@ -61,7 +61,7 @@ export class ModifyExtender implements IModifyExtender {
 					'APP_ID',
 				);
 				break;
-			case RocketChatAssociationModel.VIDEO_CONFERENCE:
+			case RiqtitAssociationModel.VIDEO_CONFERENCE:
 				await bridgeCall(
 					this.senderFn,
 					'getVideoConferenceBridge',

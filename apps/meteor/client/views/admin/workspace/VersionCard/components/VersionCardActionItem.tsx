@@ -1,5 +1,5 @@
-import { FramedIcon, Stack, Text } from '@rocket.chat/fuselage';
-import type { Keys } from '@rocket.chat/icons';
+import { FramedIcon, Stack, Text } from '@riqtit/fuselage';
+import type { Keys } from '@riqtit/icons';
 import type { ReactNode } from 'react';
 
 export type VersionActionItem = {

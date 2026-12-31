@@ -1,9 +1,9 @@
-import type { IRoom, IUpload } from '@rocket.chat/core-typings';
-import { Emitter } from '@rocket.chat/emitter';
-import { Text } from '@rocket.chat/fuselage';
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { GenericMenu } from '@rocket.chat/ui-client';
-import { useUserId } from '@rocket.chat/ui-contexts';
+import type { IRoom, IUpload } from '@riqtit/core-typings';
+import { Emitter } from '@riqtit/emitter';
+import { Text } from '@riqtit/fuselage';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { GenericMenu } from '@riqtit/ui-client';
+import { useUserId } from '@riqtit/ui-contexts';
 import { memo, useEffect, useId } from 'react';
 import { useTranslation } from 'react-i18next';
 

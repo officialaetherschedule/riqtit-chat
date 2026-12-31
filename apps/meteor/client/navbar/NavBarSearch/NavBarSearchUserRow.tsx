@@ -1,6 +1,6 @@
-import { SidebarItemIcon } from '@rocket.chat/fuselage';
-import type { SubscriptionWithRoom } from '@rocket.chat/ui-contexts';
-import { useSetting } from '@rocket.chat/ui-contexts';
+import { SidebarItemIcon } from '@riqtit/fuselage';
+import type { SubscriptionWithRoom } from '@riqtit/ui-contexts';
+import { useSetting } from '@riqtit/ui-contexts';
 import type { ComponentProps, ReactNode } from 'react';
 import { memo } from 'react';
 

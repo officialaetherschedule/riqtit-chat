@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { Box } from '@riqtit/fuselage';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import type { Meta, StoryFn } from '@storybook/react';
 import type { ComponentProps } from 'react';
 import { FormProvider, useForm } from 'react-hook-form';

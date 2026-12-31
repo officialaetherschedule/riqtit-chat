@@ -19,7 +19,7 @@ type IFile = {
 	uploadDate?: Date;
 };
 
-interface IRocketChatFileStore {
+interface IRiqtitFileStore {
 	remove(fileId: string): Promise<void>;
 
 	createWriteStream(fileName: string, contentType: string): void;
@@ -41,7 +41,7 @@ interface IRocketChatFileStore {
 	deleteFile(fileName: string): Promise<void>;
 }
 
-class GridFS implements IRocketChatFileStore {
+class GridFS implements IRiqtitFileStore {
 	private name: string;
 
 	private bucket: GridFSBucket;
@@ -124,7 +124,7 @@ class GridFS implements IRocketChatFileStore {
 	}
 }
 
-class FileSystem implements IRocketChatFileStore {
+class FileSystem implements IRiqtitFileStore {
 	readonly absolutePath: string;
 
 	constructor({ absolutePath = '~/uploads' } = {}) {
@@ -207,7 +207,7 @@ class FileSystem implements IRocketChatFileStore {
 	}
 }
 
-export const RocketChatFile = {
+export const RiqtitFile = {
 	bufferToStream(buffer: Buffer) {
 		return Readable.from(buffer);
 	},

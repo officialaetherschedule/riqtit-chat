@@ -1,7 +1,7 @@
-import { NavBarSection, NavBarGroup } from '@rocket.chat/fuselage';
-import { OngoingCallsDropdown, useOngoingCalls } from '@rocket.chat/ui-conference';
-import { useUser, useLayout } from '@rocket.chat/ui-contexts';
-import { useMediaCallAction } from '@rocket.chat/ui-voip';
+import { NavBarSection, NavBarGroup } from '@riqtit/fuselage';
+import { OngoingCallsDropdown, useOngoingCalls } from '@riqtit/ui-conference';
+import { useUser, useLayout } from '@riqtit/ui-contexts';
+import { useMediaCallAction } from '@riqtit/ui-voip';
 import { useTranslation } from 'react-i18next';
 
 import NavBarControlsWithData from './NavBarControlsWithData';

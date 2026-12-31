@@ -1,5 +1,5 @@
-import { SidebarBanner, SidebarBannerLink } from '@rocket.chat/fuselage';
-import { links } from '@rocket.chat/ui-client';
+import { SidebarBanner, SidebarBannerLink } from '@riqtit/fuselage';
+import { links } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import AirGappedRestrictionWarning from './AirGappedRestrictionWarning';

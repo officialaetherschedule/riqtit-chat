@@ -1,5 +1,5 @@
-import type { OptionType } from '@rocket.chat/fuselage';
-import { Options } from '@rocket.chat/fuselage';
+import type { OptionType } from '@riqtit/fuselage';
+import { Options } from '@riqtit/fuselage';
 import type { ComponentProps, Ref } from 'react';
 import { forwardRef, createContext, useContext } from 'react';
 

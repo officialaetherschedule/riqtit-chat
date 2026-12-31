@@ -1,7 +1,7 @@
-import { AccordionItem, Tag } from '@rocket.chat/fuselage';
-import { Field, FieldGroup, FieldLabel, FieldRow, FieldHint, ToggleSwitch } from '@rocket.chat/fuselage-forms';
-import { useHasLicenseModule } from '@rocket.chat/ui-client';
-import { usePermission, useSetting } from '@rocket.chat/ui-contexts';
+import { AccordionItem, Tag } from '@riqtit/fuselage';
+import { Field, FieldGroup, FieldLabel, FieldRow, FieldHint, ToggleSwitch } from '@riqtit/fuselage-forms';
+import { useHasLicenseModule } from '@riqtit/ui-client';
+import { usePermission, useSetting } from '@riqtit/ui-contexts';
 import { Controller, useFormContext } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 

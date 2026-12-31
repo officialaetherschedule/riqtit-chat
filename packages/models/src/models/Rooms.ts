@@ -7,10 +7,10 @@ import type {
 	IRoomNativeFederated,
 	ITeam,
 	IUser,
-	RocketChatRecordDeleted,
-} from '@rocket.chat/core-typings';
-import type { FindPaginated, IRoomsModel, DocumentWithProjection, FindOptionsWithProjection } from '@rocket.chat/model-typings';
-import { escapeRegExp } from '@rocket.chat/tools';
+	RiqtitRecordDeleted,
+} from '@riqtit/core-typings';
+import type { FindPaginated, IRoomsModel, DocumentWithProjection, FindOptionsWithProjection } from '@riqtit/model-typings';
+import { escapeRegExp } from '@riqtit/tools';
 import type {
 	AggregationCursor,
 	Collection,
@@ -35,7 +35,7 @@ import { readSecondaryPreferred } from '../readSecondaryPreferred';
 import type { Updater } from '../updater';
 
 export class RoomsRaw extends BaseRaw<IRoom> implements IRoomsModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<IRoom>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<IRoom>>) {
 		super(db, 'room', trash);
 	}
 
@@ -2049,9 +2049,9 @@ export class RoomsRaw extends BaseRaw<IRoom> implements IRoomsModel {
 					msgs: 0,
 					usersCount: 0,
 					u: {
-						_id: 'rocket.cat',
-						username: 'rocket.cat',
-						name: 'Rocket.Cat',
+						_id: 'riqtit.bot',
+						username: 'riqtit.bot',
+						name: 'Riqtit Bot',
 					},
 					...extraData,
 				},
@@ -2102,7 +2102,7 @@ export class RoomsRaw extends BaseRaw<IRoom> implements IRoomsModel {
 					{ $match: { encrypted: true } },
 					{
 						$lookup: {
-							from: 'rocketchat_subscription',
+							from: 'riqtit_subscription',
 							localField: '_id',
 							foreignField: 'rid',
 							as: 'subs',
@@ -2222,7 +2222,7 @@ export class RoomsRaw extends BaseRaw<IRoom> implements IRoomsModel {
 			},
 			{
 				$lookup: {
-					from: 'rocketchat_subscription',
+					from: 'riqtit_subscription',
 					let: {
 						roomId: '$_id',
 					},

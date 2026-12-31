@@ -1,5 +1,5 @@
-import type { IMessage as AppsEngineMessage } from '@rocket.chat/apps-engine/definition/messages';
-import type { IMessage } from '@rocket.chat/core-typings';
+import type { IMessage as AppsEngineMessage } from '@riqtit/apps-engine/definition/messages';
+import type { IMessage } from '@riqtit/core-typings';
 
 export async function convertMessageFiles(
 	files: IMessage['files'],

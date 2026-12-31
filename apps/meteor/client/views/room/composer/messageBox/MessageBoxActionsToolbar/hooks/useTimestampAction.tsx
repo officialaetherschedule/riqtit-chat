@@ -1,5 +1,5 @@
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { useSetModal } from '@rocket.chat/ui-contexts';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { useSetModal } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import { TimestampPickerModal } from '../../../../../../components/message/toolbar/items/actions/Timestamp/TimestampPicker/TimestampPickerModal';

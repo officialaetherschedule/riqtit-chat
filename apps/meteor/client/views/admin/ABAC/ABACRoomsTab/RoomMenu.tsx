@@ -1,4 +1,4 @@
-import { GenericMenu } from '@rocket.chat/ui-client';
+import { GenericMenu } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import { useRoomItems } from '../hooks/useRoomItems';

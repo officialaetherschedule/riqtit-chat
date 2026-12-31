@@ -1,5 +1,5 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { useConnectionStatus } from '@rocket.chat/ui-contexts';
+import type { IMessage } from '@riqtit/core-typings';
+import { useConnectionStatus } from '@riqtit/ui-contexts';
 import { renderHook, waitFor } from '@testing-library/react';
 
 import { useLoadMissedMessages } from './useLoadMissedMessages';
@@ -8,7 +8,7 @@ import { sdk } from '../../../lib/SDKClient';
 import { Messages } from '../../../stores/Messages';
 import { Subscriptions } from '../../../stores/Subscriptions';
 
-jest.mock('@rocket.chat/ui-contexts', () => ({
+jest.mock('@riqtit/ui-contexts', () => ({
 	useConnectionStatus: jest.fn(),
 }));
 

@@ -1,6 +1,6 @@
-import { isRoomFederated } from '@rocket.chat/core-typings';
-import type { IRoom, IMessage, ISubscription } from '@rocket.chat/core-typings';
-import { usePermission, useSetting, useUser } from '@rocket.chat/ui-contexts';
+import { isRoomFederated } from '@riqtit/core-typings';
+import type { IRoom, IMessage, ISubscription } from '@riqtit/core-typings';
+import { usePermission, useSetting, useUser } from '@riqtit/ui-contexts';
 import { differenceInMinutes } from 'date-fns/differenceInMinutes';
 
 import type { MessageActionConfig } from '../../../lib/MessageAction';

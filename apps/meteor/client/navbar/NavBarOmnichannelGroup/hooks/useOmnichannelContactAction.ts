@@ -1,5 +1,5 @@
-import type { Keys } from '@rocket.chat/icons';
-import { useCurrentRoutePath, useRouter } from '@rocket.chat/ui-contexts';
+import type { Keys } from '@riqtit/icons';
+import { useCurrentRoutePath, useRouter } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 export const useOmnichannelContactAction = () => {

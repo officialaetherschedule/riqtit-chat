@@ -1,6 +1,6 @@
-import type { Serialized, IRoom } from '@rocket.chat/core-typings';
-import { GenericModalSkeleton } from '@rocket.chat/ui-client';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import type { Serialized, IRoom } from '@riqtit/core-typings';
+import { GenericModalSkeleton } from '@riqtit/ui-client';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 
 import BaseRemoveUsersModal from './BaseRemoveUsersModal';

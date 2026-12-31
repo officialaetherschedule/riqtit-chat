@@ -1,5 +1,5 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { Users } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import { Users } from '@riqtit/models';
 import { Accounts } from 'meteor/accounts-base';
 
 Accounts.registerLoginHandler('login-token', async (result) => {

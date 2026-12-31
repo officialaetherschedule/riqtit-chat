@@ -1,8 +1,8 @@
-import { RING_RECIPIENTS_LIMIT } from '@rocket.chat/core-typings';
-import { Box } from '@rocket.chat/fuselage';
-import { CheckBox, Field, FieldError, FieldGroup, FieldLabel, FieldRow } from '@rocket.chat/fuselage-forms';
-import { GenericModal } from '@rocket.chat/ui-client';
-import { useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import { RING_RECIPIENTS_LIMIT } from '@riqtit/core-typings';
+import { Box } from '@riqtit/fuselage';
+import { CheckBox, Field, FieldError, FieldGroup, FieldLabel, FieldRow } from '@riqtit/fuselage-forms';
+import { GenericModal } from '@riqtit/ui-client';
+import { useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useState } from 'react';
 import { Controller, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

@@ -1,4 +1,4 @@
-import { Box, MessageGenericPreviewImage } from '@rocket.chat/fuselage';
+import { Box, MessageGenericPreviewImage } from '@riqtit/fuselage';
 
 import type { UrlPreviewMetadata } from './UrlPreviewMetadata';
 import { useOembedLayout } from '../../hooks/useOembedLayout';

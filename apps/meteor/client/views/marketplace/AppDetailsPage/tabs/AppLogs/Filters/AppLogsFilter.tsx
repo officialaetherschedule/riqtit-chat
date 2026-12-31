@@ -1,5 +1,5 @@
-import { Button, IconButton, Label, Stack } from '@rocket.chat/fuselage';
-import { useRouter, useSetModal } from '@rocket.chat/ui-contexts';
+import { Button, IconButton, Label, Stack } from '@riqtit/fuselage';
+import { useRouter, useSetModal } from '@riqtit/ui-contexts';
 import { useId } from 'react';
 import { Controller } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

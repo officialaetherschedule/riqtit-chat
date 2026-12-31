@@ -1,6 +1,6 @@
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { useRouter } from '@rocket.chat/ui-contexts';
-import { useMediaCallAction } from '@rocket.chat/ui-voip';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { useRouter } from '@riqtit/ui-contexts';
+import { useMediaCallAction } from '@riqtit/ui-voip';
 import { useCallback, type HTMLAttributes } from 'react';
 import { useTranslation } from 'react-i18next';
 

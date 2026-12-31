@@ -1,4 +1,4 @@
-import type { ICredentialToken } from '@rocket.chat/core-typings';
+import type { ICredentialToken } from '@riqtit/core-typings';
 
 import type { IBaseModel } from './IBaseModel';
 

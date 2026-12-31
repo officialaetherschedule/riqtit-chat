@@ -1,9 +1,9 @@
 {
-	"name": "@rocket.chat/ddp-client",
+	"name": "@riqtit/ddp-client",
 	"version": "3.0.0",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/RocketChat/Rocket.Chat.git",
+		"url": "git+https://github.com/officialaetherschedule/riqtit-chat.git",
 		"directory": "packages/ddp-client"
 	},
 	"license": "MIT",
@@ -22,16 +22,16 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
-		"@rocket.chat/api-client": "workspace:^",
-		"@rocket.chat/core-typings": "workspace:~",
-		"@rocket.chat/media-signaling": "workspace:^",
-		"@rocket.chat/rest-typings": "workspace:^",
-		"@rocket.chat/ui-kit": "workspace:~"
+		"@riqtit/api-client": "workspace:^",
+		"@riqtit/core-typings": "workspace:~",
+		"@riqtit/media-signaling": "workspace:^",
+		"@riqtit/rest-typings": "workspace:^",
+		"@riqtit/ui-kit": "workspace:~"
 	},
 	"devDependencies": {
-		"@rocket.chat/apps-engine": "workspace:^",
-		"@rocket.chat/jest-presets": "workspace:~",
-		"@rocket.chat/tsconfig": "workspace:*",
+		"@riqtit/apps-engine": "workspace:^",
+		"@riqtit/jest-presets": "workspace:~",
+		"@riqtit/tsconfig": "workspace:*",
 		"@types/ws": "^8.18.2",
 		"jest": "~30.5.2",
 		"jest-websocket-mock": "~2.5.0",
@@ -39,7 +39,7 @@
 		"ws": "~8.21.3"
 	},
 	"peerDependencies": {
-		"@rocket.chat/emitter": "workspace:~"
+		"@riqtit/emitter": "workspace:~"
 	},
 	"volta": {
 		"extends": "../../package.json"

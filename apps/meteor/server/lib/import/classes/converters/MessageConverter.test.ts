@@ -23,7 +23,7 @@ describe('Message Converter', () => {
 	const messageToImport = {
 		ts: Date.now(),
 		u: {
-			_id: 'rocket.cat',
+			_id: 'riqtit.bot',
 		},
 		rid: 'general',
 		msg: 'testing',
@@ -54,8 +54,8 @@ describe('Message Converter', () => {
 			expect(insertMessage.getCalls()).to.be.an('array').with.lengthOf(1);
 			expect(insertMessage.getCall(0).args).to.be.an('array').with.lengthOf(4);
 			expect(insertMessage.getCall(0).args[0]).to.be.deep.equal({
-				_id: 'rocket.cat',
-				username: 'rocket.cat',
+				_id: 'riqtit.bot',
+				username: 'riqtit.bot',
 			});
 			expect(insertMessage.getCall(0).args[1]).to.deep.include({
 				ts: messageToImport.ts,
@@ -87,7 +87,7 @@ describe('Message Converter', () => {
 		it('should have the basic info', async () => {
 			const converter = new MessageConverter({ workInMemory: true });
 
-			const converted = await converter.buildMessageObject(messageToImport, 'general', { _id: 'rocket.cat', username: 'rocket.cat' });
+			const converted = await converter.buildMessageObject(messageToImport, 'general', { _id: 'riqtit.bot', username: 'riqtit.bot' });
 
 			expect(converted)
 				.to.be.an('object')
@@ -95,8 +95,8 @@ describe('Message Converter', () => {
 					ts: messageToImport.ts,
 					msg: messageToImport.msg,
 					u: {
-						_id: 'rocket.cat',
-						username: 'rocket.cat',
+						_id: 'riqtit.bot',
+						username: 'riqtit.bot',
 					},
 				});
 		});
@@ -104,7 +104,7 @@ describe('Message Converter', () => {
 		it('should not have properties with undefined values', async () => {
 			const converter = new MessageConverter({ workInMemory: true });
 
-			const converted = await converter.buildMessageObject(messageToImport, 'general', { _id: 'rocket.cat', username: 'rocket.cat' });
+			const converted = await converter.buildMessageObject(messageToImport, 'general', { _id: 'riqtit.bot', username: 'riqtit.bot' });
 
 			Object.entries(converted).forEach(([key, value]) => {
 				expect(value, `Property "${key}" should not be undefined`).to.not.be.undefined;
@@ -121,7 +121,7 @@ describe('Message Converter', () => {
 				_hidden: true,
 			};
 
-			const converted = await converter.buildMessageObject(hiddenMessage, 'general', { _id: 'rocket.cat', username: 'rocket.cat' });
+			const converted = await converter.buildMessageObject(hiddenMessage, 'general', { _id: 'riqtit.bot', username: 'riqtit.bot' });
 
 			expect(converted).to.have.property('_hidden', true);
 		});
@@ -144,7 +144,7 @@ describe('Message Converter', () => {
 				_importFile: importFile,
 			};
 
-			const converted = await converter.buildMessageObject(fileMessage, 'general', { _id: 'rocket.cat', username: 'rocket.cat' });
+			const converted = await converter.buildMessageObject(fileMessage, 'general', { _id: 'riqtit.bot', username: 'riqtit.bot' });
 
 			expect(converted).to.have.property('_hidden', true);
 			expect(converted).to.have.property('msg', '');
@@ -157,7 +157,7 @@ describe('Message Converter', () => {
 		it('should not include _hidden field when not present or false', async () => {
 			const converter = new MessageConverter({ workInMemory: true });
 
-			const converted = await converter.buildMessageObject(messageToImport, 'general', { _id: 'rocket.cat', username: 'rocket.cat' });
+			const converted = await converter.buildMessageObject(messageToImport, 'general', { _id: 'riqtit.bot', username: 'riqtit.bot' });
 
 			expect(converted).to.not.have.property('_hidden');
 		});

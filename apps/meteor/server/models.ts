@@ -1,4 +1,4 @@
-import type { RocketChatRecordDeleted, ISubscription, ILivechatInquiryRecord, ILivechatDepartmentAgents } from '@rocket.chat/core-typings';
+import type { RiqtitRecordDeleted, ISubscription, ILivechatInquiryRecord, ILivechatDepartmentAgents } from '@riqtit/core-typings';
 import {
 	AnalyticsRaw,
 	AppsLogsModel,
@@ -80,7 +80,7 @@ import {
 	AbacAttributesRaw,
 	TwoFactorChallengesRaw,
 	SamlUsedAssertionsRaw,
-} from '@rocket.chat/models';
+} from '@riqtit/models';
 import type { Collection } from 'mongodb';
 
 import { trashCollection } from './database/trash';
@@ -120,12 +120,12 @@ registerModel('ILivechatContactsModel', new LivechatContactsRaw(db));
 registerModel('ILivechatCustomFieldModel', new LivechatCustomFieldRaw(db));
 registerModel(
 	'ILivechatDepartmentAgentsModel',
-	new LivechatDepartmentAgentsRaw(db, trashCollection as Collection<RocketChatRecordDeleted<ILivechatDepartmentAgents>>),
+	new LivechatDepartmentAgentsRaw(db, trashCollection as Collection<RiqtitRecordDeleted<ILivechatDepartmentAgents>>),
 );
 registerModel('ILivechatDepartmentModel', new LivechatDepartmentRaw(db, trashCollection));
 registerModel(
 	'ILivechatInquiryModel',
-	new LivechatInquiryRaw(db, trashCollection as Collection<RocketChatRecordDeleted<ILivechatInquiryRecord>>),
+	new LivechatInquiryRaw(db, trashCollection as Collection<RiqtitRecordDeleted<ILivechatInquiryRecord>>),
 );
 registerModel('ILivechatRoomsModel', new LivechatRoomsRaw(db, trashCollection));
 registerModel('ILivechatPriorityModel', new LivechatPriorityRaw(db));
@@ -159,7 +159,7 @@ registerModel('ISessionsModel', new SessionsRaw(db));
 registerModel('ISettingsModel', new SettingsRaw(db, trashCollection));
 registerModel('ISmarshHistoryModel', new SmarshHistoryRaw(db));
 registerModel('IStatisticsModel', new StatisticsRaw(db));
-registerModel('ISubscriptionsModel', new SubscriptionsRaw(db, trashCollection as Collection<RocketChatRecordDeleted<ISubscription>>));
+registerModel('ISubscriptionsModel', new SubscriptionsRaw(db, trashCollection as Collection<RiqtitRecordDeleted<ISubscription>>));
 registerModel('ITeamMemberModel', new TeamMemberRaw(db));
 registerModel('ITeamModel', new TeamRaw(db));
 registerModel('IUploadsModel', new UploadsRaw(db));

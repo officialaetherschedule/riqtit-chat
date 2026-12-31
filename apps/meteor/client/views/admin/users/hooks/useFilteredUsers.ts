@@ -1,7 +1,7 @@
-import type { UsersListStatusParamsGET } from '@rocket.chat/rest-typings';
-import type { useSort } from '@rocket.chat/ui-client';
-import { usePaginatedQuery, usePagination } from '@rocket.chat/ui-client';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import type { UsersListStatusParamsGET } from '@riqtit/rest-typings';
+import type { useSort } from '@riqtit/ui-client';
+import { usePaginatedQuery, usePagination } from '@riqtit/ui-client';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 
 import { usersQueryKeys } from '../../../../lib/queryKeys';

@@ -1,5 +1,5 @@
-import { Accordion, AccordionItem, Button, ButtonGroup, Callout, CardGrid, CardGridItem, Stack } from '@rocket.chat/fuselage';
-import { useDebouncedValue, useSessionStorage } from '@rocket.chat/fuselage-hooks';
+import { Accordion, AccordionItem, Button, ButtonGroup, Callout, CardGrid, CardGridItem, Stack } from '@riqtit/fuselage';
+import { useDebouncedValue, useSessionStorage } from '@riqtit/fuselage-hooks';
 import {
 	Page,
 	PageScrollableContentWithShadow,
@@ -8,8 +8,8 @@ import {
 	useInvalidateLicense,
 	useLicenseWithCloudAnnouncement,
 	useIsEnterprise,
-} from '@rocket.chat/ui-client';
-import { useSearchParameter, useRouter } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useSearchParameter, useRouter } from '@riqtit/ui-contexts';
 import { t } from 'i18next';
 import { memo, useCallback, useEffect } from 'react';
 import tinykeys from 'tinykeys';

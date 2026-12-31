@@ -1,9 +1,9 @@
-import type { IAppRoomsConverter, IAppServerOrchestrator, IAppsRoom, IAppsLivechatRoom, IAppsRoomRaw } from '@rocket.chat/apps';
-import type { IRoom } from '@rocket.chat/core-typings';
-import { Rooms } from '@rocket.chat/models';
+import type { IAppRoomsConverter, IAppServerOrchestrator, IAppsRoom, IAppsLivechatRoom, IAppsRoomRaw } from '@riqtit/apps';
+import type { IRoom } from '@riqtit/core-typings';
+import { Rooms } from '@riqtit/models';
 import * as z from 'zod';
 
-import { appRoomToRocketChat, createRoomCodec, decodeRoomRaw } from './codecs/rooms';
+import { appRoomToRiqtit, createRoomCodec, decodeRoomRaw } from './codecs/rooms';
 
 export class AppRoomsConverter implements IAppRoomsConverter {
 	private readonly codec: ReturnType<typeof createRoomCodec>;
@@ -51,7 +51,7 @@ export class AppRoomsConverter implements IAppRoomsConverter {
 		}
 
 		if (isPartial) {
-			return appRoomToRocketChat(room, true);
+			return appRoomToRiqtit(room, true);
 		}
 
 		return z.encodeAsync(this.codec, room);

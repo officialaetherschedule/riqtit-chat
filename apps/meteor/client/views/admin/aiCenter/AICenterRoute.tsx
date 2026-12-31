@@ -1,4 +1,4 @@
-import { useIsPrivilegedSettingsContext, useRouteParameter } from '@rocket.chat/ui-contexts';
+import { useIsPrivilegedSettingsContext, useRouteParameter } from '@riqtit/ui-contexts';
 import type { ReactElement } from 'react';
 
 import AICenterOverview from './AICenterOverview';

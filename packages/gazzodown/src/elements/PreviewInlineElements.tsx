@@ -1,4 +1,4 @@
-import type * as MessageParser from '@rocket.chat/message-parser';
+import type * as MessageParser from '@riqtit/message-parser';
 import { Fragment } from 'react';
 
 import BoldSpan from './BoldSpan';

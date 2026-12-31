@@ -1,6 +1,6 @@
-import type { IAuditLog } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useRoute, useRouteParameter } from '@rocket.chat/ui-contexts';
+import type { IAuditLog } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useRoute, useRouteParameter } from '@riqtit/ui-contexts';
 import type { SetStateAction } from 'react';
 import { useMemo } from 'react';
 

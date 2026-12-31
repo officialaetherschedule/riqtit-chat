@@ -1,7 +1,7 @@
-import { isRoomFederated } from '@rocket.chat/core-typings';
-import { useStableCallback, useStableArray } from '@rocket.chat/fuselage-hooks';
-import { usePermission, useSetting, useUser } from '@rocket.chat/ui-contexts';
-import type { RoomToolboxActionConfig } from '@rocket.chat/ui-contexts';
+import { isRoomFederated } from '@riqtit/core-typings';
+import { useStableCallback, useStableArray } from '@riqtit/fuselage-hooks';
+import { usePermission, useSetting, useUser } from '@riqtit/ui-contexts';
+import type { RoomToolboxActionConfig } from '@riqtit/ui-contexts';
 import {
 	useVideoConfDispatchOutgoing,
 	useVideoConfIsCalling,
@@ -9,7 +9,7 @@ import {
 	useVideoConfLoadCapabilities,
 	useVideoConfStartCall,
 	useVideoConfWindowEnabled,
-} from '@rocket.chat/ui-video-conf';
+} from '@riqtit/ui-video-conf';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

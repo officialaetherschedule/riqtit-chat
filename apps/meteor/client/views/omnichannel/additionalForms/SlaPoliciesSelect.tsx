@@ -1,7 +1,7 @@
-import type { IOmnichannelServiceLevelAgreements, Serialized } from '@rocket.chat/core-typings';
-import type { SelectOption } from '@rocket.chat/fuselage';
-import { Field, FieldLabel, FieldRow, Select } from '@rocket.chat/fuselage';
-import { useHasLicenseModule } from '@rocket.chat/ui-client';
+import type { IOmnichannelServiceLevelAgreements, Serialized } from '@riqtit/core-typings';
+import type { SelectOption } from '@riqtit/fuselage';
+import { Field, FieldLabel, FieldRow, Select } from '@riqtit/fuselage';
+import { useHasLicenseModule } from '@riqtit/ui-client';
 import { useId, useMemo } from 'react';
 
 export type SlaPoliciesSelectProps = {

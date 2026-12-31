@@ -1,4 +1,4 @@
-import { useMethod, useUserId } from '@rocket.chat/ui-contexts';
+import { useMethod, useUserId } from '@riqtit/ui-contexts';
 import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 
@@ -18,7 +18,7 @@ export const useMessageSearchQuery = ({
 
 	const { t } = useTranslation();
 
-	const searchMessages = useMethod('rocketchatSearch.search');
+	const searchMessages = useMethod('riqtitSearch.search');
 	return useQuery({
 		queryKey: ['rooms', room._id, 'message-search', { uid, rid: room._id, searchText, limit, globalSearch }] as const,
 

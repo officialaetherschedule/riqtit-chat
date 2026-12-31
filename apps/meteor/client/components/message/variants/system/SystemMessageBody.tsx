@@ -1,6 +1,6 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { MessageSystemBody } from '@rocket.chat/fuselage';
-import { MessageTypes } from '@rocket.chat/message-types';
+import type { IMessage } from '@riqtit/core-typings';
+import { MessageSystemBody } from '@riqtit/fuselage';
+import { MessageTypes } from '@riqtit/message-types';
 import { useTranslation } from 'react-i18next';
 
 type SystemMessageBodyProps = {

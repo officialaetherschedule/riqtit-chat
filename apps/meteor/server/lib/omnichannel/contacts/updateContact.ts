@@ -1,5 +1,5 @@
-import type { ILivechatContact, ILivechatContactChannel } from '@rocket.chat/core-typings';
-import { LivechatContacts, LivechatInquiry, LivechatRooms, Settings, Subscriptions } from '@rocket.chat/models';
+import type { ILivechatContact, ILivechatContactChannel } from '@riqtit/core-typings';
+import { LivechatContacts, LivechatInquiry, LivechatRooms, Settings, Subscriptions } from '@riqtit/models';
 
 import { getAllowedCustomFields } from './getAllowedCustomFields';
 import { patchContact } from './patchContact';

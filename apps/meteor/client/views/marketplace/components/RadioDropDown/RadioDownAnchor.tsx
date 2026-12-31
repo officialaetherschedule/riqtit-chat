@@ -1,5 +1,5 @@
-import type { Button } from '@rocket.chat/fuselage';
-import { Box, Icon } from '@rocket.chat/fuselage';
+import type { Button } from '@riqtit/fuselage';
+import { Box, Icon } from '@riqtit/fuselage';
 import type { ComponentProps, MouseEvent } from 'react';
 import { forwardRef } from 'react';
 

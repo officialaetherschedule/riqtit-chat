@@ -1,5 +1,5 @@
-import { Table, TableBody, TableCell, TableHead, TableRow } from '@rocket.chat/fuselage';
-import type * as MessageParser from '@rocket.chat/message-parser';
+import { Table, TableBody, TableCell, TableHead, TableRow } from '@riqtit/fuselage';
+import type * as MessageParser from '@riqtit/message-parser';
 
 import InlineElements from '../elements/InlineElements';
 

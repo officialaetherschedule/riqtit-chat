@@ -18,9 +18,9 @@ export default {
 			['en', 'English'],
 			['pt', 'Português'],
 		],
-		domain: 'rocket.chat',
-		validateUrl: async (url) => (url === 'rocket' ? 'invalid url' : true),
-		validateEmail: async (email) => (email === 'rocket@rocket.chat' ? 'invalid email' : true),
+		domain: 'riqtit',
+		validateUrl: async (url) => (url === 'riqtit' ? 'invalid url' : true),
+		validateEmail: async (email) => (email === 'riqtit@riqtit.chat' ? 'invalid email' : true),
 	},
 } satisfies Meta<typeof CreateCloudWorkspacePage>;
 

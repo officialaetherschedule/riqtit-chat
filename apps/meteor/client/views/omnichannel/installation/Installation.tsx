@@ -1,7 +1,7 @@
-import { Box, CodeSnippet } from '@rocket.chat/fuselage';
-import { useClipboard } from '@rocket.chat/fuselage-hooks';
-import { Page, PageHeader, PageScrollableContentWithShadow } from '@rocket.chat/ui-client';
-import { useAbsoluteUrl, useSetting } from '@rocket.chat/ui-contexts';
+import { Box, CodeSnippet } from '@riqtit/fuselage';
+import { useClipboard } from '@riqtit/fuselage-hooks';
+import { Page, PageHeader, PageScrollableContentWithShadow } from '@riqtit/ui-client';
+import { useAbsoluteUrl, useSetting } from '@riqtit/ui-contexts';
 import { Trans, useTranslation } from 'react-i18next';
 
 const Installation = () => {
@@ -11,9 +11,9 @@ const Installation = () => {
 	const installString = `<!-- Start of Riqtit Livechat Script -->
 	<script type="text/javascript">
 	(function(w, d, s, u) {
-		w.RocketChat = function(c) { w.RocketChat._.push(c) }; w.RocketChat._ = []; w.RocketChat.url = u;
+		w.Riqtit = function(c) { w.Riqtit._.push(c) }; w.Riqtit._ = []; w.Riqtit.url = u;
 		var h = d.getElementsByTagName(s)[0], j = d.createElement(s);
-		j.async = true; j.src = '${siteUrl}/livechat/rocketchat-livechat.min.js?_=201903270000';
+		j.async = true; j.src = '${siteUrl}/livechat/riqtit-livechat.min.js?_=201903270000';
 		h.parentNode.insertBefore(j, h);
 	})(window, document, 'script', '${siteUrl}/livechat');
 	</script>`;
@@ -27,7 +27,7 @@ const Installation = () => {
 				<Box maxWidth='x600' alignSelf='center'>
 					<p>
 						<Trans
-							i18nKey='To_install_RocketChat_Livechat_in_your_website_copy_paste_this_code_above_the_last_body_tag_on_your_site'
+							i18nKey='To_install_Riqtit_Livechat_in_your_website_copy_paste_this_code_above_the_last_body_tag_on_your_site'
 							values={{ bodyTag: '</body>' }}
 							components={{ bold: <Box is='span' fontWeight='bold' /> }}
 						/>

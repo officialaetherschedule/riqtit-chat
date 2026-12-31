@@ -1,6 +1,6 @@
-import { api } from '@rocket.chat/core-services';
+import { api } from '@riqtit/core-services';
 import type {
-	IRocketChatRecord,
+	IRiqtitRecord,
 	IRoom,
 	ILoginServiceConfiguration,
 	ISetting,
@@ -21,7 +21,7 @@ import type {
 	SettingValue,
 	MessageTypesValues,
 	ILivechatContact,
-} from '@rocket.chat/core-typings';
+} from '@riqtit/core-typings';
 import {
 	Rooms,
 	LivechatRooms,
@@ -36,7 +36,7 @@ import {
 	LivechatDepartmentAgents,
 	Users,
 	Messages,
-} from '@rocket.chat/models';
+} from '@riqtit/models';
 import mem from 'mem';
 
 import { keepPublicAuthorFields } from './messages/keepPublicAuthorFields';
@@ -53,7 +53,7 @@ export const notifyOnLivechatPriorityChanged = async (
 	void api.broadcast('watch.priorities', { clientAction, id: _id, diff: { ...rest } });
 };
 
-export const notifyOnRoomChanged = async <T extends IRocketChatRecord>(
+export const notifyOnRoomChanged = async <T extends IRiqtitRecord>(
 	data: T | T[],
 	clientAction: ClientAction = 'updated',
 ): Promise<void> => {
@@ -63,7 +63,7 @@ export const notifyOnRoomChanged = async <T extends IRocketChatRecord>(
 	}
 };
 
-export const notifyOnRoomChangedById = async <T extends IRocketChatRecord>(
+export const notifyOnRoomChangedById = async <T extends IRiqtitRecord>(
 	ids: T['_id'] | T['_id'][],
 	clientAction: ClientAction = 'updated',
 ): Promise<void> => {

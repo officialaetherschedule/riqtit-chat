@@ -1,6 +1,6 @@
-import type { OptionType } from '@rocket.chat/fuselage';
-import { IconButton, PositionAnimated, Options, useCursor } from '@rocket.chat/fuselage';
-import * as UiKit from '@rocket.chat/ui-kit';
+import type { OptionType } from '@riqtit/fuselage';
+import { IconButton, PositionAnimated, Options, useCursor } from '@riqtit/fuselage';
+import * as UiKit from '@riqtit/ui-kit';
 import { useRef, useCallback, useMemo } from 'react';
 
 import { useStringFromTextObject } from '../hooks/useStringFromTextObject';

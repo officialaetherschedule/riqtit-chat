@@ -1,13 +1,13 @@
-import { imperativeModal } from '@rocket.chat/ui-client';
-import type { RouterContext } from '@rocket.chat/ui-contexts';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { imperativeModal } from '@riqtit/ui-client';
+import type { RouterContext } from '@riqtit/ui-contexts';
+import type * as UiKit from '@riqtit/ui-kit';
 import type { ContextType } from 'react';
 
 import { ActionManager } from './ActionManager';
 import { sdk } from './SDKClient';
 import { dispatchToastMessage } from './toast';
 
-jest.mock('@rocket.chat/ui-client', () => ({ imperativeModal: { push: jest.fn() } }));
+jest.mock('@riqtit/ui-client', () => ({ imperativeModal: { push: jest.fn() } }));
 jest.mock('./SDKClient', () => ({ sdk: { rest: { post: jest.fn() } } }));
 jest.mock('./banners', () => ({ open: jest.fn(), closeById: jest.fn() }));
 jest.mock('../../lib/i18n', () => ({ t: (key: string) => key }));

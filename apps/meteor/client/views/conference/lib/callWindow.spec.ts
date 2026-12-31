@@ -1,4 +1,4 @@
-import type { IRocketChatDesktop, IVideoCallWindow } from '@rocket.chat/desktop-api';
+import type { IRiqtitDesktop, IVideoCallWindow } from '@riqtit/desktop-api';
 
 import { closeCallWindow } from './callWindow';
 
@@ -19,13 +19,13 @@ describe('closeCallWindow', () => {
 	afterEach(() => {
 		jest.useRealTimers();
 		windowClose.mockRestore();
-		delete window.RocketChatDesktop;
+		delete window.RiqtitDesktop;
 		delete window.videoCallWindow;
 	});
 
-	it('closes the desktop app 4.18+ call window through RocketChatDesktop.videoCall', () => {
+	it('closes the desktop app 4.18+ call window through RiqtitDesktop.videoCall', () => {
 		const videoCall = bridge();
-		window.RocketChatDesktop = { videoCall } as unknown as IRocketChatDesktop;
+		window.RiqtitDesktop = { videoCall } as unknown as IRiqtitDesktop;
 
 		closeCallWindow();
 		jest.runAllTimers();

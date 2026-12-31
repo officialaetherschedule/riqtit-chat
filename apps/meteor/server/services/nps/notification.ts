@@ -1,6 +1,6 @@
-import type { IBanner } from '@rocket.chat/core-typings';
-import { BannerPlatform } from '@rocket.chat/core-typings';
-import { Random } from '@rocket.chat/random';
+import type { IBanner } from '@riqtit/core-typings';
+import { BannerPlatform } from '@riqtit/core-typings';
+import { Random } from '@riqtit/random';
 import moment from 'moment';
 
 import { i18n } from '../../lib/i18n';
@@ -17,8 +17,8 @@ export const getBannerForAdmins = (expireAt: Date): Omit<IBanner, '_id'> => {
 		startAt: new Date(),
 		roles: ['admin'],
 		createdBy: {
-			_id: 'rocket.cat',
-			username: 'rocket.cat',
+			_id: 'riqtit.bot',
+			username: 'riqtit.bot',
 		},
 		_updatedAt: new Date(),
 		surface: 'banner',

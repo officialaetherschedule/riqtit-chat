@@ -1,4 +1,4 @@
-import { Skeleton, Stack, Text } from '@rocket.chat/fuselage';
+import { Skeleton, Stack, Text } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 import { useFormatDate } from '../../../../../hooks/useFormatDate';

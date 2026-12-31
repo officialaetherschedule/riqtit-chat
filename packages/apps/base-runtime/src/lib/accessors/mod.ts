@@ -1,31 +1,31 @@
-import type { IApiExtend } from '@rocket.chat/apps-engine/definition/accessors/IApiExtend';
-import type { IAppAccessors } from '@rocket.chat/apps-engine/definition/accessors/IAppAccessors';
-import type { IConfigurationExtend } from '@rocket.chat/apps-engine/definition/accessors/IConfigurationExtend';
-import type { IConfigurationModify } from '@rocket.chat/apps-engine/definition/accessors/IConfigurationModify';
-import type { IEnvironmentRead } from '@rocket.chat/apps-engine/definition/accessors/IEnvironmentRead';
-import type { IEnvironmentWrite } from '@rocket.chat/apps-engine/definition/accessors/IEnvironmentWrite';
-import type { IExternalComponentsExtend } from '@rocket.chat/apps-engine/definition/accessors/IExternalComponentsExtend';
-import type { IHttp, IHttpExtend } from '@rocket.chat/apps-engine/definition/accessors/IHttp';
-import type { IModify } from '@rocket.chat/apps-engine/definition/accessors/IModify';
-import type { INotifier } from '@rocket.chat/apps-engine/definition/accessors/INotifier';
-import type { IOutboundCommunicationProviderExtend } from '@rocket.chat/apps-engine/definition/accessors/IOutboundCommunicationProviderExtend';
-import type { IPersistence } from '@rocket.chat/apps-engine/definition/accessors/IPersistence';
-import type { IRead } from '@rocket.chat/apps-engine/definition/accessors/IRead';
-import type { ISchedulerExtend } from '@rocket.chat/apps-engine/definition/accessors/ISchedulerExtend';
-import type { ISettingsExtend } from '@rocket.chat/apps-engine/definition/accessors/ISettingsExtend';
-import type { ISlashCommandsExtend } from '@rocket.chat/apps-engine/definition/accessors/ISlashCommandsExtend';
-import type { ISlashCommandsModify } from '@rocket.chat/apps-engine/definition/accessors/ISlashCommandsModify';
-import type { IUIExtend } from '@rocket.chat/apps-engine/definition/accessors/IUIExtend';
-import type { IVideoConfProvidersExtend } from '@rocket.chat/apps-engine/definition/accessors/IVideoConfProvidersExtend';
-import type { IApi } from '@rocket.chat/apps-engine/definition/api/IApi';
-import type { IApiEndpointMetadata } from '@rocket.chat/apps-engine/definition/api/IApiEndpointMetadata';
+import type { IApiExtend } from '@riqtit/apps-engine/definition/accessors/IApiExtend';
+import type { IAppAccessors } from '@riqtit/apps-engine/definition/accessors/IAppAccessors';
+import type { IConfigurationExtend } from '@riqtit/apps-engine/definition/accessors/IConfigurationExtend';
+import type { IConfigurationModify } from '@riqtit/apps-engine/definition/accessors/IConfigurationModify';
+import type { IEnvironmentRead } from '@riqtit/apps-engine/definition/accessors/IEnvironmentRead';
+import type { IEnvironmentWrite } from '@riqtit/apps-engine/definition/accessors/IEnvironmentWrite';
+import type { IExternalComponentsExtend } from '@riqtit/apps-engine/definition/accessors/IExternalComponentsExtend';
+import type { IHttp, IHttpExtend } from '@riqtit/apps-engine/definition/accessors/IHttp';
+import type { IModify } from '@riqtit/apps-engine/definition/accessors/IModify';
+import type { INotifier } from '@riqtit/apps-engine/definition/accessors/INotifier';
+import type { IOutboundCommunicationProviderExtend } from '@riqtit/apps-engine/definition/accessors/IOutboundCommunicationProviderExtend';
+import type { IPersistence } from '@riqtit/apps-engine/definition/accessors/IPersistence';
+import type { IRead } from '@riqtit/apps-engine/definition/accessors/IRead';
+import type { ISchedulerExtend } from '@riqtit/apps-engine/definition/accessors/ISchedulerExtend';
+import type { ISettingsExtend } from '@riqtit/apps-engine/definition/accessors/ISettingsExtend';
+import type { ISlashCommandsExtend } from '@riqtit/apps-engine/definition/accessors/ISlashCommandsExtend';
+import type { ISlashCommandsModify } from '@riqtit/apps-engine/definition/accessors/ISlashCommandsModify';
+import type { IUIExtend } from '@riqtit/apps-engine/definition/accessors/IUIExtend';
+import type { IVideoConfProvidersExtend } from '@riqtit/apps-engine/definition/accessors/IVideoConfProvidersExtend';
+import type { IApi } from '@riqtit/apps-engine/definition/api/IApi';
+import type { IApiEndpointMetadata } from '@riqtit/apps-engine/definition/api/IApiEndpointMetadata';
 import type {
 	IOutboundPhoneMessageProvider,
 	IOutboundEmailMessageProvider,
-} from '@rocket.chat/apps-engine/definition/outboundCommunication/IOutboundCommsProvider';
-import type { IProcessor } from '@rocket.chat/apps-engine/definition/scheduler/IProcessor';
-import type { ISlashCommand } from '@rocket.chat/apps-engine/definition/slashcommands/ISlashCommand';
-import type { IVideoConfProvider } from '@rocket.chat/apps-engine/definition/videoConfProviders/IVideoConfProvider';
+} from '@riqtit/apps-engine/definition/outboundCommunication/IOutboundCommsProvider';
+import type { IProcessor } from '@riqtit/apps-engine/definition/scheduler/IProcessor';
+import type { ISlashCommand } from '@riqtit/apps-engine/definition/slashcommands/ISlashCommand';
+import type { IVideoConfProvider } from '@riqtit/apps-engine/definition/videoConfProviders/IVideoConfProvider';
 
 import { Persistence } from './Persistence';
 import { HttpExtend } from './extenders/HttpExtender';

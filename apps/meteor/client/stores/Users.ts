@@ -1,4 +1,4 @@
-import type { IUser } from '@rocket.chat/core-typings';
+import type { IUser } from '@riqtit/core-typings';
 
 import type { IDocumentMapStoreHooks } from '../lib/cachedStores/DocumentMapStore';
 import { createDocumentMapStore } from '../lib/cachedStores/DocumentMapStore';

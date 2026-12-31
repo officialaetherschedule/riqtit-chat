@@ -1,4 +1,4 @@
-import { Box, Tag } from '@rocket.chat/fuselage';
+import { Box, Tag } from '@riqtit/fuselage';
 
 import { useFormatDate } from '../../../../hooks/useFormatDate';
 
@@ -14,7 +14,7 @@ const ReportReason = ({ ind, uinfo, msg, ts }: ReportReasonProps) => {
 			</Box>
 			<Box>
 				<Box is='span' fontWeight='700' color='font-info' fontSize='micro'>
-					@{uinfo || 'rocket.cat'}
+					@{uinfo || 'riqtit.bot'}
 				</Box>{' '}
 				<Box is='span' fontWeight='700' color='font-annotation' fontSize='micro'>
 					{formatDate(ts)}

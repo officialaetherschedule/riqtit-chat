@@ -1,4 +1,4 @@
-import { IconButton } from '@rocket.chat/fuselage';
+import { IconButton } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 import CardSlotContainer from '../CardSlot';

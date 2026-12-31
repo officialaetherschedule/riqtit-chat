@@ -1,7 +1,7 @@
-import type { Button } from '@rocket.chat/fuselage';
-import { Box } from '@rocket.chat/fuselage';
-import { useButtonPattern, useOutsideClick, useToggle } from '@rocket.chat/fuselage-hooks';
-import type { Keys as IconNames } from '@rocket.chat/icons';
+import type { Button } from '@riqtit/fuselage';
+import { Box } from '@riqtit/fuselage';
+import { useButtonPattern, useOutsideClick, useToggle } from '@riqtit/fuselage-hooks';
+import type { Keys as IconNames } from '@riqtit/icons';
 import type { ChangeEvent, ComponentPropsWithoutRef, RefObject } from 'react';
 import { useCallback, useRef } from 'react';
 

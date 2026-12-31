@@ -1,5 +1,5 @@
-import { UIActionButtonContext } from '@rocket.chat/apps-engine/definition/ui';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { UIActionButtonContext } from '@riqtit/apps-engine/definition/ui';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { renderHook, waitFor } from '@testing-library/react';
 
 import { useUserMenu } from './useUserMenu';

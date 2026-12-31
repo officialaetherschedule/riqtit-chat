@@ -1,9 +1,9 @@
-import { AppEvents, Apps } from '@rocket.chat/apps';
-import type { IMessageService } from '@rocket.chat/core-services';
-import { Authorization, ServiceClassInternal } from '@rocket.chat/core-services';
-import { isEditedMessage } from '@rocket.chat/core-typings';
-import type { MessageUrl, IMessage, MessageTypesValues, IUser, IRoom, AtLeast } from '@rocket.chat/core-typings';
-import { Messages, Rooms } from '@rocket.chat/models';
+import { AppEvents, Apps } from '@riqtit/apps';
+import type { IMessageService } from '@riqtit/core-services';
+import { Authorization, ServiceClassInternal } from '@riqtit/core-services';
+import { isEditedMessage } from '@riqtit/core-typings';
+import type { MessageUrl, IMessage, MessageTypesValues, IUser, IRoom, AtLeast } from '@riqtit/core-typings';
+import { Messages, Rooms } from '@riqtit/models';
 
 import { OEmbed } from './hooks/AfterSaveOEmbed';
 import { BeforeSaveCannedResponse } from '../../ee-stubs/server/hooks/messages/BeforeSaveCannedResponse';
@@ -284,7 +284,7 @@ export class MessageService extends ServiceClassInternal implements IMessageServ
 	// That means, caller should not expect to receive updated message
 	// after calling
 	async afterSave({ message }: { message: IMessage }): Promise<void> {
-		await OEmbed.rocketUrlParser(message);
+		await OEmbed.riqtitUrlParser(message);
 
 		// Since this will happen after the message is sent and ack on the UI
 		// we'll notify until after these hooks are finished

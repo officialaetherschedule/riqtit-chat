@@ -9,8 +9,8 @@ const root = path.join(process.cwd(), 'assets', 'app');
 
 describe('resolvePrivateAsset', () => {
 	it('should resolve a path under the private assets root', () => {
-		expect(resolvePrivateAsset('avatars/rocketcat.png')).to.equal(path.join(root, 'avatars', 'rocketcat.png'));
-		expect(resolvePrivateAsset('moment-locales/../avatars/rocketcat.png')).to.equal(path.join(root, 'avatars', 'rocketcat.png'));
+		expect(resolvePrivateAsset('avatars/riqtit.bot.png')).to.equal(path.join(root, 'avatars', 'riqtit.bot.png'));
+		expect(resolvePrivateAsset('moment-locales/../avatars/riqtit.bot.png')).to.equal(path.join(root, 'avatars', 'riqtit.bot.png'));
 	});
 
 	it('should reject a path that leads outside the private assets root', () => {

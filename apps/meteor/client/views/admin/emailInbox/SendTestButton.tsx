@@ -1,7 +1,7 @@
-import type { IEmailInboxPayload } from '@rocket.chat/core-typings';
-import { Button } from '@rocket.chat/fuselage';
-import { GenericTableCell } from '@rocket.chat/ui-client';
-import { useToastMessageDispatch, useEndpoint } from '@rocket.chat/ui-contexts';
+import type { IEmailInboxPayload } from '@riqtit/core-typings';
+import { Button } from '@riqtit/fuselage';
+import { GenericTableCell } from '@riqtit/ui-client';
+import { useToastMessageDispatch, useEndpoint } from '@riqtit/ui-contexts';
 import type { MouseEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 

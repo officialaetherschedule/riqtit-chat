@@ -1,4 +1,4 @@
-import { Palette } from '@rocket.chat/fuselage';
+import { Palette } from '@riqtit/fuselage';
 
 import type { Period } from '../../../../components/dashboards/periods';
 

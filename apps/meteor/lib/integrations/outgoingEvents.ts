@@ -1,5 +1,5 @@
-import type { OutgoingIntegrationEvent } from '@rocket.chat/core-typings';
-import type { TranslationKey } from '@rocket.chat/ui-contexts';
+import type { OutgoingIntegrationEvent } from '@riqtit/core-typings';
+import type { TranslationKey } from '@riqtit/ui-contexts';
 
 export const outgoingEvents: Record<
 	OutgoingIntegrationEvent,

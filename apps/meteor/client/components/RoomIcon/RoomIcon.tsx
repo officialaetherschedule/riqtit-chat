@@ -1,6 +1,6 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { isOmnichannelRoom } from '@rocket.chat/core-typings';
-import { Icon } from '@rocket.chat/fuselage';
+import type { IRoom } from '@riqtit/core-typings';
+import { isOmnichannelRoom } from '@riqtit/core-typings';
+import { Icon } from '@riqtit/fuselage';
 import type { ComponentProps } from 'react';
 import { isValidElement } from 'react';
 

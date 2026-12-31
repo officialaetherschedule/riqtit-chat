@@ -1,6 +1,6 @@
-import type { IExchangeSyncLease, IUser } from '@rocket.chat/core-typings';
-import { ExchangeSyncLease } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
+import type { IExchangeSyncLease, IUser } from '@riqtit/core-typings';
+import { ExchangeSyncLease } from '@riqtit/models';
+import { Random } from '@riqtit/random';
 import { MongoServerError } from 'mongodb';
 
 import { logger } from '../logger';

@@ -1,5 +1,5 @@
-import { Box, Button, ButtonGroup } from '@rocket.chat/fuselage';
-import * as UiKit from '@rocket.chat/ui-kit';
+import { Box, Button, ButtonGroup } from '@riqtit/fuselage';
+import * as UiKit from '@riqtit/ui-kit';
 import { memo, useMemo } from 'react';
 
 import { useUiKitState } from '../hooks/useUiKitState';

@@ -9,9 +9,9 @@ import type {
 	IRole,
 	IRoom,
 	IUser,
-	RocketChatRecordDeleted,
-} from '@rocket.chat/core-typings';
-import { ILivechatAgentStatus, UserStatus } from '@rocket.chat/core-typings';
+	RiqtitRecordDeleted,
+} from '@riqtit/core-typings';
+import { ILivechatAgentStatus, UserStatus } from '@riqtit/core-typings';
 import type {
 	DefaultFields,
 	InsertionModel,
@@ -19,8 +19,8 @@ import type {
 	DocumentWithProjection,
 	FindOptionsWithProjection,
 	FindPaginated,
-} from '@rocket.chat/model-typings';
-import { escapeRegExp } from '@rocket.chat/tools';
+} from '@riqtit/model-typings';
+import { escapeRegExp } from '@riqtit/tools';
 import type {
 	Collection,
 	Db,
@@ -44,7 +44,7 @@ import { queryAvailableAgentsForSelection, queryStatusAgentOnline } from '../hel
 const usersDefaultFields = { __rooms: 0, roomRolePriorities: 0 } as const;
 
 export class UsersRaw extends BaseRaw<IUser, DefaultFields<IUser>> implements IUsersModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<IUser>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<IUser>>) {
 		super(db, 'users', trash, {
 			collectionNameResolver(name) {
 				return name;
@@ -380,7 +380,7 @@ export class UsersRaw extends BaseRaw<IUser, DefaultFields<IUser>> implements IU
 			},
 			{
 				$lookup: {
-					from: 'rocketchat_livechat_department_agents',
+					from: 'riqtit_livechat_department_agents',
 					localField: '_id',
 					foreignField: 'agentId',
 					as: 'departments',
@@ -745,7 +745,7 @@ export class UsersRaw extends BaseRaw<IUser, DefaultFields<IUser>> implements IU
 			? [
 					{
 						$lookup: {
-							from: 'rocketchat_livechat_department_agents',
+							from: 'riqtit_livechat_department_agents',
 							let: { userId: '$_id' },
 							pipeline: [
 								{
@@ -770,7 +770,7 @@ export class UsersRaw extends BaseRaw<IUser, DefaultFields<IUser>> implements IU
 			...departmentFilter,
 			{
 				$lookup: {
-					from: 'rocketchat_subscription',
+					from: 'riqtit_subscription',
 					let: { id: '$_id' },
 					pipeline: [
 						{
@@ -827,7 +827,7 @@ export class UsersRaw extends BaseRaw<IUser, DefaultFields<IUser>> implements IU
 			? [
 					{
 						$lookup: {
-							from: 'rocketchat_livechat_department_agents',
+							from: 'riqtit_livechat_department_agents',
 							let: { userId: '$_id' },
 							pipeline: [
 								{
@@ -919,7 +919,7 @@ export class UsersRaw extends BaseRaw<IUser, DefaultFields<IUser>> implements IU
 			},
 			{
 				$lookup: {
-					from: 'rocketchat_subscription',
+					from: 'riqtit_subscription',
 					localField: '_id',
 					foreignField: 'u._id',
 					as: 'subs',
@@ -1168,7 +1168,7 @@ export class UsersRaw extends BaseRaw<IUser, DefaultFields<IUser>> implements IU
 		};
 		const lookup: Document = {
 			$lookup: {
-				from: 'rocketchat_livechat_department_agents',
+				from: 'riqtit_livechat_department_agents',
 				localField: '_id',
 				foreignField: 'agentId',
 				as: 'departments',
@@ -2247,7 +2247,7 @@ export class UsersRaw extends BaseRaw<IUser, DefaultFields<IUser>> implements IU
 		);
 	}
 
-	async rocketMailUnsubscribe(_id: IUser['_id'], createdAt: string) {
+	async riqtitMailUnsubscribe(_id: IUser['_id'], createdAt: string) {
 		const query = {
 			_id,
 			createdAt: new Date(parseInt(createdAt)),
@@ -2834,14 +2834,14 @@ export class UsersRaw extends BaseRaw<IUser, DefaultFields<IUser>> implements IU
 	}
 
 	/**
-	 * @param {import('mongodb').Filter<import('@rocket.chat/core-typings').IStats>} projection
+	 * @param {import('mongodb').Filter<import('@riqtit/core-typings').IStats>} projection
 	 */
 	getOldest<T extends Document = IUser, O extends FindOptionsWithProjection<T> = FindOptionsWithProjection<T>>(
 		optionsParams?: O,
 	): Promise<DocumentWithProjection<T, O> | null> {
 		const query = {
 			_id: {
-				$ne: 'rocket.cat',
+				$ne: 'riqtit.bot',
 			},
 		};
 

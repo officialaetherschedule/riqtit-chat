@@ -1,5 +1,5 @@
-import { useConnectionStatus, useSearchParameter, useSession, useSessionDispatch, useUser, useSetting } from '@rocket.chat/ui-contexts';
-import RegistrationRoute from '@rocket.chat/ui-registration';
+import { useConnectionStatus, useSearchParameter, useSession, useSessionDispatch, useUser, useSetting } from '@riqtit/ui-contexts';
+import RegistrationRoute from '@riqtit/ui-registration';
 import type { ReactNode } from 'react';
 import { useEffect, useRef, useState } from 'react';
 

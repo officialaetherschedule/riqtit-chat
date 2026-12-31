@@ -1,4 +1,4 @@
-import type * as UiKit from '@rocket.chat/ui-kit';
+import type * as UiKit from '@riqtit/ui-kit';
 
 const richText = (text: string): UiKit.RichTextBlock => ({
 	type: 'rich_text',
@@ -14,8 +14,8 @@ export const taskCard: readonly UiKit.LayoutBlock[] = [
 		details: richText('Look for the data retention policy'),
 		output: richText('Found two pages that describe it'),
 		sources: [
-			{ type: 'url', url: 'https://docs.rocket.chat', text: 'Rocket.Chat docs' },
-			{ type: 'url', url: 'https://rocket.chat', text: 'rocket.chat' },
+			{ type: 'url', url: 'https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs', text: 'Riqtit docs' },
+			{ type: 'url', url: 'https://github.com/officialaetherschedule/riqtit-chat', text: 'riqtit' },
 		],
 	},
 ];

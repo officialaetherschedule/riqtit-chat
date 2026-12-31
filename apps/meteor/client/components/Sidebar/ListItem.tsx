@@ -1,4 +1,4 @@
-import { Option, OptionColumn, OptionContent, OptionIcon, OptionInput } from '@rocket.chat/fuselage';
+import { Option, OptionColumn, OptionContent, OptionIcon, OptionInput } from '@riqtit/fuselage';
 import type { ComponentProps, ReactNode } from 'react';
 
 type ListItemCommonProps = {

@@ -1,5 +1,5 @@
-import type { ISubscription } from '@rocket.chat/core-typings';
-import { Badge, SidebarCollapseGroup } from '@rocket.chat/fuselage';
+import type { ISubscription } from '@riqtit/core-typings';
+import { Badge, SidebarCollapseGroup } from '@riqtit/fuselage';
 import type { HTMLAttributes, KeyboardEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 

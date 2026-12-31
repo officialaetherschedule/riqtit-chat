@@ -27,7 +27,7 @@ Every package here is pre-built, and its source is in a `<details>` block below.
 source into a scratch app directory, edit it, and package it again:
 
 ```sh
-rc-apps package                      # @rocket.chat/apps-cli
+rc-apps package                      # @riqtit/apps-cli
 cp dist/<app-name>_<version>.zip <path to this folder>
 ```
 
@@ -35,10 +35,10 @@ Copy the new source back into the `<details>` block, and delete the scratch dire
 
 Three things to know:
 
-- The scratch dir **must** be inside this repo. `@rocket.chat/apps-engine` is not installed there; it resolves
+- The scratch dir **must** be inside this repo. `@riqtit/apps-engine` is not installed there; it resolves
   upward to the monorepo root `node_modules`, which is a symlink to `packages/apps-engine`. This is what lets
   a fixture typecheck against unreleased engine APIs with no install step.
-- `@rocket.chat/apps-engine/*` is left **external** in the bundle (see `external:` in
+- `@riqtit/apps-engine/*` is left **external** in the bundle (see `external:` in
   `packages/apps/src/server/runtime/base/bundler.ts`), and the Deno runtime maps it back to
   `packages/apps-engine/` (`packages/apps/deno-runtime/deno.jsonc`). So a packaged app runs against the
   *server's* engine, not a frozen copy of it — an app can call engine APIs that did not exist when it was
@@ -58,11 +58,11 @@ An app that handles the `IPreFileUpload` event. If the file name starts with `"t
 <summary>App source code</summary>
 
 ```typescript
-import { IHttp, IModify, IPersistence, IRead } from '@rocket.chat/apps-engine/definition/accessors';
-import { App } from '@rocket.chat/apps-engine/definition/App';
-import { FileUploadNotAllowedException } from '@rocket.chat/apps-engine/definition/exceptions';
-import { IPreFileUpload } from '@rocket.chat/apps-engine/definition/uploads';
-import { IFileUploadContext } from '@rocket.chat/apps-engine/definition/uploads/IFileUploadContext';
+import { IHttp, IModify, IPersistence, IRead } from '@riqtit/apps-engine/definition/accessors';
+import { App } from '@riqtit/apps-engine/definition/App';
+import { FileUploadNotAllowedException } from '@riqtit/apps-engine/definition/exceptions';
+import { IPreFileUpload } from '@riqtit/apps-engine/definition/uploads';
+import { IFileUploadContext } from '@riqtit/apps-engine/definition/uploads/IFileUploadContext';
 
 export class TestIPreFileUpload extends App implements IPreFileUpload {
 	public async executePreFileUpload(
@@ -101,10 +101,10 @@ An app that provides a public API endpoint with URL parameters. The endpoint pat
 **APIParameterTestApp.ts**
 
 ```typescript
-import { IAppAccessors, IConfigurationExtend, IEnvironmentRead, ILogger } from '@rocket.chat/apps-engine/definition/accessors';
-import { ApiSecurity, ApiVisibility } from '@rocket.chat/apps-engine/definition/api';
-import { App } from '@rocket.chat/apps-engine/definition/App';
-import { IAppInfo } from '@rocket.chat/apps-engine/definition/metadata';
+import { IAppAccessors, IConfigurationExtend, IEnvironmentRead, ILogger } from '@riqtit/apps-engine/definition/accessors';
+import { ApiSecurity, ApiVisibility } from '@riqtit/apps-engine/definition/api';
+import { App } from '@riqtit/apps-engine/definition/App';
+import { IAppInfo } from '@riqtit/apps-engine/definition/metadata';
 import { TestEndpoint } from './TestEndpoint';
 
 export class APIParameterTestApp extends App {
@@ -125,8 +125,8 @@ export class APIParameterTestApp extends App {
 **TestEndpoint.ts**
 
 ```typescript
-import { HttpStatusCode, IModify, IRead } from '@rocket.chat/apps-engine/definition/accessors';
-import { ApiEndpoint, IApiEndpointInfo, IApiRequest, IApiResponse } from '@rocket.chat/apps-engine/definition/api';
+import { HttpStatusCode, IModify, IRead } from '@riqtit/apps-engine/definition/accessors';
+import { ApiEndpoint, IApiEndpointInfo, IApiRequest, IApiResponse } from '@riqtit/apps-engine/definition/api';
 
 export class TestEndpoint extends ApiEndpoint {
 	public path = 'api/:param1/:param2/test';
@@ -185,10 +185,10 @@ import {
 	IAppAccessors,
 	IConfigurationExtend,
 	ILogger,
-} from '@rocket.chat/apps-engine/definition/accessors';
-import { App } from '@rocket.chat/apps-engine/definition/App';
-import { IAppInfo } from '@rocket.chat/apps-engine/definition/metadata';
-import { ApiSecurity, ApiVisibility } from '@rocket.chat/apps-engine/definition/api';
+} from '@riqtit/apps-engine/definition/accessors';
+import { App } from '@riqtit/apps-engine/definition/App';
+import { IAppInfo } from '@riqtit/apps-engine/definition/metadata';
+import { ApiSecurity, ApiVisibility } from '@riqtit/apps-engine/definition/api';
 import { ResolveVisitorEndpoint } from './ResolveVisitorEndpoint';
 import { UpdateExternalIdEndpoint } from './UpdateExternalIdEndpoint';
 
@@ -215,8 +215,8 @@ import {
 	IModify,
 	IPersistence,
 	IRead,
-} from '@rocket.chat/apps-engine/definition/accessors';
-import { ApiEndpoint, IApiEndpointInfo, IApiRequest, IApiResponse } from '@rocket.chat/apps-engine/definition/api';
+} from '@riqtit/apps-engine/definition/accessors';
+import { ApiEndpoint, IApiEndpointInfo, IApiRequest, IApiResponse } from '@riqtit/apps-engine/definition/api';
 
 export class ResolveVisitorEndpoint extends ApiEndpoint {
 	public override path = 'resolve-visitor';
@@ -257,8 +257,8 @@ import {
 	IModify,
 	IPersistence,
 	IRead,
-} from '@rocket.chat/apps-engine/definition/accessors';
-import { ApiEndpoint, IApiEndpointInfo, IApiRequest, IApiResponse } from '@rocket.chat/apps-engine/definition/api';
+} from '@riqtit/apps-engine/definition/accessors';
+import { ApiEndpoint, IApiEndpointInfo, IApiRequest, IApiResponse } from '@riqtit/apps-engine/definition/api';
 
 export class UpdateExternalIdEndpoint extends ApiEndpoint {
 	public override path = 'update-external-id';
@@ -370,10 +370,10 @@ import {
     IAppAccessors,
     IConfigurationExtend,
     ILogger,
-} from '@rocket.chat/apps-engine/definition/accessors';
-import { ApiSecurity, ApiVisibility } from '@rocket.chat/apps-engine/definition/api';
-import { App } from '@rocket.chat/apps-engine/definition/App';
-import { IAppInfo } from '@rocket.chat/apps-engine/definition/metadata';
+} from '@riqtit/apps-engine/definition/accessors';
+import { ApiSecurity, ApiVisibility } from '@riqtit/apps-engine/definition/api';
+import { App } from '@riqtit/apps-engine/definition/App';
+import { IAppInfo } from '@riqtit/apps-engine/definition/metadata';
 import { UpdateStatusEndpoint } from './endpoints/UpdateStatusEndpoint';
 import { UpdateStatusTextEndpoint } from './endpoints/UpdateStatusTextEndpoint';
 
@@ -397,9 +397,9 @@ export class UpdateStatusTestApp extends App {
 
 **endpoints/UpdateStatusEndpoint.ts**
 ```typescript
-import { IHttp, IModify, IPersistence, IRead } from '@rocket.chat/apps-engine/definition/accessors';
-import { ApiEndpoint, IApiEndpointInfo, IApiRequest, IApiResponse } from '@rocket.chat/apps-engine/definition/api';
-import { IUser } from '@rocket.chat/apps-engine/definition/users';
+import { IHttp, IModify, IPersistence, IRead } from '@riqtit/apps-engine/definition/accessors';
+import { ApiEndpoint, IApiEndpointInfo, IApiRequest, IApiResponse } from '@riqtit/apps-engine/definition/api';
+import { IUser } from '@riqtit/apps-engine/definition/users';
 
 export class UpdateStatusEndpoint extends ApiEndpoint {
     public path = 'update-status';
@@ -430,9 +430,9 @@ export class UpdateStatusEndpoint extends ApiEndpoint {
 
 **endpoints/UpdateStatusTextEndpoint.ts**
 ```typescript
-import { IHttp, IModify, IPersistence, IRead } from '@rocket.chat/apps-engine/definition/accessors';
-import { ApiEndpoint, IApiEndpointInfo, IApiRequest, IApiResponse } from '@rocket.chat/apps-engine/definition/api';
-import { IUser } from '@rocket.chat/apps-engine/definition/users';
+import { IHttp, IModify, IPersistence, IRead } from '@riqtit/apps-engine/definition/accessors';
+import { ApiEndpoint, IApiEndpointInfo, IApiRequest, IApiResponse } from '@riqtit/apps-engine/definition/api';
+import { IUser } from '@riqtit/apps-engine/definition/users';
 
 export class UpdateStatusTextEndpoint extends ApiEndpoint {
     public path = 'update-status-text';
@@ -534,18 +534,18 @@ import {
 	IModify,
 	IPersistence,
 	IRead,
-} from '@rocket.chat/apps-engine/definition/accessors';
-import { App } from '@rocket.chat/apps-engine/definition/App';
-import { IAppInfo } from '@rocket.chat/apps-engine/definition/metadata';
+} from '@riqtit/apps-engine/definition/accessors';
+import { App } from '@riqtit/apps-engine/definition/App';
+import { IAppInfo } from '@riqtit/apps-engine/definition/metadata';
 import {
 	IUIKitInteractionHandler,
 	IUIKitResponse,
 	UIKitBlockInteractionContext,
 	UIKitViewCloseInteractionContext,
 	UIKitViewSubmitInteractionContext,
-} from '@rocket.chat/apps-engine/definition/uikit';
-import { AppMethod } from '@rocket.chat/apps-engine/definition/metadata';
-import { UIKitSurfaceType } from '@rocket.chat/apps-engine/definition/uikit';
+} from '@riqtit/apps-engine/definition/uikit';
+import { AppMethod } from '@riqtit/apps-engine/definition/metadata';
+import { UIKitSurfaceType } from '@riqtit/apps-engine/definition/uikit';
 
 export class UiKitRoomTestApp extends App implements IUIKitInteractionHandler {
 	constructor(info: IAppInfo, logger: ILogger, accessors: IAppAccessors) {
@@ -716,7 +716,7 @@ Each input block has a fixed `blockId` and `actionId`, so a test can read a valu
 - `executeViewSubmitHandler`: `view_submit_id`, and `view_submit_state` (the view state, as JSON)
 - `executeBlockActionHandler`: `block_action_actionId`, `block_action_value` (as JSON), `block_action_room`, `block_action_container`, and `block_action_view` (the container id)
 
-The block literals are cast to `LayoutBlock[]` through `unknown`, because the `@rocket.chat/ui-kit` element types require the `appId` and `blockId` that the engine fills in.
+The block literals are cast to `LayoutBlock[]` through `unknown`, because the `@riqtit/ui-kit` element types require the `appId` and `blockId` that the engine fills in.
 
 <details>
 <summary>App source code</summary>
@@ -731,17 +731,17 @@ import {
 	IModify,
 	IPersistence,
 	IRead,
-} from '@rocket.chat/apps-engine/definition/accessors';
-import { App } from '@rocket.chat/apps-engine/definition/App';
-import { AppMethod, IAppInfo } from '@rocket.chat/apps-engine/definition/metadata';
+} from '@riqtit/apps-engine/definition/accessors';
+import { App } from '@riqtit/apps-engine/definition/App';
+import { AppMethod, IAppInfo } from '@riqtit/apps-engine/definition/metadata';
 import {
 	IUIKitInteractionHandler,
 	IUIKitResponse,
 	UIKitBlockInteractionContext,
 	UIKitSurfaceType,
 	UIKitViewSubmitInteractionContext,
-} from '@rocket.chat/apps-engine/definition/uikit';
-import type { ButtonElement, LayoutBlock } from '@rocket.chat/ui-kit';
+} from '@riqtit/apps-engine/definition/uikit';
+import type { ButtonElement, LayoutBlock } from '@riqtit/ui-kit';
 
 // 2026-01-01T00:00:00Z
 const initialDateTime = 1767225600;
@@ -1025,9 +1025,9 @@ import {
 	IModify,
 	IPersistence,
 	IRead,
-} from '@rocket.chat/apps-engine/definition/accessors';
-import { App } from '@rocket.chat/apps-engine/definition/App';
-import { AppMethod, IAppInfo } from '@rocket.chat/apps-engine/definition/metadata';
+} from '@riqtit/apps-engine/definition/accessors';
+import { App } from '@riqtit/apps-engine/definition/App';
+import { AppMethod, IAppInfo } from '@riqtit/apps-engine/definition/metadata';
 import {
 	IUIKitBlockSuggestionResponse,
 	IUIKitInteractionHandler,
@@ -1037,12 +1037,12 @@ import {
 	UIKitBlockSuggestionInteractionContext,
 	UIKitSurfaceType,
 	UIKitViewSubmitInteractionContext,
-} from '@rocket.chat/apps-engine/definition/uikit';
-import type { IUser } from '@rocket.chat/apps-engine/definition/users';
-import type { ButtonElement, LayoutBlock } from '@rocket.chat/ui-kit';
+} from '@riqtit/apps-engine/definition/uikit';
+import type { IUser } from '@riqtit/apps-engine/definition/users';
+import type { ButtonElement, LayoutBlock } from '@riqtit/ui-kit';
 
 const projects = [
-	{ value: 'rocketchat', label: 'Rocket.Chat' },
+	{ value: 'riqtit', label: 'Riqtit' },
 	{ value: 'fuselage', label: 'Fuselage' },
 	{ value: 'apps-engine', label: 'Apps-Engine' },
 	{ value: 'livechat', label: 'Livechat' },
@@ -1073,7 +1073,7 @@ const richMessageBlocks = () =>
 						{ type: 'text', text: 'Release ', style: { bold: true } },
 						{ type: 'text', text: '7.0', style: { italic: true } },
 						{ type: 'text', text: ' is out. Read the ' },
-						{ type: 'link', url: 'https://docs.rocket.chat', text: 'release notes' },
+						{ type: 'link', url: 'https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs', text: 'release notes' },
 						{ type: 'text', text: ' ' },
 						{ type: 'emoji', name: 'tada' },
 					],
@@ -1219,8 +1219,8 @@ const agentBlocks = (done: number) =>
 			title: 'Searched the docs',
 			status: done >= 2 ? 'complete' : 'pending',
 			sources: [
-				{ type: 'url', url: 'https://docs.rocket.chat', text: 'Rocket.Chat docs' },
-				{ type: 'url', url: 'https://github.com/RocketChat/Rocket.Chat', text: 'Source code' },
+				{ type: 'url', url: 'https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs', text: 'Riqtit docs' },
+				{ type: 'url', url: 'https://github.com/officialaetherschedule/riqtit-chat', text: 'Source code' },
 			],
 		},
 		...(done >= agentSteps.length ? [] : [{ type: 'actions', blockId: 'agent_actions', elements: [button('agent_advance', 'Next step')] }]),
@@ -1237,7 +1237,7 @@ const card = (siteUrl: string, name: string, title: string, body: string) => ({
 
 const cardBlocks = (siteUrl: string) =>
 	[
-		card(siteUrl, 'rocket.cat', 'Rocket Cat', 'Keeps the build green.'),
+		card(siteUrl, 'riqtit.bot', 'Riqtit Bot', 'Keeps the build green.'),
 		{
 			type: 'carousel',
 			elements: [
@@ -1554,7 +1554,7 @@ everything the app uses. `media-call.history` is not a default permission, and t
 <summary>App source code</summary>
 
 ```typescript
-import { App } from '@rocket.chat/apps-engine/definition/App';
+import { App } from '@riqtit/apps-engine/definition/App';
 import type {
 	IAppAccessors,
 	ICallHistorySearchFilters,
@@ -1566,12 +1566,12 @@ import type {
 	IPersistence,
 	IPersistenceRead,
 	IRead,
-} from '@rocket.chat/apps-engine/definition/accessors';
-import { HttpStatusCode } from '@rocket.chat/apps-engine/definition/accessors';
-import type { IApiEndpointInfo, IApiRequest, IApiResponse } from '@rocket.chat/apps-engine/definition/api';
-import { ApiEndpoint, ApiSecurity, ApiVisibility } from '@rocket.chat/apps-engine/definition/api';
-import { EventResult } from '@rocket.chat/apps-engine/definition/eventResult';
-import { isAnsweredCall, isKnownMediaCallHangupReason, isMissedCall, isRejectedCall } from '@rocket.chat/apps-engine/definition/mediaCalls';
+} from '@riqtit/apps-engine/definition/accessors';
+import { HttpStatusCode } from '@riqtit/apps-engine/definition/accessors';
+import type { IApiEndpointInfo, IApiRequest, IApiResponse } from '@riqtit/apps-engine/definition/api';
+import { ApiEndpoint, ApiSecurity, ApiVisibility } from '@riqtit/apps-engine/definition/api';
+import { EventResult } from '@riqtit/apps-engine/definition/eventResult';
+import { isAnsweredCall, isKnownMediaCallHangupReason, isMissedCall, isRejectedCall } from '@riqtit/apps-engine/definition/mediaCalls';
 import type {
 	IMediaCallContact,
 	IMediaCallEndedContext,
@@ -1580,9 +1580,9 @@ import type {
 	IMediaCallStartedContext,
 	IPreMediaCallCreatedContext,
 	MediaCallCreateEventResult,
-} from '@rocket.chat/apps-engine/definition/mediaCalls';
-import type { IAppInfo } from '@rocket.chat/apps-engine/definition/metadata';
-import { AppMethod, RocketChatAssociationModel, RocketChatAssociationRecord } from '@rocket.chat/apps-engine/definition/metadata';
+} from '@riqtit/apps-engine/definition/mediaCalls';
+import type { IAppInfo } from '@riqtit/apps-engine/definition/metadata';
+import { AppMethod, RiqtitAssociationModel, RiqtitAssociationRecord } from '@riqtit/apps-engine/definition/metadata';
 
 /**
  * How the app should answer the next `executePreMediaCallCreated`. Tests set this
@@ -1600,7 +1600,7 @@ const MODES: Mode[] = ['pass', 'prevent', 'prevent-i18n', 'drop-screen-share'];
  */
 const PREVENTION_I18N_KEY = 'call_prevented_for_callee';
 
-const association = new RocketChatAssociationRecord(RocketChatAssociationModel.MISC, 'media-call-events-test-mode');
+const association = new RiqtitAssociationRecord(RiqtitAssociationModel.MISC, 'media-call-events-test-mode');
 
 /**
  * What the `history` endpoint should read. Each of the three reads runs only when the
@@ -1816,13 +1816,13 @@ An app that creates a room through `IModifyCreator.finish()`, passing `abacAttri
 <summary>App source code</summary>
 
 ```typescript
-import { App } from '@rocket.chat/apps-engine/definition/App';
-import type { IAppAccessors, IConfigurationExtend, IHttp, ILogger, IModify, IPersistence, IRead } from '@rocket.chat/apps-engine/definition/accessors';
-import { HttpStatusCode } from '@rocket.chat/apps-engine/definition/accessors';
-import { ApiEndpoint, ApiSecurity, ApiVisibility } from '@rocket.chat/apps-engine/definition/api';
-import type { IApiEndpointInfo, IApiRequest, IApiResponse } from '@rocket.chat/apps-engine/definition/api';
-import type { IAppInfo } from '@rocket.chat/apps-engine/definition/metadata';
-import type { IRoom } from '@rocket.chat/apps-engine/definition/rooms';
+import { App } from '@riqtit/apps-engine/definition/App';
+import type { IAppAccessors, IConfigurationExtend, IHttp, ILogger, IModify, IPersistence, IRead } from '@riqtit/apps-engine/definition/accessors';
+import { HttpStatusCode } from '@riqtit/apps-engine/definition/accessors';
+import { ApiEndpoint, ApiSecurity, ApiVisibility } from '@riqtit/apps-engine/definition/api';
+import type { IApiEndpointInfo, IApiRequest, IApiResponse } from '@riqtit/apps-engine/definition/api';
+import type { IAppInfo } from '@riqtit/apps-engine/definition/metadata';
+import type { IRoom } from '@riqtit/apps-engine/definition/rooms';
 
 class CreateRoomEndpoint extends ApiEndpoint {
 	public path = 'create-room';

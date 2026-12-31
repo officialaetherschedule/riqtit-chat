@@ -1,6 +1,6 @@
-import type { Credentials } from '@rocket.chat/api-client';
-import type { IIntegration } from '@rocket.chat/core-typings';
-import type { IntegrationsCreateProps } from '@rocket.chat/rest-typings';
+import type { Credentials } from '@riqtit/api-client';
+import type { IIntegration } from '@riqtit/core-typings';
+import type { IntegrationsCreateProps } from '@riqtit/rest-typings';
 
 import { api, credentials, request } from './api-data';
 

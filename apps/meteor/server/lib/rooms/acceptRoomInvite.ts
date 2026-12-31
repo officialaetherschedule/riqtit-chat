@@ -1,8 +1,8 @@
-import { Apps, AppEvents } from '@rocket.chat/apps';
-import { AppsEngineException } from '@rocket.chat/apps-engine/definition/exceptions';
-import { Message, ClientSafeError } from '@rocket.chat/core-services';
-import type { IUser, IRoom, ISubscription } from '@rocket.chat/core-typings';
-import { Subscriptions, Users } from '@rocket.chat/models';
+import { Apps, AppEvents } from '@riqtit/apps';
+import { AppsEngineException } from '@riqtit/apps-engine/definition/exceptions';
+import { Message, ClientSafeError } from '@riqtit/core-services';
+import type { IUser, IRoom, ISubscription } from '@riqtit/core-typings';
+import { Subscriptions, Users } from '@riqtit/models';
 
 import { callbacks } from '../callbacks';
 import { notifyOnSubscriptionChangedById } from '../notifyListener';

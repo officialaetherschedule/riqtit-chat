@@ -1,5 +1,5 @@
-import { useAbsoluteUrl, useEndpoint, useRouter } from '@rocket.chat/ui-contexts';
-import * as UiKit from '@rocket.chat/ui-kit';
+import { useAbsoluteUrl, useEndpoint, useRouter } from '@riqtit/ui-contexts';
+import * as UiKit from '@riqtit/ui-kit';
 import { useQueries } from '@tanstack/react-query';
 import { useContext, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';

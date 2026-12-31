@@ -1,7 +1,7 @@
-import { css } from '@rocket.chat/css-in-js';
-import { IconButton, Box, useStyle } from '@rocket.chat/fuselage';
-import type * as MessageParser from '@rocket.chat/message-parser';
-import { useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import { css } from '@riqtit/css-in-js';
+import { IconButton, Box, useStyle } from '@riqtit/fuselage';
+import type * as MessageParser from '@riqtit/message-parser';
+import { useToastMessageDispatch } from '@riqtit/ui-contexts';
 import hljs from 'highlight.js';
 import { Fragment, useContext, useLayoutEffect, useMemo, useRef, useCallback } from 'react';
 import { useTranslation } from 'react-i18next';

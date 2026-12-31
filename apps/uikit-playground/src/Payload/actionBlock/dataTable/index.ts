@@ -1,4 +1,4 @@
-import type { DataTableCell, LayoutBlock } from '@rocket.chat/ui-kit';
+import type { DataTableCell, LayoutBlock } from '@riqtit/ui-kit';
 
 const tickets = [
 	['Login fails with SSO', 'Open', 12],

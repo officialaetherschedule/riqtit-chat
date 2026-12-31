@@ -1,7 +1,7 @@
-import type { AtLeast, INotificationDesktop, ISubscription, IUser } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useEmbeddedLayout } from '@rocket.chat/ui-client';
-import { useNotificationSounds, useRouter, useStream, useUserPreference } from '@rocket.chat/ui-contexts';
+import type { AtLeast, INotificationDesktop, ISubscription, IUser } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useEmbeddedLayout } from '@riqtit/ui-client';
+import { useNotificationSounds, useRouter, useStream, useUserPreference } from '@riqtit/ui-contexts';
 import { useEffect } from 'react';
 
 import { useDesktopNotification } from './useDesktopNotification';

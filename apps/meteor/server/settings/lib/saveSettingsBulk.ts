@@ -1,8 +1,8 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { ISetting, ISettingColor } from '@rocket.chat/core-typings';
-import { isSettingCode, isSettingColor } from '@rocket.chat/core-typings';
-import { Settings } from '@rocket.chat/models';
-import { isRecord } from '@rocket.chat/tools';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { ISetting, ISettingColor } from '@riqtit/core-typings';
+import { isSettingCode, isSettingColor } from '@riqtit/core-typings';
+import { Settings } from '@riqtit/models';
+import { isRecord } from '@riqtit/tools';
 
 import { settings } from '..';
 import { updateAuditedByUser } from './auditedSettingUpdates';

@@ -1,5 +1,5 @@
 {
-	"name": "@rocket.chat/patch-injection",
+	"name": "@riqtit/patch-injection",
 	"version": "0.0.2",
 	"private": true,
 	"main": "./dist/index.js",
@@ -17,8 +17,8 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"devDependencies": {
-		"@rocket.chat/jest-presets": "workspace:~",
-		"@rocket.chat/tsconfig": "workspace:*",
+		"@riqtit/jest-presets": "workspace:~",
+		"@riqtit/tsconfig": "workspace:*",
 		"jest": "~30.5.2",
 		"typescript": "~7.0.2"
 	},

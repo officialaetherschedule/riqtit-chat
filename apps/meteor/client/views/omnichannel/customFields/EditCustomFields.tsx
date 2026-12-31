@@ -1,5 +1,5 @@
-import type { ILivechatCustomField, Serialized } from '@rocket.chat/core-typings';
-import type { SelectOption } from '@rocket.chat/fuselage';
+import type { ILivechatCustomField, Serialized } from '@riqtit/core-typings';
+import type { SelectOption } from '@riqtit/fuselage';
 import {
 	FieldError,
 	Button,
@@ -12,7 +12,7 @@ import {
 	TextInput,
 	ToggleSwitch,
 	Box,
-} from '@rocket.chat/fuselage';
+} from '@riqtit/fuselage';
 import {
 	ContextualbarTitle,
 	ContextualbarHeader,
@@ -20,8 +20,8 @@ import {
 	ContextualbarFooter,
 	ContextualbarScrollableContent,
 	useFormSubmitWithDirtyCheck,
-} from '@rocket.chat/ui-client';
-import { useToastMessageDispatch, useEndpoint } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useToastMessageDispatch, useEndpoint } from '@riqtit/ui-contexts';
 import { useQueryClient } from '@tanstack/react-query';
 import { useId, useMemo } from 'react';
 import { FormProvider, useForm, Controller } from 'react-hook-form';

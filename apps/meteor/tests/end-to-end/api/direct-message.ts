@@ -1,8 +1,8 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import type { IMessage, IRoom, IUser } from '@rocket.chat/core-typings';
-import { Random } from '@rocket.chat/random';
+import type { Credentials } from '@riqtit/api-client';
+import type { IMessage, IRoom, IUser } from '@riqtit/core-typings';
+import { Random } from '@riqtit/random';
 import { expect } from 'chai';
 
 import { getCredentials, api, request, credentials, apiUsername, apiEmail } from '../../data/api-data';
@@ -428,7 +428,7 @@ describe('[Direct Messages]', () => {
 
 			const { lastMessage } = im;
 
-			expect(lastMessage).to.have.nested.property('u.name', 'RocketChat Internal Admin Test');
+			expect(lastMessage).to.have.nested.property('u.name', 'Riqtit Internal Admin Test');
 		});
 
 		it('/im.list.everyone', async () => {
@@ -451,7 +451,7 @@ describe('[Direct Messages]', () => {
 
 			const { lastMessage } = im;
 
-			expect(lastMessage).to.have.nested.property('u.name', 'RocketChat Internal Admin Test');
+			expect(lastMessage).to.have.nested.property('u.name', 'Riqtit Internal Admin Test');
 		});
 	});
 

@@ -1,5 +1,5 @@
-import type { IRoom, IUser } from '@rocket.chat/core-typings';
-import { NotificationQueue, Subscriptions } from '@rocket.chat/models';
+import type { IRoom, IUser } from '@riqtit/core-typings';
+import { NotificationQueue, Subscriptions } from '@riqtit/models';
 
 import { callbacks } from './callbacks';
 import { notifyOnSubscriptionChangedByRoomIdAndUserId } from './notifyListener';

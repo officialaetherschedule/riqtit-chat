@@ -1,6 +1,6 @@
-import { UserStatus } from '@rocket.chat/core-typings';
-import type { DesktopCustomUserStatus, DesktopUserPresence, DesktopUserStatus } from '@rocket.chat/desktop-api';
-import { useConnectionStatus, useIsLoggingIn, useSetting, useUser, useUserId } from '@rocket.chat/ui-contexts';
+import { UserStatus } from '@riqtit/core-typings';
+import type { DesktopCustomUserStatus, DesktopUserPresence, DesktopUserStatus } from '@riqtit/desktop-api';
+import { useConnectionStatus, useIsLoggingIn, useSetting, useUser, useUserId } from '@riqtit/ui-contexts';
 import { useEffect, useMemo } from 'react';
 
 import { useSetUserStatus } from '../../../hooks/useSetUserStatus';
@@ -41,7 +41,7 @@ export const useDesktopUserPresence = () => {
 	const loggedIn = Boolean(userId);
 	const userLoaded = Boolean(user);
 	// Only a desktop app with the presence contract reads the statuses. Layouts without the user menu do not share the query.
-	const desktopReadsPresence = typeof window.RocketChatDesktop?.setUserPresenceState === 'function';
+	const desktopReadsPresence = typeof window.RiqtitDesktop?.setUserPresenceState === 'function';
 	const statuses = useUserStatuses({ enabled: loggedIn && desktopReadsPresence });
 	const connection = toDesktopConnection(connectionStatus);
 	const status = isDesktopStatus(user?.status) ? user.status : undefined;

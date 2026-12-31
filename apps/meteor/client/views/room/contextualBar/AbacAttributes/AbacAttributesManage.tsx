@@ -1,5 +1,5 @@
-import type { IAbacAttributeDefinition, IAbacRoomMembershipPreview, IRoom } from '@rocket.chat/core-typings';
-import { Box, Button, ButtonGroup } from '@rocket.chat/fuselage';
+import type { IAbacAttributeDefinition, IAbacRoomMembershipPreview, IRoom } from '@riqtit/core-typings';
+import { Box, Button, ButtonGroup } from '@riqtit/fuselage';
 import {
 	ContextualbarBack,
 	ContextualbarClose,
@@ -7,8 +7,8 @@ import {
 	ContextualbarHeader,
 	ContextualbarScrollableContent,
 	ContextualbarTitle,
-} from '@rocket.chat/ui-client';
-import { useEndpoint, useRouter, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useEndpoint, useRouter, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import type { InfiniteData } from '@tanstack/react-query';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { useId, useState } from 'react';

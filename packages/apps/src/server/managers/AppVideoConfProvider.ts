@@ -1,13 +1,13 @@
-import { AppMethod } from '@rocket.chat/apps-engine/definition/metadata';
-import type { IBlock } from '@rocket.chat/apps-engine/definition/uikit';
+import { AppMethod } from '@riqtit/apps-engine/definition/metadata';
+import type { IBlock } from '@riqtit/apps-engine/definition/uikit';
 import type {
 	IVideoConferenceOptions,
 	IVideoConfProvider,
 	VideoConfData,
 	VideoConfDataExtended,
-} from '@rocket.chat/apps-engine/definition/videoConfProviders';
-import type { VideoConference } from '@rocket.chat/apps-engine/definition/videoConferences';
-import type { IVideoConferenceUser } from '@rocket.chat/apps-engine/definition/videoConferences/IVideoConferenceUser';
+} from '@riqtit/apps-engine/definition/videoConfProviders';
+import type { VideoConference } from '@riqtit/apps-engine/definition/videoConferences';
+import type { IVideoConferenceUser } from '@riqtit/apps-engine/definition/videoConferences/IVideoConferenceUser';
 
 import type { ProxiedApp } from '../ProxiedApp';
 import { JSONRPC_METHOD_NOT_FOUND } from '../runtime/base/BaseRuntimeSubprocessController';
@@ -15,7 +15,7 @@ import type { AppLogStorage } from '../storage';
 
 export class AppVideoConfProvider {
 	/**
-	 * States whether this provider has been registered into the Rocket.Chat system or not.
+	 * States whether this provider has been registered into the Riqtit system or not.
 	 */
 	public isRegistered: boolean;
 

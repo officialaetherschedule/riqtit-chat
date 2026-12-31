@@ -1,9 +1,9 @@
 import crypto from 'node:crypto';
 import type { ServerResponse, IncomingMessage } from 'node:http';
 
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IRocketChatAssets, IRocketChatAsset, ISetting } from '@rocket.chat/core-typings';
-import { Settings } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IRiqtitAssets, IRiqtitAsset, ISetting } from '@riqtit/core-typings';
+import { Settings } from '@riqtit/models';
 import type { NextHandleFunction } from 'connect';
 import { WebApp, WebAppInternals } from 'meteor/webapp';
 import sharp from 'sharp';
@@ -13,15 +13,15 @@ import { settings, settingsRegistry } from '../../../settings';
 import { hasPermissionAsync } from '../../authorization/hasPermission';
 import { notifyOnSettingChangedById } from '../../notifyListener';
 import { getURL } from '../../utils/getURL';
-import { RocketChatFile } from '../file';
+import { RiqtitFile } from '../file';
 
-const RocketChatAssetsInstance = new RocketChatFile.GridFS({
+const RiqtitAssetsInstance = new RiqtitFile.GridFS({
 	name: 'assets',
 });
 
-type IRocketChatAssetsConfig = Record<keyof IRocketChatAssets, IRocketChatAsset & { settingOptions?: Partial<ISetting> }>;
+type IRiqtitAssetsConfig = Record<keyof IRiqtitAssets, IRiqtitAsset & { settingOptions?: Partial<ISetting> }>;
 
-const assets: IRocketChatAssetsConfig = {
+const assets: IRiqtitAssetsConfig = {
 	logo: {
 		label: 'logo (svg, png, jpg)',
 		defaultUrl: 'images/logo/logo.svg',
@@ -211,11 +211,11 @@ const assets: IRocketChatAssetsConfig = {
 };
 
 function getAssetByKey(key: string) {
-	return assets[key as keyof IRocketChatAssets];
+	return assets[key as keyof IRiqtitAssets];
 }
 
-class RocketChatAssetsClass {
-	get assets(): IRocketChatAssets {
+class RiqtitAssetsClass {
+	get assets(): IRiqtitAssets {
 		return assets;
 	}
 
@@ -225,19 +225,19 @@ class RocketChatAssetsClass {
 		asset: string,
 	): Promise<{
 		key: string;
-		value: IRocketChatAsset;
+		value: IRiqtitAsset;
 	}> {
 		const assetInstance = getAssetByKey(asset);
 		if (!assetInstance) {
 			throw new ClientSafeError('error-invalid-asset', 'Invalid asset', {
-				function: 'RocketChat.Assets.setAsset',
+				function: 'Riqtit.Assets.setAsset',
 			});
 		}
 
 		const extension = getExtension(contentType);
 		if (assetInstance.constraints.extensions.includes(extension) === false) {
 			throw new ClientSafeError('error-invalid-file-type', `Invalid file type: ${contentType}`, {
-				function: 'RocketChat.Assets.setAsset',
+				function: 'Riqtit.Assets.setAsset',
 			});
 		}
 
@@ -253,10 +253,10 @@ class RocketChatAssetsClass {
 			}
 		}
 
-		const rs = RocketChatFile.bufferToStream(file);
-		await RocketChatAssetsInstance.deleteFile(asset);
+		const rs = RiqtitFile.bufferToStream(file);
+		await RiqtitAssetsInstance.deleteFile(asset);
 
-		const ws = RocketChatAssetsInstance.createWriteStream(asset, contentType);
+		const ws = RiqtitAssetsInstance.createWriteStream(asset, contentType);
 
 		return new Promise((resolve) => {
 			ws.on('end', () => {
@@ -265,9 +265,9 @@ class RocketChatAssetsClass {
 					const value = {
 						url: `assets/${asset}.${extension}`,
 						defaultUrl: assetInstance.defaultUrl,
-					} as IRocketChatAsset;
+					} as IRiqtitAsset;
 
-					await RocketChatAssets.processAsset(key, value);
+					await RiqtitAssets.processAsset(key, value);
 					resolve({
 						key,
 						value,
@@ -282,17 +282,17 @@ class RocketChatAssetsClass {
 	public async unsetAsset(asset: string) {
 		if (!getAssetByKey(asset)) {
 			throw new ClientSafeError('error-invalid-asset', 'Invalid asset', {
-				function: 'RocketChat.Assets.unsetAsset',
+				function: 'Riqtit.Assets.unsetAsset',
 			});
 		}
 
-		await RocketChatAssetsInstance.deleteFile(asset);
+		await RiqtitAssetsInstance.deleteFile(asset);
 		const key = `Assets_${asset}`;
 		const value = {
 			defaultUrl: getAssetByKey(asset).defaultUrl,
 		};
 
-		await RocketChatAssets.processAsset(key, value);
+		await RiqtitAssets.processAsset(key, value);
 
 		return {
 			key,
@@ -323,7 +323,7 @@ class RocketChatAssetsClass {
 			return;
 		}
 
-		const file = await RocketChatAssetsInstance.getFile(assetKey);
+		const file = await RiqtitAssetsInstance.getFile(assetKey);
 		if (!file) {
 			assetValue.cache = undefined;
 			return;
@@ -351,16 +351,16 @@ class RocketChatAssetsClass {
 	}
 
 	public getURL(assetName: string, options = { cdn: false, full: true }): string {
-		const asset = settings.get<IRocketChatAsset>(assetName);
+		const asset = settings.get<IRiqtitAsset>(assetName);
 		const url = asset.url || asset.defaultUrl;
 
 		return getURL(url as string, options);
 	}
 }
 
-export const RocketChatAssets = new RocketChatAssetsClass();
+export const RiqtitAssets = new RiqtitAssetsClass();
 
-export async function addAssetToSetting(asset: string, value: IRocketChatAsset, options?: Partial<ISetting>): Promise<void> {
+export async function addAssetToSetting(asset: string, value: IRiqtitAsset, options?: Partial<ISetting>): Promise<void> {
 	const key = `Assets_${asset}`;
 
 	await settingsRegistry.add(
@@ -379,7 +379,7 @@ export async function addAssetToSetting(asset: string, value: IRocketChatAsset, 
 		},
 	);
 
-	const currentValue = settings.get<IRocketChatAsset>(key);
+	const currentValue = settings.get<IRiqtitAsset>(key);
 
 	if (currentValue && typeof currentValue === 'object' && currentValue.defaultUrl !== getAssetByKey(asset).defaultUrl) {
 		currentValue.defaultUrl = getAssetByKey(asset).defaultUrl;
@@ -405,7 +405,7 @@ export const refreshClients = async (userId: string) => {
 		throw new Error('Managing assets not allowed');
 	}
 
-	return RocketChatAssets.refreshClients();
+	return RiqtitAssets.refreshClients();
 };
 
 const listener = (req: IncomingMessage, res: ServerResponse, next: NextHandleFunction) => {

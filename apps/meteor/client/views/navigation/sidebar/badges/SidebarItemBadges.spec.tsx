@@ -1,4 +1,4 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { render, screen } from '@testing-library/react';
 
 import SidebarItemBadges from './SidebarItemBadges';
@@ -39,7 +39,7 @@ describe('SidebarItemBadges', () => {
 			<SidebarItemBadges
 				room={createFakeSubscription({
 					status: 'INVITED',
-					inviter: { name: 'Rocket Cat', username: 'rocket.cat', _id: 'rocket.cat' },
+					inviter: { name: 'Riqtit Bot', username: 'riqtit.bot', _id: 'riqtit.bot' },
 					ts: new Date('2025-01-01T00:00:00.000Z'),
 				})}
 			/>,

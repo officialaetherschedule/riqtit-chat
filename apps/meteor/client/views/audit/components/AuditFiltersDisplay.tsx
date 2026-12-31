@@ -1,5 +1,5 @@
-import type { IRoom, IUser } from '@rocket.chat/core-typings';
-import { Box, Text } from '@rocket.chat/fuselage';
+import type { IRoom, IUser } from '@riqtit/core-typings';
+import { Box, Text } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 import { useFormatDate } from '../../../hooks/useFormatDate';

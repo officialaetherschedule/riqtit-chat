@@ -1,6 +1,6 @@
-import type { IModifyDeleter } from '@rocket.chat/apps-engine/definition/accessors';
-import type { IMessage } from '@rocket.chat/apps-engine/definition/messages';
-import type { IUser, UserType } from '@rocket.chat/apps-engine/definition/users';
+import type { IModifyDeleter } from '@riqtit/apps-engine/definition/accessors';
+import type { IMessage } from '@riqtit/apps-engine/definition/messages';
+import type { IUser, UserType } from '@riqtit/apps-engine/definition/users';
 
 import { bridgeCall } from '../../bridges/bridgeCall';
 import type * as Messenger from '../../messenger';

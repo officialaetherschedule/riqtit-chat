@@ -1,5 +1,5 @@
-import { Page, PageHeader, PageContent } from '@rocket.chat/ui-client';
-import { usePermission } from '@rocket.chat/ui-contexts';
+import { Page, PageHeader, PageContent } from '@riqtit/ui-client';
+import { usePermission } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import ManagersTable from './ManagersTable';

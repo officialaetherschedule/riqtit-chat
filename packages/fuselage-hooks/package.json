@@ -1,26 +1,26 @@
 {
-	"name": "@rocket.chat/fuselage-hooks",
+	"name": "@riqtit/fuselage-hooks",
 	"version": "0.44.1",
-	"description": "React hooks for Fuselage, Rocket.Chat's design system and UI toolkit",
+	"description": "React hooks for Fuselage, Riqtit's design system and UI toolkit",
 	"keywords": [
 		"react",
 		"hooks",
 		"fuselage",
-		"rocket.chat"
+		"riqtit"
 	],
-	"homepage": "https://github.com/RocketChat/Rocket.Chat#readme",
+	"homepage": "https://github.com/officialaetherschedule/riqtit-chat#readme",
 	"bugs": {
-		"url": "https://github.com/RocketChat/Rocket.Chat/issues"
+		"url": "https://github.com/officialaetherschedule/riqtit-chat/issues"
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/RocketChat/Rocket.Chat.git",
+		"url": "git+https://github.com/officialaetherschedule/riqtit-chat.git",
 		"directory": "packages/fuselage-hooks"
 	},
 	"license": "MIT",
 	"author": {
-		"name": "Rocket.Chat",
-		"url": "https://rocket.chat/"
+		"name": "Riqtit",
+		"url": "https://github.com/officialaetherschedule/riqtit-chat/"
 	},
 	"main": "dist/index.js",
 	"module": "dist/index.module.js",
@@ -38,12 +38,12 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
-		"@rocket.chat/emitter": "workspace:~",
-		"@rocket.chat/fuselage-tokens": "workspace:^"
+		"@riqtit/emitter": "workspace:~",
+		"@riqtit/fuselage-tokens": "workspace:^"
 	},
 	"devDependencies": {
-		"@rocket.chat/jest-presets": "workspace:~",
-		"@rocket.chat/tsconfig": "workspace:~",
+		"@riqtit/jest-presets": "workspace:~",
+		"@riqtit/tsconfig": "workspace:~",
 		"@rollup/plugin-commonjs": "~29.0.3",
 		"@rollup/plugin-json": "~6.1.0",
 		"@rollup/plugin-node-resolve": "~16.0.3",

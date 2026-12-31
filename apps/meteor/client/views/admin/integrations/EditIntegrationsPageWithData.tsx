@@ -1,6 +1,6 @@
-import type { IIncomingIntegration } from '@rocket.chat/core-typings';
-import { Box, Skeleton, Stack } from '@rocket.chat/fuselage';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import type { IIncomingIntegration } from '@riqtit/core-typings';
+import { Box, Skeleton, Stack } from '@riqtit/fuselage';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';

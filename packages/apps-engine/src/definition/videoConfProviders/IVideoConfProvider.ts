@@ -12,13 +12,13 @@ export interface IVideoConfProvider {
 	name: string;
 
 	capabilities?: {
-		// Indicates if Rocket.Chat can determine if the user's microphone will start muted or not
+		// Indicates if Riqtit can determine if the user's microphone will start muted or not
 		mic?: boolean;
-		// Indicates if Rocket.Chat can determine if the user's camera will start turned on or not
+		// Indicates if Riqtit can determine if the user's camera will start turned on or not
 		cam?: boolean;
-		// Indicates if Rocket.Chat can send a custom title for the video conferences
+		// Indicates if Riqtit can send a custom title for the video conferences
 		title?: boolean;
-		// Indicates if the provider supports Rocket.Chat's Persistent Chat feature on its conferences.
+		// Indicates if the provider supports Riqtit's Persistent Chat feature on its conferences.
 		persistentChat?: boolean;
 	};
 
@@ -28,7 +28,7 @@ export interface IVideoConfProvider {
 	// Optional function to run when a new video conference is created on this provider
 	onNewVideoConference?(call: VideoConference, read: IRead, modify: IModify, http: IHttp, persis: IPersistence): Promise<void>;
 
-	// Optional function to run when a video conference from this provider is changed by rocket.chat
+	// Optional function to run when a video conference from this provider is changed by riqtit
 	onVideoConferenceChanged?(call: VideoConference, read: IRead, modify: IModify, http: IHttp, persis: IPersistence): Promise<void>;
 
 	// Optional function to run when a new user joins a video conference from this provider

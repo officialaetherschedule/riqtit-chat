@@ -1,4 +1,4 @@
-import { isTruthy } from '@rocket.chat/tools';
+import { isTruthy } from '@riqtit/tools';
 
 import {
 	allowlistedIpResolved,

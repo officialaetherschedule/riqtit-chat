@@ -1,7 +1,7 @@
-import { AI_SEARCH_RESULTS_PAGE_SIZE, MAX_INTELLIGENT_SEARCH_RESULTS, parseSearchInput, toAISearchParams } from '@rocket.chat/ai-search';
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
-import type { AISearchResult } from '@rocket.chat/rest-typings';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import { AI_SEARCH_RESULTS_PAGE_SIZE, MAX_INTELLIGENT_SEARCH_RESULTS, parseSearchInput, toAISearchParams } from '@riqtit/ai-search';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
+import type { AISearchResult } from '@riqtit/rest-typings';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 

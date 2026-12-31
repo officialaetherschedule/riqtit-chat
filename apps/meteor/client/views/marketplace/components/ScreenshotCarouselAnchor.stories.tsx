@@ -1,5 +1,5 @@
-import type { AppScreenshot } from '@rocket.chat/core-typings';
-import { ImageGalleryContext } from '@rocket.chat/ui-client';
+import type { AppScreenshot } from '@riqtit/core-typings';
+import { ImageGalleryContext } from '@riqtit/ui-client';
 import type { Meta, StoryObj } from '@storybook/react';
 
 import ScreenshotCarouselAnchor from './ScreenshotCarouselAnchor';

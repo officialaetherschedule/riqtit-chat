@@ -1,6 +1,6 @@
-import type { ISetting } from '@rocket.chat/core-typings';
-import type { SubscriptionWithRoom } from '@rocket.chat/ui-contexts';
-import { UserContext, SettingsContext } from '@rocket.chat/ui-contexts';
+import type { ISetting } from '@riqtit/core-typings';
+import type { SubscriptionWithRoom } from '@riqtit/ui-contexts';
+import { UserContext, SettingsContext } from '@riqtit/ui-contexts';
 import type { StoryObj, Meta } from '@storybook/react';
 import type { ObjectId } from 'mongodb';
 import type { ContextType } from 'react';

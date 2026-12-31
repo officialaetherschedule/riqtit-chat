@@ -1,5 +1,5 @@
-import { TextAreaInput } from '@rocket.chat/fuselage';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { TextAreaInput } from '@riqtit/fuselage';
+import type * as UiKit from '@riqtit/ui-kit';
 import { memo, useState } from 'react';
 
 import { useRichTextMentionNames } from '../hooks/useRichTextMentionNames';

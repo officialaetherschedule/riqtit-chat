@@ -1,4 +1,4 @@
-import { Presence } from '@rocket.chat/core-services';
+import { Presence } from '@riqtit/core-services';
 
 import { settings } from '../settings';
 

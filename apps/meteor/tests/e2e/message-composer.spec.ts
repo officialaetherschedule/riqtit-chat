@@ -12,7 +12,7 @@ test.describe.serial('message-composer', () => {
 	let targetChannel: string;
 
 	test.beforeAll(async ({ api }) => {
-		targetChannel = await createTargetChannel(api, { members: ['rocket.cat'] });
+		targetChannel = await createTargetChannel(api, { members: ['riqtit.bot'] });
 	});
 
 	test.beforeEach(async ({ page }) => {
@@ -103,20 +103,20 @@ test.describe.serial('message-composer', () => {
 		await poHomeChannel.content.sendMessage('hello composer');
 
 		await test.step('mention popup', async () => {
-			await page.keyboard.type('hello composer @rocket.cat');
+			await page.keyboard.type('hello composer @riqtit.bot');
 
-			await expect(poHomeChannel.composer.boxPopup.getByText('rocket.cat')).toBeVisible();
+			await expect(poHomeChannel.composer.boxPopup.getByText('riqtit.bot')).toBeVisible();
 		});
 	});
 
 	test('should close mention popup when canceling a message edit via "Cancel" button', async ({ page }) => {
-		await poHomeChannel.content.sendMessage('hello composer @rocket.cat');
+		await poHomeChannel.content.sendMessage('hello composer @riqtit.bot');
 
 		await test.step('expect to edit last message', async () => {
 			await expect(poHomeChannel.composer.inputMessage).toHaveValue('');
 			await poHomeChannel.content.openLastMessageMenu();
 			await poHomeChannel.content.btnOptionEditMessage.click();
-			await expect(poHomeChannel.composer.inputMessage).toHaveValue('hello composer @rocket.cat');
+			await expect(poHomeChannel.composer.inputMessage).toHaveValue('hello composer @riqtit.bot');
 		});
 
 		await test.step('expect to open popup on mention', async () => {
@@ -126,7 +126,7 @@ test.describe.serial('message-composer', () => {
 
 		await test.step('expect popup to close after the first edit is cancelled', async () => {
 			await poHomeChannel.composer.btnCancel.click();
-			await expect(poHomeChannel.composer.inputMessage).toHaveValue('hello composer @rocket.cat');
+			await expect(poHomeChannel.composer.inputMessage).toHaveValue('hello composer @riqtit.bot');
 			await expect(poHomeChannel.composer.boxPopup).not.toBeVisible();
 		});
 
@@ -137,13 +137,13 @@ test.describe.serial('message-composer', () => {
 	});
 
 	test('should close mention popup when canceling a message edit via keyboard', async ({ page }) => {
-		await poHomeChannel.content.sendMessage('hello composer @rocket.cat');
+		await poHomeChannel.content.sendMessage('hello composer @riqtit.bot');
 
 		await test.step('expect to edit last message', async () => {
 			await expect(poHomeChannel.composer.inputMessage).toHaveValue('');
 			await poHomeChannel.content.openLastMessageMenu();
 			await poHomeChannel.content.btnOptionEditMessage.click();
-			await expect(poHomeChannel.composer.inputMessage).toHaveValue('hello composer @rocket.cat');
+			await expect(poHomeChannel.composer.inputMessage).toHaveValue('hello composer @riqtit.bot');
 		});
 
 		await test.step('expect to open popup on mention', async () => {
@@ -153,7 +153,7 @@ test.describe.serial('message-composer', () => {
 
 		await test.step('expect popup to close after the first edit is cancelled', async () => {
 			await page.keyboard.press('Escape');
-			await expect(poHomeChannel.composer.inputMessage).toHaveValue('hello composer @rocket.cat');
+			await expect(poHomeChannel.composer.inputMessage).toHaveValue('hello composer @riqtit.bot');
 			await expect(poHomeChannel.composer.boxPopup).not.toBeVisible();
 		});
 
@@ -167,7 +167,7 @@ test.describe.serial('message-composer', () => {
 		await poHomeChannel.composer.inputMessage.click();
 
 		await test.step('expect to open popup on mention', async () => {
-			await page.keyboard.type('hello composer @rocket.cat');
+			await page.keyboard.type('hello composer @riqtit.bot');
 			await expect(poHomeChannel.composer.boxPopup).toBeVisible();
 		});
 
@@ -181,7 +181,7 @@ test.describe.serial('message-composer', () => {
 	test('should open mention popup on text inserted without keyboard events', async ({ page }) => {
 		await poHomeChannel.composer.inputMessage.click();
 
-		await page.keyboard.insertText('hello composer @rocket.cat');
+		await page.keyboard.insertText('hello composer @riqtit.bot');
 		await expect(poHomeChannel.composer.boxPopup).toBeVisible();
 
 		await poHomeChannel.composer.inputMessage.fill('');

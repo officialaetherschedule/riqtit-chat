@@ -1,4 +1,4 @@
-import { Team, Room, ClientSafeError } from '@rocket.chat/core-services';
+import { Team, Room, ClientSafeError } from '@riqtit/core-services';
 import {
 	TeamType,
 	type IIntegration,
@@ -10,8 +10,8 @@ import {
 	type IUser,
 	type RoomType,
 	type UserStatus,
-} from '@rocket.chat/core-typings';
-import { Integrations, Messages, Rooms, Subscriptions, Uploads, Users } from '@rocket.chat/models';
+} from '@riqtit/core-typings';
+import { Integrations, Messages, Rooms, Subscriptions, Uploads, Users } from '@riqtit/models';
 import {
 	ajv,
 	ajvQuery,
@@ -41,8 +41,8 @@ import {
 	validateForbiddenErrorResponse,
 	validateNotFoundErrorResponse,
 	validateUnauthorizedErrorResponse,
-} from '@rocket.chat/rest-typings';
-import { isTruthy } from '@rocket.chat/tools';
+} from '@riqtit/rest-typings';
+import { isTruthy } from '@riqtit/tools';
 import type { Filter } from 'mongodb';
 
 import { canAccessRoomAsync } from '../../lib/authorization';

@@ -10,7 +10,7 @@ import {
 	FieldRow,
 	FieldError,
 	IconButton,
-} from '@rocket.chat/fuselage';
+} from '@riqtit/fuselage';
 import {
 	GenericModal,
 	ContextualbarScrollableContent,
@@ -18,8 +18,8 @@ import {
 	useEndpointMutation,
 	useEndpointUploadMutation,
 	useSingleFileInput,
-} from '@rocket.chat/ui-client';
-import { useSetModal, useAbsoluteUrl, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useSetModal, useAbsoluteUrl, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useQueryClient } from '@tanstack/react-query';
 import type { ChangeEvent } from 'react';
 import { useCallback, useId, useState, useMemo, useEffect } from 'react';

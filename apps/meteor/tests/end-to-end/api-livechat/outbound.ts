@@ -1,7 +1,7 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import type { IUser } from '@rocket.chat/core-typings';
+import type { Credentials } from '@riqtit/api-client';
+import type { IUser } from '@riqtit/core-typings';
 
 import { getCredentials, api, request } from '../../data/api-data';
 import { password } from '../../data/user';

@@ -1,4 +1,4 @@
-import type { TelemetryMap, ITelemetryEvent, TelemetryEvents } from '@rocket.chat/core-services';
+import type { TelemetryMap, ITelemetryEvent, TelemetryEvents } from '@riqtit/core-services';
 
 type TelemetryEventResponse = Promise<any> | void;
 type TelemetryEventFunction<T extends TelemetryEvents> = (data: TelemetryMap[T]) => TelemetryEventResponse;

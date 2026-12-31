@@ -1,6 +1,6 @@
-import { callDeviceIdField, useUpdateCallPreferences } from '@rocket.chat/ui-conference';
-import type { DeviceSelection } from '@rocket.chat/ui-media';
-import { useMediaDevices } from '@rocket.chat/ui-media';
+import { callDeviceIdField, useUpdateCallPreferences } from '@riqtit/ui-conference';
+import type { DeviceSelection } from '@riqtit/ui-media';
+import { useMediaDevices } from '@riqtit/ui-media';
 import type { Room } from 'livekit-client';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 

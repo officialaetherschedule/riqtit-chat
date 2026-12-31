@@ -1,5 +1,5 @@
-import type { EncryptedContent, IUpload } from '@rocket.chat/core-typings';
-import type { IBaseUploadsModel, DocumentWithProjection, FindOptionsWithProjection } from '@rocket.chat/model-typings';
+import type { EncryptedContent, IUpload } from '@riqtit/core-typings';
+import type { IBaseUploadsModel, DocumentWithProjection, FindOptionsWithProjection } from '@riqtit/model-typings';
 import type {
 	DeleteResult,
 	IndexDescription,

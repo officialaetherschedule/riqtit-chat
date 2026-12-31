@@ -1,5 +1,5 @@
-import { css } from '@rocket.chat/css-in-js';
-import { IconButton, useStyle } from '@rocket.chat/fuselage';
+import { css } from '@riqtit/css-in-js';
+import { IconButton, useStyle } from '@riqtit/fuselage';
 import DOMPurify from 'dompurify';
 import type { MouseEvent, AllHTMLAttributes } from 'react';
 import { memo } from 'react';

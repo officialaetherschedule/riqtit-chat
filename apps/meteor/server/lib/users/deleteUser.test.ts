@@ -1,7 +1,7 @@
 import { beforeEach, describe, it } from 'node:test';
 
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { mockModel } from '@rocket.chat/models/testing';
+import { ClientSafeError } from '@riqtit/core-services';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
@@ -23,8 +23,8 @@ const getStore = sinon.stub();
 const deleteUserContacts = sinon.stub();
 
 const { deleteUser } = proxyquire.noCallThru().load('./deleteUser', {
-	'@rocket.chat/apps': { Apps: { self: { triggerEvent } }, AppEvents: { IPostUserDeleted: 'IPostUserDeleted' } },
-	'@rocket.chat/core-services': { api: { broadcast }, ClientSafeError },
+	'@riqtit/apps': { Apps: { self: { triggerEvent } }, AppEvents: { IPostUserDeleted: 'IPostUserDeleted' } },
+	'@riqtit/core-services': { api: { broadcast }, ClientSafeError },
 	'../../ee-stubs/server/lib/contacts/deleteUserContacts': { deleteUserContacts },
 	'./getUserSingleOwnedRooms': { getUserSingleOwnedRooms },
 	'../../settings': { settings: { get: settingsGet } },
@@ -60,7 +60,7 @@ describe('deleteUser', () => {
 	let avatarsStore: Record<string, sinon.SinonStub>;
 
 	const user = { _id: 'uid', username: 'jane', roles: ['user'], avatarOrigin: 'local' };
-	const rocketCat = { _id: 'rocket.cat', username: 'rocket.cat' };
+	const riqtitBot = { _id: 'riqtit.bot', username: 'riqtit.bot' };
 	const subscribedRooms = [{ rid: 'r1' }, { rid: 'r2' }];
 
 	beforeEach(() => {
@@ -88,7 +88,7 @@ describe('deleteUser', () => {
 		Integrations = { disableByUserId: sinon.stub() };
 		CalendarEvent = { deleteByUserId: sinon.stub() };
 		ExchangeCalendarSyncState = { deleteByUserId: sinon.stub() };
-		Users.findOneById.withArgs('rocket.cat').resolves(rocketCat);
+		Users.findOneById.withArgs('riqtit.bot').resolves(riqtitBot);
 		Users.findOneById.withArgs('admin').resolves({ _id: 'admin' });
 		mockModel('Users', Users);
 		mockModel('Messages', Messages);
@@ -131,8 +131,8 @@ describe('deleteUser', () => {
 		settingsGet.withArgs('Message_ErasureType').returns('Keep');
 	});
 
-	it('refuses to delete rocket.cat before reading anything', async () => {
-		await expect(deleteUser('rocket.cat')).to.be.rejectedWith('Deleting the rocket.cat user is not allowed [error-action-not-allowed]');
+	it('refuses to delete riqtit.bot before reading anything', async () => {
+		await expect(deleteUser('riqtit.bot')).to.be.rejectedWith('Deleting the riqtit.bot user is not allowed [error-action-not-allowed]');
 		expect(Users.findOneById.called).to.be.false;
 	});
 
@@ -245,21 +245,21 @@ describe('deleteUser', () => {
 			settingsGet.withArgs('Message_ErasureType').returns('Unlink');
 		});
 
-		it('reassigns messages to rocket.cat and broadcasts the replacement user', async () => {
+		it('reassigns messages to riqtit.bot and broadcasts the replacement user', async () => {
 			await deleteUser('uid');
 
-			expect(Messages.unlinkUserId.calledOnceWith('uid', 'rocket.cat', 'rocket.cat', 't:Removed_User')).to.be.true;
+			expect(Messages.unlinkUserId.calledOnceWith('uid', 'riqtit.bot', 'riqtit.bot', 't:Removed_User')).to.be.true;
 			expect(Messages.removeByUserId.called).to.be.false;
 			expect(
 				broadcast.calledOnceWith('user.deleted', user, {
 					messageErasureType: 'Unlink',
-					replaceByUser: { _id: 'rocket.cat', username: 'rocket.cat', alias: 't:Removed_User' },
+					replaceByUser: { _id: 'riqtit.bot', username: 'riqtit.bot', alias: 't:Removed_User' },
 				}),
 			).to.be.true;
 		});
 
-		it('skips unlinking but still deletes the user and broadcasts the replacement when rocket.cat has no username', async () => {
-			Users.findOneById.withArgs('rocket.cat').resolves({ _id: 'rocket.cat' });
+		it('skips unlinking but still deletes the user and broadcasts the replacement when riqtit.bot has no username', async () => {
+			Users.findOneById.withArgs('riqtit.bot').resolves({ _id: 'riqtit.bot' });
 
 			await deleteUser('uid');
 
@@ -267,7 +267,7 @@ describe('deleteUser', () => {
 			expect(
 				broadcast.calledOnceWith('user.deleted', user, {
 					messageErasureType: 'Unlink',
-					replaceByUser: { _id: 'rocket.cat', username: undefined, alias: 't:Removed_User' },
+					replaceByUser: { _id: 'riqtit.bot', username: undefined, alias: 't:Removed_User' },
 				}),
 			).to.be.true;
 			expect(Subscriptions.removeByUserId.calledOnceWith('uid')).to.be.true;

@@ -2,12 +2,12 @@ import { BaseModelMock } from './BaseModel.mock';
 
 export class UsersMock extends BaseModelMock {
 	data = {
-		'rocket.cat': {
-			_id: 'rocket.cat',
+		'riqtit.bot': {
+			_id: 'riqtit.bot',
 			createdAt: new Date('2019-03-27T20:51:36.821Z'),
 			avatarOrigin: 'local',
-			name: 'Rocket.Cat',
-			username: 'rocket.cat',
+			name: 'Riqtit Bot',
+			username: 'riqtit.bot',
 			status: 'online',
 			statusDefault: 'online',
 			utcOffset: 0,
@@ -19,18 +19,18 @@ export class UsersMock extends BaseModelMock {
 	};
 
 	static convertedData = {
-		'rocket.cat': {
-			id: 'rocket.cat',
-			username: 'rocket.cat',
+		'riqtit.bot': {
+			id: 'riqtit.bot',
+			username: 'riqtit.bot',
 			emails: [
 				{
-					address: 'rocketcat@rocket.chat',
+					address: 'riqtit.bot@riqtit.chat',
 					verified: true,
 				},
 			],
 			type: 'bot',
 			isEnabled: true,
-			name: 'Rocket.Cat',
+			name: 'Riqtit Bot',
 			roles: ['bot'],
 			status: 'online',
 			statusConnection: 'online',

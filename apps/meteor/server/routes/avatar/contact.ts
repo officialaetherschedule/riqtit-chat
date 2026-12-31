@@ -1,8 +1,8 @@
 import type { IncomingMessage, ServerResponse } from 'node:http';
 
-import { hashLoginToken } from '@rocket.chat/account-utils';
-import type { IContact, IIncomingMessage, IUser } from '@rocket.chat/core-typings';
-import { Avatars, Contacts, Users } from '@rocket.chat/models';
+import { hashLoginToken } from '@riqtit/account-utils';
+import type { IContact, IIncomingMessage, IUser } from '@riqtit/core-typings';
+import { Avatars, Contacts, Users } from '@riqtit/models';
 import type { NextFunction } from 'connect';
 import { parseCookie } from 'cookie';
 

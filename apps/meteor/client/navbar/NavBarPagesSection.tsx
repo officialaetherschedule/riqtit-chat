@@ -1,5 +1,5 @@
-import { NavBarGroup, NavBarSection } from '@rocket.chat/fuselage';
-import { useLayout } from '@rocket.chat/ui-contexts';
+import { NavBarGroup, NavBarSection } from '@riqtit/fuselage';
+import { useLayout } from '@riqtit/ui-contexts';
 
 import NavBarPagesGroup from './NavBarPagesGroup';
 import SidebarToggler from '../components/SidebarToggler';

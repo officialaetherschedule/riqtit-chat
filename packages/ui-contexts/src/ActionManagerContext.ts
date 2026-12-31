@@ -1,5 +1,5 @@
-import type { DistributiveOmit } from '@rocket.chat/core-typings';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import type { DistributiveOmit } from '@riqtit/core-typings';
+import type * as UiKit from '@riqtit/ui-kit';
 import { createContext } from 'react';
 
 /**

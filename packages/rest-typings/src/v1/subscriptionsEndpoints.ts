@@ -1,4 +1,4 @@
-import type { ISubscription, IMessage, IRoom } from '@rocket.chat/core-typings';
+import type { ISubscription, IMessage, IRoom } from '@riqtit/core-typings';
 
 import { ajv, ajvQuery } from './Ajv';
 

@@ -1,4 +1,4 @@
-import { Box } from '@rocket.chat/fuselage';
+import { Box } from '@riqtit/fuselage';
 import type { Meta } from '@storybook/react';
 
 import PositiveGrowthSymbol from './PositiveGrowthSymbol';

@@ -1,8 +1,8 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { isThreadMainMessage, isRoomFederated } from '@rocket.chat/core-typings';
-import type { Options } from '@rocket.chat/message-parser';
-import { useFormatTime, useFormatDateAndTime } from '@rocket.chat/ui-client';
-import { useLayout, useUser, useUserPreference, useSetting, useEndpoint, useSearchParameter } from '@rocket.chat/ui-contexts';
+import type { IMessage } from '@riqtit/core-typings';
+import { isThreadMainMessage, isRoomFederated } from '@riqtit/core-typings';
+import type { Options } from '@riqtit/message-parser';
+import { useFormatTime, useFormatDateAndTime } from '@riqtit/ui-client';
+import { useLayout, useUser, useUserPreference, useSetting, useEndpoint, useSearchParameter } from '@riqtit/ui-contexts';
 import type { KeyboardEvent, MouseEvent, ReactNode } from 'react';
 import { useMemo, memo } from 'react';
 

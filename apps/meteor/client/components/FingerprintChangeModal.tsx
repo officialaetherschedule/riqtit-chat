@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import { ExternalLink, GenericModal, links } from '@rocket.chat/ui-client';
+import { Box } from '@riqtit/fuselage';
+import { ExternalLink, GenericModal, links } from '@riqtit/ui-client';
 import { Trans, useTranslation } from 'react-i18next';
 
 export type FingerprintChangeModalProps = {

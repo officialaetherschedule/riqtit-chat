@@ -1,7 +1,7 @@
 {
-	"name": "@rocket.chat/emitter",
+	"name": "@riqtit/emitter",
 	"version": "0.34.0",
-	"description": "Event Emitter by Rocket.Chat",
+	"description": "Event Emitter by Riqtit",
 	"type": "module",
 	"exports": {
 		".": {
@@ -10,20 +10,20 @@
 		}
 	},
 	"keywords": [
-		"rocket.chat"
+		"riqtit"
 	],
 	"bugs": {
-		"url": "https://github.com/RocketChat/Rocket.Chat/issues"
+		"url": "https://github.com/officialaetherschedule/riqtit-chat/issues"
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/RocketChat/Rocket.Chat.git",
+		"url": "git+https://github.com/officialaetherschedule/riqtit-chat.git",
 		"directory": "packages/emitter"
 	},
 	"license": "MIT",
 	"author": {
-		"name": "Rocket.Chat",
-		"url": "https://rocket.chat/"
+		"name": "Riqtit",
+		"url": "https://github.com/officialaetherschedule/riqtit-chat/"
 	},
 	"main": "dist/index.js",
 	"source": "src/index.ts",
@@ -40,8 +40,8 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"devDependencies": {
-		"@rocket.chat/jest-presets": "workspace:~",
-		"@rocket.chat/tsconfig": "workspace:~",
+		"@riqtit/jest-presets": "workspace:~",
+		"@riqtit/tsconfig": "workspace:~",
 		"@rollup/plugin-terser": "~1.0.0",
 		"@rollup/plugin-typescript": "~12.3.0",
 		"jest": "~30.5.2",

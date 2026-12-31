@@ -1,4 +1,4 @@
-import type { Serialized } from '@rocket.chat/core-typings';
+import type { Serialized } from '@riqtit/core-typings';
 import type {
 	ServerMethodName,
 	ServerMethodParameters,
@@ -7,14 +7,14 @@ import type {
 	StreamerEvents,
 	StreamNames,
 	StreamKeys,
-} from '@rocket.chat/ddp-client';
-import type { Method, PathFor, OperationParams, OperationResult, UrlParams, PathPattern } from '@rocket.chat/rest-typings';
-import type { UploadResult, ServerContextValue } from '@rocket.chat/ui-contexts';
-import { ServerContext } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ddp-client';
+import type { Method, PathFor, OperationParams, OperationResult, UrlParams, PathPattern } from '@riqtit/rest-typings';
+import type { UploadResult, ServerContextValue } from '@riqtit/ui-contexts';
+import { ServerContext } from '@riqtit/ui-contexts';
 import { compile } from 'path-to-regexp';
 import type { ReactNode } from 'react';
 
-import { Info as info } from '../../rocketchat.info';
+import { Info as info } from '../../riqtit.info';
 import { sdk } from '../lib/SDKClient';
 import { absoluteUrl } from '../lib/absoluteUrl';
 

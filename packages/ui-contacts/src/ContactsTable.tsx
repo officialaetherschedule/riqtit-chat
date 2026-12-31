@@ -1,5 +1,5 @@
-import type { ContactsSortableField } from '@rocket.chat/rest-typings';
-import { GenericTable, GenericTableBody, GenericTableCell, GenericTableHeader, GenericTableHeaderCell } from '@rocket.chat/ui-client';
+import type { ContactsSortableField } from '@riqtit/rest-typings';
+import { GenericTable, GenericTableBody, GenericTableCell, GenericTableHeader, GenericTableHeaderCell } from '@riqtit/ui-client';
 import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 

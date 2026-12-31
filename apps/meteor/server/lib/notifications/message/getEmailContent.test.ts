@@ -5,7 +5,7 @@ import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 
 const mocks = {
-	'@rocket.chat/tools': {
+	'@riqtit/tools': {
 		escapeHTML: (str: string) => str,
 	},
 	'../../callbacks': {
@@ -47,8 +47,8 @@ const mocks = {
 
 const message = {
 	u: {
-		name: 'rocket.cat',
-		username: 'rocket.cat',
+		name: 'riqtit.bot',
+		username: 'riqtit.bot',
 	},
 };
 

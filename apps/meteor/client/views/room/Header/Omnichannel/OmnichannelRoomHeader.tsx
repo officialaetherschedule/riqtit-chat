@@ -1,5 +1,5 @@
-import { HeaderToolbar } from '@rocket.chat/ui-client';
-import { useRouter } from '@rocket.chat/ui-contexts';
+import { HeaderToolbar } from '@riqtit/ui-client';
+import { useRouter } from '@riqtit/ui-contexts';
 import { useCallback, useMemo, useSyncExternalStore } from 'react';
 
 import { useOmnichannelRoom } from '../../contexts/RoomContext';

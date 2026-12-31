@@ -1,4 +1,4 @@
-import { useLocalStorage } from '@rocket.chat/fuselage-hooks';
+import { useLocalStorage } from '@riqtit/fuselage-hooks';
 import type { ReactNode } from 'react';
 import { useMemo, useRef } from 'react';
 

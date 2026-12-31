@@ -1,4 +1,4 @@
-import { Box } from '@rocket.chat/fuselage';
+import { Box } from '@riqtit/fuselage';
 import { ReactFlowProvider } from 'reactflow';
 
 import FlowContainer from '../Components/FlowContainer/FlowContainer';

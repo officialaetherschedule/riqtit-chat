@@ -1,6 +1,6 @@
-import { LocalBroker, ServiceClass, api } from '@rocket.chat/core-services';
-import type { IStatusVisibilityService, PresenceScope } from '@rocket.chat/core-services';
-import { USER_STATUS_TO_PRESENCE_CODE, UserStatus } from '@rocket.chat/core-typings';
+import { LocalBroker, ServiceClass, api } from '@riqtit/core-services';
+import type { IStatusVisibilityService, PresenceScope } from '@riqtit/core-services';
+import { USER_STATUS_TO_PRESENCE_CODE, UserStatus } from '@riqtit/core-typings';
 
 import { StreamPresence, emit, refreshVisibility } from './StreamPresence';
 import { Streamer } from './streamer.module';

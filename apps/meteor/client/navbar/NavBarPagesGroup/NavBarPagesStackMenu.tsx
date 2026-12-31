@@ -1,8 +1,8 @@
-import { NavBarItem } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { GenericMenu } from '@rocket.chat/ui-client';
-import { useCurrentRoutePath, useLayout, useRouter, useSetting } from '@rocket.chat/ui-contexts';
+import { NavBarItem } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { GenericMenu } from '@riqtit/ui-client';
+import { useCurrentRoutePath, useLayout, useRouter, useSetting } from '@riqtit/ui-contexts';
 import type { HTMLAttributes } from 'react';
 import { useTranslation } from 'react-i18next';
 

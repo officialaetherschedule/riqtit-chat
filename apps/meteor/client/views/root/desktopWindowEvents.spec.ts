@@ -1,5 +1,5 @@
 /**
- * Contract test for the window events that the Rocket.Chat Desktop app reads.
+ * Contract test for the window events that the Riqtit Desktop app reads.
  *
  * The desktop preload listens on `window` for these CustomEvents to drive the
  * dock/taskbar badge, the login state and its boot watchdog (a workspace that
@@ -10,8 +10,8 @@
  * If this spec fails because of an intended change, keep the old event firing
  * as well, and coordinate the change with the desktop app.
  */
-import type { DesktopWindowEvent } from '@rocket.chat/desktop-api';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import type { DesktopWindowEvent } from '@riqtit/desktop-api';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { renderHook, waitFor } from '@testing-library/react';
 
 import { useCustomScript } from './MainLayout/useCustomScript';

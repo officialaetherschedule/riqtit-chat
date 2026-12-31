@@ -1,8 +1,8 @@
-import type { ISetting } from '@rocket.chat/core-typings';
-import { Button } from '@rocket.chat/fuselage';
-import { capitalize } from '@rocket.chat/tools';
-import { GenericModal } from '@rocket.chat/ui-client';
-import { useToastMessageDispatch, useAbsoluteUrl, useEndpoint, useSetModal } from '@rocket.chat/ui-contexts';
+import type { ISetting } from '@riqtit/core-typings';
+import { Button } from '@riqtit/fuselage';
+import { capitalize } from '@riqtit/tools';
+import { GenericModal } from '@riqtit/ui-client';
+import { useToastMessageDispatch, useAbsoluteUrl, useEndpoint, useSetModal } from '@riqtit/ui-contexts';
 import { memo, useEffect, useState } from 'react';
 import { Trans, useTranslation } from 'react-i18next';
 

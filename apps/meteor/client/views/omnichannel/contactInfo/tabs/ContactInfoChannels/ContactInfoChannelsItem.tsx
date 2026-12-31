@@ -1,7 +1,7 @@
-import type { ILivechatContact, ILivechatContactChannel, Serialized } from '@rocket.chat/core-typings';
-import { Item, ItemActions, ItemContent, ItemDescription, ItemMedia, ItemMeta, ItemRow, ItemTitle } from '@rocket.chat/fuselage';
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { GenericMenu } from '@rocket.chat/ui-client';
+import type { ILivechatContact, ILivechatContactChannel, Serialized } from '@riqtit/core-typings';
+import { Item, ItemActions, ItemContent, ItemDescription, ItemMedia, ItemMeta, ItemRow, ItemTitle } from '@riqtit/fuselage';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { GenericMenu } from '@riqtit/ui-client';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

@@ -1,5 +1,5 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { Emitter } from '@rocket.chat/emitter';
+import type { IRoom } from '@riqtit/core-typings';
+import { Emitter } from '@riqtit/emitter';
 import { useMemo, useSyncExternalStore } from 'react';
 import type { CacheSnapshot } from 'virtua';
 

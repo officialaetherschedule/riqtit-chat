@@ -1,3 +1,3 @@
-import { Logger } from '@rocket.chat/logger';
+import { Logger } from '@riqtit/logger';
 
-export const logger = new Logger('rocketchat:lib');
+export const logger = new Logger('riqtit:lib');

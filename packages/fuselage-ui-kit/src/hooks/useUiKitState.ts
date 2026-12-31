@@ -1,5 +1,5 @@
-import { useStableCallback, useSafely } from '@rocket.chat/fuselage-hooks';
-import * as UiKit from '@rocket.chat/ui-kit';
+import { useStableCallback, useSafely } from '@riqtit/fuselage-hooks';
+import * as UiKit from '@riqtit/ui-kit';
 import type { KeyboardEvent } from 'react';
 import { useContext, useEffect, useMemo, useRef, useState } from 'react';
 

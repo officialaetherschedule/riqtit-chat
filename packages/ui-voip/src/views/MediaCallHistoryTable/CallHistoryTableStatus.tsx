@@ -1,5 +1,5 @@
-import type { CallHistoryItemState } from '@rocket.chat/core-typings';
-import { Box, Icon } from '@rocket.chat/fuselage';
+import type { CallHistoryItemState } from '@riqtit/core-typings';
+import { Box, Icon } from '@riqtit/fuselage';
 import type { TFunction } from 'i18next';
 import { useTranslation } from 'react-i18next';
 

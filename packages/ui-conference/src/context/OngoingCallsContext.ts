@@ -1,4 +1,4 @@
-import type { JoinableVideoConference } from '@rocket.chat/core-typings';
+import type { JoinableVideoConference } from '@riqtit/core-typings';
 import { createContext, useContext } from 'react';
 
 /**

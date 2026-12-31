@@ -1,6 +1,6 @@
-import { Box } from '@rocket.chat/fuselage';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { WizardContext, StepsLinkedList } from '@rocket.chat/ui-client';
+import { Box } from '@riqtit/fuselage';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { WizardContext, StepsLinkedList } from '@riqtit/ui-client';
 import type { Meta, StoryObj } from '@storybook/react';
 import { action } from 'storybook/actions';
 import { userEvent } from 'storybook/test';

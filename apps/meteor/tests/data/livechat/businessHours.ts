@@ -1,6 +1,6 @@
-import type { ILivechatBusinessHour } from '@rocket.chat/core-typings';
-import { LivechatBusinessHourTypes } from '@rocket.chat/core-typings';
-import type { POSTLivechatBusinessHoursSaveParams } from '@rocket.chat/rest-typings';
+import type { ILivechatBusinessHour } from '@riqtit/core-typings';
+import { LivechatBusinessHourTypes } from '@riqtit/core-typings';
+import type { POSTLivechatBusinessHoursSaveParams } from '@riqtit/rest-typings';
 import moment from 'moment';
 
 import { api, credentials, request } from '../api-data';

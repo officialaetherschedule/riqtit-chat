@@ -1,12 +1,12 @@
-import type { IOAuthApps } from '@rocket.chat/core-typings';
-import { OAuthApps } from '@rocket.chat/models';
+import type { IOAuthApps } from '@riqtit/core-typings';
+import { OAuthApps } from '@riqtit/models';
 import {
 	ajv,
 	ajvQuery,
 	validateUnauthorizedErrorResponse,
 	validateBadRequestErrorResponse,
 	validateForbiddenErrorResponse,
-} from '@rocket.chat/rest-typings';
+} from '@riqtit/rest-typings';
 
 import { addOAuthApp } from '../../lib/auth/oauth2-server/addOAuthApp';
 import { hasPermissionAsync } from '../../lib/authorization/hasPermission';
@@ -290,7 +290,7 @@ const oauthAppsEndpoints = API.v1
 
 export type OauthAppsEndpoints = ExtractRoutesFromAPI<typeof oauthAppsEndpoints>;
 
-declare module '@rocket.chat/rest-typings' {
+declare module '@riqtit/rest-typings' {
 	// oxlint-disable-next-line @typescript-eslint/no-empty-interface
 	interface Endpoints extends OauthAppsEndpoints {}
 }

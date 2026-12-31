@@ -1,4 +1,4 @@
-import { sanitizeUrl } from '@rocket.chat/gazzodown-alt';
+import { sanitizeUrl } from '@riqtit/gazzodown-alt';
 import type { ClipboardEvent, MouseEvent } from 'react';
 
 import { getImageExtensionFromMime } from '../../../../../lib/getImageExtensionFromMime';

@@ -1,10 +1,10 @@
 import { useFocusRing } from '@react-aria/focus';
 import { useHover } from '@react-aria/interactions';
-import type { IContactPublic, Serialized } from '@rocket.chat/core-typings';
-import { Icon, Stack, Tag, Text } from '@rocket.chat/fuselage';
-import { BaseAvatar } from '@rocket.chat/ui-avatar';
-import { GenericTableCell, GenericTableRow } from '@rocket.chat/ui-client';
-import { useContactAvatarPath } from '@rocket.chat/ui-contexts';
+import type { IContactPublic, Serialized } from '@riqtit/core-typings';
+import { Icon, Stack, Tag, Text } from '@riqtit/fuselage';
+import { BaseAvatar } from '@riqtit/ui-avatar';
+import { GenericTableCell, GenericTableRow } from '@riqtit/ui-client';
+import { useContactAvatarPath } from '@riqtit/ui-contexts';
 import type { KeyboardEvent } from 'react';
 
 import ContactFavoriteToggle from './ContactFavoriteToggle';
@@ -58,7 +58,7 @@ const ContactsTableRow = ({ contact, columns, onClick, onEdit, onDeleted }: Cont
 					{source === 'local' ? (
 						<Stack direction='row'>
 							<Tag variant='secondary' medium icon={<Icon name='address-book' size='x18' />}>
-								Rocket.Chat
+								Riqtit
 							</Tag>
 						</Stack>
 					) : (

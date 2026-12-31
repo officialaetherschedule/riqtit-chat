@@ -4,12 +4,12 @@ import type {
 	ILivechatVideoConference,
 	IUser,
 	IRoom,
-	RocketChatRecordDeleted,
+	RiqtitRecordDeleted,
 	IVoIPVideoConference,
 	VideoConferenceLeaveReason,
-} from '@rocket.chat/core-typings';
-import { VideoConferenceStatus } from '@rocket.chat/core-typings';
-import type { FindPaginated, InsertionModel, IVideoConferenceModel } from '@rocket.chat/model-typings';
+} from '@riqtit/core-typings';
+import { VideoConferenceStatus } from '@riqtit/core-typings';
+import type { FindPaginated, InsertionModel, IVideoConferenceModel } from '@riqtit/model-typings';
 import type {
 	FindCursor,
 	UpdateOptions,
@@ -24,7 +24,7 @@ import type {
 import { BaseRaw } from './BaseRaw';
 
 export class VideoConferenceRaw extends BaseRaw<VideoConference> implements IVideoConferenceModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<VideoConference>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<VideoConference>>) {
 		super(db, 'video_conference', trash);
 	}
 

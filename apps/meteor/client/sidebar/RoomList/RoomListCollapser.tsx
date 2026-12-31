@@ -1,5 +1,5 @@
-import { Badge, IconButton, SidebarCollapseGroup, SidebarCollapseGroupMenu } from '@rocket.chat/fuselage';
-import { useDeferredMenuMount, useIsEnterprise } from '@rocket.chat/ui-client';
+import { Badge, IconButton, SidebarCollapseGroup, SidebarCollapseGroupMenu } from '@riqtit/fuselage';
+import { useDeferredMenuMount, useIsEnterprise } from '@riqtit/ui-client';
 import type { HTMLAttributes, KeyboardEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 

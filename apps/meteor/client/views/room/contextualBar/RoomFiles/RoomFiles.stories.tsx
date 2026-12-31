@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import { Contextualbar } from '@rocket.chat/ui-client';
+import { Box } from '@riqtit/fuselage';
+import { Contextualbar } from '@riqtit/ui-client';
 import type { Meta } from '@storybook/react';
 import { action } from 'storybook/actions';
 
@@ -33,8 +33,8 @@ const fakeItems = Array.from({ length: 10 }, (_, i) => ({
 	url: '#',
 	uploadedAt: new Date(),
 	user: {
-		_id: 'rocket.cat',
-		username: 'rocket.cat',
+		_id: 'riqtit.bot',
+		username: 'riqtit.bot',
 	},
 	_updatedAt: new Date(),
 }));

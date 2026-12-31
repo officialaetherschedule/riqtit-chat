@@ -1,4 +1,4 @@
-import type { IMessage } from '@rocket.chat/core-typings';
+import type { IMessage } from '@riqtit/core-typings';
 
 import { EventService } from './EventService';
 import { settings } from '../../../settings';

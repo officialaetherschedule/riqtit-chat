@@ -1,5 +1,5 @@
-import { Box, Stack, Text, extractStylingProps, stackHostProps, useBoxTransform } from '@rocket.chat/fuselage';
-import type { TextProps } from '@rocket.chat/fuselage';
+import { Box, Stack, Text, extractStylingProps, stackHostProps, useBoxTransform } from '@riqtit/fuselage';
+import type { TextProps } from '@riqtit/fuselage';
 import type { ElementType } from 'react';
 import { createElement } from 'react';
 

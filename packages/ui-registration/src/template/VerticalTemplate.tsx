@@ -1,5 +1,5 @@
-import { LayoutLogoImage, VerticalWizardLayout, VerticalWizardLayoutTitle, VerticalWizardLayoutFooter } from '@rocket.chat/layout';
-import { useSetting, useAssetWithDarkModePath } from '@rocket.chat/ui-contexts';
+import { LayoutLogoImage, VerticalWizardLayout, VerticalWizardLayoutTitle, VerticalWizardLayoutFooter } from '@riqtit/layout';
+import { useSetting, useAssetWithDarkModePath } from '@riqtit/ui-contexts';
 import type { ReactNode } from 'react';
 
 import LoginPoweredBy from '../components/LoginPoweredBy';

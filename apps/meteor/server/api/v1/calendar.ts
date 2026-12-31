@@ -1,5 +1,5 @@
-import { Calendar } from '@rocket.chat/core-services';
-import type { ICalendarEvent } from '@rocket.chat/core-typings';
+import { Calendar } from '@riqtit/core-services';
+import type { ICalendarEvent } from '@riqtit/core-typings';
 import { License } from '../../ee-stubs/license';
 import {
 	ajv,
@@ -11,7 +11,7 @@ import {
 	isCalendarEventDeleteProps,
 	validateBadRequestErrorResponse,
 	validateUnauthorizedErrorResponse,
-} from '@rocket.chat/rest-typings';
+} from '@riqtit/rest-typings';
 
 import { settings } from '../../settings';
 import { API } from '../api';

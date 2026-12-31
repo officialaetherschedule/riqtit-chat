@@ -1,7 +1,7 @@
-import type { IMessage, IRoom } from '@rocket.chat/core-typings';
-import { Emitter } from '@rocket.chat/emitter';
-import { createPredicateFromFilter } from '@rocket.chat/mongo-adapter';
-import { clientCallbacks } from '@rocket.chat/ui-client';
+import type { IMessage, IRoom } from '@riqtit/core-typings';
+import { Emitter } from '@riqtit/emitter';
+import { createPredicateFromFilter } from '@riqtit/mongo-adapter';
+import { clientCallbacks } from '@riqtit/ui-client';
 import type { Filter } from 'mongodb';
 
 import { RoomManager } from './RoomManager';

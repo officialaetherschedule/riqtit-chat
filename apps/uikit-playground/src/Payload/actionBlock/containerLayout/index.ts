@@ -1,4 +1,4 @@
-import type { LayoutBlock } from '@rocket.chat/ui-kit';
+import type { LayoutBlock } from '@riqtit/ui-kit';
 
 const icon = { type: 'image', image_url: 'https://picsum.photos/36/36', alt_text: 'A sample icon' } as const;
 

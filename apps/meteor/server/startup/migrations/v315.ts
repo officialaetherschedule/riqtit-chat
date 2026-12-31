@@ -1,5 +1,5 @@
-import type { IPermission } from '@rocket.chat/core-typings';
-import { Permissions } from '@rocket.chat/models';
+import type { IPermission } from '@riqtit/core-typings';
+import { Permissions } from '@riqtit/models';
 
 import { upsertPermissions } from '../../lib/authorization/upsertPermissions';
 import { addMigration } from '../../lib/migrations';

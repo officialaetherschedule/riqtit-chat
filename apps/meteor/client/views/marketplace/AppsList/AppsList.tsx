@@ -1,5 +1,5 @@
-import type { App } from '@rocket.chat/core-typings';
-import { CardGroup, Stack, Text } from '@rocket.chat/fuselage';
+import type { App } from '@riqtit/core-typings';
+import { CardGroup, Stack, Text } from '@riqtit/fuselage';
 
 import AppRow from './AppRow';
 

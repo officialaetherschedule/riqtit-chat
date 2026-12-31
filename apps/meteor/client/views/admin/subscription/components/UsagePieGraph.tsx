@@ -1,6 +1,6 @@
 import type { DatumId } from '@nivo/pie';
 import { Pie } from '@nivo/pie';
-import { Palette, Stack, Text } from '@rocket.chat/fuselage';
+import { Palette, Stack, Text } from '@riqtit/fuselage';
 import type { CSSProperties, ReactNode } from 'react';
 import { useMemo, useCallback, memo } from 'react';
 import { useTranslation } from 'react-i18next';

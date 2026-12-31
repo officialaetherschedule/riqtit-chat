@@ -1,6 +1,6 @@
-import type { IAppServerOrchestrator, IAppUsersConverter, IAppsUser } from '@rocket.chat/apps';
-import type { IUser } from '@rocket.chat/core-typings';
-import { Users } from '@rocket.chat/models';
+import type { IAppServerOrchestrator, IAppUsersConverter, IAppsUser } from '@riqtit/apps';
+import type { IUser } from '@riqtit/core-typings';
+import { Users } from '@riqtit/models';
 import * as z from 'zod';
 
 import { UserCodec } from './codecs';
@@ -40,13 +40,13 @@ export class AppUsersConverter implements IAppUsersConverter {
 		return z.decode(UserCodec, user);
 	}
 
-	convertToRocketChat(user: undefined | null): undefined;
+	convertToRiqtit(user: undefined | null): undefined;
 
-	convertToRocketChat(user: IAppsUser): IUser;
+	convertToRiqtit(user: IAppsUser): IUser;
 
-	convertToRocketChat(user: IAppsUser | undefined | null): IUser | undefined;
+	convertToRiqtit(user: IAppsUser | undefined | null): IUser | undefined;
 
-	convertToRocketChat(user: IAppsUser | undefined | null): IUser | undefined {
+	convertToRiqtit(user: IAppsUser | undefined | null): IUser | undefined {
 		if (!user) {
 			return undefined;
 		}

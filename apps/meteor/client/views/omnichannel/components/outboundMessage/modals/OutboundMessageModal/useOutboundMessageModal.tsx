@@ -1,5 +1,5 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useSetModal } from '@rocket.chat/ui-contexts';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useSetModal } from '@riqtit/ui-contexts';
 import type { ComponentProps } from 'react';
 import { useMemo } from 'react';
 

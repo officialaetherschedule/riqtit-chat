@@ -1,4 +1,4 @@
-import { CUSTOM_CATEGORY, getEmojisBySearchTerm, isLoadMore } from '@rocket.chat/ui-emoji-picker';
+import { CUSTOM_CATEGORY, getEmojisBySearchTerm, isLoadMore } from '@riqtit/ui-emoji-picker';
 
 import { createEmojiList, updateRecent, replaceEmojiInRecent } from './helpers';
 import { emoji } from './lib';
@@ -31,14 +31,14 @@ const registerNativeEmojis = () => {
 const registerCustomEmoji = (name: string) => {
 	if (!emoji.packages.emojiCustom) {
 		emoji.packages.emojiCustom = {
-			emojiCategories: [{ key: 'rocket', i18n: 'Custom' as any }],
-			emojisByCategory: { rocket: [] },
+			emojiCategories: [{ key: 'riqtit', i18n: 'Custom' as any }],
+			emojisByCategory: { riqtit: [] },
 			toneList: {},
 			render: (html: string) => html,
 			renderPicker: () => '<span class="emoji-custom" />',
 		} as any;
 	}
-	emoji.packages.emojiCustom.emojisByCategory.rocket.push(name);
+	emoji.packages.emojiCustom.emojisByCategory.riqtit.push(name);
 	emoji.list[`:${name}:`] = { emojiPackage: 'emojiCustom', name } as any;
 };
 

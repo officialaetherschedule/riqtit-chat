@@ -1,4 +1,4 @@
-import { Settings, Permissions } from '@rocket.chat/models';
+import { Settings, Permissions } from '@riqtit/models';
 
 import { addMigration } from '../../lib/migrations';
 

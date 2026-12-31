@@ -55,13 +55,13 @@ export default {
 			['en', 'English'],
 			['pt', 'Português'],
 		],
-		domain: 'rocket.chat',
+		domain: 'riqtit',
 		validateUrl: isValidDomainName,
-		validateEmail: async (email) => (email === 'rocket@rocket.chat' ? 'invalid email' : true),
+		validateEmail: async (email) => (email === 'riqtit@riqtit.chat' ? 'invalid email' : true),
 	},
 } satisfies Meta<typeof CreateCloudWorkspaceForm>;
 
 export const _CreateCloudWorkspaceForm: StoryFn<typeof CreateCloudWorkspaceForm> = (args) => <CreateCloudWorkspaceForm {...args} />;
 
-export const _WorkspaceUrlInput: StoryFn<typeof CreateCloudWorkspaceForm> = () => <WorkspaceUrlInput domain='rocket.chat' />;
+export const _WorkspaceUrlInput: StoryFn<typeof CreateCloudWorkspaceForm> = () => <WorkspaceUrlInput domain='riqtit' />;
 _CreateCloudWorkspaceForm.storyName = 'CreateCloudWorkspaceForm';

@@ -1,4 +1,4 @@
-import { UiKitViews } from '@rocket.chat/models';
+import { UiKitViews } from '@riqtit/models';
 
 /**
  * Names the modal a block action or submit came from as the one to close when the app answers `modal.close` without a target.

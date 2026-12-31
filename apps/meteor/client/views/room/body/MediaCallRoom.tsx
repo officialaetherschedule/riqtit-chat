@@ -1,12 +1,12 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { isDirectMessageRoom } from '@rocket.chat/core-typings';
-import type { PeerInfo } from '@rocket.chat/ui-voip';
+import type { IRoom } from '@riqtit/core-typings';
+import { isDirectMessageRoom } from '@riqtit/core-typings';
+import type { PeerInfo } from '@riqtit/ui-voip';
 import {
 	MediaCallRoomActivity,
 	usePeekMediaSessionState,
 	usePeekMediaSessionPeerInfo,
 	usePeekMediaSessionHidden,
-} from '@rocket.chat/ui-voip';
+} from '@riqtit/ui-voip';
 import type { ReactNode } from 'react';
 import { memo } from 'react';
 

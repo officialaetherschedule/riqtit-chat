@@ -1,6 +1,6 @@
-import { Button, ButtonGroup } from '@rocket.chat/fuselage';
-import { Form, FormContainer, FormHeader, FormTitle } from '@rocket.chat/layout';
-import { useDocumentTitle } from '@rocket.chat/ui-client';
+import { Button, ButtonGroup } from '@riqtit/fuselage';
+import { Form, FormContainer, FormHeader, FormTitle } from '@riqtit/layout';
+import { useDocumentTitle } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import type { DispatchLoginRouter } from './hooks/useLoginRouter';
@@ -19,7 +19,7 @@ const GuestForm = ({ setLoginRoute }: GuestFormProps) => {
 			<FormContainer>
 				<ButtonGroup large stretch vertical>
 					<Button variant='primary' onClick={() => setLoginRoute('login')}>
-						{t('registration.page.guest.loginWithRocketChat')}
+						{t('registration.page.guest.loginWithRiqtit')}
 					</Button>
 					<Button onClick={() => setLoginRoute('anonymous')}>{t('registration.page.guest.continueAsGuest')}</Button>
 				</ButtonGroup>

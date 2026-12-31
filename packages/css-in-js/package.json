@@ -1,23 +1,23 @@
 {
-	"name": "@rocket.chat/css-in-js",
+	"name": "@riqtit/css-in-js",
 	"version": "0.34.0",
 	"description": "Toolset to transpile and use CSS on runtime",
 	"keywords": [
-		"rocket.chat",
+		"riqtit",
 		"css-in-js"
 	],
 	"bugs": {
-		"url": "https://github.com/RocketChat/Rocket.Chat/issues"
+		"url": "https://github.com/officialaetherschedule/riqtit-chat/issues"
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/RocketChat/Rocket.Chat.git",
+		"url": "git+https://github.com/officialaetherschedule/riqtit-chat.git",
 		"directory": "packages/css-in-js"
 	},
 	"license": "MIT",
 	"author": {
-		"name": "Rocket.Chat",
-		"url": "https://rocket.chat/"
+		"name": "Riqtit",
+		"url": "https://github.com/officialaetherschedule/riqtit-chat/"
 	},
 	"type": "module",
 	"exports": {
@@ -42,14 +42,14 @@
 	},
 	"dependencies": {
 		"@emotion/hash": "^0.9.2",
-		"@rocket.chat/css-supports": "workspace:~",
-		"@rocket.chat/memo": "workspace:~",
-		"@rocket.chat/stylis-logical-props-middleware": "workspace:~",
+		"@riqtit/css-supports": "workspace:~",
+		"@riqtit/memo": "workspace:~",
+		"@riqtit/stylis-logical-props-middleware": "workspace:~",
 		"stylis": "~4.4.0"
 	},
 	"devDependencies": {
-		"@rocket.chat/jest-presets": "workspace:~",
-		"@rocket.chat/tsconfig": "workspace:~",
+		"@riqtit/jest-presets": "workspace:~",
+		"@riqtit/tsconfig": "workspace:~",
 		"@rollup/plugin-commonjs": "~29.0.3",
 		"@rollup/plugin-json": "~6.1.0",
 		"@rollup/plugin-node-resolve": "~16.0.3",

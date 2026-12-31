@@ -1,24 +1,24 @@
-import { api } from '@rocket.chat/core-services';
-import type { RequiredField } from '@rocket.chat/core-typings';
-import { CustomSounds } from '@rocket.chat/models';
+import { api } from '@riqtit/core-services';
+import type { RequiredField } from '@riqtit/core-typings';
+import { CustomSounds } from '@riqtit/models';
 
 import type { ICustomSoundData } from './insertOrUpdateSound';
-import { RocketChatFile } from '../../file';
-import { RocketChatFileCustomSoundsInstance } from '../startup/custom-sounds';
+import { RiqtitFile } from '../../file';
+import { RiqtitFileCustomSoundsInstance } from '../startup/custom-sounds';
 
 export const uploadCustomSound = async (
 	buffer: Buffer,
 	contentType: string,
 	soundData: RequiredField<ICustomSoundData, '_id'>,
 ): Promise<void> => {
-	const rs = RocketChatFile.bufferToStream(buffer);
+	const rs = RiqtitFile.bufferToStream(buffer);
 
 	if (soundData.previousExtension) {
-		await RocketChatFileCustomSoundsInstance.deleteFile(`${soundData._id}.${soundData.previousExtension}`);
+		await RiqtitFileCustomSoundsInstance.deleteFile(`${soundData._id}.${soundData.previousExtension}`);
 	}
 
 	return new Promise((resolve, reject) => {
-		const ws = RocketChatFileCustomSoundsInstance.createWriteStream(`${soundData._id}.${soundData.extension}`, contentType);
+		const ws = RiqtitFileCustomSoundsInstance.createWriteStream(`${soundData._id}.${soundData.extension}`, contentType);
 
 		ws.on('error', (err: Error) => {
 			reject(err);

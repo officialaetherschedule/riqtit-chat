@@ -1,5 +1,5 @@
 {
-	"extends": "@rocket.chat/tsconfig/server.json",
+	"extends": "@riqtit/tsconfig/server.json",
 	"compilerOptions": {
 		"rootDir": "./src",
 		"outDir": "./dist",

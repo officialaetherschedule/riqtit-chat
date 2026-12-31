@@ -4,7 +4,7 @@ import { MAX_CONTACT_PHOTO_BYTES } from '../sync/limits';
 
 const serverFetch = jest.fn();
 
-jest.mock('@rocket.chat/server-fetch', () => ({
+jest.mock('@riqtit/server-fetch', () => ({
 	serverFetch: (...args: unknown[]) => serverFetch(...args),
 }));
 

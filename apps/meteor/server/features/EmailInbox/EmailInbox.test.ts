@@ -1,8 +1,8 @@
 import { EventEmitter } from 'node:events';
 import { before, beforeEach, describe, it } from 'node:test';
 
-import type { IEmailInbox } from '@rocket.chat/core-typings';
-import { mockModel } from '@rocket.chat/models/testing';
+import type { IEmailInbox } from '@riqtit/core-typings';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';

@@ -1,5 +1,5 @@
-import type { IOutgoingIntegration } from '@rocket.chat/core-typings';
-import { Integrations } from '@rocket.chat/models';
+import type { IOutgoingIntegration } from '@riqtit/core-typings';
+import { Integrations } from '@riqtit/models';
 
 import { triggerHandler } from './lib/triggerHandler';
 

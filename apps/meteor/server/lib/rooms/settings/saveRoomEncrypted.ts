@@ -1,7 +1,7 @@
-import { Message, ClientSafeError } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import { isRegisterUser } from '@rocket.chat/core-typings';
-import { Rooms, Subscriptions } from '@rocket.chat/models';
+import { Message, ClientSafeError } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import { isRegisterUser } from '@riqtit/core-typings';
+import { Rooms, Subscriptions } from '@riqtit/models';
 import type { UpdateResult } from 'mongodb';
 
 import { notifyOnSubscriptionChangedByRoomId } from '../../notifyListener';
@@ -9,7 +9,7 @@ import { notifyOnSubscriptionChangedByRoomId } from '../../notifyListener';
 export const saveRoomEncrypted = async function (rid: string, encrypted: boolean, user: IUser, sendMessage = true): Promise<UpdateResult> {
 	if (!isRegisterUser(user)) {
 		throw new ClientSafeError('invalid-user', 'Invalid user', {
-			function: 'RocketChat.saveRoomEncrypted',
+			function: 'Riqtit.saveRoomEncrypted',
 		});
 	}
 

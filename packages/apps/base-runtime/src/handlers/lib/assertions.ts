@@ -1,4 +1,4 @@
-import type { App } from '@rocket.chat/apps-engine/definition/App';
+import type { App } from '@riqtit/apps-engine/definition/App';
 
 import { JsonRpcError } from '../../lib/jsonrpc';
 

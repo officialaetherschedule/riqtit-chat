@@ -1,6 +1,6 @@
-import { Box } from '@rocket.chat/fuselage';
-import type { DeviceMenuChoices } from '@rocket.chat/ui-media';
-import { DeviceMenu, deviceMenuSelection, useDeviceSelection } from '@rocket.chat/ui-media';
+import { Box } from '@riqtit/fuselage';
+import type { DeviceMenuChoices } from '@riqtit/ui-media';
+import { DeviceMenu, deviceMenuSelection, useDeviceSelection } from '@riqtit/ui-media';
 
 import PreflightDeviceMenuButton from './PreflightDeviceMenuButton';
 

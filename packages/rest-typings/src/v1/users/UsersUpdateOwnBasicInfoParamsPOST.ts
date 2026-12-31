@@ -1,4 +1,4 @@
-import type { IUserPhoneNumber } from '@rocket.chat/core-typings';
+import type { IUserPhoneNumber } from '@riqtit/core-typings';
 
 import { ajv } from '../Ajv';
 import { phonesSchema } from './phonesSchema';

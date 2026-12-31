@@ -1,8 +1,8 @@
-import type { IUserInRole, Serialized } from '@rocket.chat/core-typings';
-import { Box, IconButton, Text } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
-import { GenericTableRow, GenericTableCell } from '@rocket.chat/ui-client';
+import type { IUserInRole, Serialized } from '@riqtit/core-typings';
+import { Box, IconButton, Text } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { UserAvatar } from '@riqtit/ui-avatar';
+import { GenericTableRow, GenericTableCell } from '@riqtit/ui-client';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';
 

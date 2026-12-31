@@ -1,7 +1,7 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { useSafely } from '@rocket.chat/fuselage-hooks';
-import type { TranslationKey } from '@rocket.chat/ui-contexts';
-import { useSetting, useLanguage } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import { useSafely } from '@riqtit/fuselage-hooks';
+import type { TranslationKey } from '@riqtit/ui-contexts';
+import { useSetting, useLanguage } from '@riqtit/ui-contexts';
 import { intlFormat } from 'date-fns/intlFormat';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';

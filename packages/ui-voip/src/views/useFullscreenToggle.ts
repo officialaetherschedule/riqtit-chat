@@ -1,5 +1,5 @@
-import { useOwnerDocument } from '@rocket.chat/fuselage';
-import { useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import { useOwnerDocument } from '@riqtit/fuselage';
+import { useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useCallback, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 

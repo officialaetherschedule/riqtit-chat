@@ -1,12 +1,12 @@
-import type { FederationKey, RocketChatRecordDeleted } from '@rocket.chat/core-typings';
-import type { IFederationKeysModel } from '@rocket.chat/model-typings';
+import type { FederationKey, RiqtitRecordDeleted } from '@riqtit/core-typings';
+import type { IFederationKeysModel } from '@riqtit/model-typings';
 import type { Db, Collection } from 'mongodb';
 import NodeRSA from 'node-rsa';
 
 import { BaseRaw } from './BaseRaw';
 
 export class FederationKeysRaw extends BaseRaw<FederationKey> implements IFederationKeysModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<FederationKey>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<FederationKey>>) {
 		super(db, 'federation_keys', trash);
 	}
 

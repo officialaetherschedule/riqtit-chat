@@ -1,4 +1,4 @@
-import { SidebarItem, SidebarItemAvatarWrapper, SidebarItemTitle } from '@rocket.chat/fuselage';
+import { SidebarItem, SidebarItemAvatarWrapper, SidebarItemTitle } from '@riqtit/fuselage';
 import type { HTMLAttributes, ReactNode } from 'react';
 
 import { useSearchOptionProps } from './hooks/useSearchActiveOption';

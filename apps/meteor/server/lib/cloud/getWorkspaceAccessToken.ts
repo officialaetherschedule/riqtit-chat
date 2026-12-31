@@ -1,6 +1,6 @@
-import type { IWorkspaceCredentials } from '@rocket.chat/core-typings';
+import type { IWorkspaceCredentials } from '@riqtit/core-typings';
 import { License } from '../../ee-stubs/license';
-import { WorkspaceCredentials } from '@rocket.chat/models';
+import { WorkspaceCredentials } from '@riqtit/models';
 
 import { getWorkspaceAccessTokenWithScope } from './getWorkspaceAccessTokenWithScope';
 import { workspaceScopes } from './oauthScopes';

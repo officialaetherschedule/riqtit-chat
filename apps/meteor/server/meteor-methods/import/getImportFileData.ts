@@ -1,13 +1,13 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IImportProgress, IImporterSelection } from '@rocket.chat/core-typings';
-import { Imports } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IImportProgress, IImporterSelection } from '@riqtit/core-typings';
+import { Imports } from '@riqtit/models';
 
 import { ProgressStep } from '../../../lib/importer/ImporterProgressStep';
 import { Importers } from '../../lib/import';
-import { RocketChatImportFileInstance } from '../../lib/import/startup/store';
+import { RiqtitImportFileInstance } from '../../lib/import/startup/store';
 
 export const executeGetImportFileData = async (): Promise<IImporterSelection | { waiting: true }> => {
 	const operation = await Imports.findLastImport();
@@ -57,7 +57,7 @@ export const executeGetImportFileData = async (): Promise<IImporterSelection | {
 
 	const fileName = instance.importRecord.file;
 	if (fileName) {
-		const fullFilePath = fs.existsSync(fileName) ? fileName : path.join(RocketChatImportFileInstance.absolutePath, fileName);
+		const fullFilePath = fs.existsSync(fileName) ? fileName : path.join(RiqtitImportFileInstance.absolutePath, fileName);
 		await instance.prepareUsingLocalFile(fullFilePath);
 	}
 

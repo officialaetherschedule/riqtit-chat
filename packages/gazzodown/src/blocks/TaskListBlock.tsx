@@ -1,5 +1,5 @@
-import { CheckBox } from '@rocket.chat/fuselage';
-import type * as MessageParser from '@rocket.chat/message-parser';
+import { CheckBox } from '@riqtit/fuselage';
+import type * as MessageParser from '@riqtit/message-parser';
 import { useContext } from 'react';
 
 import NestedListsBlock from './NestedListsBlock';

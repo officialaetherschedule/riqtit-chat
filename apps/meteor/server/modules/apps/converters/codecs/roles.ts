@@ -1,12 +1,12 @@
-import type { IRole } from '@rocket.chat/core-typings';
+import type { IRole } from '@riqtit/core-typings';
 
 import { createMappedCodec } from './mappedData';
 
 /**
- * Rocket.Chat `IRole` <-> Apps-Engine role.
+ * Riqtit `IRole` <-> Apps-Engine role.
  *
  * A pure field-rename with an `_unmappedProperties_` bucket, so it is expressed directly via
- * {@link createMappedCodec}. Keys are the Apps-Engine names, values the Rocket.Chat names (checked
+ * {@link createMappedCodec}. Keys are the Apps-Engine names, values the Riqtit names (checked
  * against `keyof IRole`).
  */
 export const RoleCodec = createMappedCodec<IRole>({

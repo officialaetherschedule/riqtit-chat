@@ -1,0 +1,36 @@
+{
+	"name": "@riqtit/federation-sdk",
+	"version": "0.10.0",
+	"private": true,
+	"description": "Matrix Federation SDK for server-to-server communication, vendored into the Riqtit workspace",
+	"main": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js",
+			"require": "./dist/index.js"
+		}
+	},
+	"license": "AGPL-3.0",
+	"author": "Riqtit",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/officialaetherschedule/riqtit-chat.git",
+		"directory": "packages/federation-sdk"
+	},
+	"files": [
+		"dist"
+	],
+	"dependencies": {
+		"@datastructures-js/priority-queue": "^6.3.5",
+		"@noble/ed25519": "^3.0.0",
+		"mongodb": "^6.16.0",
+		"pino": "^10.3.1",
+		"reflect-metadata": "^0.2.2",
+		"tsyringe": "^4.10.0",
+		"tweetnacl": "^1.0.3",
+		"yaml": "^2.7.1",
+		"zod": "~4.3.6"
+	}
+}

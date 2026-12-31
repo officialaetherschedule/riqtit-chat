@@ -1,6 +1,6 @@
-import type { INotificationDesktop } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useUser } from '@rocket.chat/ui-contexts';
+import type { INotificationDesktop } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useUser } from '@riqtit/ui-contexts';
 
 import { useNotification } from '../../../../hooks/notification/useNotification';
 import { RoomManager } from '../../../../lib/RoomManager';

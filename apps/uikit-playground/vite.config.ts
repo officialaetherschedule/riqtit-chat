@@ -7,7 +7,7 @@ export default defineConfig(() => ({
 	esbuild: {},
 	plugins: [react()],
 	optimizeDeps: {
-		include: ['@rocket.chat/fuselage', '@rocket.chat/ui-contexts', '@rocket.chat/message-parser', '@rocket.chat/core-typings'],
+		include: ['@riqtit/fuselage', '@riqtit/ui-contexts', '@riqtit/message-parser', '@riqtit/core-typings'],
 	},
 	build: {
 		commonjsOptions: {

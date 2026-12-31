@@ -1,7 +1,7 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { INewOutgoingIntegration, IOutgoingIntegration } from '@rocket.chat/core-typings';
-import { Integrations } from '@rocket.chat/models';
-import { removeEmpty } from '@rocket.chat/tools';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { INewOutgoingIntegration, IOutgoingIntegration } from '@riqtit/core-typings';
+import { Integrations } from '@riqtit/models';
+import { removeEmpty } from '@riqtit/tools';
 
 import { hasPermissionAsync } from '../../../lib/authorization/hasPermission';
 import { validateOutgoingIntegration } from '../../../lib/integrations/lib/validateOutgoingIntegration';

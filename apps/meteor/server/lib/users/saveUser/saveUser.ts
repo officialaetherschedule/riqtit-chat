@@ -1,9 +1,9 @@
-import { Apps, AppEvents } from '@rocket.chat/apps';
-import { ClientSafeError, Presence, StatusVisibility } from '@rocket.chat/core-services';
-import { isUserFederated, UserStatus } from '@rocket.chat/core-typings';
-import type { IUser, IRole, IUserSettings, RequiredField } from '@rocket.chat/core-typings';
-import type { Updater } from '@rocket.chat/model-typings';
-import { Users } from '@rocket.chat/models';
+import { Apps, AppEvents } from '@riqtit/apps';
+import { ClientSafeError, Presence, StatusVisibility } from '@riqtit/core-services';
+import { isUserFederated, UserStatus } from '@riqtit/core-typings';
+import type { IUser, IRole, IUserSettings, RequiredField } from '@riqtit/core-typings';
+import type { Updater } from '@riqtit/model-typings';
+import { Users } from '@riqtit/models';
 import type { ClientSession } from 'mongodb';
 
 import { handleBio } from './handleBio';

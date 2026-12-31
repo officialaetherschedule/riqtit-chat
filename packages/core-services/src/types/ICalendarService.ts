@@ -1,5 +1,5 @@
-import type { CalendarEventSource, ICalendarEvent, IUser } from '@rocket.chat/core-typings';
-import type { InsertionModel } from '@rocket.chat/model-typings';
+import type { CalendarEventSource, ICalendarEvent, IUser } from '@riqtit/core-typings';
+import type { InsertionModel } from '@riqtit/model-typings';
 import type { UpdateResult, DeleteResult } from 'mongodb';
 
 export type CalendarBatchResult = {

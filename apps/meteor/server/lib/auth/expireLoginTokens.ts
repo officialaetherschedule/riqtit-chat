@@ -1,7 +1,7 @@
-import { api } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import { Settings, Users } from '@rocket.chat/models';
-import { getLoginExpirationInMs } from '@rocket.chat/tools';
+import { api } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import { Settings, Users } from '@riqtit/models';
+import { getLoginExpirationInMs } from '@riqtit/tools';
 
 export async function expireLoginTokens(): Promise<void> {
 	const loginExpiration = await Settings.getValueById<number>('Accounts_LoginExpiration');

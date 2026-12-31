@@ -1,5 +1,5 @@
-import { Page, PageHeader, PageContent } from '@rocket.chat/ui-client';
-import { useRouteParameter, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import { Page, PageHeader, PageContent } from '@riqtit/ui-client';
+import { useRouteParameter, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 

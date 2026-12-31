@@ -45,13 +45,13 @@ index 53270b93d46417dc87519c0edc9b50a5559f0ce7..e499858e3add3b417b1878308d2a17a2
  		"render"
  	]);
  	const isFrontendClassName = (name, component) => name === "className" && !!component.staticConfig.styleFrontend;
-+	// Rocket.Chat: className is not a style, so a computed one is concatenated onto the extracted classes instead of bailing;
++	// Riqtit: className is not a style, so a computed one is concatenated onto the extracted classes instead of bailing;
 +	// a frame with a default className stays on the runtime, where the caller's className replaces it
 +	const passesClassNameThrough = (component) => platform === "web" && !options.disablePartialExtraction && !component.staticConfig.styleFrontend && component.staticConfig.defaultProps?.className === void 0;
 +	const passthroughClassName = (entry, component) => entry.kind === "prop" && entry.name === "className" && (entry.value.kind === "bailout" || entry.value.kind === "conditional") && passesClassNameThrough(component);
  	const canLowerConditionalStyleProp = (name, component) => isStyleProp(name, component) && (!runtimeOnlyStyleProps.has(name) || isFrontendClassName(name, component));
  	const frontendClassDomain = (entry, component) => {
-+		// Rocket.Chat: an opaque value for a variant can only take one of the variant's keys, or none of them, so it lowers
++		// Riqtit: an opaque value for a variant can only take one of the variant's keys, or none of them, so it lowers
 +		// like a finite domain: each value resolves at compile time and the runtime value picks its classes
 +		const variant = platform === "web" && entry.kind === "prop" && entry.value.kind === "bailout" ? component.staticConfig.variants?.[entry.name] : void 0;
 +		if (variant && typeof variant === "object") {
@@ -69,7 +69,7 @@ index 53270b93d46417dc87519c0edc9b50a5559f0ce7..e499858e3add3b417b1878308d2a17a2
  		resolveComponent: resolve,
  		isStyleProp,
  		canLowerDynamicStyleProp(name, component, valueKind, dynamic) {
-+			// Rocket.Chat: a `render` element is checked in lowerCandidate, where its source is at hand
++			// Riqtit: a `render` element is checked in lowerCandidate, where its source is at hand
 +			if (!options.disablePartialExtraction && platform === "web" && name === "render") return true;
  			if (!options.disablePartialExtraction && valueKind === "conditional" && canLowerConditionalStyleProp(name, component)) {
  				return true;
@@ -77,9 +77,9 @@ index 53270b93d46417dc87519c0edc9b50a5559f0ce7..e499858e3add3b417b1878308d2a17a2
  			if (component.staticConfig.resolvers?.length) {
  				return false;
  			}
-+			// Rocket.Chat: a variant's finite domain lowers to a class table (see frontendClassDomain)
++			// Riqtit: a variant's finite domain lowers to a class table (see frontendClassDomain)
 +			if (!options.disablePartialExtraction && platform === "web" && valueKind === "bailout" && typeof component.staticConfig.variants?.[name] === "object") return true;
-+			// Rocket.Chat: a computed className passes through to the flattened host (see passthroughClassName)
++			// Riqtit: a computed className passes through to the flattened host (see passthroughClassName)
 +			if (name === "className" && passesClassNameThrough(component)) return true;
  			if (!options.disablePartialExtraction && platform === "web" && isFrontendClassName(name, component)) {
  				return true;
@@ -88,7 +88,7 @@ index 53270b93d46417dc87519c0edc9b50a5559f0ce7..e499858e3add3b417b1878308d2a17a2
  					props[entry.name] = entry.value.value;
  				}
  			}
-+			// Rocket.Chat: `render={<X …/>}` flattens to X with the element's attributes first and the frame's after, which is
++			// Riqtit: `render={<X …/>}` flattens to X with the element's attributes first and the frame's after, which is
 +			// how the runtime merges them, except for what it combines: className, style, ref and event handlers
 +			const renderEntry = input.element.entries.find((entry) => entry.kind === "prop" && entry.name === "render" && entry.value.kind !== "static");
 +			let renderElement = null;
@@ -115,7 +115,7 @@ index 53270b93d46417dc87519c0edc9b50a5559f0ce7..e499858e3add3b417b1878308d2a17a2
  			if (styleObjectStatic) props.style = styleObjectStatic;
 -			const dynamicStyleEntries = [...input.element.entries.filter((entry) => entry.kind === "prop" && (entry.value.kind === "bailout" || entry.value.kind === "conditional") && isStyleProp(entry.name, component)), ...styleMemberEntries];
 +			const dynamicStyleEntries = [...input.element.entries.filter((entry) => entry.kind === "prop" && (entry.value.kind === "bailout" || entry.value.kind === "conditional") && isStyleProp(entry.name, component) && !passthroughClassName(entry, component)), ...styleMemberEntries];
-+			// Rocket.Chat: the render element is flattened instead (see renderElement)
++			// Riqtit: the render element is flattened instead (see renderElement)
 +			if (dynamicStyleEntries.includes(renderEntry)) dynamicStyleEntries.splice(dynamicStyleEntries.indexOf(renderEntry), 1);
  			{
  				const needsRuntimeMapping = (name) => runtimeEventProps.has(name) || platform === "web" && name === "onLayout" || platform === "native" && !component.domTag && nativePointerEventProps.has(name);
@@ -138,7 +138,7 @@ index 53270b93d46417dc87519c0edc9b50a5559f0ce7..e499858e3add3b417b1878308d2a17a2
  			}
  			const programCSS = [];
  			const programClassSources = [];
-+			// Rocket.Chat: see passthroughClassName
++			// Riqtit: see passthroughClassName
 +			for (const entry of input.element.entries) if (passthroughClassName(entry, component)) programClassSources.push(`(${input.source.slice(entry.value.span.start, entry.value.span.end)})`);
  			if (domStyleProgram?.kind === "prop" && domStyleProgram.value.kind === "dom-style") {
  				for (const item of domStyleProgram.value.items) {
@@ -151,13 +151,13 @@ index 6caef09479c8534cf2b3040a7af14777e909e2b3..7f7117584d7a6c77d953db58767f869a
  		"render"
  	]);
  	const isFrontendClassName = (name, component) => name === "className" && !!component.staticConfig.styleFrontend;
-+	// Rocket.Chat: className is not a style, so a computed one is concatenated onto the extracted classes instead of bailing;
++	// Riqtit: className is not a style, so a computed one is concatenated onto the extracted classes instead of bailing;
 +	// a frame with a default className stays on the runtime, where the caller's className replaces it
 +	const passesClassNameThrough = (component) => platform === "web" && !options.disablePartialExtraction && !component.staticConfig.styleFrontend && component.staticConfig.defaultProps?.className === void 0;
 +	const passthroughClassName = (entry, component) => entry.kind === "prop" && entry.name === "className" && (entry.value.kind === "bailout" || entry.value.kind === "conditional") && passesClassNameThrough(component);
  	const canLowerConditionalStyleProp = (name, component) => isStyleProp(name, component) && (!runtimeOnlyStyleProps.has(name) || isFrontendClassName(name, component));
  	const frontendClassDomain = (entry, component) => {
-+		// Rocket.Chat: an opaque value for a variant can only take one of the variant's keys, or none of them, so it lowers
++		// Riqtit: an opaque value for a variant can only take one of the variant's keys, or none of them, so it lowers
 +		// like a finite domain: each value resolves at compile time and the runtime value picks its classes
 +		const variant = platform === "web" && entry.kind === "prop" && entry.value.kind === "bailout" ? component.staticConfig.variants?.[entry.name] : void 0;
 +		if (variant && typeof variant === "object") {
@@ -175,7 +175,7 @@ index 6caef09479c8534cf2b3040a7af14777e909e2b3..7f7117584d7a6c77d953db58767f869a
  		resolveComponent: resolve,
  		isStyleProp,
  		canLowerDynamicStyleProp(name, component, valueKind, dynamic) {
-+			// Rocket.Chat: a `render` element is checked in lowerCandidate, where its source is at hand
++			// Riqtit: a `render` element is checked in lowerCandidate, where its source is at hand
 +			if (!options.disablePartialExtraction && platform === "web" && name === "render") return true;
  			if (!options.disablePartialExtraction && valueKind === "conditional" && canLowerConditionalStyleProp(name, component)) {
  				return true;
@@ -183,9 +183,9 @@ index 6caef09479c8534cf2b3040a7af14777e909e2b3..7f7117584d7a6c77d953db58767f869a
  			if (component.staticConfig.resolvers?.length) {
  				return false;
  			}
-+			// Rocket.Chat: a variant's finite domain lowers to a class table (see frontendClassDomain)
++			// Riqtit: a variant's finite domain lowers to a class table (see frontendClassDomain)
 +			if (!options.disablePartialExtraction && platform === "web" && valueKind === "bailout" && typeof component.staticConfig.variants?.[name] === "object") return true;
-+			// Rocket.Chat: a computed className passes through to the flattened host (see passthroughClassName)
++			// Riqtit: a computed className passes through to the flattened host (see passthroughClassName)
 +			if (name === "className" && passesClassNameThrough(component)) return true;
  			if (!options.disablePartialExtraction && platform === "web" && isFrontendClassName(name, component)) {
  				return true;
@@ -194,7 +194,7 @@ index 6caef09479c8534cf2b3040a7af14777e909e2b3..7f7117584d7a6c77d953db58767f869a
  					props[entry.name] = entry.value.value;
  				}
  			}
-+			// Rocket.Chat: `render={<X …/>}` flattens to X with the element's attributes first and the frame's after, which is
++			// Riqtit: `render={<X …/>}` flattens to X with the element's attributes first and the frame's after, which is
 +			// how the runtime merges them, except for what it combines: className, style, ref and event handlers
 +			const renderEntry = input.element.entries.find((entry) => entry.kind === "prop" && entry.name === "render" && entry.value.kind !== "static");
 +			let renderElement = null;
@@ -221,7 +221,7 @@ index 6caef09479c8534cf2b3040a7af14777e909e2b3..7f7117584d7a6c77d953db58767f869a
  			if (styleObjectStatic) props.style = styleObjectStatic;
 -			const dynamicStyleEntries = [...input.element.entries.filter((entry) => entry.kind === "prop" && (entry.value.kind === "bailout" || entry.value.kind === "conditional") && isStyleProp(entry.name, component)), ...styleMemberEntries];
 +			const dynamicStyleEntries = [...input.element.entries.filter((entry) => entry.kind === "prop" && (entry.value.kind === "bailout" || entry.value.kind === "conditional") && isStyleProp(entry.name, component) && !passthroughClassName(entry, component)), ...styleMemberEntries];
-+			// Rocket.Chat: the render element is flattened instead (see renderElement)
++			// Riqtit: the render element is flattened instead (see renderElement)
 +			if (dynamicStyleEntries.includes(renderEntry)) dynamicStyleEntries.splice(dynamicStyleEntries.indexOf(renderEntry), 1);
  			{
  				const needsRuntimeMapping = (name) => runtimeEventProps.has(name) || platform === "web" && name === "onLayout" || platform === "native" && !component.domTag && nativePointerEventProps.has(name);
@@ -244,7 +244,7 @@ index 6caef09479c8534cf2b3040a7af14777e909e2b3..7f7117584d7a6c77d953db58767f869a
  			}
  			const programCSS = [];
  			const programClassSources = [];
-+			// Rocket.Chat: see passthroughClassName
++			// Riqtit: see passthroughClassName
 +			for (const entry of input.element.entries) if (passthroughClassName(entry, component)) programClassSources.push(`(${input.source.slice(entry.value.span.start, entry.value.span.end)})`);
  			if (domStyleProgram?.kind === "prop" && domStyleProgram.value.kind === "dom-style") {
  				for (const item of domStyleProgram.value.items) {

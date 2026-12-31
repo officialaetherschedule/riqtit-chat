@@ -1,4 +1,4 @@
-import { useSettings } from '@rocket.chat/ui-contexts';
+import { useSettings } from '@riqtit/ui-contexts';
 import { renderHook } from '@testing-library/react';
 
 import { mockAppRoot } from '..';

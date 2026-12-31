@@ -1,8 +1,8 @@
-import type { Serialized } from '@rocket.chat/core-typings';
-import type { ServerMethodName, ServerMethodParameters, ServerMethodReturn } from '@rocket.chat/ddp-client';
-import type { Method, OperationParams, OperationResult, PathFor, PathPattern } from '@rocket.chat/rest-typings';
-import type { UploadResult } from '@rocket.chat/ui-contexts';
-import { ServerContext } from '@rocket.chat/ui-contexts';
+import type { Serialized } from '@riqtit/core-typings';
+import type { ServerMethodName, ServerMethodParameters, ServerMethodReturn } from '@riqtit/ddp-client';
+import type { Method, OperationParams, OperationResult, PathFor, PathPattern } from '@riqtit/rest-typings';
+import type { UploadResult } from '@riqtit/ui-contexts';
+import { ServerContext } from '@riqtit/ui-contexts';
 import type { ContextType, ReactNode } from 'react';
 import { useContext, useMemo } from 'react';
 import { action } from 'storybook/actions';

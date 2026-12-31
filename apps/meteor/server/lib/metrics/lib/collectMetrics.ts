@@ -1,14 +1,14 @@
 import http from 'node:http';
 
-import { Statistics } from '@rocket.chat/models';
-import { tracerSpan } from '@rocket.chat/tracing';
+import { Statistics } from '@riqtit/models';
+import { tracerSpan } from '@riqtit/tracing';
 import connect from 'connect';
 import { Facts } from 'meteor/facts-base';
 import client from 'prom-client';
 import gcStats from 'prometheus-gc-stats';
 
 import { metrics } from './metrics';
-import { Info } from '../../../../rocketchat.info';
+import { Info } from '../../../../riqtit.info';
 import { settings } from '../../../settings';
 import { SystemLogger } from '../../logger/system';
 import { getControl } from '../../migrations';

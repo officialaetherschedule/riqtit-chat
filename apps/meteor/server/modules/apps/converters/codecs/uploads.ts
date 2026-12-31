@@ -1,16 +1,16 @@
-import type { IAppServerOrchestrator, IAppsUpload } from '@rocket.chat/apps';
-import type { IUpload } from '@rocket.chat/core-typings';
+import type { IAppServerOrchestrator, IAppsUpload } from '@riqtit/apps';
+import type { IUpload } from '@riqtit/core-typings';
 import * as z from 'zod';
 
 import { mappedDecodeAsync } from './mappedData';
 import { getURL } from '../../../../lib/utils/getURL';
 
 /**
- * Rocket.Chat `IUpload` <-> Apps-Engine `IAppsUpload`.
+ * Riqtit `IUpload` <-> Apps-Engine `IAppsUpload`.
  *
  * Cross-converter dependent, so it is built via a factory closing over the orchestrator. `decode`
  * (async) mirrors the legacy `convertToApp`: a field rename plus room/user/visitor resolved through
- * their converters, with an `_unmappedProperties_` bucket. `encode` mirrors `convertToRocketChat`.
+ * their converters, with an `_unmappedProperties_` bucket. `encode` mirrors `convertToRiqtit`.
  */
 export function createUploadsCodec(orch: IAppServerOrchestrator) {
 	return z.codec(z.custom<IUpload>(), z.custom<IAppsUpload>(), {

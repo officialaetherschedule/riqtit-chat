@@ -1,8 +1,8 @@
-import type { IWorkspaceInfo } from '@rocket.chat/core-typings';
+import type { IWorkspaceInfo } from '@riqtit/core-typings';
 import { License } from '../../ee-stubs/license';
 
 import { getTrimmedServerVersion } from './getTrimmedServerVersion';
-import { Info, minimumClientVersions } from '../../../rocketchat.info';
+import { Info, minimumClientVersions } from '../../../riqtit.info';
 import { hasPermissionAsync } from '../../lib/authorization/hasPermission';
 import { getCachedSupportedVersionsToken, wrapPromise } from '../../lib/cloud/supportedVersionsToken/supportedVersionsToken';
 import { settings } from '../../settings';

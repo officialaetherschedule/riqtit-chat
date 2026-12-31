@@ -1,5 +1,5 @@
-import { MessageGenericPreviewCoverImage } from '@rocket.chat/fuselage';
-import { ExternalLink } from '@rocket.chat/ui-client';
+import { MessageGenericPreviewCoverImage } from '@riqtit/fuselage';
+import { ExternalLink } from '@riqtit/ui-client';
 
 import OEmbedCollapsible from './OEmbedCollapsible';
 import type { OEmbedPreviewMetadata } from './OEmbedPreviewMetadata';

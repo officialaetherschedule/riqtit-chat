@@ -1,6 +1,6 @@
-import { useDebouncedCallback } from '@rocket.chat/fuselage-hooks';
-import { useInvalidateLicense, useIsEnterprise } from '@rocket.chat/ui-client';
-import { usePermission, useStream } from '@rocket.chat/ui-contexts';
+import { useDebouncedCallback } from '@riqtit/fuselage-hooks';
+import { useInvalidateLicense, useIsEnterprise } from '@riqtit/ui-client';
+import { usePermission, useStream } from '@riqtit/ui-contexts';
 import type { UseQueryOptions, UseQueryResult } from '@tanstack/react-query';
 import { keepPreviousData, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useContext, useEffect } from 'react';

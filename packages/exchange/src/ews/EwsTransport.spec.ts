@@ -7,7 +7,7 @@ import type { TLSSocket } from 'tls';
 import type { EwsTransportConfig } from './EwsTransport';
 import { AllowlistedAgent, captureCertificate, EwsTransport } from './EwsTransport';
 
-jest.mock('@rocket.chat/ntlm', () => ({
+jest.mock('@riqtit/ntlm', () => ({
 	createType1Message: () => 'negotiate',
 	decodeType2Message: () => ({}),
 	createType3Message: () => 'authenticate',

@@ -1,4 +1,4 @@
-import type { AppStatus } from '@rocket.chat/apps-engine/definition/AppStatus';
+import type { AppStatus } from '@riqtit/apps-engine/definition/AppStatus';
 
 import type { ExternalModuleName } from './license';
 

@@ -1,9 +1,9 @@
 import { before, beforeEach, describe, it } from 'node:test';
 
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IRoomService } from '@rocket.chat/core-services';
-import type { ISubscription, IUser } from '@rocket.chat/core-typings';
-import { mockModel } from '@rocket.chat/models/testing';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IRoomService } from '@riqtit/core-services';
+import type { ISubscription, IUser } from '@riqtit/core-typings';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
@@ -52,7 +52,7 @@ const roleMethods = {
 };
 
 const { RoomService } = proxyquire.noCallThru().load('./service', {
-	'@rocket.chat/core-services': {
+	'@riqtit/core-services': {
 		ServiceClassInternal: class {},
 		Authorization,
 		Message,

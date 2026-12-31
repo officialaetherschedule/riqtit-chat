@@ -1,5 +1,5 @@
-import type { Keys as IconKeys } from '@rocket.chat/icons';
-import { InfoPanelAction } from '@rocket.chat/ui-client';
+import type { Keys as IconKeys } from '@riqtit/icons';
+import { InfoPanelAction } from '@riqtit/ui-client';
 
 type Action = {
 	id: string;

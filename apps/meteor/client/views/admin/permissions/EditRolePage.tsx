@@ -1,8 +1,8 @@
-import type { IRole } from '@rocket.chat/core-typings';
-import { Box, ButtonGroup, Button } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { GenericModal, ContextualbarFooter, ContextualbarScrollableContent } from '@rocket.chat/ui-client';
-import { useSetModal, useToastMessageDispatch, useRoute, useEndpoint } from '@rocket.chat/ui-contexts';
+import type { IRole } from '@riqtit/core-typings';
+import { Box, ButtonGroup, Button } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { GenericModal, ContextualbarFooter, ContextualbarScrollableContent } from '@riqtit/ui-client';
+import { useSetModal, useToastMessageDispatch, useRoute, useEndpoint } from '@riqtit/ui-contexts';
 import { FormProvider, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 

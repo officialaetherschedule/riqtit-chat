@@ -1,7 +1,7 @@
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
-import { escapeRegExp } from '@rocket.chat/tools';
-import type { SubscriptionWithRoom } from '@rocket.chat/ui-contexts';
-import { useEndpoint, useUserSubscriptions } from '@rocket.chat/ui-contexts';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
+import { escapeRegExp } from '@riqtit/tools';
+import type { SubscriptionWithRoom } from '@riqtit/ui-contexts';
+import { useEndpoint, useUserSubscriptions } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useMemo } from 'react';
 

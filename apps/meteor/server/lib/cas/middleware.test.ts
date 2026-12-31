@@ -1,6 +1,6 @@
 import { before, beforeEach, describe, it } from 'node:test';
 
-import { mockModel } from '@rocket.chat/models/testing';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import p from 'proxyquire';
 import sinon from 'sinon';
@@ -12,8 +12,8 @@ const validate = sandbox.stub();
 const CredentialTokens = { create: sandbox.stub() };
 
 const { middlewareCAS } = p.noCallThru().load('./middleware.ts', {
-	'@rocket.chat/cas-validate': { validate },
-	'@rocket.chat/random': { Random: { id: () => 'server-login-token' } },
+	'@riqtit/cas-validate': { validate },
+	'@riqtit/random': { Random: { id: () => 'server-login-token' } },
 	'../../settings': { settings: { get: (key: string) => settingValues.get(key) } },
 	'../utils/getURL': { getWorkspaceURL: (path: string) => `https://chat.example.com/${path}` },
 });

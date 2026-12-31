@@ -1,6 +1,6 @@
-import type { IAppContactsConverter, IAppsLivechatContact } from '@rocket.chat/apps';
-import type { ILivechatContact } from '@rocket.chat/core-typings';
-import { LivechatContacts } from '@rocket.chat/models';
+import type { IAppContactsConverter, IAppsLivechatContact } from '@riqtit/apps';
+import type { ILivechatContact } from '@riqtit/core-typings';
+import { LivechatContacts } from '@riqtit/models';
 import * as z from 'zod';
 
 import { ContactCodec } from './codecs/contacts';

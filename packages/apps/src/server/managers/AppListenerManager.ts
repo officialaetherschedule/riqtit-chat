@@ -1,15 +1,15 @@
-import type { IEmailDescriptor, IPreEmailSentContext } from '@rocket.chat/apps-engine/definition/email';
-import type { MarkedEventResult } from '@rocket.chat/apps-engine/definition/eventResult';
-import { EssentialAppDisabledException } from '@rocket.chat/apps-engine/definition/exceptions';
-import type { IExternalComponent } from '@rocket.chat/apps-engine/definition/externalComponent';
+import type { IEmailDescriptor, IPreEmailSentContext } from '@riqtit/apps-engine/definition/email';
+import type { MarkedEventResult } from '@riqtit/apps-engine/definition/eventResult';
+import { EssentialAppDisabledException } from '@riqtit/apps-engine/definition/exceptions';
+import type { IExternalComponent } from '@riqtit/apps-engine/definition/externalComponent';
 import type {
 	ILivechatEventContext,
 	ILivechatRoom,
 	ILivechatTransferEventContext,
 	IVisitor,
-} from '@rocket.chat/apps-engine/definition/livechat';
-import type { ILivechatDepartmentEventContext } from '@rocket.chat/apps-engine/definition/livechat/ILivechatEventContext';
-import type { IPreMediaCallCreatedContext } from '@rocket.chat/apps-engine/definition/mediaCalls';
+} from '@riqtit/apps-engine/definition/livechat';
+import type { ILivechatDepartmentEventContext } from '@riqtit/apps-engine/definition/livechat/ILivechatEventContext';
+import type { IPreMediaCallCreatedContext } from '@riqtit/apps-engine/definition/mediaCalls';
 import type {
 	IMessage,
 	IMessageDeleteContext,
@@ -18,27 +18,27 @@ import type {
 	IMessageReactionContext,
 	IMessageReportContext,
 	IMessageStarContext,
-} from '@rocket.chat/apps-engine/definition/messages';
-import { AppInterface, AppMethod } from '@rocket.chat/apps-engine/definition/metadata';
-import type { IRoom, IRoomUserJoinedContext, IRoomUserLeaveContext } from '@rocket.chat/apps-engine/definition/rooms';
-import { RoomType } from '@rocket.chat/apps-engine/definition/rooms';
-import { UIActionButtonContext } from '@rocket.chat/apps-engine/definition/ui';
+} from '@riqtit/apps-engine/definition/messages';
+import { AppInterface, AppMethod } from '@riqtit/apps-engine/definition/metadata';
+import type { IRoom, IRoomUserJoinedContext, IRoomUserLeaveContext } from '@riqtit/apps-engine/definition/rooms';
+import { RoomType } from '@riqtit/apps-engine/definition/rooms';
+import { UIActionButtonContext } from '@riqtit/apps-engine/definition/ui';
 import type {
 	IUIKitBlockSuggestionResponse,
 	IUIKitResponse,
 	IUIKitSurface,
 	UIKitIncomingInteraction,
-} from '@rocket.chat/apps-engine/definition/uikit';
-import { UIKitIncomingInteractionType } from '@rocket.chat/apps-engine/definition/uikit';
-import { isUIKitIncomingInteractionActionButtonMessageBox } from '@rocket.chat/apps-engine/definition/uikit/IUIKitIncomingInteractionActionButton';
+} from '@riqtit/apps-engine/definition/uikit';
+import { UIKitIncomingInteractionType } from '@riqtit/apps-engine/definition/uikit';
+import { isUIKitIncomingInteractionActionButtonMessageBox } from '@riqtit/apps-engine/definition/uikit/IUIKitIncomingInteractionActionButton';
 import type {
 	IUIKitLivechatBlockIncomingInteraction,
 	IUIKitLivechatIncomingInteraction,
 	IUIKitLivechatViewCloseIncomingInteraction,
 	IUIKitLivechatViewSubmitIncomingInteraction,
-} from '@rocket.chat/apps-engine/definition/uikit/livechat';
-import type { IFileUploadInternalContext } from '@rocket.chat/apps-engine/definition/uploads/IFileUploadContext';
-import type { IUser, IUserContext, IUserStatusContext, IUserUpdateContext } from '@rocket.chat/apps-engine/definition/users';
+} from '@riqtit/apps-engine/definition/uikit/livechat';
+import type { IFileUploadInternalContext } from '@riqtit/apps-engine/definition/uploads/IFileUploadContext';
+import type { IUser, IUserContext, IUserStatusContext, IUserUpdateContext } from '@riqtit/apps-engine/definition/users';
 
 import type { AppManager } from '../AppManager';
 import type { ProxiedApp } from '../ProxiedApp';

@@ -1,4 +1,4 @@
-import { parse } from '@rocket.chat/message-parser';
+import { parse } from '@riqtit/message-parser';
 
 import { inlineBigEmoji } from './inlineBigEmoji';
 

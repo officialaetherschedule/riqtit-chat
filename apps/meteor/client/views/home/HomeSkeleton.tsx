@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import { ListSkeleton, Page } from '@rocket.chat/ui-client';
+import { Box } from '@riqtit/fuselage';
+import { ListSkeleton, Page } from '@riqtit/ui-client';
 
 import { RoomSkeleton } from '../room';
 import HeaderSkeleton from '../room/Header/HeaderSkeleton';

@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IOAuthApps } from '@rocket.chat/core-typings';
-import { OAuthAccessTokens, OAuthApps, OAuthAuthCodes } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IOAuthApps } from '@riqtit/core-typings';
+import { OAuthAccessTokens, OAuthApps, OAuthAuthCodes } from '@riqtit/models';
 
 import { hasPermissionAsync } from '../../lib/authorization/hasPermission';
 

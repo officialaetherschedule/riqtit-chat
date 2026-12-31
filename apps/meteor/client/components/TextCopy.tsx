@@ -1,5 +1,5 @@
-import { Box, Button, Scrollable } from '@rocket.chat/fuselage';
-import { useClipboardWithToast } from '@rocket.chat/ui-client';
+import { Box, Button, Scrollable } from '@riqtit/fuselage';
+import { useClipboardWithToast } from '@riqtit/ui-client';
 import type { ComponentProps, ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 

@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import { FormSkeleton } from '@rocket.chat/ui-client';
+import { Box } from '@riqtit/fuselage';
+import { FormSkeleton } from '@riqtit/ui-client';
 import { useId } from 'react';
 import { useTranslation } from 'react-i18next';
 

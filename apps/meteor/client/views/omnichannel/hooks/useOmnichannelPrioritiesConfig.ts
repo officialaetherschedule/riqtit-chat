@@ -1,5 +1,5 @@
-import { LivechatPriorityWeight } from '@rocket.chat/core-typings';
-import type { Keys } from '@rocket.chat/icons';
+import { LivechatPriorityWeight } from '@riqtit/core-typings';
+import type { Keys } from '@riqtit/icons';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

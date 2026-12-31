@@ -1,9 +1,9 @@
-import { api, ClientSafeError } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import type { Updater } from '@rocket.chat/models';
-import { Users } from '@rocket.chat/models';
-import type { Response } from '@rocket.chat/server-fetch';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
+import { api, ClientSafeError } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import type { Updater } from '@riqtit/models';
+import { Users } from '@riqtit/models';
+import type { Response } from '@riqtit/server-fetch';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
 import type { ClientSession } from 'mongodb';
 
 import { isRenderableImageType } from '../../../lib/renderableImageTypes';
@@ -11,7 +11,7 @@ import { onceTransactionCommitedSuccessfully } from '../../database/utils';
 import { settings } from '../../settings';
 import { hasPermissionAsync } from '../authorization/hasPermission';
 import { SystemLogger } from '../logger/system';
-import { RocketChatFile } from '../media/file';
+import { RiqtitFile } from '../media/file';
 import { FileUpload } from '../media/file-upload';
 
 export const setAvatarFromServiceWithValidation = async (
@@ -130,7 +130,7 @@ export async function setUserAvatar(
 					throw new ClientSafeError(
 						'error-avatar-url-handling',
 						`Error while handling avatar setting from a URL (${dataURI}) for ${user.username}`,
-						{ function: 'RocketChat.setUserAvatar', url: dataURI, username: user.username },
+						{ function: 'Riqtit.setUserAvatar', url: dataURI, username: user.username },
 					);
 				}
 
@@ -177,7 +177,7 @@ export async function setUserAvatar(
 			};
 		}
 
-		const fileData = RocketChatFile.dataURIParse(dataURI);
+		const fileData = RiqtitFile.dataURIParse(dataURI);
 
 		return {
 			buffer: Buffer.from(fileData.image, 'base64'),

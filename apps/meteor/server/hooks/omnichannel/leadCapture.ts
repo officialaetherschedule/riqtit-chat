@@ -1,7 +1,7 @@
-import type { IMessage, IOmnichannelRoom } from '@rocket.chat/core-typings';
-import { isEditedMessage } from '@rocket.chat/core-typings';
-import { LivechatVisitors } from '@rocket.chat/models';
-import { isTruthy } from '@rocket.chat/tools';
+import type { IMessage, IOmnichannelRoom } from '@riqtit/core-typings';
+import { isEditedMessage } from '@riqtit/core-typings';
+import { LivechatVisitors } from '@riqtit/models';
+import { isTruthy } from '@riqtit/tools';
 
 import { callbacks } from '../../lib/callbacks';
 import { settings } from '../../settings';

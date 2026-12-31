@@ -1,6 +1,6 @@
-import type { IRoom, IMessage, IThreadMainMessage, IThreadMessage, Serialized } from '@rocket.chat/core-typings';
-import { isThreadMessage } from '@rocket.chat/core-typings';
-import { useEndpoint, useStream } from '@rocket.chat/ui-contexts';
+import type { IRoom, IMessage, IThreadMainMessage, IThreadMessage, Serialized } from '@riqtit/core-typings';
+import { isThreadMessage } from '@riqtit/core-typings';
+import { useEndpoint, useStream } from '@riqtit/ui-contexts';
 import { useInfiniteQuery, useQueryClient } from '@tanstack/react-query';
 import { useCallback, useEffect, useRef } from 'react';
 

@@ -1,4 +1,4 @@
-import type { RocketchatI18nKeys } from '@rocket.chat/i18n';
+import type { RiqtitI18nKeys } from '@riqtit/i18n';
 import { createContext } from 'react';
 
 export type TranslationLanguage = {
@@ -10,7 +10,7 @@ export type TranslationLanguage = {
 
 type KeysWithoutSuffix = {
 	[
-		K in RocketchatI18nKeys as K extends `${infer T extends string}_${'one' | 'other' | 'zero' | 'few' | 'many' | 'two' | 'three' | 'four'}`
+		K in RiqtitI18nKeys as K extends `${infer T extends string}_${'one' | 'other' | 'zero' | 'few' | 'many' | 'two' | 'three' | 'four'}`
 			? T
 			: K
 	]: never;

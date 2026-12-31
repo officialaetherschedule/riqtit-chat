@@ -1,4 +1,4 @@
-import { useLocalStorage } from '@rocket.chat/fuselage-hooks';
+import { useLocalStorage } from '@riqtit/fuselage-hooks';
 import { useCallback } from 'react';
 
 export const useCollapsedGroups = () => {

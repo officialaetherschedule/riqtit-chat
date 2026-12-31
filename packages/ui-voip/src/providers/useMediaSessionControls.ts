@@ -1,5 +1,5 @@
-import type { MediaSignalingSession } from '@rocket.chat/media-signaling';
-import { stopTracks, useDevicePermissionPrompt2 } from '@rocket.chat/ui-media';
+import type { MediaSignalingSession } from '@riqtit/media-signaling';
+import { stopTracks, useDevicePermissionPrompt2 } from '@riqtit/ui-media';
 import { useMemo } from 'react';
 
 import { getEndCall } from '../utils/instanceControlsGetters';

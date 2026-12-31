@@ -1,5 +1,5 @@
-import type { INotificationDesktop } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import type { INotificationDesktop } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { renderHook } from '@testing-library/react';
 
 import { useNotification } from './useNotification';

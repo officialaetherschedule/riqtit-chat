@@ -1,4 +1,4 @@
-import { Room, Authorization, Message, ServiceClassInternal, api, isClientSafeError } from '@rocket.chat/core-services';
+import { Room, Authorization, Message, ServiceClassInternal, api, isClientSafeError } from '@riqtit/core-services';
 import type {
 	IListRoomsFilter,
 	ITeamAutocompleteResult,
@@ -8,8 +8,8 @@ import type {
 	ITeamMemberParams,
 	ITeamService,
 	ITeamUpdateData,
-} from '@rocket.chat/core-services';
-import { TeamType } from '@rocket.chat/core-typings';
+} from '@riqtit/core-services';
+import { TeamType } from '@riqtit/core-typings';
 import type {
 	IRoom,
 	IUser,
@@ -21,10 +21,10 @@ import type {
 	ITeamMember,
 	ITeamStats,
 	AtLeast,
-} from '@rocket.chat/core-typings';
-import type { InsertionModel } from '@rocket.chat/model-typings';
-import { Team, Rooms, Subscriptions, Users, TeamMember } from '@rocket.chat/models';
-import { escapeRegExp } from '@rocket.chat/tools';
+} from '@riqtit/core-typings';
+import type { InsertionModel } from '@riqtit/model-typings';
+import { Team, Rooms, Subscriptions, Users, TeamMember } from '@riqtit/models';
+import { escapeRegExp } from '@riqtit/tools';
 import type { Document, FindOptions, Filter } from 'mongodb';
 
 import { notifyOnSubscriptionChangedByRoomIdAndUserId, notifyOnRoomChangedById } from '../../lib/notifyListener';
@@ -883,7 +883,7 @@ export class TeamService extends ServiceClassInternal implements ITeamService {
 	}
 
 	async insertMemberOnTeams(userId: string, teamIds: Array<string>): Promise<void> {
-		const inviter = { _id: 'rocket.cat', username: 'rocket.cat' };
+		const inviter = { _id: 'riqtit.bot', username: 'riqtit.bot' };
 
 		await Promise.all(
 			teamIds.map(async (teamId) => {

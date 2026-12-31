@@ -1,6 +1,6 @@
-import type { Button } from '@rocket.chat/fuselage';
-import { Box, Icon } from '@rocket.chat/fuselage';
-import colorTokens from '@rocket.chat/fuselage-tokens/dist/colors.json';
+import type { Button } from '@riqtit/fuselage';
+import { Box, Icon } from '@riqtit/fuselage';
+import colorTokens from '@riqtit/fuselage-tokens/dist/colors.json';
 import type { ComponentProps, MouseEventHandler } from 'react';
 import { forwardRef } from 'react';
 import { useTranslation } from 'react-i18next';

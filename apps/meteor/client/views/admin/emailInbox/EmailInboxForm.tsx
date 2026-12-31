@@ -1,4 +1,4 @@
-import type { IEmailInboxPayload } from '@rocket.chat/core-typings';
+import type { IEmailInboxPayload } from '@riqtit/core-typings';
 import {
 	Accordion,
 	AccordionItem,
@@ -16,11 +16,11 @@ import {
 	FieldRow,
 	FieldError,
 	FieldHint,
-} from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { validateEmail } from '@rocket.chat/tools';
-import { GenericModal, PageScrollableContentWithShadow } from '@rocket.chat/ui-client';
-import { useSetModal, useToastMessageDispatch, useRoute, useEndpoint } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { validateEmail } from '@riqtit/tools';
+import { GenericModal, PageScrollableContentWithShadow } from '@riqtit/ui-client';
+import { useSetModal, useToastMessageDispatch, useRoute, useEndpoint } from '@riqtit/ui-contexts';
 import { useId, useCallback } from 'react';
 import { useForm, Controller } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

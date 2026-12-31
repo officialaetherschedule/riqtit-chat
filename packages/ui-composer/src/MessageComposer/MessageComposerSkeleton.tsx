@@ -1,4 +1,4 @@
-import { Skeleton, Box } from '@rocket.chat/fuselage';
+import { Skeleton, Box } from '@riqtit/fuselage';
 
 import { MessageComposer, MessageComposerToolbar } from '.';
 

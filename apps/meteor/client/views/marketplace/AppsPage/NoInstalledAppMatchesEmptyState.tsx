@@ -8,7 +8,7 @@ import {
 	StatesActions,
 	StatesAction,
 	Stack,
-} from '@rocket.chat/fuselage';
+} from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 export type NoInstalledAppMatchesEmptyStateProps = {

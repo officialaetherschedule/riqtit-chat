@@ -1,9 +1,9 @@
-import { Pagination } from '@rocket.chat/fuselage';
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
-import type { ContactsSortableField } from '@rocket.chat/rest-typings';
-import { GenericNoResults, GenericTableLoadingRow, usePagination, useSort } from '@rocket.chat/ui-client';
-import { ContactPanelRouter, ContactsTable, ContactsTableRow, contactsQueryKeys, useContactsColumns } from '@rocket.chat/ui-contacts';
-import { useEndpoint, useRouteParameter, useRouter } from '@rocket.chat/ui-contexts';
+import { Pagination } from '@riqtit/fuselage';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
+import type { ContactsSortableField } from '@riqtit/rest-typings';
+import { GenericNoResults, GenericTableLoadingRow, usePagination, useSort } from '@riqtit/ui-client';
+import { ContactPanelRouter, ContactsTable, ContactsTableRow, contactsQueryKeys, useContactsColumns } from '@riqtit/ui-contacts';
+import { useEndpoint, useRouteParameter, useRouter } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useCallback, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';

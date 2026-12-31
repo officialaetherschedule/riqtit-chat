@@ -1,6 +1,6 @@
-import { api, ClientSafeError } from '@rocket.chat/core-services';
-import type { IRole, IUser } from '@rocket.chat/core-typings';
-import { Roles, Users } from '@rocket.chat/models';
+import { api, ClientSafeError } from '@riqtit/core-services';
+import type { IRole, IUser } from '@riqtit/core-typings';
+import { Roles, Users } from '@riqtit/models';
 
 import { hasPermissionAsync } from '../../lib/authorization/hasPermission';
 import { removeUserFromRolesAsync } from '../../lib/roles/removeUserFromRoles';

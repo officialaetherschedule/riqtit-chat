@@ -1,4 +1,4 @@
-import { Box } from '@rocket.chat/fuselage';
+import { Box } from '@riqtit/fuselage';
 import { useEffect, useState } from 'react';
 
 export type CallTimerProps = {

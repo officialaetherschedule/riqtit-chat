@@ -1,4 +1,4 @@
-import type { ISidebarCategory, ThemePreference } from '@rocket.chat/core-typings';
+import type { ISidebarCategory, ThemePreference } from '@riqtit/core-typings';
 
 import { ajv } from '../Ajv';
 

@@ -1,5 +1,5 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
 import type { Meteor } from 'meteor/meteor';
 
 import { RateLimiterClass as RateLimiter } from '../../lib/RateLimiter';

@@ -2,7 +2,7 @@ export type ExchangeProviderId = 'graph' | 'ews';
 
 export type ExchangeProviderCapabilities = {
 	supportsWebhooks: boolean;
-	/** Whether it reads a contact's Outlook favorite. Where it can't, the user sets the favorite in Rocket.Chat */
+	/** Whether it reads a contact's Outlook favorite. Where it can't, the user sets the favorite in Riqtit */
 	syncsFavorites: boolean;
 };
 

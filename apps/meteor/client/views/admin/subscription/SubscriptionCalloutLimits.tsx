@@ -1,6 +1,6 @@
-import type { LicenseInfo } from '@rocket.chat/core-typings';
-import { Callout, Stack } from '@rocket.chat/fuselage';
-import { ExternalLink } from '@rocket.chat/ui-client';
+import type { LicenseInfo } from '@riqtit/core-typings';
+import { Callout, Stack } from '@riqtit/fuselage';
+import { ExternalLink } from '@riqtit/ui-client';
 import { Trans, useTranslation } from 'react-i18next';
 
 import { useCheckoutUrl } from './hooks/useCheckoutUrl';

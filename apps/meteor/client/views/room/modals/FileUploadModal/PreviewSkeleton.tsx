@@ -1,4 +1,4 @@
-import { Skeleton } from '@rocket.chat/fuselage';
+import { Skeleton } from '@riqtit/fuselage';
 
 const PreviewSkeleton = () => <Skeleton variant='rect' width='full' height='x200' />;
 

@@ -1,4 +1,4 @@
-import { usePermission, useIsPrivilegedSettingsContext } from '@rocket.chat/ui-contexts';
+import { usePermission, useIsPrivilegedSettingsContext } from '@riqtit/ui-contexts';
 import { memo } from 'react';
 
 import AdminFeaturePreviewPage from './AdminFeaturePreviewPage';

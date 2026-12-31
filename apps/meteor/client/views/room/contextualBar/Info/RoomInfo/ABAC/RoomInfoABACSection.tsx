@@ -1,7 +1,7 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { Box, Divider, Tag } from '@rocket.chat/fuselage';
-import { InfoPanelField, InfoPanelLabel } from '@rocket.chat/ui-client';
-import { useSetting } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import { Box, Divider, Tag } from '@riqtit/fuselage';
+import { InfoPanelField, InfoPanelLabel } from '@riqtit/ui-client';
+import { useSetting } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import { RoomIcon } from '../../../../../../components/RoomIcon';

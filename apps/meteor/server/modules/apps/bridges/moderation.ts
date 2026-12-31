@@ -1,8 +1,8 @@
-import type { IAppServerOrchestrator } from '@rocket.chat/apps';
-import { ModerationBridge } from '@rocket.chat/apps/dist/server/bridges/ModerationBridge';
-import type { IMessage } from '@rocket.chat/apps-engine/definition/messages';
-import type { IUser } from '@rocket.chat/apps-engine/definition/users';
-import { ModerationReports } from '@rocket.chat/models';
+import type { IAppServerOrchestrator } from '@riqtit/apps';
+import { ModerationBridge } from '@riqtit/apps/dist/server/bridges/ModerationBridge';
+import type { IMessage } from '@riqtit/apps-engine/definition/messages';
+import type { IUser } from '@riqtit/apps-engine/definition/users';
+import { ModerationReports } from '@riqtit/models';
 
 import { reportMessage } from '../../../lib/moderation/reportMessage';
 
@@ -22,7 +22,7 @@ export class AppModerationBridge extends ModerationBridge {
 			throw new Error('Invalid description');
 		}
 
-		await reportMessage(messageId, description, userId || 'rocket.cat');
+		await reportMessage(messageId, description, userId || 'riqtit.bot');
 	}
 
 	protected async dismissReportsByMessageId(messageId: IMessage['id'], reason: string, action: string, appId: string): Promise<void> {

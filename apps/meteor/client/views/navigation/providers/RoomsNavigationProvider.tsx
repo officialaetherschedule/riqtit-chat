@@ -1,8 +1,8 @@
-import { isDirectMessageRoom, isDiscussion, isOmnichannelRoom, isPrivateRoom, isPublicRoom, isTeamRoom } from '@rocket.chat/core-typings';
-import type { ILivechatInquiryRecord, IRoom } from '@rocket.chat/core-typings';
-import { useDebouncedValue, useStableCallback } from '@rocket.chat/fuselage-hooks';
-import type { SubscriptionWithRoom, TranslationKey } from '@rocket.chat/ui-contexts';
-import { useSetting, useUserPreference, useUserSubscriptions, useLayout } from '@rocket.chat/ui-contexts';
+import { isDirectMessageRoom, isDiscussion, isOmnichannelRoom, isPrivateRoom, isPublicRoom, isTeamRoom } from '@riqtit/core-typings';
+import type { ILivechatInquiryRecord, IRoom } from '@riqtit/core-typings';
+import { useDebouncedValue, useStableCallback } from '@riqtit/fuselage-hooks';
+import type { SubscriptionWithRoom, TranslationKey } from '@riqtit/ui-contexts';
+import { useSetting, useUserPreference, useUserSubscriptions, useLayout } from '@riqtit/ui-contexts';
 import type { ReactNode } from 'react';
 import { useEffect, useMemo } from 'react';
 

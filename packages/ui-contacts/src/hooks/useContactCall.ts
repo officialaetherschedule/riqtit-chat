@@ -1,4 +1,4 @@
-import { usePeekMediaSessionState, useWidgetExternalControls } from '@rocket.chat/ui-voip';
+import { usePeekMediaSessionState, useWidgetExternalControls } from '@riqtit/ui-voip';
 import { useCallback } from 'react';
 
 export const useContactCall = () => {

@@ -1,6 +1,6 @@
-import type { IDirectoryUserResult, IUser, Serialized } from '@rocket.chat/core-typings';
-import { Pagination, States, StatesIcon, StatesTitle, StatesActions, StatesAction, type TableColumnWidth } from '@rocket.chat/fuselage';
-import { useMediaQuery } from '@rocket.chat/fuselage-hooks';
+import type { IDirectoryUserResult, IUser, Serialized } from '@riqtit/core-typings';
+import { Pagination, States, StatesIcon, StatesTitle, StatesActions, StatesAction, type TableColumnWidth } from '@riqtit/fuselage';
+import { useMediaQuery } from '@riqtit/fuselage-hooks';
 import {
 	GenericTable,
 	GenericTableHeader,
@@ -11,8 +11,8 @@ import {
 	usePagination,
 	useSort,
 	GenericNoResults,
-} from '@rocket.chat/ui-client';
-import { usePermission, useRoute, useEndpoint } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { usePermission, useRoute, useEndpoint } from '@riqtit/ui-contexts';
 import type { KeyboardEvent, MouseEvent } from 'react';
 import { useCallback, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';

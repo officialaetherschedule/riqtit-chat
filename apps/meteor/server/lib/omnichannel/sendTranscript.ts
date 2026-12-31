@@ -1,4 +1,4 @@
-import { Message, Omnichannel, ClientSafeError } from '@rocket.chat/core-services';
+import { Message, Omnichannel, ClientSafeError } from '@riqtit/core-services';
 import {
 	type IUser,
 	type IMessage,
@@ -10,11 +10,11 @@ import {
 	isFileAttachment,
 	isFileImageAttachment,
 	type AtLeast,
-} from '@rocket.chat/core-typings';
-import colors from '@rocket.chat/fuselage-tokens/dist/colors.json';
-import { Logger } from '@rocket.chat/logger';
-import { MessageTypes } from '@rocket.chat/message-types';
-import { LivechatRooms, Messages, Uploads, Users } from '@rocket.chat/models';
+} from '@riqtit/core-typings';
+import colors from '@riqtit/fuselage-tokens/dist/colors.json';
+import { Logger } from '@riqtit/logger';
+import { MessageTypes } from '@riqtit/message-types';
+import { LivechatRooms, Messages, Uploads, Users } from '@riqtit/models';
 import createDOMPurify from 'dompurify';
 import { JSDOM } from 'jsdom';
 import moment from 'moment-timezone';
@@ -209,7 +209,7 @@ export async function sendTranscript({
 	};
 
 	if (!user?.username) {
-		const cat = await Users.findOneById('rocket.cat', { projection: { _id: 1, username: 1, name: 1 } });
+		const cat = await Users.findOneById('riqtit.bot', { projection: { _id: 1, username: 1, name: 1 } });
 		if (cat) {
 			requestData.user = cat;
 			requestData.type = 'visitor';
@@ -217,8 +217,8 @@ export async function sendTranscript({
 	}
 
 	if (!requestData.user) {
-		logger.error('rocket.cat user not found');
-		throw new Error('No user provided and rocket.cat not found');
+		logger.error('riqtit.bot user not found');
+		throw new Error('No user provided and riqtit.bot not found');
 	}
 
 	await Message.saveSystemMessage<IOmnichannelSystemMessage>('livechat_transcript_history', room._id, '', requestData.user, {

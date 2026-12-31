@@ -1,7 +1,7 @@
 import { afterEach, before, beforeEach, describe, it } from 'node:test';
 
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { mockModel } from '@rocket.chat/models/testing';
+import { ClientSafeError } from '@riqtit/core-services';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
@@ -24,7 +24,7 @@ const usersFindOneByUsername = sinon.stub();
 const subscriptionsFindOneByRoomIdAndUserId = sinon.stub();
 
 const { updateIncomingIntegration } = proxyquire.noCallThru().load('./updateIncomingIntegration', {
-	'@rocket.chat/core-services': { ClientSafeError },
+	'@riqtit/core-services': { ClientSafeError },
 	'../../../lib/authorization/hasPermission': { hasAllPermissionAsync, hasPermissionAsync },
 	'../../../lib/integrations/lib/validateScriptEngine': { isScriptEngineFrozen, validateScriptEngine },
 	'../../../lib/integrations/lib/validateScriptSyntax': { validateScriptSyntax },

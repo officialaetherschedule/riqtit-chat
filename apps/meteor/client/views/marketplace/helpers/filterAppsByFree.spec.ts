@@ -1,4 +1,4 @@
-import type { PurchaseType } from '@rocket.chat/core-typings';
+import type { PurchaseType } from '@riqtit/core-typings';
 
 import { filterAppsByFree } from './filterAppsByFree';
 

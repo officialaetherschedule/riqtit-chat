@@ -1,19 +1,19 @@
 import type {
 	IMediaCall,
-	RocketChatRecordDeleted,
+	RiqtitRecordDeleted,
 	MediaCallActorType,
 	MediaCallSignedContact,
 	MediaCallContact,
 	IUser,
 	MediaCallActor,
-} from '@rocket.chat/core-typings';
-import type { IMediaCallsModel, DocumentWithProjection, FindOptionsWithProjection } from '@rocket.chat/model-typings';
+} from '@riqtit/core-typings';
+import type { IMediaCallsModel, DocumentWithProjection, FindOptionsWithProjection } from '@riqtit/model-typings';
 import type { IndexDescription, Collection, Db, UpdateFilter, UpdateOptions, UpdateResult, Document, FindCursor } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';
 
 export class MediaCallsRaw extends BaseRaw<IMediaCall> implements IMediaCallsModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<IMediaCall>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<IMediaCall>>) {
 		super(db, 'media_calls', trash);
 	}
 

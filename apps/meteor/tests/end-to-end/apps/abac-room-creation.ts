@@ -1,8 +1,8 @@
 import { after, before, beforeEach, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import type { IPermission as IAppPermission } from '@rocket.chat/apps-engine/definition/permissions/IPermission';
-import type { App, IAbacAttributeDefinition, IPermission, IRoom, ISetting, IUser } from '@rocket.chat/core-typings';
+import type { Credentials } from '@riqtit/api-client';
+import type { IPermission as IAppPermission } from '@riqtit/apps-engine/definition/permissions/IPermission';
+import type { App, IAbacAttributeDefinition, IPermission, IRoom, ISetting, IUser } from '@riqtit/core-typings';
 import { expect } from 'chai';
 import { MongoClient } from 'mongodb';
 

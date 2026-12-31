@@ -8,10 +8,10 @@ import {
 	ItemSkeleton,
 	ItemTitle,
 	PopoverSurface,
-} from '@rocket.chat/fuselage';
-import { useContentBoxSize } from '@rocket.chat/fuselage-hooks';
-import { ITEM_MEDIA_SIZE } from '@rocket.chat/ui-avatar';
-import { CustomScrollbars } from '@rocket.chat/ui-client';
+} from '@riqtit/fuselage';
+import { useContentBoxSize } from '@riqtit/fuselage-hooks';
+import { ITEM_MEDIA_SIZE } from '@riqtit/ui-avatar';
+import { CustomScrollbars } from '@riqtit/ui-client';
 import type { UseQueryResult } from '@tanstack/react-query';
 import type { ReactNode } from 'react';
 import { memo, useMemo, useRef, useId } from 'react';

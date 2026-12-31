@@ -1,5 +1,5 @@
-import { useEmbeddedLayout } from '@rocket.chat/ui-client';
-import { useConnectionStatus, useIsLoggingIn } from '@rocket.chat/ui-contexts';
+import { useEmbeddedLayout } from '@riqtit/ui-client';
+import { useConnectionStatus, useIsLoggingIn } from '@riqtit/ui-contexts';
 import { useEffect } from 'react';
 
 import { VideoConfManager } from '../../../../lib/VideoConfManager';

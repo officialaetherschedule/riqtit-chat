@@ -1,7 +1,7 @@
-import { Apps, AppEvents } from '@rocket.chat/apps';
-import { AppsEngineException } from '@rocket.chat/apps-engine/definition/exceptions';
-import { Message, Team, Room, ClientSafeError } from '@rocket.chat/core-services';
-import { Subscriptions, Rooms, Users, Roles } from '@rocket.chat/models';
+import { Apps, AppEvents } from '@riqtit/apps';
+import { AppsEngineException } from '@riqtit/apps-engine/definition/exceptions';
+import { Message, Team, Room, ClientSafeError } from '@riqtit/core-services';
+import { Subscriptions, Rooms, Users, Roles } from '@riqtit/models';
 
 import { RoomMemberActions } from '../../../definition/IRoomTypeConfig';
 import { canAccessRoomAsync } from '../../lib/authorization';

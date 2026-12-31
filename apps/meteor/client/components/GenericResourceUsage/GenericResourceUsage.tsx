@@ -1,4 +1,4 @@
-import { Box, ProgressBar } from '@rocket.chat/fuselage';
+import { Box, ProgressBar } from '@riqtit/fuselage';
 import { useId } from 'react';
 import type { ReactNode } from 'react';
 

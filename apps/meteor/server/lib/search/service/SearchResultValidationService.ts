@@ -1,6 +1,6 @@
-import type { IRoom, IUser } from '@rocket.chat/core-typings';
-import { Users, Rooms } from '@rocket.chat/models';
-import { isTruthy } from '@rocket.chat/tools';
+import type { IRoom, IUser } from '@riqtit/core-typings';
+import { Users, Rooms } from '@riqtit/models';
+import { isTruthy } from '@riqtit/tools';
 import mem from 'mem';
 import { Meteor } from 'meteor/meteor';
 

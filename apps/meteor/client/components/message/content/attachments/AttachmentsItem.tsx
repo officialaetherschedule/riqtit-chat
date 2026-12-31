@@ -1,5 +1,5 @@
-import type { MessageAttachmentBase } from '@rocket.chat/core-typings';
-import { isFileAttachment, isQuoteAttachment } from '@rocket.chat/core-typings';
+import type { MessageAttachmentBase } from '@riqtit/core-typings';
+import { isFileAttachment, isQuoteAttachment } from '@riqtit/core-typings';
 import { memo } from 'react';
 
 import DefaultAttachment from './DefaultAttachment';

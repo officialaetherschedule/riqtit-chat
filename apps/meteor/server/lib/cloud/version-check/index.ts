@@ -1,4 +1,4 @@
-import { cronJobs } from '@rocket.chat/cron';
+import { cronJobs } from '@riqtit/cron';
 
 import { checkVersionUpdate } from './functions/checkVersionUpdate';
 import { settings } from '../../../settings';

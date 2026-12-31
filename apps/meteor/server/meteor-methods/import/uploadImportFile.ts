@@ -1,10 +1,10 @@
-import { Import, ClientSafeError } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
+import { Import, ClientSafeError } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
 
 import { ProgressStep } from '../../../lib/importer/ImporterProgressStep';
 import { Importers } from '../../lib/import';
-import { RocketChatImportFileInstance } from '../../lib/import/startup/store';
-import { RocketChatFile } from '../../lib/media/file';
+import { RiqtitImportFileInstance } from '../../lib/import/startup/store';
+import { RiqtitFile } from '../../lib/media/file';
 
 export const executeUploadImportFile = async (
 	userId: IUser['_id'],
@@ -35,8 +35,8 @@ export const executeUploadImportFile = async (
 
 	// Save the file on the File Store
 	const file = Buffer.from(binaryContent, 'base64');
-	const readStream = RocketChatFile.bufferToStream(file);
-	const writeStream = RocketChatImportFileInstance.createWriteStream(newFileName);
+	const readStream = RiqtitFile.bufferToStream(file);
+	const writeStream = RiqtitImportFileInstance.createWriteStream(newFileName);
 
 	await new Promise<void>((resolve, reject) => {
 		writeStream.on('end', () => {

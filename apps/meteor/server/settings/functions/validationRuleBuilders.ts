@@ -1,4 +1,4 @@
-import type { ISetting, SettingValidationRule } from '@rocket.chat/core-typings';
+import type { ISetting, SettingValidationRule } from '@riqtit/core-typings';
 
 export const validCron = (): SettingValidationRule => ({ type: 'cron' });
 

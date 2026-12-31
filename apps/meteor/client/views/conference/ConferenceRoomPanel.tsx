@@ -1,6 +1,6 @@
-import { Box } from '@rocket.chat/fuselage';
-import { ModalProviderWithRegion } from '@rocket.chat/ui-client';
-import { ConferenceChatNotShared, narrowRoomStyle } from '@rocket.chat/ui-conference';
+import { Box } from '@riqtit/fuselage';
+import { ModalProviderWithRegion } from '@riqtit/ui-client';
+import { ConferenceChatNotShared, narrowRoomStyle } from '@riqtit/ui-conference';
 import { lazy, Suspense } from 'react';
 
 import ConferenceThreadChat from './ConferenceThreadChat';
@@ -60,7 +60,7 @@ const ConferenceRoomPanel = ({ rid, tmid, thread, onCloseThread, onEscape }: Con
 				{isLoading && <ConferenceRoomSkeleton />}
 				{/* `embedded` is said to the room rather than to the layout: this is a room rendered inside a panel,
 				    which is what the narrow composer and the missing header follow from. Not to be confused with the
-				    embedded *layout*, which is Rocket.Chat inside another application — the room asks one question
+				    embedded *layout*, which is Riqtit inside another application — the room asks one question
 				    and the provider answers it from either source. */}
 				{isSuccess && (
 					<RoomProvider rid={data.rid} embedded>

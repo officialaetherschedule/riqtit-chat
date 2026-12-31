@@ -16,7 +16,7 @@ describe('Mention', () => {
 	describe('getUserMentions', () => {
 		describe('for simple text, no mentions', () => {
 			const result = [];
-			['#rocket.cat', 'hello rocket.cat how are you?'].forEach((text) => {
+			['#riqtit.bot', 'hello riqtit.bot how are you?'].forEach((text) => {
 				it(`should return "${JSON.stringify(result)}" from "${text}"`, () => {
 					expect(result).to.be.deep.equal(mentionsParser.getUserMentions(text));
 				});
@@ -24,42 +24,42 @@ describe('Mention', () => {
 		});
 
 		describe('for one user', () => {
-			const result = ['@rocket.cat'];
+			const result = ['@riqtit.bot'];
 			[
-				'@rocket.cat',
-				' @rocket.cat ',
-				'hello @rocket.cat',
-				// 'hello,@rocket.cat', // this test case is ignored since is not compatible with the message box behavior
-				'@rocket.cat, hello',
-				'@rocket.cat,hello',
-				'hello @rocket.cat how are you?',
+				'@riqtit.bot',
+				' @riqtit.bot ',
+				'hello @riqtit.bot',
+				// 'hello,@riqtit.bot', // this test case is ignored since is not compatible with the message box behavior
+				'@riqtit.bot, hello',
+				'@riqtit.bot,hello',
+				'hello @riqtit.bot how are you?',
 			].forEach((text) => {
 				it(`should return "${JSON.stringify(result)}" from "${text}"`, () => {
 					expect(result).to.be.deep.equal(mentionsParser.getUserMentions(text));
 				});
 			});
 
-			it.skip('should return without the "." from "@rocket.cat."', () => {
-				expect(result).to.be.deep.equal(mentionsParser.getUserMentions('@rocket.cat.'));
+			it.skip('should return without the "." from "@riqtit.bot."', () => {
+				expect(result).to.be.deep.equal(mentionsParser.getUserMentions('@riqtit.bot.'));
 			});
 
-			it.skip('should return without the "_" from "@rocket.cat_"', () => {
-				expect(result).to.be.deep.equal(mentionsParser.getUserMentions('@rocket.cat_'));
+			it.skip('should return without the "_" from "@riqtit.bot_"', () => {
+				expect(result).to.be.deep.equal(mentionsParser.getUserMentions('@riqtit.bot_'));
 			});
 
-			it.skip('should return without the "-" from "@rocket.cat-"', () => {
-				expect(result).to.be.deep.equal(mentionsParser.getUserMentions('@rocket.cat-'));
+			it.skip('should return without the "-" from "@riqtit.bot-"', () => {
+				expect(result).to.be.deep.equal(mentionsParser.getUserMentions('@riqtit.bot-'));
 			});
 		});
 
 		describe('for two users', () => {
-			const result = ['@rocket.cat', '@all'];
+			const result = ['@riqtit.bot', '@all'];
 			[
-				'@rocket.cat @all',
-				' @rocket.cat @all ',
-				'hello @rocket.cat and @all',
-				'@rocket.cat, hello @all',
-				'hello @rocket.cat and @all how are you?',
+				'@riqtit.bot @all',
+				' @riqtit.bot @all ',
+				'hello @riqtit.bot and @all',
+				'@riqtit.bot, hello @all',
+				'hello @riqtit.bot and @all how are you?',
 			].forEach((text) => {
 				it(`should return "${JSON.stringify(result)}" from "${text}"`, () => {
 					expect(result).to.be.deep.equal(mentionsParser.getUserMentions(text));
@@ -71,7 +71,7 @@ describe('Mention', () => {
 	describe('getChannelMentions', () => {
 		describe('for simple text, no mentions', () => {
 			const result = [];
-			['@rocket.cat', 'hello rocket.cat how are you?'].forEach((text) => {
+			['@riqtit.bot', 'hello riqtit.bot how are you?'].forEach((text) => {
 				it(`should return "${JSON.stringify(result)}" from "${text}"`, () => {
 					expect(result).to.be.deep.equal(mentionsParser.getChannelMentions(text));
 				});
@@ -136,14 +136,14 @@ describe('Mention', () => {
 
 const message = {
 	mentions: [
-		{ username: 'rocket.cat', name: 'Rocket.Cat' },
+		{ username: 'riqtit.bot', name: 'Riqtit Bot' },
 		{ username: 'admin', name: 'Admin' },
 		{ username: 'me', name: 'Me' },
 		{ username: 'specialchars', name: '<img onerror=alert(hello)>' },
 	],
 	channels: [
 		{ name: 'general', _id: '42' },
-		{ name: 'rocket.cat', _id: '169' },
+		{ name: 'riqtit.bot', _id: '169' },
 	],
 };
 
@@ -154,7 +154,7 @@ describe('replace methods', () => {
 			expect(result).to.be.equal('<a class="mention-link mention-link--all mention-link--group" data-group="all">all</a>');
 		});
 
-		const str2 = 'rocket.cat';
+		const str2 = 'riqtit.bot';
 
 		it(`should render for "@${str2}"`, () => {
 			const result = mentionsParser.replaceUsers(`@${str2}`, message, 'me');
@@ -187,8 +187,8 @@ describe('replace methods', () => {
 			expect(result).to.be.equal('<a class="mention-link mention-link--all mention-link--group" data-group="all">all</a>');
 		});
 
-		const str2 = 'rocket.cat';
-		const str2Name = 'Rocket.Cat';
+		const str2 = 'riqtit.bot';
+		const str2Name = 'Riqtit Bot';
 
 		it(`should render for "@${str2}"`, () => {
 			const result = mentionsParser.replaceUsers(`@${str2}`, message, 'me');
@@ -236,7 +236,7 @@ describe('replace methods', () => {
 			expect('<).to.be.equal(class="mention-link mention-link--room" data-channel="42">#general</a>', result);
 		});
 
-		const str2 = '#rocket.cat';
+		const str2 = '#riqtit.bot';
 
 		it(`should render for ${str2}`, () => {
 			const result = mentionsParser.replaceChannels(str2, message);
@@ -261,11 +261,11 @@ describe('replace methods', () => {
 			expect(result.html).to.be.equal('<a class="mention-link mention-link--room" data-channel="42">#general</a>');
 		});
 
-		it('should render for "#general and @rocket.cat', () => {
-			message.html = '#general and @rocket.cat';
+		it('should render for "#general and @riqtit.bot', () => {
+			message.html = '#general and @riqtit.bot';
 			const result = mentionsParser.parse(message, 'me');
 			expect(result.html).to.be.equal(
-				'<a class="mention-link mention-link--room" data-channel="42">#general</a> and <a class="mention-link mention-link--user" data-username="rocket.cat" title="rocket.cat">rocket.cat</a>',
+				'<a class="mention-link mention-link--room" data-channel="42">#general</a> and <a class="mention-link mention-link--user" data-username="riqtit.bot" title="riqtit.bot">riqtit.bot</a>',
 			);
 		});
 
@@ -293,11 +293,11 @@ describe('replace methods', () => {
 			expect(result.html).to.be.equal('<a class="mention-link mention-link--room" data-channel="42">#general</a>');
 		});
 
-		it('should render for "#general and @rocket.cat', () => {
-			message.html = '#general and @rocket.cat';
+		it('should render for "#general and @riqtit.bot', () => {
+			message.html = '#general and @riqtit.bot';
 			const result = mentionsParser.parse(message, 'me');
 			expect(result.html).to.be.equal(
-				'<a class="mention-link mention-link--room" data-channel="42">#general</a> and <a class="mention-link mention-link--user" data-username="rocket.cat" title="rocket.cat">Rocket.Cat</a>',
+				'<a class="mention-link mention-link--room" data-channel="42">#general</a> and <a class="mention-link mention-link--user" data-username="riqtit.bot" title="riqtit.bot">Riqtit Bot</a>',
 			);
 		});
 

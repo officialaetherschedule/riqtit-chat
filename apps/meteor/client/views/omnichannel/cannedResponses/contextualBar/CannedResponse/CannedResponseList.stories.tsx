@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import { Contextualbar } from '@rocket.chat/ui-client';
+import { Box } from '@riqtit/fuselage';
+import { Contextualbar } from '@riqtit/ui-client';
 import type { StoryObj, Meta } from '@storybook/react';
 import { action } from 'storybook/actions';
 
@@ -33,11 +33,11 @@ export const Default: StoryObj<typeof CannedResponseList> = {
 				_id: 'test',
 				_updatedAt: new Date(),
 				createdBy: {
-					_id: 'rocket.cat',
-					username: 'rocket.cat',
+					_id: 'riqtit.bot',
+					username: 'riqtit.bot',
 				},
 				departmentName: '',
-				userId: 'rocket.cat',
+				userId: 'riqtit.bot',
 				departmentId: '',
 			},
 			{
@@ -49,11 +49,11 @@ export const Default: StoryObj<typeof CannedResponseList> = {
 				_id: 'test',
 				_updatedAt: new Date(),
 				createdBy: {
-					_id: 'rocket.cat',
-					username: 'rocket.cat',
+					_id: 'riqtit.bot',
+					username: 'riqtit.bot',
 				},
 				departmentName: '',
-				userId: 'rocket.cat',
+				userId: 'riqtit.bot',
 				departmentId: '',
 			},
 			{
@@ -65,11 +65,11 @@ export const Default: StoryObj<typeof CannedResponseList> = {
 				_id: 'test',
 				_updatedAt: new Date(),
 				createdBy: {
-					_id: 'rocket.cat',
-					username: 'rocket.cat',
+					_id: 'riqtit.bot',
+					username: 'riqtit.bot',
 				},
 				departmentName: '',
-				userId: 'rocket.cat',
+				userId: 'riqtit.bot',
 				departmentId: '',
 			},
 		],

@@ -1,7 +1,7 @@
 import { ResponsiveBar } from '@nivo/bar';
-import { Button, Chevron, Skeleton, Tooltip } from '@rocket.chat/fuselage';
-import { useBreakpoints } from '@rocket.chat/fuselage-hooks';
-import colors from '@rocket.chat/fuselage-tokens/dist/colors.json';
+import { Button, Chevron, Skeleton, Tooltip } from '@riqtit/fuselage';
+import { useBreakpoints } from '@riqtit/fuselage-hooks';
+import colors from '@riqtit/fuselage-tokens/dist/colors.json';
 import { format } from 'date-fns/format';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';

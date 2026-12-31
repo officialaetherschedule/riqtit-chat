@@ -1,5 +1,5 @@
-import { Box, Field, FieldLabel, FieldRow, UrlInput, Icon, Button, InputBoxSkeleton } from '@rocket.chat/fuselage';
-import { useClipboardWithToast } from '@rocket.chat/ui-client';
+import { Box, Field, FieldLabel, FieldRow, UrlInput, Icon, Button, InputBoxSkeleton } from '@riqtit/fuselage';
+import { useClipboardWithToast } from '@riqtit/ui-client';
 import { useId } from 'react';
 import { useTranslation } from 'react-i18next';
 

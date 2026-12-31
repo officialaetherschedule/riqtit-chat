@@ -1,7 +1,7 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import type { IconProps } from '@rocket.chat/fuselage';
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { usePermission, useRoute } from '@rocket.chat/ui-contexts';
+import type { IUser } from '@riqtit/core-typings';
+import type { IconProps } from '@riqtit/fuselage';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { usePermission, useRoute } from '@riqtit/ui-contexts';
 import { useCallback, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

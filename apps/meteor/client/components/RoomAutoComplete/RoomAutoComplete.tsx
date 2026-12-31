@@ -1,10 +1,10 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { Option, Box } from '@rocket.chat/fuselage';
-import type { AutoCompleteProps } from '@rocket.chat/fuselage';
-import { AutoComplete } from '@rocket.chat/fuselage-forms';
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
-import { ITEM_MEDIA_SIZE, RoomAvatar } from '@rocket.chat/ui-avatar';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import { Option, Box } from '@riqtit/fuselage';
+import type { AutoCompleteProps } from '@riqtit/fuselage';
+import { AutoComplete } from '@riqtit/fuselage-forms';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
+import { ITEM_MEDIA_SIZE, RoomAvatar } from '@riqtit/ui-avatar';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import type { ReactNode } from 'react';
 import { forwardRef, memo, useMemo, useState } from 'react';

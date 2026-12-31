@@ -1,12 +1,12 @@
-import type { CalendarEventSource, ICalendarEvent, IUser, RocketChatRecordDeleted } from '@rocket.chat/core-typings';
+import type { CalendarEventSource, ICalendarEvent, IUser, RiqtitRecordDeleted } from '@riqtit/core-typings';
 import type {
 	CalendarBulkUpsertResult,
 	DocumentWithProjection,
 	FindOptionsWithProjection,
 	ICalendarEventModel,
 	ImportedCalendarEvent,
-} from '@rocket.chat/model-typings';
-import { startOfDayAt } from '@rocket.chat/tools';
+} from '@riqtit/model-typings';
+import { startOfDayAt } from '@riqtit/tools';
 import type { DeleteResult, Document, FindCursor, IndexDescription, Collection, Db, UpdateResult } from 'mongodb';
 import { ObjectId } from 'mongodb';
 
@@ -15,7 +15,7 @@ import { BaseRaw } from './BaseRaw';
 const DAY_IN_MS = 24 * 60 * 60 * 1000;
 
 export class CalendarEventRaw extends BaseRaw<ICalendarEvent> implements ICalendarEventModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<ICalendarEvent>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<ICalendarEvent>>) {
 		super(db, 'calendar_event', trash);
 	}
 

@@ -1,7 +1,7 @@
-import type { AbacAttributeDefinitionChangeType, AbacActionPerformed, Serialized } from '@rocket.chat/core-typings';
-import { Box, InputBox, Pagination } from '@rocket.chat/fuselage';
-import type { OperationResult } from '@rocket.chat/rest-typings';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
+import type { AbacAttributeDefinitionChangeType, AbacActionPerformed, Serialized } from '@riqtit/core-typings';
+import { Box, InputBox, Pagination } from '@riqtit/fuselage';
+import type { OperationResult } from '@riqtit/rest-typings';
+import { UserAvatar } from '@riqtit/ui-avatar';
 import {
 	GenericTable,
 	GenericTableBody,
@@ -13,8 +13,8 @@ import {
 	usePagination,
 	GenericNoResults,
 	useFormatDateAndTime,
-} from '@rocket.chat/ui-client';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import type { TFunction } from 'i18next';
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';

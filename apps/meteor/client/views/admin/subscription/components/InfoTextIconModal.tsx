@@ -1,6 +1,6 @@
-import { IconButton } from '@rocket.chat/fuselage';
-import { GenericModal } from '@rocket.chat/ui-client';
-import { useSetModal } from '@rocket.chat/ui-contexts';
+import { IconButton } from '@riqtit/fuselage';
+import { GenericModal } from '@riqtit/ui-client';
+import { useSetModal } from '@riqtit/ui-contexts';
 import type { ReactNode } from 'react';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';

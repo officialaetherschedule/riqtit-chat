@@ -1,5 +1,5 @@
-import type { SettingValue } from '@rocket.chat/core-typings';
-import { useSetModal, useSettingsDispatch } from '@rocket.chat/ui-contexts';
+import type { SettingValue } from '@riqtit/core-typings';
+import { useSetModal, useSettingsDispatch } from '@riqtit/ui-contexts';
 import { useCallback, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 

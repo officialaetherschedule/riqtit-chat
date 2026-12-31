@@ -1,4 +1,4 @@
-import { Field, FieldLabel, FieldRow, FlexItem, InputBoxSkeleton, Skeleton } from '@rocket.chat/fuselage';
+import { Field, FieldLabel, FieldRow, FlexItem, InputBoxSkeleton, Skeleton } from '@riqtit/fuselage';
 
 const SettingSkeleton = () => (
 	<Field>

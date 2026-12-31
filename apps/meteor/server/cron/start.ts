@@ -1,4 +1,4 @@
-import { cronJobs } from '@rocket.chat/cron';
+import { cronJobs } from '@riqtit/cron';
 
 import { client } from '../database/utils';
 

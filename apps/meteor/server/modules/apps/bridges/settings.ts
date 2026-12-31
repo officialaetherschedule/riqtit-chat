@@ -1,8 +1,8 @@
-import { Apps, type IAppServerOrchestrator } from '@rocket.chat/apps';
-import { ServerSettingBridge } from '@rocket.chat/apps/dist/server/bridges/ServerSettingBridge';
-import type { IReadSettingPermission } from '@rocket.chat/apps-engine/definition/permissions/IPermission';
-import type { ISetting } from '@rocket.chat/apps-engine/definition/settings';
-import { Settings } from '@rocket.chat/models';
+import { Apps, type IAppServerOrchestrator } from '@riqtit/apps';
+import { ServerSettingBridge } from '@riqtit/apps/dist/server/bridges/ServerSettingBridge';
+import type { IReadSettingPermission } from '@riqtit/apps-engine/definition/permissions/IPermission';
+import type { ISetting } from '@riqtit/apps-engine/definition/settings';
+import { Settings } from '@riqtit/models';
 
 import { notifyOnSettingChanged, notifyOnSettingChangedById } from '../../../lib/notifyListener';
 import { updateAuditedByApp } from '../../../settings/lib/auditedSettingUpdates';

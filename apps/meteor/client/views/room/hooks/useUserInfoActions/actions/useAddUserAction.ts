@@ -1,6 +1,6 @@
-import type { IRoom, IUser } from '@rocket.chat/core-typings';
-import { isRoomFederated, isRoomNativeFederated } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
+import type { IRoom, IUser } from '@riqtit/core-typings';
+import { isRoomFederated, isRoomNativeFederated } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
 import {
 	useTranslation,
 	useUser,
@@ -9,7 +9,7 @@ import {
 	useToastMessageDispatch,
 	useAtLeastOnePermission,
 	useEndpoint,
-} from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 
 import * as Federation from '../../../../../lib/federation/Federation';

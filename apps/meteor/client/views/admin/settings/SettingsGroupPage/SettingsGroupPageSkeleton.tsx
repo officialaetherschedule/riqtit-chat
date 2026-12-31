@@ -1,5 +1,5 @@
-import { Accordion, Box, Skeleton, Text } from '@rocket.chat/fuselage';
-import { Page, PageHeader, PageContent } from '@rocket.chat/ui-client';
+import { Accordion, Box, Skeleton, Text } from '@riqtit/fuselage';
+import { Page, PageHeader, PageContent } from '@riqtit/ui-client';
 import { useMemo } from 'react';
 
 import SettingsSectionSkeleton from '../SettingsSection/SettingsSectionSkeleton';

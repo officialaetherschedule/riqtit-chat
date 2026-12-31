@@ -1,5 +1,5 @@
-import { Emitter } from '@rocket.chat/emitter';
-import type { OffCallbackHandler } from '@rocket.chat/emitter';
+import { Emitter } from '@riqtit/emitter';
+import type { OffCallbackHandler } from '@riqtit/emitter';
 import { useCallback, useRef, useState } from 'react';
 
 const GRAB_DOM_EVENTS = ['pointerdown'] as const;

@@ -1,7 +1,7 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { ICreateRoomParams } from '@rocket.chat/core-services';
-import type { IAbacAttributeDefinition, ICreatedRoom, IUser, ITeam } from '@rocket.chat/core-typings';
-import { Team } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { ICreateRoomParams } from '@riqtit/core-services';
+import type { IAbacAttributeDefinition, ICreatedRoom, IUser, ITeam } from '@riqtit/core-typings';
+import { Team } from '@riqtit/models';
 
 import { hasPermissionAsync } from '../../lib/authorization/hasPermission';
 import { createRoom } from '../../lib/rooms/createRoom';

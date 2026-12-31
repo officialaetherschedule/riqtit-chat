@@ -1,6 +1,6 @@
-import type { App } from '@rocket.chat/core-typings';
-import { Stack, Text } from '@rocket.chat/fuselage';
-import { GenericModal } from '@rocket.chat/ui-client';
+import type { App } from '@riqtit/core-typings';
+import { Stack, Text } from '@riqtit/fuselage';
+import { GenericModal } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import AppPermissionsList from './components/AppPermissionsList';

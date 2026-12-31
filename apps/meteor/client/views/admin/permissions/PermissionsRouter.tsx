@@ -1,5 +1,5 @@
-import { PageSkeleton, useIsEnterprise } from '@rocket.chat/ui-client';
-import { useRouteParameter, usePermission } from '@rocket.chat/ui-contexts';
+import { PageSkeleton, useIsEnterprise } from '@riqtit/ui-client';
+import { useRouteParameter, usePermission } from '@riqtit/ui-contexts';
 
 import PermissionsPage from './PermissionsPage';
 import UsersInRole from './UsersInRole';

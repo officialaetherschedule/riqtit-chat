@@ -1,8 +1,8 @@
-import { LivechatContacts, Statistics, Users } from '@rocket.chat/models';
+import { LivechatContacts, Statistics, Users } from '@riqtit/models';
 import moment from 'moment';
 
 import { LICENSE_VERSION } from './license';
-import { Info } from '../../../rocketchat.info';
+import { Info } from '../../../riqtit.info';
 import { settings } from '../../settings';
 import { statistics } from '../statistics';
 

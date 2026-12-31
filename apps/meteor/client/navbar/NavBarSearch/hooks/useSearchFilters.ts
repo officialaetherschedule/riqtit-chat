@@ -1,6 +1,6 @@
-import type { AppliedFilter, NavBarSearchFormValues, SearchFilterKey, SearchFilterSuggestion } from '@rocket.chat/ai-search';
-import { createAppliedFilter, mergeAppliedFilters, parseSearchInput, removeAppliedFilter, removeDraftFilter } from '@rocket.chat/ai-search';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
+import type { AppliedFilter, NavBarSearchFormValues, SearchFilterKey, SearchFilterSuggestion } from '@riqtit/ai-search';
+import { createAppliedFilter, mergeAppliedFilters, parseSearchInput, removeAppliedFilter, removeDraftFilter } from '@riqtit/ai-search';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
 import { useFormContext, useWatch } from 'react-hook-form';
 
 export const useSearchFilters = ({ aiSearchActive = false }: { aiSearchActive?: boolean } = {}) => {

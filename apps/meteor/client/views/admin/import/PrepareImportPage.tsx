@@ -1,8 +1,8 @@
-import type { IImport, IImporterSelection, IImporterSelectionContact, Serialized } from '@rocket.chat/core-typings';
-import { Badge, Box, Button, ButtonGroup, ProgressBar, Text, Throbber } from '@rocket.chat/fuselage';
-import { useDebouncedValue, useSafely } from '@rocket.chat/fuselage-hooks';
-import { Page, PageHeader, PageScrollableContentWithShadow } from '@rocket.chat/ui-client';
-import { useEndpoint, useStream, useRouter } from '@rocket.chat/ui-contexts';
+import type { IImport, IImporterSelection, IImporterSelectionContact, Serialized } from '@riqtit/core-typings';
+import { Badge, Box, Button, ButtonGroup, ProgressBar, Text, Throbber } from '@riqtit/fuselage';
+import { useDebouncedValue, useSafely } from '@riqtit/fuselage-hooks';
+import { Page, PageHeader, PageScrollableContentWithShadow } from '@riqtit/ui-client';
+import { useEndpoint, useStream, useRouter } from '@riqtit/ui-contexts';
 import { useEffect, useState, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

@@ -1,9 +1,9 @@
-import type { RocketChatAssociationModel } from '../metadata';
+import type { RiqtitAssociationModel } from '../metadata';
 import type { IRoom } from '../rooms';
 import type { IUser } from '../users';
 
 export interface IRoomExtender {
-	kind: RocketChatAssociationModel.ROOM;
+	kind: RiqtitAssociationModel.ROOM;
 
 	/**
 	 * Adds a custom field to the room.

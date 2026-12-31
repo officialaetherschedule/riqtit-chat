@@ -1,7 +1,7 @@
 import { before, beforeEach, describe, it } from 'node:test';
 
-import type { IMediaCall } from '@rocket.chat/core-typings';
-import { mockModel } from '@rocket.chat/models/testing';
+import type { IMediaCall } from '@riqtit/core-typings';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
@@ -39,15 +39,15 @@ class ServiceClassInternalMock {
 }
 
 const { MediaCallService } = proxyquire.noCallThru().load('./service', {
-	'@rocket.chat/core-services': {
+	'@riqtit/core-services': {
 		ServiceClassInternal: ServiceClassInternalMock,
 		api: { broadcast: sandbox.stub() },
 		Presence: {},
 		Authorization: {},
 	},
 	'../../ee-stubs/media-calls': { callServer: callServerMock, getSignalsForExistingCall: sandbox.stub() },
-	'@rocket.chat/media-signaling': { isClientMediaSignal: sandbox.stub() },
-	'@rocket.chat/ui-voip/dist/ui-kit/getHistoryMessagePayload': { callStateToTranslationKey, getHistoryMessagePayload },
+	'@riqtit/media-signaling': { isClientMediaSignal: sandbox.stub() },
+	'@riqtit/ui-voip/dist/ui-kit/getHistoryMessagePayload': { callStateToTranslationKey, getHistoryMessagePayload },
 	'./appEvents': {
 		notifyAppsOfMediaCallEnded: sandbox.stub(),
 		notifyAppsOfMediaCallParticipantJoined: sandbox.stub(),

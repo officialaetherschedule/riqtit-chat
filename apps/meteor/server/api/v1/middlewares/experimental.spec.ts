@@ -1,6 +1,6 @@
 import type { Server } from 'node:http';
 
-import { Router, createNodeServer, createRootApp, mountRouter } from '@rocket.chat/http-router';
+import { Router, createNodeServer, createRootApp, mountRouter } from '@riqtit/http-router';
 import Ajv from 'ajv';
 import request from 'supertest';
 

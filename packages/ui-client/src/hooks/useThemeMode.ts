@@ -1,6 +1,6 @@
-import type { ThemePreference as ThemeMode } from '@rocket.chat/core-typings';
-import { useDarkMode } from '@rocket.chat/fuselage-hooks';
-import { useUserPreference } from '@rocket.chat/ui-contexts';
+import type { ThemePreference as ThemeMode } from '@riqtit/core-typings';
+import { useDarkMode } from '@riqtit/fuselage-hooks';
+import { useUserPreference } from '@riqtit/ui-contexts';
 
 import { usePreviewedThemePreference } from './useThemePreview';
 

@@ -1,6 +1,6 @@
-import { Upload, ClientSafeError } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import { Users } from '@rocket.chat/models';
+import { Upload, ClientSafeError } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import { Users } from '@riqtit/models';
 import { DDPRateLimiter } from 'meteor/ddp-rate-limiter';
 
 import { hasPermissionAsync } from '../../lib/authorization/hasPermission';

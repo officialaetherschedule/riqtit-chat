@@ -1,9 +1,9 @@
 import type { IncomingMessage } from 'node:http';
 
-import type { IUser, LicenseModule, RequiredField } from '@rocket.chat/core-typings';
-import type { OpenAPIDocumentation } from '@rocket.chat/http-router';
-import type { Logger } from '@rocket.chat/logger';
-import type { Method, MethodOf, OperationParams, OperationResult, PathPattern, UrlParams } from '@rocket.chat/rest-typings';
+import type { IUser, LicenseModule, RequiredField } from '@riqtit/core-typings';
+import type { OpenAPIDocumentation } from '@riqtit/http-router';
+import type { Logger } from '@riqtit/logger';
+import type { Method, MethodOf, OperationParams, OperationResult, PathPattern, UrlParams } from '@riqtit/rest-typings';
 import type { ValidateFunction } from 'ajv';
 
 import type { ITwoFactorOptions } from '../lib/2fa/code';

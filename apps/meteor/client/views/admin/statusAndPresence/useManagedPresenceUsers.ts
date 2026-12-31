@@ -1,7 +1,7 @@
-import type { IUser, Serialized } from '@rocket.chat/core-typings';
-import type { OperationResult } from '@rocket.chat/rest-typings';
-import { usePaginatedQuery } from '@rocket.chat/ui-client';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import type { IUser, Serialized } from '@riqtit/core-typings';
+import type { OperationResult } from '@riqtit/rest-typings';
+import { usePaginatedQuery } from '@riqtit/ui-client';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 
 import { managedPresenceQueryKeys } from '../../../lib/queryKeys';

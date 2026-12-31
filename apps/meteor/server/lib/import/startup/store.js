@@ -1,16 +1,16 @@
 import { settings } from '../../../settings';
-import { RocketChatFile } from '../../media/file';
+import { RiqtitFile } from '../../media/file';
 
-const RocketChatStore = RocketChatFile.FileSystem;
+const RiqtitStore = RiqtitFile.FileSystem;
 
-let path = '/tmp/rocketchat-importer';
+let path = '/tmp/riqtit-importer';
 if (settings.get('ImportFile_FileSystemPath') != null) {
 	if (settings.get('ImportFile_FileSystemPath').trim() !== '') {
 		path = settings.get('ImportFile_FileSystemPath');
 	}
 }
 
-export const RocketChatImportFileInstance = new RocketChatStore({
+export const RiqtitImportFileInstance = new RiqtitStore({
 	name: 'import_files',
 	absolutePath: path,
 });

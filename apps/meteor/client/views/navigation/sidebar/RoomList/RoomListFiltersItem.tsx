@@ -1,6 +1,6 @@
-import { Icon, ItemContent, ItemIcon, ItemTitle, SidebarItem } from '@rocket.chat/fuselage';
-import { useButtonPattern } from '@rocket.chat/fuselage-hooks';
-import type { Keys as IconName } from '@rocket.chat/icons';
+import { Icon, ItemContent, ItemIcon, ItemTitle, SidebarItem } from '@riqtit/fuselage';
+import { useButtonPattern } from '@riqtit/fuselage-hooks';
+import type { Keys as IconName } from '@riqtit/icons';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';
 

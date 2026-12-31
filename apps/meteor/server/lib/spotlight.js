@@ -1,6 +1,6 @@
-import { Team } from '@rocket.chat/core-services';
-import { Users, Subscriptions as SubscriptionsRaw, Rooms } from '@rocket.chat/models';
-import { escapeRegExp } from '@rocket.chat/tools';
+import { Team } from '@riqtit/core-services';
+import { Users, Subscriptions as SubscriptionsRaw, Rooms } from '@riqtit/models';
+import { escapeRegExp } from '@riqtit/tools';
 
 import { canAccessRoomAsync, roomAccessAttributes } from './authorization';
 import { settings } from '../settings';

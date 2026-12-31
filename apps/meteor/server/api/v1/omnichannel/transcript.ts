@@ -1,7 +1,7 @@
-import { Omnichannel } from '@rocket.chat/core-services';
-import type { IOmnichannelRoom } from '@rocket.chat/core-typings';
-import { LivechatRooms, Users } from '@rocket.chat/models';
-import { isPOSTLivechatTranscriptParams, isPOSTLivechatTranscriptRequestParams } from '@rocket.chat/rest-typings';
+import { Omnichannel } from '@riqtit/core-services';
+import type { IOmnichannelRoom } from '@riqtit/core-typings';
+import { LivechatRooms, Users } from '@riqtit/models';
+import { isPOSTLivechatTranscriptParams, isPOSTLivechatTranscriptRequestParams } from '@riqtit/rest-typings';
 
 import { API } from '../..';
 import { i18n } from '../../../lib/i18n';

@@ -1,4 +1,4 @@
-import { useEndpointMutation } from '@rocket.chat/ui-client';
+import { useEndpointMutation } from '@riqtit/ui-client';
 
 import { useRoomRejectInvitationModal } from './useRoomRejectInvitationModal';
 import type { IRoomWithFederationOriginalName } from '../contexts/RoomContext';

@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import { NotFoundState } from '@rocket.chat/ui-client';
+import { Box } from '@riqtit/fuselage';
+import { NotFoundState } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import RoomLayout from './layout/RoomLayout';

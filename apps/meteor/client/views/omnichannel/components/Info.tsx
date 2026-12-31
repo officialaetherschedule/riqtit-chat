@@ -1,6 +1,6 @@
-import type { cssFn } from '@rocket.chat/css-in-js';
-import { css } from '@rocket.chat/css-in-js';
-import { UserCardInfo } from '@rocket.chat/ui-client';
+import type { cssFn } from '@riqtit/css-in-js';
+import { css } from '@riqtit/css-in-js';
+import { UserCardInfo } from '@riqtit/ui-client';
 import type { ComponentProps, CSSProperties, ReactNode } from 'react';
 
 const wordBreak = css`

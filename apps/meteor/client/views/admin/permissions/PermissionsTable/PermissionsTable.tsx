@@ -1,9 +1,9 @@
-import type { IPermission, IRole } from '@rocket.chat/core-typings';
-import { css } from '@rocket.chat/css-in-js';
-import { Pagination, Palette, useStyle } from '@rocket.chat/fuselage';
-import type { usePagination } from '@rocket.chat/ui-client';
-import { GenericTable, GenericTableHeader, GenericTableHeaderCell, GenericTableBody, GenericNoResults } from '@rocket.chat/ui-client';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import type { IPermission, IRole } from '@riqtit/core-typings';
+import { css } from '@riqtit/css-in-js';
+import { Pagination, Palette, useStyle } from '@riqtit/fuselage';
+import type { usePagination } from '@riqtit/ui-client';
+import { GenericTable, GenericTableHeader, GenericTableHeaderCell, GenericTableBody, GenericNoResults } from '@riqtit/ui-client';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 

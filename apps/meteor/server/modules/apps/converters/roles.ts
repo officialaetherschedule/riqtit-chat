@@ -1,7 +1,7 @@
-import type { IAppRolesConverter } from '@rocket.chat/apps';
-import type { IRole as AppsEngineRole } from '@rocket.chat/apps-engine/definition/roles';
-import type { IRole } from '@rocket.chat/core-typings';
-import { Roles } from '@rocket.chat/models';
+import type { IAppRolesConverter } from '@riqtit/apps';
+import type { IRole as AppsEngineRole } from '@riqtit/apps-engine/definition/roles';
+import type { IRole } from '@riqtit/core-typings';
+import { Roles } from '@riqtit/models';
 import * as z from 'zod';
 
 import { RoleCodec } from './codecs';

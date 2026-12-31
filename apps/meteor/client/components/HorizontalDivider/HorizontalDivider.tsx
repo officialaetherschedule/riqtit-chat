@@ -1,4 +1,4 @@
-import { Divider } from '@rocket.chat/fuselage';
+import { Divider } from '@riqtit/fuselage';
 import type { ComponentProps } from 'react';
 
 type HorizontalDividerProps = Omit<ComponentProps<typeof Divider>, 'vertical'>;

@@ -1,4 +1,4 @@
-import { mockModel } from '@rocket.chat/models/testing';
+import { mockModel } from '@riqtit/models/testing';
 
 import { resolveUsersByIds, resolveUsersByUsernames } from './resolveUsers';
 

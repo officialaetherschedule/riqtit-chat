@@ -1,7 +1,7 @@
-import type { SettingEditor } from '@rocket.chat/core-typings';
-import { css } from '@rocket.chat/css-in-js';
-import { Box, FieldLabel, FieldRow, FieldHint, InputBox, TextInput, Select, Field } from '@rocket.chat/fuselage';
-import type { TranslationKey } from '@rocket.chat/ui-contexts';
+import type { SettingEditor } from '@riqtit/core-typings';
+import { css } from '@riqtit/css-in-js';
+import { Box, FieldLabel, FieldRow, FieldHint, InputBox, TextInput, Select, Field } from '@riqtit/fuselage';
+import type { TranslationKey } from '@riqtit/ui-contexts';
 import type { ChangeEvent, Key } from 'react';
 import { useCallback } from 'react';
 import { useTranslation } from 'react-i18next';

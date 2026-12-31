@@ -1,17 +1,17 @@
-import { api, MediaCall, Settings, VideoConf } from '@rocket.chat/core-services';
-import { mockModel } from '@rocket.chat/models/testing';
+import { api, MediaCall, Settings, VideoConf } from '@riqtit/core-services';
+import { mockModel } from '@riqtit/models/testing';
 
 import { NotificationsModule } from './notifications.module';
 import { Streamer } from './streamer.module';
 
-jest.mock('@rocket.chat/core-services', () => ({
-	...jest.requireActual('@rocket.chat/core-services'),
+jest.mock('@riqtit/core-services', () => ({
+	...jest.requireActual('@riqtit/core-services'),
 	VideoConf: { validateAction: jest.fn() },
 	MediaCall: { processSerializedSignal: jest.fn() },
 	Settings: { get: jest.fn() },
 }));
 
-jest.mock('@rocket.chat/logger', () => ({
+jest.mock('@riqtit/logger', () => ({
 	Logger: jest.fn().mockReturnValue({
 		error: jest.fn(),
 	}),

@@ -119,7 +119,7 @@ export const LinkPreview: Story = {
 			<MessageGenericPreview>
 				<MessageGenericPreviewCoverImage height={192} width={368} url={imgUrl} />
 				<MessageGenericPreviewContent>
-					<MessageGenericPreviewTitle externalUrl='https://rocket.chat'>Title</MessageGenericPreviewTitle>
+					<MessageGenericPreviewTitle externalUrl='https://github.com/officialaetherschedule/riqtit-chat'>Title</MessageGenericPreviewTitle>
 					<MessageGenericPreviewDescription>
 						From Gmail to YouTube, everything at Google runs in containers. We’ve packaged this experience From Gmail to YouTube, everything
 						at Google runs in containers. We’ve packaged this experience From Gmail to YouTube, everything at Google runs in containers.
@@ -151,7 +151,7 @@ export const NoPreviewTitleLink: Story = {
 	render: () => (
 		<MessageGenericPreview>
 			<MessageGenericPreviewContent>
-				<MessageGenericPreviewTitle externalUrl='https://rocket.chat'>Title</MessageGenericPreviewTitle>
+				<MessageGenericPreviewTitle externalUrl='https://github.com/officialaetherschedule/riqtit-chat'>Title</MessageGenericPreviewTitle>
 				<MessageGenericPreviewDescription>
 					From Gmail to YouTube, everything at Google runs in containers. We’ve packaged this experience From Gmail to YouTube, everything
 					at Google runs in containers. We’ve packaged this experience From Gmail to YouTube, everything at Google runs in containers. We’ve
@@ -172,7 +172,7 @@ export const Thumb: Story = {
 					</MessageGenericPreviewThumb>
 				}
 			>
-				<MessageGenericPreviewTitle externalUrl='https://rocket.chat'>Title</MessageGenericPreviewTitle>
+				<MessageGenericPreviewTitle externalUrl='https://github.com/officialaetherschedule/riqtit-chat'>Title</MessageGenericPreviewTitle>
 				<MessageGenericPreviewDescription>
 					From Gmail to YouTube, everything at Google runs in containers. We’ve packaged this experience From Gmail to YouTube, everything
 					at Google runs in containers. We’ve packaged this experience From Gmail to YouTube, everything at Google runs in containers. We’ve
@@ -188,7 +188,7 @@ export const FileAttachment: Story = {
 		<MessageBlock fixedWidth>
 			<MessageGenericPreview>
 				<MessageGenericPreviewContent thumb={<MessageGenericPreviewIcon name='attachment-file' type='PDF' />}>
-					<MessageGenericPreviewTitle externalUrl='https://rocket.chat'>
+					<MessageGenericPreviewTitle externalUrl='https://github.com/officialaetherschedule/riqtit-chat'>
 						Flexbox In a Nutshell - Cheat Sheet - Lorem ipsum dolor sit amet consectetur
 					</MessageGenericPreviewTitle>
 					<MessageGenericPreviewDescription>9 MB - PDF</MessageGenericPreviewDescription>

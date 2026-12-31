@@ -1,9 +1,9 @@
-import { createNodeServer, createRootApp, mountRouter } from '@rocket.chat/http-router';
+import { createNodeServer, createRootApp, mountRouter } from '@riqtit/http-router';
 import Ajv from 'ajv';
 import request from 'supertest';
 
 import type { APIActionContext } from './router';
-import { RocketChatAPIRouter } from './router';
+import { RiqtitAPIRouter } from './router';
 
 const serve = (router: Parameters<typeof mountRouter>[1]) => {
 	const app = createRootApp();
@@ -24,7 +24,7 @@ describe('Router use method', () => {
 			required: ['outerProperty'],
 		});
 
-		const api = new RocketChatAPIRouter('/api').get(
+		const api = new RiqtitAPIRouter('/api').get(
 			'/test',
 			{
 				response: {

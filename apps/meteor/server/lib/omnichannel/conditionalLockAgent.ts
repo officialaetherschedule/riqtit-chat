@@ -1,4 +1,4 @@
-import { Users } from '@rocket.chat/models';
+import { Users } from '@riqtit/models';
 
 import { settings } from '../../settings';
 import { hasRoleAsync } from '../authorization/hasRole';

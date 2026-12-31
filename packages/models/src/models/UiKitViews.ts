@@ -1,5 +1,5 @@
-import type { IUiKitView } from '@rocket.chat/core-typings';
-import type { IUiKitViewsModel } from '@rocket.chat/model-typings';
+import type { IUiKitView } from '@riqtit/core-typings';
+import type { IUiKitViewsModel } from '@riqtit/model-typings';
 import type { Db, IndexDescription } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';

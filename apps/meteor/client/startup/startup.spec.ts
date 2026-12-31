@@ -1,6 +1,6 @@
 import { waitFor } from '@testing-library/react';
 
-jest.mock('@rocket.chat/ddp-client', () => ({
+jest.mock('@riqtit/ddp-client', () => ({
 	DDPSDK: {
 		create: () => ({
 			connection: { status: 'connected', connect: () => new Promise(() => undefined), whenConnected: () => Promise.resolve() },

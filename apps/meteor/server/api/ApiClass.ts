@@ -1,14 +1,14 @@
-import { hashLoginToken } from '@rocket.chat/account-utils';
-import { isClientSafeError, ClientSafeError } from '@rocket.chat/core-services';
-import type { IMethodConnection, IUser } from '@rocket.chat/core-typings';
-import type { Router } from '@rocket.chat/http-router';
+import { hashLoginToken } from '@riqtit/account-utils';
+import { isClientSafeError, ClientSafeError } from '@riqtit/core-services';
+import type { IMethodConnection, IUser } from '@riqtit/core-typings';
+import type { Router } from '@riqtit/http-router';
 import { License } from '../ee-stubs/license';
-import { Logger } from '@rocket.chat/logger';
-import { Sessions, Users } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
-import { validateForbiddenErrorResponse } from '@rocket.chat/rest-typings';
-import type { JoinPathPattern, Method } from '@rocket.chat/rest-typings';
-import { wrapExceptions } from '@rocket.chat/tools';
+import { Logger } from '@riqtit/logger';
+import { Sessions, Users } from '@riqtit/models';
+import { Random } from '@riqtit/random';
+import { validateForbiddenErrorResponse } from '@riqtit/rest-typings';
+import type { JoinPathPattern, Method } from '@riqtit/rest-typings';
+import { wrapExceptions } from '@riqtit/tools';
 import type { ValidateFunction } from 'ajv';
 import { Accounts } from 'meteor/accounts-base';
 import { DDP } from 'meteor/ddp';
@@ -43,7 +43,7 @@ import type {
 import { getUserInfo } from './lib/getUserInfo';
 import { parseJsonQuery } from './lib/parseJsonQuery';
 import type { APIActionContext } from './router';
-import { RocketChatAPIRouter } from './router';
+import { RiqtitAPIRouter } from './router';
 import { isObject } from '../../lib/utils/isObject';
 import { checkCodeForUser } from '../lib/2fa/code';
 import { getNestedProp } from '../lib/getNestedProp';
@@ -243,7 +243,7 @@ export class APIClass<TBasePath extends string = '', TOperations extends Record<
 			'statusVisibilityDeniedByAdmin': 0,
 			'settings.preferences.statusVisibilityDenied': 0,
 		};
-		this.router = new RocketChatAPIRouter(`/${this.apiPath}`.replace(/\/$/, '').replaceAll('//', '/'));
+		this.router = new RiqtitAPIRouter(`/${this.apiPath}`.replace(/\/$/, '').replaceAll('//', '/'));
 
 		if (useDefaultAuth) {
 			this._initAuth();

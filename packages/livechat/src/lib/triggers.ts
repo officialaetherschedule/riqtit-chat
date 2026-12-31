@@ -1,5 +1,5 @@
-import type { ILivechatTrigger, ILivechatTriggerAction, ILivechatTriggerCondition } from '@rocket.chat/core-typings';
-import { Emitter } from '@rocket.chat/emitter';
+import type { ILivechatTrigger, ILivechatTriggerAction, ILivechatTriggerCondition } from '@riqtit/core-typings';
+import { Emitter } from '@riqtit/emitter';
 
 import { Livechat } from '../api';
 import store from '../store';

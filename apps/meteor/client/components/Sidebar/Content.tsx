@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import { CustomScrollbars } from '@rocket.chat/ui-client';
+import { Box } from '@riqtit/fuselage';
+import { CustomScrollbars } from '@riqtit/ui-client';
 import type { ComponentPropsWithoutRef } from 'react';
 
 export type ContentProps = ComponentPropsWithoutRef<typeof CustomScrollbars>;

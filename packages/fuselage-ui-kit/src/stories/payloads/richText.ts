@@ -1,4 +1,4 @@
-import type * as UiKit from '@rocket.chat/ui-kit';
+import type * as UiKit from '@riqtit/ui-kit';
 
 export const richText: readonly UiKit.LayoutBlock[] = [
 	{
@@ -10,11 +10,11 @@ export const richText: readonly UiKit.LayoutBlock[] = [
 					{ type: 'text', text: 'Release ', style: { bold: true } },
 					{ type: 'text', text: '7.0 ', style: { italic: true, strike: true } },
 					{ type: 'text', text: 'is out, thanks ' },
-					{ type: 'user', user_id: 'rocket.cat' },
+					{ type: 'user', user_id: 'riqtit.bot' },
 					{ type: 'text', text: ' in ' },
 					{ type: 'channel', channel_id: 'GENERAL' },
 					{ type: 'text', text: '. See the ' },
-					{ type: 'link', url: 'https://docs.rocket.chat', text: 'docs' },
+					{ type: 'link', url: 'https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs', text: 'docs' },
 					{ type: 'text', text: ' ' },
 					{ type: 'emoji', name: 'tada' },
 				],
@@ -71,10 +71,10 @@ export const richTextElements: readonly UiKit.LayoutBlock[] = [
 					{ type: 'text', text: ' as cited ' },
 					{
 						type: 'citation',
-						url: 'https://docs.rocket.chat',
-						text: 'Rocket.Chat docs',
+						url: 'https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs',
+						text: 'Riqtit docs',
 						index: 1,
-						details: { citation_type: 'web', display_name: 'docs.rocket.chat' },
+						details: { citation_type: 'web', display_name: 'docs.riqtit' },
 					},
 				],
 			},

@@ -1,5 +1,5 @@
-import { Box, Margins } from '@rocket.chat/fuselage';
-import { BackgroundLayer, LayoutLogo } from '@rocket.chat/layout';
+import { Box, Margins } from '@riqtit/fuselage';
+import { BackgroundLayer, LayoutLogo } from '@riqtit/layout';
 import { useTranslation } from 'react-i18next';
 
 const ResetPasswordConfirmationPage = () => {

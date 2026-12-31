@@ -1,4 +1,4 @@
-import { Logger } from '@rocket.chat/logger';
+import { Logger } from '@riqtit/logger';
 import { Accounts } from 'meteor/accounts-base';
 
 import type { ILoginAttempt } from '../../lib/auth/ILoginAttempt';

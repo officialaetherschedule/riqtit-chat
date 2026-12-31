@@ -1,5 +1,5 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useToastMessageDispatch } from '@riqtit/ui-contexts';
 
 export const useErrorHandler = () => {
 	const dispatchToastMessage = useToastMessageDispatch();

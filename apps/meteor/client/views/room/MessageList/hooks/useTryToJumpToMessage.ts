@@ -1,5 +1,5 @@
-import { isThreadMainMessage, isThreadMessage } from '@rocket.chat/core-typings';
-import { useEndpoint, useRouteParameter, useSearchParameter } from '@rocket.chat/ui-contexts';
+import { isThreadMainMessage, isThreadMessage } from '@riqtit/core-typings';
+import { useEndpoint, useRouteParameter, useSearchParameter } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import type { Dispatch, MutableRefObject, SetStateAction } from 'react';
 import { useEffect, useState } from 'react';

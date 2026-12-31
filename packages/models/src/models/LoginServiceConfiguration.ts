@@ -1,11 +1,11 @@
-import type { LoginServiceConfiguration, RocketChatRecordDeleted } from '@rocket.chat/core-typings';
-import type { ILoginServiceConfigurationModel, DocumentWithProjection, FindOptionsWithProjection } from '@rocket.chat/model-typings';
+import type { LoginServiceConfiguration, RiqtitRecordDeleted } from '@riqtit/core-typings';
+import type { ILoginServiceConfigurationModel, DocumentWithProjection, FindOptionsWithProjection } from '@riqtit/model-typings';
 import type { Collection, Db, Document, IndexDescription } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';
 
 export class LoginServiceConfigurationRaw extends BaseRaw<LoginServiceConfiguration> implements ILoginServiceConfigurationModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<LoginServiceConfiguration>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<LoginServiceConfiguration>>) {
 		super(db, 'meteor_accounts_loginServiceConfiguration', trash, {
 			preventSetUpdatedAt: true,
 			collectionNameResolver(name) {

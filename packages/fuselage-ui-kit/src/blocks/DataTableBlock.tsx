@@ -1,5 +1,5 @@
-import { Box, IconButton, SearchInput, Table, TableBody, TableCell, TableHead, TableRow } from '@rocket.chat/fuselage';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { Box, IconButton, SearchInput, Table, TableBody, TableCell, TableHead, TableRow } from '@riqtit/fuselage';
+import type * as UiKit from '@riqtit/ui-kit';
 import { memo, useMemo, useState } from 'react';
 import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';

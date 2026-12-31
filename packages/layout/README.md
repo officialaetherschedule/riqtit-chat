@@ -1,12 +1,12 @@
-# `@rocket.chat/layout`
+# `@riqtit/layout`
 
-> React page layouts and building blocks for Rocket.Chat's full-screen pages, such as setup wizards, login and registration.
+> React page layouts and building blocks for Riqtit's full-screen pages, such as setup wizards, login and registration.
 
-[![npm](https://img.shields.io/npm/v/@rocket.chat/layout?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/layout) [![downloads](https://img.shields.io/npm/dw/@rocket.chat/layout?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/layout)
+[![npm](https://img.shields.io/npm/v/@riqtit/layout?style=flat-square)](https://www.npmjs.com/package/@riqtit/layout) [![downloads](https://img.shields.io/npm/dw/@riqtit/layout?style=flat-square)](https://www.npmjs.com/package/@riqtit/layout)
 
-This package provides the page shells used by Rocket.Chat's standalone screens: a patterned background, the logo, a centered or two-column arrangement, and a form card. The pages in [`@rocket.chat/onboarding-ui`](https://www.npmjs.com/package/@rocket.chat/onboarding-ui) are built on it.
+This package provides the page shells used by Riqtit's standalone screens: a patterned background, the logo, a centered or two-column arrangement, and a form card. The pages in [`@riqtit/onboarding-ui`](https://www.npmjs.com/package/@riqtit/onboarding-ui) are built on it.
 
-It is built with [Fuselage](https://www.npmjs.com/package/@rocket.chat/fuselage) components and supports light and dark mode.
+It is built with [Fuselage](https://www.npmjs.com/package/@riqtit/fuselage) components and supports light and dark mode.
 
 - Three layouts: `HeroLayout`, `VerticalWizardLayout` and `HorizontalWizardLayout`.
 - Form building blocks: `Form`, `FormHeader`, `FormTitle`, `FormSubtitle`, `FormSteps`, `FormContainer`, `FormFooter`.
@@ -16,16 +16,16 @@ It is built with [Fuselage](https://www.npmjs.com/package/@rocket.chat/fuselage)
 ## Installation
 
 ```sh
-npm install @rocket.chat/layout @rocket.chat/fuselage @rocket.chat/icons react@19 react-dom@19 react-i18next i18next react-virtuoso
+npm install @riqtit/layout @riqtit/fuselage @riqtit/icons react@19 react-dom@19 react-i18next i18next react-virtuoso
 ```
 
-Peer dependencies: `@rocket.chat/fuselage`, `react` and `react-dom` (19 or later) and `react-i18next` (which itself needs `i18next`). `@rocket.chat/icons` and `react-virtuoso` are peer dependencies of Fuselage, and the icon font comes from `@rocket.chat/icons`. The package ships both CommonJS and ES modules, with TypeScript declarations.
+Peer dependencies: `@riqtit/fuselage`, `react` and `react-dom` (19 or later) and `react-i18next` (which itself needs `i18next`). `@riqtit/icons` and `react-virtuoso` are peer dependencies of Fuselage, and the icon font comes from `@riqtit/icons`. The package ships both CommonJS and ES modules, with TypeScript declarations.
 
-The components rely on Fuselage's styles and on the Rocket.Chat icon font. Load them once in your app:
+The components rely on Fuselage's styles and on the Riqtit icon font. Load them once in your app:
 
 ```ts
-import '@rocket.chat/fuselage/dist/fuselage.css';
-import '@rocket.chat/icons/dist/rocketchat.css';
+import '@riqtit/fuselage/dist/fuselage.css';
+import '@riqtit/icons/dist/riqtit.css';
 ```
 
 ## Usage
@@ -33,7 +33,7 @@ import '@rocket.chat/icons/dist/rocketchat.css';
 ### A centered form page
 
 ```tsx
-import { Button, Field, FieldLabel, FieldRow, TextInput } from '@rocket.chat/fuselage';
+import { Button, Field, FieldLabel, FieldRow, TextInput } from '@riqtit/fuselage';
 import {
 	Form,
 	FormContainer,
@@ -45,7 +45,7 @@ import {
 	VerticalWizardLayoutFooter,
 	VerticalWizardLayoutForm,
 	VerticalWizardLayoutTitle,
-} from '@rocket.chat/layout';
+} from '@riqtit/layout';
 
 const SignInPage = () => (
 	<VerticalWizardLayout>
@@ -94,7 +94,7 @@ import {
 	HorizontalWizardLayoutSubtitle,
 	HorizontalWizardLayoutTitle,
 	HorizontalWizardTextHighlight,
-} from '@rocket.chat/layout';
+} from '@riqtit/layout';
 
 const SetupStep = () => (
 	<HorizontalWizardLayout>
@@ -104,7 +104,7 @@ const SetupStep = () => (
 			</HorizontalWizardLayoutTitle>
 			<HorizontalWizardLayoutSubtitle>It takes a few minutes.</HorizontalWizardLayoutSubtitle>
 			<HorizontalWizardLayoutDescription>
-				Need help? <ActionLink href='https://docs.rocket.chat'>Read the docs</ActionLink>
+				Need help? <ActionLink href='https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs'>Read the docs</ActionLink>
 			</HorizontalWizardLayoutDescription>
 		</HorizontalWizardLayoutAside>
 		<HorizontalWizardLayoutContent>
@@ -123,7 +123,7 @@ const SetupStep = () => (
 ### A message page
 
 ```tsx
-import { HeroLayout, HeroLayoutSubtitle, HeroLayoutTitle } from '@rocket.chat/layout';
+import { HeroLayout, HeroLayoutSubtitle, HeroLayoutTitle } from '@riqtit/layout';
 
 const EmailConfirmed = () => (
 	<HeroLayout>
@@ -149,14 +149,14 @@ All three layouts accept the same options:
 </VerticalWizardLayout>
 ```
 
-Without `logo`, the Rocket.Chat logo is shown. Without `background`, a built-in pattern is drawn. Without `forceDarkMode`, the layout follows the user's `prefers-color-scheme`.
+Without `logo`, the Riqtit logo is shown. Without `background`, a built-in pattern is drawn. Without `forceDarkMode`, the layout follows the user's `prefers-color-scheme`.
 
 ### Dark mode outside a layout
 
 `BackgroundLayer`, `LayoutLogo`, `HorizontalWizardLayoutCaption` and `HorizontalWizardTextHighlight` read the color scheme from context. The layouts provide it. When you use these pieces on their own, wrap them in `DarkModeProvider`; with no provider, they render in dark mode.
 
 ```tsx
-import { BackgroundLayer, DarkModeProvider } from '@rocket.chat/layout';
+import { BackgroundLayer, DarkModeProvider } from '@riqtit/layout';
 
 const Page = () => (
 	<DarkModeProvider.default>
@@ -179,7 +179,7 @@ const Page = () => (
 
 | Prop             | Type        | Description                                                              |
 | ---------------- | ----------- | ------------------------------------------------------------------------ |
-| `logo`           | `ReactNode` | Replaces the Rocket.Chat logo.                                           |
+| `logo`           | `ReactNode` | Replaces the Riqtit logo.                                           |
 | `logoDark`       | `ReactNode` | Logo for dark mode. Defaults to `logo`.                                  |
 | `background`     | `string`    | URL or data URI of the page background image.                            |
 | `backgroundDark` | `string`    | Background for dark mode. Defaults to `background`.                      |
@@ -211,7 +211,7 @@ The `LayoutContextValue` type describes these props.
 | Export             | Props                                                                                                                     | Description                                                                                     |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
 | `BackgroundLayer`  | `children`                                                                                                                | Full-page background with the pattern or custom image from the layout options.                  |
-| `LayoutLogo`       | —                                                                                                                         | The logo from the layout options, or the Rocket.Chat logo, up to 224 px wide.                   |
+| `LayoutLogo`       | —                                                                                                                         | The logo from the layout options, or the Riqtit logo, up to 224 px wide.                   |
 | `ActionLink`       | `<a>` attributes, `children`, `href` (default `'#'`), `fontScale` (default `'p2'`)                                        | A link. When `onClick` is set, the default navigation is prevented.                             |
 | `TooltipWrapper`   | `text: string`, `children: ReactElement \| ((params: AnchorParams) => ReactNode)`                                         | Shows `text` in a tooltip on hover and focus. A render function receives `{ ref, toggle, id }`. |
 | `List`             | `children`, `spacing` (Fuselage margin, default `'x6'`), `listStyleType`, `color`, `icon` (SVG markup used as the bullet) | An unstyled `<ul>` with spacing between items.                                                  |
@@ -220,22 +220,22 @@ The `LayoutContextValue` type describes these props.
 
 ## Development
 
-This package lives in the [Rocket.Chat monorepo](https://github.com/RocketChat/Rocket.Chat/tree/develop/packages/layout). From the repository root:
+This package lives in the [Riqtit monorepo](https://github.com/officialaetherschedule/riqtit-chat/tree/develop/packages/layout). From the repository root:
 
 ```sh
-yarn workspace @rocket.chat/layout build
-yarn workspace @rocket.chat/layout testunit
-yarn workspace @rocket.chat/layout typecheck
-yarn workspace @rocket.chat/layout lint
+yarn workspace @riqtit/layout build
+yarn workspace @riqtit/layout testunit
+yarn workspace @riqtit/layout typecheck
+yarn workspace @riqtit/layout lint
 ```
 
 Components are developed in Storybook:
 
 ```sh
-yarn workspace @rocket.chat/layout storybook
-yarn workspace @rocket.chat/layout build-storybook
+yarn workspace @riqtit/layout storybook
+yarn workspace @riqtit/layout build-storybook
 ```
 
 ## License
 
-MIT — see [LICENSE](https://github.com/RocketChat/Rocket.Chat/blob/develop/LICENSE).
+MIT — see [LICENSE](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/LICENSE).

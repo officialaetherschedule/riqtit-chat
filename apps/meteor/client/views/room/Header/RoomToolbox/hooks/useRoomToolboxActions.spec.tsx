@@ -1,6 +1,6 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { LayoutContext } from '@rocket.chat/ui-contexts';
-import type { LayoutContextValue, RoomToolboxActionConfig } from '@rocket.chat/ui-contexts';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { LayoutContext } from '@riqtit/ui-contexts';
+import type { LayoutContextValue, RoomToolboxActionConfig } from '@riqtit/ui-contexts';
 import { renderHook } from '@testing-library/react';
 import type { ReactNode } from 'react';
 
@@ -64,7 +64,7 @@ describe('useRoomToolboxActions', () => {
 				{ id: 'team-info', featured: false, order: 1 },
 				{ id: 'thread', featured: true, order: 10 },
 				{ id: 'discussions', featured: false, order: 2 },
-				{ id: 'rocket-search', featured: false, order: 3 },
+				{ id: 'riqtit-search', featured: false, order: 3 },
 			],
 		});
 
@@ -83,7 +83,7 @@ describe('useRoomToolboxActions', () => {
 			expect(result.current.visibleActions.map((a) => a.id)).toEqual(['team-info', 'discussions']);
 
 			const hiddenIds = result.current.hiddenActions.flatMap((s) => s.items.map((i) => i.id));
-			expect(hiddenIds).toContain('rocket-search');
+			expect(hiddenIds).toContain('riqtit-search');
 		});
 
 		describe('with a single setting scoped by room type', () => {
@@ -328,7 +328,7 @@ describe('useRoomToolboxActions', () => {
 			const hiddenIds = result.current.hiddenActions.flatMap((s) => s.items.map((i) => i.id));
 			expect(hiddenIds).toContain('team-info');
 			expect(hiddenIds).toContain('discussions');
-			expect(hiddenIds).toContain('rocket-search');
+			expect(hiddenIds).toContain('riqtit-search');
 		});
 	});
 });
@@ -396,7 +396,7 @@ const baseActions: RoomToolboxActionConfig[] = [
 		featured: true,
 	},
 	{
-		id: 'rocket-search',
+		id: 'riqtit-search',
 		groups: ['channel', 'group', 'direct', 'direct_multiple', 'live', 'team'],
 		title: 'Search_Messages',
 		icon: 'magnifier',

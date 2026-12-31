@@ -1,6 +1,6 @@
-import { Box, CardGroup } from '@rocket.chat/fuselage';
-import { PageScrollableContent, Page } from '@rocket.chat/ui-client';
-import { useAtLeastOnePermission, useSetting, useRole, usePermission } from '@rocket.chat/ui-contexts';
+import { Box, CardGroup } from '@riqtit/fuselage';
+import { PageScrollableContent, Page } from '@riqtit/ui-client';
+import { useAtLeastOnePermission, useSetting, useRole, usePermission } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import HomePageHeader from './HomePageHeader';

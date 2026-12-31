@@ -1,7 +1,7 @@
-import type { ILivechatAgent, ILivechatDepartment, ILivechatTrigger, ILivechatVisitor, IOmnichannelRoom } from '@rocket.chat/core-typings';
+import type { ILivechatAgent, ILivechatDepartment, ILivechatTrigger, ILivechatVisitor, IOmnichannelRoom } from '@riqtit/core-typings';
 import { License } from '../../../../ee-stubs/license';
-import { EmojiCustom, LivechatTrigger, LivechatVisitors, LivechatRooms, LivechatDepartment } from '@rocket.chat/models';
-import { makeFunction } from '@rocket.chat/patch-injection';
+import { EmojiCustom, LivechatTrigger, LivechatVisitors, LivechatRooms, LivechatDepartment } from '@riqtit/models';
+import { makeFunction } from '@riqtit/patch-injection';
 
 import { callbacks } from '../../../../lib/callbacks';
 import { normalizeAgent } from '../../../../lib/omnichannel/Helper';

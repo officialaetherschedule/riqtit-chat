@@ -1,8 +1,8 @@
-import { type IThreadMessage, type IThreadMainMessage, isVideoConfMessage } from '@rocket.chat/core-typings';
-import { Message, MessageLeftContainer, MessageContainer } from '@rocket.chat/fuselage';
-import { useToggle } from '@rocket.chat/fuselage-hooks';
-import { MessageAvatar } from '@rocket.chat/ui-avatar';
-import { useUserId, useUserCard } from '@rocket.chat/ui-contexts';
+import { type IThreadMessage, type IThreadMainMessage, isVideoConfMessage } from '@riqtit/core-typings';
+import { Message, MessageLeftContainer, MessageContainer } from '@riqtit/fuselage';
+import { useToggle } from '@riqtit/fuselage-hooks';
+import { MessageAvatar } from '@riqtit/ui-avatar';
+import { useUserId, useUserCard } from '@riqtit/ui-contexts';
 import { memo } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';
 import { useTranslation } from 'react-i18next';

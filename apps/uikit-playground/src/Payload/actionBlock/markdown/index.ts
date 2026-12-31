@@ -1,8 +1,8 @@
-import type { LayoutBlock } from '@rocket.chat/ui-kit';
+import type { LayoutBlock } from '@riqtit/ui-kit';
 
 export const markdown: readonly LayoutBlock[] = [
 	{
 		type: 'markdown',
-		text: '**Release notes**\n\n- Faster search\n- New `markdown` block\n\nSee the [docs](https://docs.rocket.chat) for details.',
+		text: '**Release notes**\n\n- Faster search\n- New `markdown` block\n\nSee the [docs](https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs) for details.',
 	},
 ];

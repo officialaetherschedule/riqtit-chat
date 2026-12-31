@@ -1,6 +1,6 @@
-import type { UserType } from '@rocket.chat/apps-engine/definition/users';
-import type { IUser } from '@rocket.chat/core-typings';
-import { Users } from '@rocket.chat/models';
+import type { UserType } from '@riqtit/apps-engine/definition/users';
+import type { IUser } from '@riqtit/core-typings';
+import { Users } from '@riqtit/models';
 import type { FindOptions } from 'mongodb';
 
 export async function getUserCreatedByApp(

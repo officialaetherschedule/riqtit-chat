@@ -1,5 +1,5 @@
-import { AuthorizationUtils } from '@rocket.chat/authorization/dist/AuthorizationUtils';
-import type { IPermission, IRole, IUser } from '@rocket.chat/core-typings';
+import { AuthorizationUtils } from '@riqtit/authorization/dist/AuthorizationUtils';
+import type { IPermission, IRole, IUser } from '@riqtit/core-typings';
 
 export type AuthorizationDeps = {
 	/** The currently logged-in user id, or undefined. */

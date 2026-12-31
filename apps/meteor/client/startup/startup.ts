@@ -1,4 +1,4 @@
-import type { UserStatus } from '@rocket.chat/core-typings';
+import type { UserStatus } from '@riqtit/core-typings';
 
 import 'highlight.js/styles/github.css';
 import { sdk } from '../lib/SDKClient';

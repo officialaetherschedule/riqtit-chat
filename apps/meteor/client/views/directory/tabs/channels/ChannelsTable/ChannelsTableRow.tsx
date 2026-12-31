@@ -1,6 +1,6 @@
-import type { IRoom, Serialized } from '@rocket.chat/core-typings';
-import { Box, Avatar } from '@rocket.chat/fuselage';
-import { GenericTableRow, GenericTableCell } from '@rocket.chat/ui-client';
+import type { IRoom, Serialized } from '@riqtit/core-typings';
+import { Box, Avatar } from '@riqtit/fuselage';
+import { GenericTableRow, GenericTableCell } from '@riqtit/ui-client';
 import type { KeyboardEvent, MouseEvent } from 'react';
 
 import MarkdownText from '../../../../../components/MarkdownText';

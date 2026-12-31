@@ -41,9 +41,9 @@ _This is italic text_
 2. Consectetur adipiscing elit
 3. Integer molestie lorem at massa
 
-\`rocket.chat();\`
+\`riqtit();\`
 
-https://rocket.chat
+https://github.com/officialaetherschedule/riqtit-chat
 `;
 
 const defaultUser = {

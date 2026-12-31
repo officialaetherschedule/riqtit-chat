@@ -1,8 +1,8 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import type { IRoom, ITeam, IUser } from '@rocket.chat/core-typings';
-import { TeamType } from '@rocket.chat/core-typings';
+import type { Credentials } from '@riqtit/api-client';
+import type { IRoom, ITeam, IUser } from '@riqtit/core-typings';
+import { TeamType } from '@riqtit/core-typings';
 import { expect } from 'chai';
 import { MongoClient } from 'mongodb';
 
@@ -33,7 +33,7 @@ import { IS_EE, URL_MONGODB } from '../../e2e/config/constants';
 	};
 
 	const findRoom = (roomId: IRoom['_id']) =>
-		connection.db().collection<Pick<IRoom, '_id' | 'abacAttributes'>>('rocketchat_room').findOne({ _id: roomId });
+		connection.db().collection<Pick<IRoom, '_id' | 'abacAttributes'>>('riqtit_room').findOne({ _id: roomId });
 
 	const createAbacGroup = async (name: string): Promise<IRoom['_id']> => {
 		const room = await createRoom({ type: 'p', name });
@@ -100,7 +100,7 @@ import { IS_EE, URL_MONGODB } from '../../e2e/config/constants';
 
 			const event = await connection
 				.db()
-				.collection('rocketchat_server_events')
+				.collection('riqtit_server_events')
 				.findOne({ t: 'abac.object.attributes.removed', data: { $elemMatch: { 'key': 'room', 'value._id': roomId } } });
 			expect(event).to.not.be.null;
 		});

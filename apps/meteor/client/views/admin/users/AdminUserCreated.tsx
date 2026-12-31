@@ -1,6 +1,6 @@
-import { Button, ButtonGroup } from '@rocket.chat/fuselage';
-import { ContextualbarEmptyContent, ContextualbarFooter } from '@rocket.chat/ui-client';
-import { useRouter } from '@rocket.chat/ui-contexts';
+import { Button, ButtonGroup } from '@riqtit/fuselage';
+import { ContextualbarEmptyContent, ContextualbarFooter } from '@riqtit/ui-client';
+import { useRouter } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 export type AdminUserCreatedProps = { uid: string };

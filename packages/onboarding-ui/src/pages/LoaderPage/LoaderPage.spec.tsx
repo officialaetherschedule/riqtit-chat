@@ -3,8 +3,8 @@ import { render } from '@testing-library/react';
 import LoaderPage from './LoaderPage';
 
 const subtitles = [
-	'Bringing rocket to launch position',
-	'Loading rocket propellant',
+	'Bringing riqtit to launch position',
+	'Loading riqtit propellant',
 	'Performing final go/no go poll with flight crew',
 	'All systems nominal, switching to internal computer',
 	'Beginning countdown, 5...4...3...2...1',

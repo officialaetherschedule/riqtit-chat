@@ -1,6 +1,6 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 
-export interface IEmailInbox extends IRocketChatRecord {
+export interface IEmailInbox extends IRiqtitRecord {
 	active: boolean;
 	name: string;
 	email: string;

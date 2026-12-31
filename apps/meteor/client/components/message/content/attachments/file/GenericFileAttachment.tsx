@@ -1,4 +1,4 @@
-import type { MessageAttachmentBase } from '@rocket.chat/core-typings';
+import type { MessageAttachmentBase } from '@riqtit/core-typings';
 import {
 	MessageBlock,
 	MessageGenericPreview,
@@ -6,8 +6,8 @@ import {
 	MessageGenericPreviewIcon,
 	MessageGenericPreviewTitle,
 	MessageGenericPreviewDescription,
-} from '@rocket.chat/fuselage';
-import { useMediaUrl, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { useMediaUrl, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useId } from 'react';
 import type { UIEvent } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -20,8 +20,8 @@ import MessageCollapsible from '../../../MessageCollapsible';
 import MessageContentBody from '../../../MessageContentBody';
 import AttachmentSize from '../structure/AttachmentSize';
 
-const openDocumentViewer = window.RocketChatDesktop?.openDocumentViewer;
-const supportedDocumentViewerFormats = window.RocketChatDesktop?.supportedDocumentViewerFormats;
+const openDocumentViewer = window.RiqtitDesktop?.openDocumentViewer;
+const supportedDocumentViewerFormats = window.RiqtitDesktop?.supportedDocumentViewerFormats;
 
 // `format` comes from getFileExtension, which upper-cases the extension.
 const MARKDOWN_FILE_FORMATS = ['MD', 'MARKDOWN'];

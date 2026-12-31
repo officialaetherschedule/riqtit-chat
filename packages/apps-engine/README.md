@@ -1,10 +1,10 @@
-# `@rocket.chat/apps-engine`
+# `@riqtit/apps-engine`
 
-> The public API and TypeScript definitions for building Rocket.Chat Apps.
+> The public API and TypeScript definitions for building Riqtit Apps.
 
-[![npm](https://img.shields.io/npm/v/@rocket.chat/apps-engine?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/apps-engine) [![downloads](https://img.shields.io/npm/dw/@rocket.chat/apps-engine?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/apps-engine)
+[![npm](https://img.shields.io/npm/v/@riqtit/apps-engine?style=flat-square)](https://www.npmjs.com/package/@riqtit/apps-engine) [![downloads](https://img.shields.io/npm/dw/@riqtit/apps-engine?style=flat-square)](https://www.npmjs.com/package/@riqtit/apps-engine)
 
-The Apps-Engine is Rocket.Chat's plugin framework. This package holds the surface an App is written against: the `App` base class, the event handler interfaces, the accessors an App uses to read and change the workspace, and the related types and enums. The Rocket.Chat server loads your App, calls its handlers and hands it implementations of these accessors.
+The Apps-Engine is Riqtit's plugin framework. This package holds the surface an App is written against: the `App` base class, the event handler interfaces, the accessors an App uses to read and change the workspace, and the related types and enums. The Riqtit server loads your App, calls its handlers and hands it implementations of these accessors.
 
 With it, an App can:
 
@@ -13,25 +13,25 @@ With it, an App can:
 - send messages, create rooms and discussions, and open UiKit modals, banners and contextual bars;
 - store data in a per-App key-value persistence and make outbound HTTP requests.
 
-The package only ships definitions. The code that installs and runs Apps lives inside Rocket.Chat itself.
+The package only ships definitions. The code that installs and runs Apps lives inside Riqtit itself.
 
 ## Installation
 
 ```sh
-npm install @rocket.chat/apps-engine
+npm install @riqtit/apps-engine
 ```
 
-Everything is published under the `definition/` directory, as CommonJS with TypeScript declarations. There is no root entry point: import from the module that declares what you need, for example `@rocket.chat/apps-engine/definition/App` or `@rocket.chat/apps-engine/definition/accessors`.
+Everything is published under the `definition/` directory, as CommonJS with TypeScript declarations. There is no root entry point: import from the module that declares what you need, for example `@riqtit/apps-engine/definition/App` or `@riqtit/apps-engine/definition/accessors`.
 
-Some message and UiKit types refer to `@rocket.chat/ui-kit`. If you use those types, install it too:
+Some message and UiKit types refer to `@riqtit/ui-kit`. If you use those types, install it too:
 
 ```sh
-npm install @rocket.chat/apps-engine @rocket.chat/ui-kit
+npm install @riqtit/apps-engine @riqtit/ui-kit
 ```
 
 ## Usage
 
-An App is a class that extends `App`, plus an `app.json` manifest that points to it. Apps are usually scaffolded, packaged and deployed with the Rocket.Chat Apps CLI (`rc-apps`), which sets up this package for you. See the [Rocket.Chat developer documentation](https://developer.rocket.chat/) for the full workflow.
+An App is a class that extends `App`, plus an `app.json` manifest that points to it. Apps are usually scaffolded, packaged and deployed with the Riqtit Apps CLI (`rc-apps`), which sets up this package for you. See the [Riqtit developer documentation](https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs/) for the full workflow.
 
 ### The App class
 
@@ -45,11 +45,11 @@ import type {
 	IModify,
 	IPersistence,
 	IRead,
-} from '@rocket.chat/apps-engine/definition/accessors';
-import { App } from '@rocket.chat/apps-engine/definition/App';
-import type { IMessage, IPostMessageSent } from '@rocket.chat/apps-engine/definition/messages';
-import type { IAppInfo } from '@rocket.chat/apps-engine/definition/metadata';
-import { SettingType } from '@rocket.chat/apps-engine/definition/settings';
+} from '@riqtit/apps-engine/definition/accessors';
+import { App } from '@riqtit/apps-engine/definition/App';
+import type { IMessage, IPostMessageSent } from '@riqtit/apps-engine/definition/messages';
+import type { IAppInfo } from '@riqtit/apps-engine/definition/metadata';
+import { SettingType } from '@riqtit/apps-engine/definition/settings';
 
 import { HelloCommand } from './HelloCommand';
 
@@ -95,8 +95,8 @@ Override the lifecycle methods you need. Two have defaults that matter if you ov
 ### Slash commands
 
 ```ts
-import type { IHttp, IModify, IPersistence, IRead } from '@rocket.chat/apps-engine/definition/accessors';
-import type { ISlashCommand, SlashCommandContext } from '@rocket.chat/apps-engine/definition/slashcommands';
+import type { IHttp, IModify, IPersistence, IRead } from '@riqtit/apps-engine/definition/accessors';
+import type { ISlashCommand, SlashCommandContext } from '@riqtit/apps-engine/definition/slashcommands';
 
 export class HelloCommand implements ISlashCommand {
 	public command = 'hello';
@@ -124,7 +124,7 @@ export class HelloCommand implements ISlashCommand {
 
 ### The manifest
 
-`app.json` describes the App. The Apps CLI generates it; the schema lives in [`definition/app-schema.json`](https://github.com/RocketChat/Rocket.Chat/blob/develop/packages/apps-engine/src/definition/app-schema.json).
+`app.json` describes the App. The Apps CLI generates it; the schema lives in [`definition/app-schema.json`](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/packages/apps-engine/src/definition/app-schema.json).
 
 ```json
 {
@@ -162,7 +162,7 @@ Some handlers also declare an optional `check<Handler>` method (for example `che
 
 ### UiKit
 
-Messages and UiKit surfaces take blocks from [`@rocket.chat/ui-kit`](https://www.npmjs.com/package/@rocket.chat/ui-kit). To handle clicks and form submissions, implement `IUIKitInteractionHandler` (`executeBlockActionHandler`, `executeViewSubmitHandler`, `executeViewClosedHandler`, `executeActionButtonHandler`) from `definition/uikit`.
+Messages and UiKit surfaces take blocks from [`@riqtit/ui-kit`](https://www.npmjs.com/package/@riqtit/ui-kit). To handle clicks and form submissions, implement `IUIKitInteractionHandler` (`executeBlockActionHandler`, `executeViewSubmitHandler`, `executeViewClosedHandler`, `executeActionButtonHandler`) from `definition/uikit`.
 
 `BlockBuilder` and the `I*Block` interfaces in `definition/uikit/blocks` are deprecated; pass `LayoutBlock` objects instead.
 
@@ -175,7 +175,7 @@ Each directory under `definition/` is a module you can import. The main ones:
 | `definition/App`           | `App`, the abstract base class for every App                                                                                                                                   |
 | `definition/AppStatus`     | `AppStatus` enum and `AppStatusUtils`                                                                                                                                          |
 | `definition/accessors`     | Accessor interfaces: `IRead`, `IModify`, `IHttp`, `IPersistence`, `IConfigurationExtend`, `IEnvironmentRead`, `ILogger`, builders such as `IMessageBuilder` and `IRoomBuilder` |
-| `definition/metadata`      | `IAppInfo`, `IAppAuthorInfo`, `AppInterface`, `AppMethod`, `AppPermissions`, `RocketChatAssociationModel`, `RocketChatAssociationRecord`                                       |
+| `definition/metadata`      | `IAppInfo`, `IAppAuthorInfo`, `AppInterface`, `AppMethod`, `AppPermissions`, `RiqtitAssociationModel`, `RiqtitAssociationRecord`                                       |
 | `definition/messages`      | `IMessage`, attachments, reactions and the message event handlers (`IPreMessageSentPrevent`, `IPostMessageSent`, ...)                                                          |
 | `definition/rooms`         | `IRoom`, `RoomType` and the room event handlers                                                                                                                                |
 | `definition/users`         | `IUser` types and the user event handlers                                                                                                                                      |
@@ -193,26 +193,26 @@ The other directories (`uploads`, `email`, `videoConferences`, `videoConfProvide
 
 ## Development
 
-This package lives in the [Rocket.Chat monorepo](https://github.com/RocketChat/Rocket.Chat/tree/develop/packages/apps-engine). From the repository root:
+This package lives in the [Riqtit monorepo](https://github.com/officialaetherschedule/riqtit-chat/tree/develop/packages/apps-engine). From the repository root:
 
 ```sh
-yarn workspace @rocket.chat/apps-engine build
-yarn workspace @rocket.chat/apps-engine dev
-yarn workspace @rocket.chat/apps-engine lint
-yarn workspace @rocket.chat/apps-engine typecheck
-yarn workspace @rocket.chat/apps-engine gen-doc
+yarn workspace @riqtit/apps-engine build
+yarn workspace @riqtit/apps-engine dev
+yarn workspace @riqtit/apps-engine lint
+yarn workspace @riqtit/apps-engine typecheck
+yarn workspace @riqtit/apps-engine gen-doc
 ```
 
 `build` compiles `src/` into `definition/` at the package root, which is what gets published. `dev` does the same in watch mode. `typecheck` also checks the type tests in `tests/`. `gen-doc` generates API documentation with TypeDoc into `docs/`.
 
-### Working with a local Rocket.Chat
+### Working with a local Riqtit
 
-The Rocket.Chat app in `apps/meteor` depends on this package through the workspace, so it always uses your local copy. Run `build` (or keep `dev` running) after changing the definitions, then restart the server if it does not pick up the change.
+The Riqtit app in `apps/meteor` depends on this package through the workspace, so it always uses your local copy. Run `build` (or keep `dev` running) after changing the definitions, then restart the server if it does not pick up the change.
 
 ### Scope of this package
 
-Only the public surface that Apps use belongs here. Server-side App management lives in the private `@rocket.chat/apps` package. See [docs/apps-engine-migration.md](https://github.com/RocketChat/Rocket.Chat/blob/develop/docs/apps-engine-migration.md) for the background.
+Only the public surface that Apps use belongs here. Server-side App management lives in the private `@riqtit/apps` package. See [docs/apps-engine-migration.md](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/docs/apps-engine-migration.md) for the background.
 
 ## License
 
-MIT — see [LICENSE](https://github.com/RocketChat/Rocket.Chat/blob/develop/LICENSE).
+MIT — see [LICENSE](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/LICENSE).

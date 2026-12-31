@@ -1,5 +1,5 @@
-import { NPS, Banner } from '@rocket.chat/core-services';
-import type { Cloud, IBanner, Optional } from '@rocket.chat/core-typings';
+import { NPS, Banner } from '@riqtit/core-services';
+import type { Cloud, IBanner, Optional } from '@riqtit/core-typings';
 
 import { getAndCreateNpsSurvey } from '../../../services/nps/getAndCreateNpsSurvey';
 
@@ -11,8 +11,8 @@ export const handleNpsOnWorkspaceSync = async (nps: Cloud.NpsSurveyAnnouncement)
 		startAt,
 		expireAt,
 		createdBy: {
-			_id: 'rocket.cat',
-			username: 'rocket.cat',
+			_id: 'riqtit.bot',
+			username: 'riqtit.bot',
 		},
 	});
 

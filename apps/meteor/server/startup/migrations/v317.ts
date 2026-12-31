@@ -1,6 +1,6 @@
-import type { ILoginServiceConfiguration, OAuthConfiguration } from '@rocket.chat/core-typings';
-import { Settings, LoginServiceConfiguration } from '@rocket.chat/models';
-import { isTruthy } from '@rocket.chat/tools';
+import type { ILoginServiceConfiguration, OAuthConfiguration } from '@riqtit/core-typings';
+import { Settings, LoginServiceConfiguration } from '@riqtit/models';
+import { isTruthy } from '@riqtit/tools';
 
 import { SystemLogger } from '../../lib/logger/system';
 import { addMigration } from '../../lib/migrations';

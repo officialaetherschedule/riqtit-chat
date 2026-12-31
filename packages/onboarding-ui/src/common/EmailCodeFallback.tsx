@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import { ActionLink } from '@rocket.chat/layout';
+import { Box } from '@riqtit/fuselage';
+import { ActionLink } from '@riqtit/layout';
 import { Trans } from 'react-i18next';
 
 type EmailCodeFallbackProps = {

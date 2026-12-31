@@ -1,7 +1,7 @@
-import { type IThreadMainMessage } from '@rocket.chat/core-typings';
-import { MessageTypes } from '@rocket.chat/message-types';
-import { escapeHTML } from '@rocket.chat/tools';
-import { useUser, useSetting } from '@rocket.chat/ui-contexts';
+import { type IThreadMainMessage } from '@riqtit/core-typings';
+import { MessageTypes } from '@riqtit/message-types';
+import { escapeHTML } from '@riqtit/tools';
+import { useUser, useSetting } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

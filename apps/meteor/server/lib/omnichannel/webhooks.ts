@@ -1,5 +1,5 @@
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
-import type { Response } from '@rocket.chat/server-fetch';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
+import type { Response } from '@riqtit/server-fetch';
 
 import { webhooksLogger } from './logger';
 import { settings } from '../../settings';
@@ -23,7 +23,7 @@ export async function sendRequest(
 		const result = await fetch(webhookUrl, {
 			method: 'POST',
 			headers: {
-				...(secretToken && { 'X-RocketChat-Livechat-Token': secretToken }),
+				...(secretToken && { 'X-Riqtit-Livechat-Token': secretToken }),
 			},
 			body: postData,
 			timeout,

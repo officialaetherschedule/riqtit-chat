@@ -1,4 +1,4 @@
-import { usePermission, useUserId } from '@rocket.chat/ui-contexts';
+import { usePermission, useUserId } from '@riqtit/ui-contexts';
 import { endOfDay } from 'date-fns/endOfDay';
 import { parse } from 'date-fns/parse';
 import { startOfDay } from 'date-fns/startOfDay';

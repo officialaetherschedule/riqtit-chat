@@ -1,5 +1,5 @@
-import { GenericModal } from '@rocket.chat/ui-client';
-import { useSetModal, useUserSubscription } from '@rocket.chat/ui-contexts';
+import { GenericModal } from '@riqtit/ui-client';
+import { useSetModal, useUserSubscription } from '@riqtit/ui-contexts';
 import { useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 

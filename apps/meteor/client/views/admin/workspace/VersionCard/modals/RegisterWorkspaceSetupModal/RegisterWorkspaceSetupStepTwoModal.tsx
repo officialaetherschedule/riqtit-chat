@@ -14,8 +14,8 @@ import {
 	Stack,
 	Text,
 	TextInput,
-} from '@rocket.chat/fuselage';
-import { useEndpoint, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { useEndpoint, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useCallback, useEffect } from 'react';
 import { useTranslation, Trans } from 'react-i18next';
 

@@ -1,4 +1,4 @@
-import type { IRoom, ISubscription } from '@rocket.chat/core-typings';
+import type { IRoom, ISubscription } from '@riqtit/core-typings';
 
 import { SubscriptionsCachedStore } from './SubscriptionsCachedStore';
 import { createFakeRoom, createFakeSubscription } from '../../tests/mocks/data';

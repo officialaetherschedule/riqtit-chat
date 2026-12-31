@@ -1,6 +1,6 @@
-import type { IAppServerOrchestrator, IAppVisitorsConverter, IAppsVisitor } from '@rocket.chat/apps';
-import type { ILivechatVisitor } from '@rocket.chat/core-typings';
-import { LivechatVisitors } from '@rocket.chat/models';
+import type { IAppServerOrchestrator, IAppVisitorsConverter, IAppsVisitor } from '@riqtit/apps';
+import type { ILivechatVisitor } from '@riqtit/core-typings';
+import { LivechatVisitors } from '@riqtit/models';
 import * as z from 'zod';
 
 import { VisitorCodec } from './codecs';

@@ -1,6 +1,6 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 
-export interface IOmnichannelBusinessUnit extends IRocketChatRecord {
+export interface IOmnichannelBusinessUnit extends IRiqtitRecord {
 	name: string;
 	visibility: 'public' | 'private';
 	type: string;

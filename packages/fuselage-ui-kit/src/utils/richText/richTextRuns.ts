@@ -1,5 +1,5 @@
-import type * as MessageParser from '@rocket.chat/message-parser';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import type * as MessageParser from '@riqtit/message-parser';
+import type * as UiKit from '@riqtit/ui-kit';
 
 import type { MentionNames } from './richTextToAst';
 import { containerToAst, inlineToAst, isCustomInline } from './richTextToAst';

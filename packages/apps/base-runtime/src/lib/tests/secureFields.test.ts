@@ -83,14 +83,14 @@ describe('applySecureFieldsDeep', () => {
 			jsonrpc: '2.0',
 			id: '1',
 			method: 'app:event',
-			params: [{ room: markedRoom(), sender: { username: 'rocket.cat' } }],
+			params: [{ room: markedRoom(), sender: { username: 'riqtit.bot' } }],
 		} as any);
 
 		assert.deepStrictEqual(message.params[0].room, {
 			id: 'general',
 			abacAttributes: { department: 'support' },
 		});
-		assert.deepStrictEqual(message.params[0].sender, { username: 'rocket.cat' });
+		assert.deepStrictEqual(message.params[0].sender, { username: 'riqtit.bot' });
 	});
 
 	it('withholds secure fields the app has no permission for', () => {

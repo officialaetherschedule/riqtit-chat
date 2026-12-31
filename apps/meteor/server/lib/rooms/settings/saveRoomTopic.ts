@@ -1,6 +1,6 @@
-import { Message, Room } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import { Rooms } from '@rocket.chat/models';
+import { Message, Room } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import { Rooms } from '@riqtit/models';
 
 import { callbacks } from '../../callbacks';
 

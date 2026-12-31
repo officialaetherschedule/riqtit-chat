@@ -1,4 +1,4 @@
-import { Accordion } from '@rocket.chat/fuselage';
+import { Accordion } from '@riqtit/fuselage';
 import type { Meta, StoryObj } from '@storybook/react';
 
 import AppReleasesItem from './AppReleasesItem';

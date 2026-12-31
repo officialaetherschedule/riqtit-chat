@@ -5,7 +5,7 @@ import { useContactCall } from './useContactCall';
 const usePeekMediaSessionStateMock = jest.fn();
 const toggleWidgetMock = jest.fn();
 
-jest.mock('@rocket.chat/ui-voip', () => ({
+jest.mock('@riqtit/ui-voip', () => ({
 	usePeekMediaSessionState: () => usePeekMediaSessionStateMock(),
 	useWidgetExternalControls: () => ({ toggleWidget: (...args: unknown[]) => toggleWidgetMock(...args) }),
 }));

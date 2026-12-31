@@ -1,5 +1,5 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { Settings } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import { Settings } from '@riqtit/models';
 
 import { settings } from '../../../settings';
 import { hasPermissionAsync } from '../../authorization/hasPermission';

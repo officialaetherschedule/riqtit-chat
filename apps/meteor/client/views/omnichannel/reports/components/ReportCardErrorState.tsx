@@ -1,4 +1,4 @@
-import { States, StatesAction, StatesActions, StatesIcon, StatesTitle } from '@rocket.chat/fuselage';
+import { States, StatesAction, StatesActions, StatesIcon, StatesTitle } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 export type ReportCardErrorStateProps = {

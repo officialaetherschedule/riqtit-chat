@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { MessageTypesValues, IRoom } from '@rocket.chat/core-typings';
-import { Rooms, Messages } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { MessageTypesValues, IRoom } from '@riqtit/core-typings';
+import { Rooms, Messages } from '@riqtit/models';
 
 export async function getRoomMessages({ rid }: { rid: string }) {
 	const room = await Rooms.findOneById<Pick<IRoom, 't'>>(rid, { projection: { t: 1 } });

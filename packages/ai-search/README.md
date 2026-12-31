@@ -1,4 +1,4 @@
-# @rocket.chat/ai-search
+# @riqtit/ai-search
 
 Shared AI Search primitives.
 

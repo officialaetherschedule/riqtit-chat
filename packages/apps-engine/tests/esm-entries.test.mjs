@@ -20,10 +20,10 @@ const subpaths = walk(definitionDir)
 	.filter((path) => path.endsWith('.js'))
 	.map((path) => relative(definitionDir, path).split('\\').join('/').replace(/\.js$/, ''));
 
-describe('the ES module entries of `@rocket.chat/apps-engine`', () => {
+describe('the ES module entries of `@riqtit/apps-engine`', () => {
 	for (const subpath of subpaths) {
 		it(`exposes the CommonJS module \`definition/${subpath}\` unchanged`, async () => {
-			const specifier = `@rocket.chat/apps-engine/definition/${subpath}`;
+			const specifier = `@riqtit/apps-engine/definition/${subpath}`;
 			// oxlint-disable-next-line import/no-dynamic-require -- every module of the build is checked
 			const cjs = require(specifier);
 			const esm = await import(specifier);
@@ -49,10 +49,10 @@ describe('the ES module entries of `@rocket.chat/apps-engine`', () => {
 	});
 
 	it('resolves a directory to its index in both formats', async () => {
-		const cjs = require('@rocket.chat/apps-engine/definition/accessors');
-		const esm = await import('@rocket.chat/apps-engine/definition/accessors');
+		const cjs = require('@riqtit/apps-engine/definition/accessors');
+		const esm = await import('@riqtit/apps-engine/definition/accessors');
 
-		assert.equal(cjs, require('@rocket.chat/apps-engine/definition/accessors/index'));
+		assert.equal(cjs, require('@riqtit/apps-engine/definition/accessors/index'));
 		assert.equal(esm.HttpStatusCode, cjs.HttpStatusCode);
 		assert.equal(esm.default, cjs);
 	});

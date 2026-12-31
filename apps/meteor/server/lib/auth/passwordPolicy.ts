@@ -1,4 +1,4 @@
-import { PasswordPolicy } from '@rocket.chat/password-policies';
+import { PasswordPolicy } from '@riqtit/password-policies';
 
 import { settings } from '../../settings';
 

@@ -1,5 +1,5 @@
-import type { IconButton } from '@rocket.chat/fuselage';
-import { Button } from '@rocket.chat/fuselage';
+import type { IconButton } from '@riqtit/fuselage';
+import { Button } from '@riqtit/fuselage';
 import { forwardRef, type ComponentProps } from 'react';
 import { useTranslation } from 'react-i18next';
 

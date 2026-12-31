@@ -1,7 +1,7 @@
-import { Box, TextInput, Icon, Button, Divider } from '@rocket.chat/fuselage';
-import { useMediaQuery, useOutsideClick } from '@rocket.chat/fuselage-hooks';
-import { useMergedRefsV2, useIsVisible } from '@rocket.chat/ui-client';
-import { usePermission } from '@rocket.chat/ui-contexts';
+import { Box, TextInput, Icon, Button, Divider } from '@riqtit/fuselage';
+import { useMediaQuery, useOutsideClick } from '@riqtit/fuselage-hooks';
+import { useMergedRefsV2, useIsVisible } from '@riqtit/ui-client';
+import { usePermission } from '@riqtit/ui-contexts';
 import type { ChangeEvent, KeyboardEvent, MouseEvent, RefObject } from 'react';
 import { useLayoutEffect, useState, useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';

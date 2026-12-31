@@ -1,5 +1,5 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { Subscriptions, Users } from '@rocket.chat/models';
+import type { IUser } from '@riqtit/core-typings';
+import { Subscriptions, Users } from '@riqtit/models';
 
 import { subscriptionHasRole } from '../authorization';
 

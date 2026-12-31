@@ -1,8 +1,8 @@
-import { ServiceStarter } from '@rocket.chat/core-services';
-import { LivechatInquiryStatus, type InquiryWithAgentInfo, type IOmnichannelQueue } from '@rocket.chat/core-typings';
+import { ServiceStarter } from '@riqtit/core-services';
+import { LivechatInquiryStatus, type InquiryWithAgentInfo, type IOmnichannelQueue } from '@riqtit/core-typings';
 import { License } from '../../ee-stubs/license';
-import { LivechatInquiry, LivechatRooms } from '@rocket.chat/models';
-import { tracerSpan } from '@rocket.chat/tracing';
+import { LivechatInquiry, LivechatRooms } from '@riqtit/models';
+import { tracerSpan } from '@riqtit/tracing';
 
 import { queueLogger } from './logger';
 import { getOmniChatSortQuery } from '../../../lib/livechat/inquiries';

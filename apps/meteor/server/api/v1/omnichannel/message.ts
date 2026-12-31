@@ -1,7 +1,7 @@
-import { OmnichannelSourceType } from '@rocket.chat/core-typings';
-import { LivechatVisitors, LivechatRooms, Messages } from '@rocket.chat/models';
-import { registerGuest } from '@rocket.chat/omni-core';
-import { Random } from '@rocket.chat/random';
+import { OmnichannelSourceType } from '@riqtit/core-typings';
+import { LivechatVisitors, LivechatRooms, Messages } from '@riqtit/models';
+import { registerGuest } from '@riqtit/omni-core';
+import { Random } from '@riqtit/random';
 import {
 	isPOSTLivechatMessageParams,
 	isGETLivechatMessageIdParams,
@@ -9,7 +9,7 @@ import {
 	isDELETELivechatMessageIdParams,
 	isGETLivechatMessagesHistoryRidParams,
 	isGETLivechatMessagesParams,
-} from '@rocket.chat/rest-typings';
+} from '@riqtit/rest-typings';
 
 import { API } from '../..';
 import { findGuest, findRoom, normalizeHttpHeaderData } from './lib/livechat';

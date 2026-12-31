@@ -1,10 +1,10 @@
-import type { DistributiveOmit } from '@rocket.chat/core-typings';
-import { Emitter } from '@rocket.chat/emitter';
-import { Random } from '@rocket.chat/random';
-import { imperativeModal } from '@rocket.chat/ui-client';
-import type { RouterContext, IActionManager } from '@rocket.chat/ui-contexts';
-import { isValidAppId } from '@rocket.chat/ui-kit';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import type { DistributiveOmit } from '@riqtit/core-typings';
+import { Emitter } from '@riqtit/emitter';
+import { Random } from '@riqtit/random';
+import { imperativeModal } from '@riqtit/ui-client';
+import type { RouterContext, IActionManager } from '@riqtit/ui-contexts';
+import { isValidAppId } from '@riqtit/ui-kit';
+import type * as UiKit from '@riqtit/ui-kit';
 import { t } from 'i18next';
 import type { ContextType } from 'react';
 import { lazy } from 'react';

@@ -1,4 +1,4 @@
-import { links } from '@rocket.chat/ui-client';
+import { links } from '@riqtit/ui-client';
 
 import MarketplaceRequestBadge from './components/MarketplaceRequestBadge';
 import { hasAtLeastOnePermission, hasPermission } from '../../lib/authorization';

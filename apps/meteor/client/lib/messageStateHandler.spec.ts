@@ -1,9 +1,9 @@
-import { renderComposerMarkup } from '@rocket.chat/gazzodown-alt';
+import { renderComposerMarkup } from '@riqtit/gazzodown-alt';
 
 import { createComposerRenderer, renderComposerContent, resolveComposerBox } from './messageStateHandler';
 
-jest.mock('@rocket.chat/gazzodown-alt', () => ({
-	...jest.requireActual('@rocket.chat/gazzodown-alt'),
+jest.mock('@riqtit/gazzodown-alt', () => ({
+	...jest.requireActual('@riqtit/gazzodown-alt'),
 	renderComposerMarkup: jest.fn(),
 }));
 

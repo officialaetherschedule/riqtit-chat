@@ -1,7 +1,7 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box, SidebarDivider, Palette, SidebarFooter as Footer } from '@rocket.chat/fuselage';
-import { useThemeMode } from '@rocket.chat/ui-client';
-import { useSetting } from '@rocket.chat/ui-contexts';
+import { css } from '@riqtit/css-in-js';
+import { Box, SidebarDivider, Palette, SidebarFooter as Footer } from '@riqtit/fuselage';
+import { useThemeMode } from '@riqtit/ui-client';
+import { useSetting } from '@riqtit/ui-contexts';
 import DOMPurify from 'dompurify';
 import { useMemo } from 'react';
 

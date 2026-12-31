@@ -1,5 +1,5 @@
-import { defaultFeaturesPreview } from '@rocket.chat/ui-client';
-import { SETTINGS_MANAGEMENT_PERMISSIONS } from '@rocket.chat/ui-contexts';
+import { defaultFeaturesPreview } from '@riqtit/ui-client';
+import { SETTINGS_MANAGEMENT_PERMISSIONS } from '@riqtit/ui-contexts';
 
 import { hasPermission, hasAtLeastOnePermission, hasAllPermission } from '../../lib/authorization';
 import { createSidebarItems } from '../../lib/createSidebarItems';

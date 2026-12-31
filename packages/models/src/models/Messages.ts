@@ -4,14 +4,14 @@ import type {
 	IRoom,
 	IUser,
 	MessageTypesValues,
-	RocketChatRecordDeleted,
+	RiqtitRecordDeleted,
 	MessageAttachment,
 	IMessageWithPendingFileImport,
 	DeepWritable,
-} from '@rocket.chat/core-typings';
-import type { FindPaginated, IMessagesModel, DocumentWithProjection, FindOptionsWithProjection } from '@rocket.chat/model-typings';
-import type { PaginatedRequest } from '@rocket.chat/rest-typings';
-import { escapeRegExp } from '@rocket.chat/tools';
+} from '@riqtit/core-typings';
+import type { FindPaginated, IMessagesModel, DocumentWithProjection, FindOptionsWithProjection } from '@riqtit/model-typings';
+import type { PaginatedRequest } from '@riqtit/rest-typings';
+import { escapeRegExp } from '@riqtit/tools';
 import type {
 	AggregationCursor,
 	Collection,
@@ -34,7 +34,7 @@ import { BaseRaw } from './BaseRaw';
 import { readSecondaryPreferred } from '../readSecondaryPreferred';
 
 export class MessagesRaw extends BaseRaw<IMessage> implements IMessagesModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<IMessage>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<IMessage>>) {
 		super(db, 'message', trash);
 	}
 
@@ -196,7 +196,7 @@ export class MessagesRaw extends BaseRaw<IMessage> implements IMessagesModel {
 		};
 		const lookup = {
 			$lookup: {
-				from: 'rocketchat_room',
+				from: 'riqtit_room',
 				localField: 'rid',
 				foreignField: '_id',
 				as: 'room',
@@ -276,7 +276,7 @@ export class MessagesRaw extends BaseRaw<IMessage> implements IMessagesModel {
 			},
 			{
 				$lookup: {
-					from: 'rocketchat_room',
+					from: 'riqtit_room',
 					localField: '_id',
 					foreignField: '_id',
 					as: 'room',
@@ -619,9 +619,9 @@ export class MessagesRaw extends BaseRaw<IMessage> implements IMessagesModel {
 		return this.updateOne({ _id: messageId }, { $set: updateObj });
 	}
 
-	setImportFileRocketChatAttachment(
+	setImportFileRiqtitAttachment(
 		importFileId: string,
-		rocketChatUrl: string,
+		riqtitChatUrl: string,
 		attachment: MessageAttachment,
 	): Promise<UpdateResult | Document> {
 		const query = {
@@ -631,7 +631,7 @@ export class MessagesRaw extends BaseRaw<IMessage> implements IMessagesModel {
 		return this.updateMany(query, {
 			$set: {
 				'_hidden': false,
-				'_importFile.rocketChatUrl': rocketChatUrl,
+				'_importFile.riqtitChatUrl': riqtitChatUrl,
 				'_importFile.downloaded': true,
 			},
 			$addToSet: {
@@ -807,7 +807,7 @@ export class MessagesRaw extends BaseRaw<IMessage> implements IMessagesModel {
 				{ $group: { _id: '$rid' } },
 				{
 					$lookup: {
-						from: 'rocketchat_room',
+						from: 'riqtit_room',
 						localField: '_id',
 						foreignField: '_id',
 						pipeline: [{ $match: { prid: { $exists: true } } }, { $project: { _id: 1 } }],
@@ -1796,7 +1796,7 @@ export class MessagesRaw extends BaseRaw<IMessage> implements IMessagesModel {
 			'_importFile.downloadUrl': {
 				$exists: true,
 			},
-			'_importFile.rocketChatUrl': {
+			'_importFile.riqtitChatUrl': {
 				$exists: false,
 			},
 			'_importFile.downloaded': {
@@ -1815,7 +1815,7 @@ export class MessagesRaw extends BaseRaw<IMessage> implements IMessagesModel {
 			'_importFile.downloadUrl': {
 				$exists: true,
 			},
-			'_importFile.rocketChatUrl': {
+			'_importFile.riqtitChatUrl': {
 				$exists: false,
 			},
 			'_importFile.downloaded': {

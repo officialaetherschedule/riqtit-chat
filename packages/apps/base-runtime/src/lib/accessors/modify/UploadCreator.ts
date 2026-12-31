@@ -1,8 +1,8 @@
-import type { IUploadCreator } from '@rocket.chat/apps-engine/definition/accessors';
-import type { IUpload } from '@rocket.chat/apps-engine/definition/uploads';
-import type { IUploadDescriptor } from '@rocket.chat/apps-engine/definition/uploads/IUploadDescriptor';
-import type { IUploadDetails } from '@rocket.chat/apps-engine/definition/uploads/IUploadDetails';
-import type { IUser } from '@rocket.chat/apps-engine/definition/users';
+import type { IUploadCreator } from '@riqtit/apps-engine/definition/accessors';
+import type { IUpload } from '@riqtit/apps-engine/definition/uploads';
+import type { IUploadDescriptor } from '@riqtit/apps-engine/definition/uploads/IUploadDescriptor';
+import type { IUploadDetails } from '@riqtit/apps-engine/definition/uploads/IUploadDetails';
+import type { IUser } from '@riqtit/apps-engine/definition/users';
 
 import { bridgeCall } from '../../bridges/bridgeCall';
 import type * as Messenger from '../../messenger';

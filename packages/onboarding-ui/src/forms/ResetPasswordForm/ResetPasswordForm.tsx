@@ -8,8 +8,8 @@ import {
 	FieldDescription,
 	FieldRow,
 	FieldError,
-} from '@rocket.chat/fuselage';
-import { Form, FormContainer, FormFooter } from '@rocket.chat/layout';
+} from '@riqtit/fuselage';
+import { Form, FormContainer, FormFooter } from '@riqtit/layout';
 import type { FieldPathValue, SubmitHandler, Validate } from 'react-hook-form';
 import { useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

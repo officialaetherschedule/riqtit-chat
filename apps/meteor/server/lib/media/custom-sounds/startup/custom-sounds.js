@@ -1,11 +1,11 @@
-import { CustomSounds } from '@rocket.chat/models';
+import { CustomSounds } from '@riqtit/models';
 import { WebApp } from 'meteor/webapp';
 
 import { settings } from '../../../../settings';
 import { SystemLogger } from '../../../logger/system';
-import { RocketChatFile } from '../../file';
+import { RiqtitFile } from '../../file';
 
-export let RocketChatFileCustomSoundsInstance;
+export let RiqtitFileCustomSoundsInstance;
 
 const initializeCustomSoundsStorage = () => {
 	let storeType = 'GridFS';
@@ -14,10 +14,10 @@ const initializeCustomSoundsStorage = () => {
 		storeType = settings.get('CustomSounds_Storage_Type');
 	}
 
-	const RocketChatStore = RocketChatFile[storeType];
+	const RiqtitStore = RiqtitFile[storeType];
 
-	if (RocketChatStore == null) {
-		throw new Error(`Invalid RocketChatStore type [${storeType}]`);
+	if (RiqtitStore == null) {
+		throw new Error(`Invalid RiqtitStore type [${storeType}]`);
 	}
 
 	SystemLogger.info({
@@ -32,7 +32,7 @@ const initializeCustomSoundsStorage = () => {
 		}
 	}
 
-	RocketChatFileCustomSoundsInstance = new RocketChatStore({
+	RiqtitFileCustomSoundsInstance = new RiqtitStore({
 		name: 'custom_sounds',
 		absolutePath: path,
 	});
@@ -57,7 +57,7 @@ WebApp.connectHandlers.use('/custom-sounds/', async (req, res /* , next*/) => {
 		return;
 	}
 
-	const file = await RocketChatFileCustomSoundsInstance.getFileWithReadStream(fileId);
+	const file = await RiqtitFileCustomSoundsInstance.getFileWithReadStream(fileId);
 
 	if (!file) {
 		res.writeHead(404);

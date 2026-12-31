@@ -1,8 +1,8 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { UiKitContext } from '@rocket.chat/fuselage-ui-kit';
-import { MarkupInteractionContext } from '@rocket.chat/gazzodown';
-import { useUserPreference } from '@rocket.chat/ui-contexts';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { UiKitContext } from '@riqtit/fuselage-ui-kit';
+import { MarkupInteractionContext } from '@riqtit/gazzodown';
+import { useUserPreference } from '@riqtit/ui-contexts';
+import type * as UiKit from '@riqtit/ui-kit';
 import type { FormEvent } from 'react';
 
 import ModalBlock from './ModalBlock';

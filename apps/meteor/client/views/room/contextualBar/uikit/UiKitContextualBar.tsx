@@ -1,11 +1,11 @@
-import { Avatar, Box, Button, ButtonGroup } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
+import { Avatar, Box, Button, ButtonGroup } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
 import {
 	UiKitComponent,
 	UiKitContextualBar as UiKitContextualBarSurfaceRender,
 	contextualBarParser,
 	UiKitContext,
-} from '@rocket.chat/fuselage-ui-kit';
+} from '@riqtit/fuselage-ui-kit';
 import {
 	ContextualbarHeader,
 	ContextualbarTitle,
@@ -13,9 +13,9 @@ import {
 	ContextualbarDialog,
 	ContextualbarScrollableContent,
 	ContextualbarFooter,
-} from '@rocket.chat/ui-client';
-import { useRoomToolbox } from '@rocket.chat/ui-contexts';
-import type * as UiKit from '@rocket.chat/ui-kit';
+} from '@riqtit/ui-client';
+import { useRoomToolbox } from '@riqtit/ui-contexts';
+import type * as UiKit from '@riqtit/ui-kit';
 import type { FormEvent, UIEvent } from 'react';
 import { memo } from 'react';
 

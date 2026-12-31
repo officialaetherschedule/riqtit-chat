@@ -1,5 +1,5 @@
-import { TextInput, Field, FieldLabel, FieldRow } from '@rocket.chat/fuselage';
-import { useHasLicenseModule } from '@rocket.chat/ui-client';
+import { TextInput, Field, FieldLabel, FieldRow } from '@riqtit/fuselage';
+import { useHasLicenseModule } from '@riqtit/ui-client';
 import type { ComponentProps } from 'react';
 
 export type EeTextInputProps = { label: string } & ComponentProps<typeof TextInput>;

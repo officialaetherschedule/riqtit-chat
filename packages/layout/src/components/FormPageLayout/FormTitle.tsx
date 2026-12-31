@@ -1,4 +1,4 @@
-import { Box } from '@rocket.chat/fuselage';
+import { Box } from '@riqtit/fuselage';
 import type { FormHTMLAttributes, ReactNode, RefAttributes } from 'react';
 
 export type FormTitleProps = Omit<FormHTMLAttributes<HTMLElement>, 'is'> &

@@ -1,4 +1,4 @@
-import type { IIntegrationHistory, IMessage, IOutgoingIntegration, IRoom, IUser } from '@rocket.chat/core-typings';
+import type { IIntegrationHistory, IMessage, IOutgoingIntegration, IRoom, IUser } from '@riqtit/core-typings';
 
 export const makeIntegration = (overrides: Partial<IOutgoingIntegration> = {}): IOutgoingIntegration =>
 	({
@@ -7,7 +7,7 @@ export const makeIntegration = (overrides: Partial<IOutgoingIntegration> = {}): 
 		event: 'sendMessage',
 		enabled: true,
 		name: 'My Integration',
-		username: 'rocket.cat',
+		username: 'riqtit.bot',
 		urls: ['https://hooks.example/one'],
 		token: 'integration-token',
 		channel: [],

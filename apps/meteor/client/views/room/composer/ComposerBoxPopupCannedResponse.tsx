@@ -1,4 +1,4 @@
-import { ItemContent, ItemDescription, ItemTitle } from '@rocket.chat/fuselage';
+import { ItemContent, ItemDescription, ItemTitle } from '@riqtit/fuselage';
 
 export type ComposerBoxPopupCannedResponseProps = {
 	_id: string;

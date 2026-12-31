@@ -1,5 +1,5 @@
-import type { App } from '@rocket.chat/core-typings';
-import { Tag } from '@rocket.chat/fuselage';
+import type { App } from '@riqtit/core-typings';
+import { Tag } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 export type AddonChipProps = {

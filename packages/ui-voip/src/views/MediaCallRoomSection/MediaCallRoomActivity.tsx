@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import { useResizeObserver } from '@rocket.chat/fuselage-hooks';
+import { Box } from '@riqtit/fuselage';
+import { useResizeObserver } from '@riqtit/fuselage-hooks';
 import type { ReactNode } from 'react';
 import { useState } from 'react';
 

@@ -1,5 +1,5 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Avatar, Box, Icon, Palette, borderRadius } from '@rocket.chat/fuselage';
+import { css } from '@riqtit/css-in-js';
+import { Avatar, Box, Icon, Palette, borderRadius } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 export type Presenter = {

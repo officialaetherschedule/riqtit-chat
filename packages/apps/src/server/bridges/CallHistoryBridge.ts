@@ -2,8 +2,8 @@ import type {
 	ICallHistorySearchFilters,
 	ICallHistorySearchPagination,
 	ICallHistorySearchResult,
-} from '@rocket.chat/apps-engine/definition/accessors';
-import type { ICallHistoryItem } from '@rocket.chat/apps-engine/definition/mediaCalls';
+} from '@riqtit/apps-engine/definition/accessors';
+import type { ICallHistoryItem } from '@riqtit/apps-engine/definition/mediaCalls';
 
 import { BaseBridge } from './BaseBridge';
 import { PermissionDeniedError } from '../errors/PermissionDeniedError';

@@ -1,9 +1,9 @@
-import type { IUser, AvatarObject } from '@rocket.chat/core-typings';
-import { Box, Button, Avatar, IconButton } from '@rocket.chat/fuselage';
-import { Field, FieldLabel, FieldRow, FieldError, TextInput } from '@rocket.chat/fuselage-forms';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
-import { useSingleFileInput } from '@rocket.chat/ui-client';
-import { useToastMessageDispatch, useSetting } from '@rocket.chat/ui-contexts';
+import type { IUser, AvatarObject } from '@riqtit/core-typings';
+import { Box, Button, Avatar, IconButton } from '@riqtit/fuselage';
+import { Field, FieldLabel, FieldRow, FieldError, TextInput } from '@riqtit/fuselage-forms';
+import { UserAvatar } from '@riqtit/ui-avatar';
+import { useSingleFileInput } from '@riqtit/ui-client';
+import { useToastMessageDispatch, useSetting } from '@riqtit/ui-contexts';
 import type { ChangeEvent } from 'react';
 import { useState, useCallback } from 'react';
 import { useTranslation } from 'react-i18next';

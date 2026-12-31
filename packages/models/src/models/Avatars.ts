@@ -1,11 +1,11 @@
-import type { IAvatar, IContact, RocketChatRecordDeleted, IUser } from '@rocket.chat/core-typings';
-import type { IAvatarsModel } from '@rocket.chat/model-typings';
+import type { IAvatar, IContact, RiqtitRecordDeleted, IUser } from '@riqtit/core-typings';
+import type { IAvatarsModel } from '@riqtit/model-typings';
 import type { Collection, Db, IndexDescription, FindOptions, FindCursor } from 'mongodb';
 
 import { BaseUploadModelRaw } from './BaseUploadModel';
 
 export class AvatarsRaw extends BaseUploadModelRaw implements IAvatarsModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<IAvatar>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<IAvatar>>) {
 		super(db, 'avatars', trash);
 	}
 

@@ -1,5 +1,5 @@
-import { Box } from '@rocket.chat/fuselage';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { Box } from '@riqtit/fuselage';
+import type * as UiKit from '@riqtit/ui-kit';
 import type { ReactNode } from 'react';
 
 export const messageBlockWidth = 'var(--rcx-message-block-width-fixed, 368px)';

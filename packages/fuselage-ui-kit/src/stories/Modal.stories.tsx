@@ -10,8 +10,8 @@ import {
 	ModalTitle,
 	ModalFooter,
 	ModalClose,
-} from '@rocket.chat/fuselage';
-import type * as UiKit from '@rocket.chat/ui-kit';
+} from '@riqtit/fuselage';
+import type * as UiKit from '@riqtit/ui-kit';
 import type { Meta, StoryObj } from '@storybook/react';
 import type { ReactNode } from 'react';
 import { action } from 'storybook/actions';
@@ -20,7 +20,7 @@ import { UiKitContext, UiKitModal } from '..';
 import * as payloads from './payloads';
 
 const suggestProjects = async ({ value }: { value: string }): Promise<UiKit.BlockSuggestionResponse> => ({
-	options: ['Rocket.Chat', 'Rocket.Chat Apps', 'Rocketeer', 'Livechat', 'Omnichannel']
+	options: ['Riqtit', 'Riqtit Apps', 'Riqtiteer', 'Livechat', 'Omnichannel']
 		.filter((name) => name.toLowerCase().includes(value.toLowerCase()))
 		.map((name) => ({ text: { type: 'plain_text', text: name }, value: name.toLowerCase().replace(/\W+/g, '-') })),
 });

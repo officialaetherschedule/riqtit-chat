@@ -1,4 +1,4 @@
-import * as uikit from '@rocket.chat/ui-kit';
+import * as uikit from '@riqtit/ui-kit';
 import { useCallback, useState } from 'preact/compat';
 
 import Block from '../Block';

@@ -1,4 +1,4 @@
-import { BackgroundLayer } from '@rocket.chat/layout';
+import { BackgroundLayer } from '@riqtit/layout';
 import type { ReactNode } from 'react';
 
 import type { FormPageLayoutStyleProps } from '../../Types';

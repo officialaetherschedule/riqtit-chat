@@ -1,9 +1,9 @@
 import { createReadStream } from 'node:fs';
 import { stat } from 'node:fs/promises';
 
-import type { IUser } from '@rocket.chat/core-typings';
-import { Users } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
+import type { IUser } from '@riqtit/core-typings';
+import { Users } from '@riqtit/models';
+import { Random } from '@riqtit/random';
 
 import { FileUpload } from '../media/file-upload';
 

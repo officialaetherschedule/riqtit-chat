@@ -1,6 +1,6 @@
-import type { IStats, IWorkspaceInfo, Serialized } from '@rocket.chat/core-typings';
-import type { IInstance } from '@rocket.chat/rest-typings';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import type { IStats, IWorkspaceInfo, Serialized } from '@riqtit/core-typings';
+import type { IInstance } from '@riqtit/rest-typings';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { keepPreviousData, useMutation, useQueries, useQuery, useQueryClient } from '@tanstack/react-query';
 
 const useServerInfoQueryOptions = () => {

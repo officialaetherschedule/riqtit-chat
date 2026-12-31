@@ -1,9 +1,9 @@
 /* oxlint-disable complexity */
-import { isRoomFederated, isRoomNativeFederated, type IMessage, type ISubscription } from '@rocket.chat/core-typings';
-import { useContentBoxSize, useStableCallback, useMediaQuery } from '@rocket.chat/fuselage-hooks';
-import { useFormatDateAndTime, useMergedRefsV2 } from '@rocket.chat/ui-client';
-import { MessageComposerInputExpandable } from '@rocket.chat/ui-composer';
-import { useUserPreference, useLayout, useSetting, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import { isRoomFederated, isRoomNativeFederated, type IMessage, type ISubscription } from '@riqtit/core-typings';
+import { useContentBoxSize, useStableCallback, useMediaQuery } from '@riqtit/fuselage-hooks';
+import { useFormatDateAndTime, useMergedRefsV2 } from '@riqtit/ui-client';
+import { MessageComposerInputExpandable } from '@riqtit/ui-composer';
+import { useUserPreference, useLayout, useSetting, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useMutation } from '@tanstack/react-query';
 import type { MouseEvent, ClipboardEvent, ChangeEvent } from 'react';
 import { memo, useRef, useReducer, useCallback, useSyncExternalStore } from 'react';

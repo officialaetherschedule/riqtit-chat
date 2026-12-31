@@ -1,9 +1,9 @@
-import type { ILivechatBusinessHour, LivechatBusinessHourTypes, Serialized } from '@rocket.chat/core-typings';
-import { Box, Button, ButtonGroup } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { canonicalizeTimezone } from '@rocket.chat/tools';
-import { Page, PageFooter, PageHeader, PageScrollableContentWithShadow } from '@rocket.chat/ui-client';
-import { useToastMessageDispatch, useRouter, useEndpoint } from '@rocket.chat/ui-contexts';
+import type { ILivechatBusinessHour, LivechatBusinessHourTypes, Serialized } from '@riqtit/core-typings';
+import { Box, Button, ButtonGroup } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { canonicalizeTimezone } from '@riqtit/tools';
+import { Page, PageFooter, PageHeader, PageScrollableContentWithShadow } from '@riqtit/ui-client';
+import { useToastMessageDispatch, useRouter, useEndpoint } from '@riqtit/ui-contexts';
 import { useId } from 'react';
 import { FormProvider, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

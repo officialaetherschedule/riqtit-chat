@@ -1,8 +1,8 @@
-import { Box, Text } from '@rocket.chat/fuselage';
-import { useMediaQuery, useStableCallback } from '@rocket.chat/fuselage-hooks';
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { GenericMenu, GenericTableRow, GenericTableCell, useFormatDateAndTime } from '@rocket.chat/ui-client';
-import { useRoute } from '@rocket.chat/ui-contexts';
+import { Box, Text } from '@riqtit/fuselage';
+import { useMediaQuery, useStableCallback } from '@riqtit/fuselage-hooks';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { GenericMenu, GenericTableRow, GenericTableCell, useFormatDateAndTime } from '@riqtit/ui-client';
+import { useRoute } from '@riqtit/ui-contexts';
 import type { KeyboardEvent } from 'react';
 import { useCallback } from 'react';
 import { useTranslation } from 'react-i18next';

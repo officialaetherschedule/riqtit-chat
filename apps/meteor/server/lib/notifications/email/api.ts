@@ -1,8 +1,8 @@
-import { AppEvents, Apps } from '@rocket.chat/apps';
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { ISetting } from '@rocket.chat/core-typings';
-import { Settings } from '@rocket.chat/models';
-import { escapeHTML, validateEmail } from '@rocket.chat/tools';
+import { AppEvents, Apps } from '@riqtit/apps';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { ISetting } from '@riqtit/core-typings';
+import { Settings } from '@riqtit/models';
+import { escapeHTML, validateEmail } from '@riqtit/tools';
 import juice from 'juice';
 import { stripHtml } from 'string-strip-html';
 import _ from 'underscore';

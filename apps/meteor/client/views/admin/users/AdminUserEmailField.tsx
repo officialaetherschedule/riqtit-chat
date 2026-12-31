@@ -1,6 +1,6 @@
-import type { ISetting } from '@rocket.chat/core-typings';
-import { Field, FieldError, FieldHint, FieldLabel, FieldRow, Icon, Skeleton, Stack, TextInput, ToggleSwitch } from '@rocket.chat/fuselage';
-import { validateEmail } from '@rocket.chat/tools';
+import type { ISetting } from '@riqtit/core-typings';
+import { Field, FieldError, FieldHint, FieldLabel, FieldRow, Icon, Skeleton, Stack, TextInput, ToggleSwitch } from '@riqtit/fuselage';
+import { validateEmail } from '@riqtit/tools';
 import { useId } from 'react';
 import type { Control, FieldErrors } from 'react-hook-form';
 import { Controller } from 'react-hook-form';

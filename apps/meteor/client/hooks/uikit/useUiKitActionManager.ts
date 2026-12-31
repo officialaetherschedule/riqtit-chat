@@ -1,4 +1,4 @@
-import { ActionManagerContext } from '@rocket.chat/ui-contexts';
+import { ActionManagerContext } from '@riqtit/ui-contexts';
 import { useContext } from 'react';
 
 export const useUiKitActionManager = () => {

@@ -1,4 +1,4 @@
-import type * as UiKit from '@rocket.chat/ui-kit';
+import type * as UiKit from '@riqtit/ui-kit';
 
 export const file: readonly UiKit.LayoutBlock[] = [{ type: 'file', file_id: 'dummy-file-id' }] as const;
 

@@ -1,5 +1,5 @@
 import { AbacContractError, AbacErrorCode } from '../../ee-stubs/abac';
-import { Team, isClientSafeError, ClientSafeError } from '@rocket.chat/core-services';
+import { Team, isClientSafeError, ClientSafeError } from '@riqtit/core-services';
 import {
 	type IIntegration,
 	type IMessage,
@@ -9,8 +9,8 @@ import {
 	type IRoom,
 	type RoomType,
 	type UserStatus,
-} from '@rocket.chat/core-typings';
-import { Integrations, Messages, Rooms, Subscriptions, Uploads, Users } from '@rocket.chat/models';
+} from '@riqtit/core-typings';
+import { Integrations, Messages, Rooms, Subscriptions, Uploads, Users } from '@riqtit/models';
 import {
 	ajv,
 	ajvQuery,
@@ -31,8 +31,8 @@ import {
 	validateBadRequestErrorResponse,
 	validateForbiddenErrorResponse,
 	validateUnauthorizedErrorResponse,
-} from '@rocket.chat/rest-typings';
-import { isTruthy } from '@rocket.chat/tools';
+} from '@riqtit/rest-typings';
+import { isTruthy } from '@riqtit/tools';
 import type { Filter } from 'mongodb';
 
 import { canAccessRoomAsync, roomAccessAttributes } from '../../lib/authorization';

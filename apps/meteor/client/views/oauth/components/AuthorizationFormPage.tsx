@@ -1,7 +1,7 @@
-import type { IOAuthApps, IUser } from '@rocket.chat/core-typings';
-import { Button, ButtonGroup } from '@rocket.chat/fuselage';
-import { Form, FormContainer, FormFooter, FormHeader, FormTitle } from '@rocket.chat/layout';
-import { useLoginToken, useLogout, useRoute } from '@rocket.chat/ui-contexts';
+import type { IOAuthApps, IUser } from '@riqtit/core-typings';
+import { Button, ButtonGroup } from '@riqtit/fuselage';
+import { Form, FormContainer, FormFooter, FormHeader, FormTitle } from '@riqtit/layout';
+import { useLoginToken, useLogout, useRoute } from '@riqtit/ui-contexts';
 import { useEffect, useId, useRef } from 'react';
 import { Trans, useTranslation } from 'react-i18next';
 

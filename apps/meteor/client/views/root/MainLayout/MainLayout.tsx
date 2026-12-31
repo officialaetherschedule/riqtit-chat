@@ -1,4 +1,4 @@
-import { useEmbeddedLayout } from '@rocket.chat/ui-client';
+import { useEmbeddedLayout } from '@riqtit/ui-client';
 import type { ReactNode } from 'react';
 import { Suspense } from 'react';
 

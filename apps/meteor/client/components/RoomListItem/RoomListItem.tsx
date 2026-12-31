@@ -10,11 +10,11 @@ import {
 	SidebarItemRow,
 	SidebarItemTimestamp,
 	SidebarItemTitle,
-} from '@rocket.chat/fuselage';
-import { ITEM_MEDIA_SIZE, RoomAvatar } from '@rocket.chat/ui-avatar';
-import type { ItemMediaSizeName } from '@rocket.chat/ui-avatar';
-import { useDeferredMenuMount } from '@rocket.chat/ui-client';
-import type { SubscriptionWithRoom } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { ITEM_MEDIA_SIZE, RoomAvatar } from '@riqtit/ui-avatar';
+import type { ItemMediaSizeName } from '@riqtit/ui-avatar';
+import { useDeferredMenuMount } from '@riqtit/ui-client';
+import type { SubscriptionWithRoom } from '@riqtit/ui-contexts';
 import type { AriaAttributes, HTMLAttributes, MouseEventHandler, ReactElement, ReactNode } from 'react';
 import { memo } from 'react';
 

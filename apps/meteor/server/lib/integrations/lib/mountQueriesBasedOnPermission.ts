@@ -1,5 +1,5 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { DeepWritable } from '@rocket.chat/core-typings';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { DeepWritable } from '@riqtit/core-typings';
 import type { Filter } from 'mongodb';
 
 import { hasPermissionAsync } from '../../authorization/hasPermission';

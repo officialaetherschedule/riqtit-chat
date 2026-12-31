@@ -1,4 +1,4 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
+import { ClientSafeError } from '@riqtit/core-services';
 import type {
 	IMessage,
 	SlashCommand,
@@ -6,7 +6,7 @@ import type {
 	RequiredField,
 	SlashCommandPreviewItem,
 	SlashCommandPreviews,
-} from '@rocket.chat/core-typings';
+} from '@riqtit/core-typings';
 
 import { hasAtLeastOnePermissionAsync } from '../authorization/hasPermission';
 

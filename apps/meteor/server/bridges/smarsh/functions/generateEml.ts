@@ -1,5 +1,5 @@
-import { MessageTypes } from '@rocket.chat/message-types';
-import { Messages, SmarshHistory, Users, Rooms } from '@rocket.chat/models';
+import { MessageTypes } from '@riqtit/message-types';
+import { Messages, SmarshHistory, Users, Rooms } from '@riqtit/models';
 import moment from 'moment-timezone';
 
 import { sendEmail } from './sendEmail';
@@ -75,7 +75,7 @@ export const generateEml = async (): Promise<void> => {
 					data.users.push(sender._id);
 				}
 
-				// Get the user's email, can be nothing if it is an unconfigured bot account (like rocket.cat)
+				// Get the user's email, can be nothing if it is an unconfigured bot account (like riqtit.bot)
 				if (sender.emails?.[0]?.address) {
 					rows.push(`${sender.name} &lt;${sender.emails[0].address}&gt;`);
 				} else {

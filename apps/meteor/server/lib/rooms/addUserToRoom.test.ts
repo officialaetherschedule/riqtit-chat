@@ -1,8 +1,8 @@
 import { beforeEach, describe, it } from 'node:test';
 
-import { AppsEngineException } from '@rocket.chat/apps-engine/definition/exceptions';
-import { ClientSafeError, isClientSafeError } from '@rocket.chat/core-services';
-import { mockModel } from '@rocket.chat/models/testing';
+import { AppsEngineException } from '@riqtit/apps-engine/definition/exceptions';
+import { ClientSafeError, isClientSafeError } from '@riqtit/core-services';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import p from 'proxyquire';
 import sinon from 'sinon';
@@ -32,8 +32,8 @@ const AppEvents = { IPreRoomUserJoined: 'IPreRoomUserJoined', IPostRoomUserJoine
 
 const { addUserToRoom } = p.noCallThru().load('./addUserToRoom.ts', {
 	'../../ee-stubs/abac': { AbacContractError },
-	'@rocket.chat/apps': { Apps: { self: { triggerEvent } }, AppEvents },
-	'@rocket.chat/core-services': { Message, Team, Room, ClientSafeError, isClientSafeError },
+	'@riqtit/apps': { Apps: { self: { triggerEvent } }, AppEvents },
+	'@riqtit/core-services': { Message, Team, Room, ClientSafeError, isClientSafeError },
 	'./roomCoordinator': { roomCoordinator: { getRoomDirectives } },
 	'../../hooks/rooms/beforeAddUserToRoom': { beforeAddUserToRoom: beforeAddUserToRoomPatch },
 	'../../settings': { settings: { get: settingsGet } },

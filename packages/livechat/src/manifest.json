@@ -1,6 +1,6 @@
 {
-  "name": "Rocket.Chat.Livechat",
-  "short_name": "Rocket.Chat.Livechat",
+  "name": "Riqtit.Livechat",
+  "short_name": "Riqtit.Livechat",
   "start_url": "/",
   "display": "standalone",
   "orientation": "portrait",

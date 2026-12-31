@@ -1,4 +1,4 @@
-import { MAX_USER_PHONES } from '@rocket.chat/core-typings';
+import { MAX_USER_PHONES } from '@riqtit/core-typings';
 
 export const phonesSchema = {
 	type: 'array',

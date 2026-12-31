@@ -1,4 +1,4 @@
-// Riqtit CE: no-op stub replacing Rocket.Chat EE module "@rocket.chat/xmpp-server"
+// Riqtit CE: no-op stub replacing Riqtit EE module "@riqtit/xmpp-server"
 export const XMPP_SERVER_DEFAULTS = {
 	port: 5222,
 	mucSubdomain: 'conference',

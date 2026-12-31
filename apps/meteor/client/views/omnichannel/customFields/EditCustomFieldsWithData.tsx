@@ -1,7 +1,7 @@
-import type { ILivechatCustomField } from '@rocket.chat/core-typings';
-import { Callout } from '@rocket.chat/fuselage';
-import { ContextualbarSkeletonBody } from '@rocket.chat/ui-client';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import type { ILivechatCustomField } from '@riqtit/core-typings';
+import { Callout } from '@riqtit/fuselage';
+import { ContextualbarSkeletonBody } from '@riqtit/ui-client';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 

@@ -1,5 +1,5 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { cronJobs } from '@rocket.chat/cron';
+import type { IUser } from '@riqtit/core-typings';
+import { cronJobs } from '@riqtit/cron';
 import { Accounts } from 'meteor/accounts-base';
 
 import { BusinessHourManager } from './BusinessHourManager';

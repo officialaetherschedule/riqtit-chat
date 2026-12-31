@@ -1,4 +1,4 @@
-import type { AvatarObject, IRole, IUser, IUserPhoneNumber, Serialized } from '@rocket.chat/core-typings';
+import type { AvatarObject, IRole, IUser, IUserPhoneNumber, Serialized } from '@riqtit/core-typings';
 import {
 	Accordion,
 	AccordionItem,
@@ -20,11 +20,11 @@ import {
 	TextAreaInput,
 	TextInput,
 	ToggleSwitch,
-} from '@rocket.chat/fuselage';
-import type { SelectOption } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import type { UserCreateParamsPOST } from '@rocket.chat/rest-typings';
-import { CustomFieldsForm, ContextualbarScrollableContent, ContextualbarFooter, useEndpointMutation } from '@rocket.chat/ui-client';
+} from '@riqtit/fuselage';
+import type { SelectOption } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import type { UserCreateParamsPOST } from '@riqtit/rest-typings';
+import { CustomFieldsForm, ContextualbarScrollableContent, ContextualbarFooter, useEndpointMutation } from '@riqtit/ui-client';
 import {
 	useAccountsCustomFields,
 	useSetting,
@@ -32,7 +32,7 @@ import {
 	useRouter,
 	useToastMessageDispatch,
 	useTranslation,
-} from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-contexts';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import type { ChangeEvent } from 'react';
 import { useId, useMemo, useState } from 'react';

@@ -1,9 +1,9 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { Button, FieldGroup, Field, FieldLabel, ButtonGroup, PasswordInput, FieldRow, FieldError } from '@rocket.chat/fuselage';
-import { Form, FormContainer, FormFooter, FormHeader, FormSubtitle, FormTitle } from '@rocket.chat/layout';
-import { PasswordVerifier, useValidatePassword } from '@rocket.chat/ui-client';
-import type { TranslationKey } from '@rocket.chat/ui-contexts';
-import { useSetting, useRouter, useRouteParameter, useUser, useMethod, useLoginWithToken, useEndpoint } from '@rocket.chat/ui-contexts';
+import type { IUser } from '@riqtit/core-typings';
+import { Button, FieldGroup, Field, FieldLabel, ButtonGroup, PasswordInput, FieldRow, FieldError } from '@riqtit/fuselage';
+import { Form, FormContainer, FormFooter, FormHeader, FormSubtitle, FormTitle } from '@riqtit/layout';
+import { PasswordVerifier, useValidatePassword } from '@riqtit/ui-client';
+import type { TranslationKey } from '@riqtit/ui-contexts';
+import { useSetting, useRouter, useRouteParameter, useUser, useMethod, useLoginWithToken, useEndpoint } from '@riqtit/ui-contexts';
 import { useEffect, useId, useRef } from 'react';
 import { useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

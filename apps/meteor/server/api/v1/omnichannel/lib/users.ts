@@ -1,6 +1,6 @@
-import type { ILivechatAgent, IRole } from '@rocket.chat/core-typings';
-import { Users } from '@rocket.chat/models';
-import { escapeRegExp } from '@rocket.chat/tools';
+import type { ILivechatAgent, IRole } from '@riqtit/core-typings';
+import { Users } from '@riqtit/models';
+import { escapeRegExp } from '@riqtit/tools';
 import type { FilterOperators } from 'mongodb';
 
 /**

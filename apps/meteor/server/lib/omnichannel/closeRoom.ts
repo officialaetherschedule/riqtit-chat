@@ -1,9 +1,9 @@
-import { Apps, AppEvents } from '@rocket.chat/apps';
-import { Message } from '@rocket.chat/core-services';
-import type { ILivechatDepartment, ILivechatInquiryRecord, IOmnichannelRoom, IOmnichannelRoomClosingInfo } from '@rocket.chat/core-typings';
-import { isOmnichannelRoom } from '@rocket.chat/core-typings';
-import { LivechatDepartment, LivechatInquiry, LivechatRooms, Subscriptions, Users } from '@rocket.chat/models';
-import { applyDepartmentRestrictions } from '@rocket.chat/omni-core';
+import { Apps, AppEvents } from '@riqtit/apps';
+import { Message } from '@riqtit/core-services';
+import type { ILivechatDepartment, ILivechatInquiryRecord, IOmnichannelRoom, IOmnichannelRoomClosingInfo } from '@riqtit/core-typings';
+import { isOmnichannelRoom } from '@riqtit/core-typings';
+import { LivechatDepartment, LivechatInquiry, LivechatRooms, Subscriptions, Users } from '@riqtit/models';
+import { applyDepartmentRestrictions } from '@riqtit/omni-core';
 import type { ClientSession } from 'mongodb';
 
 import type { CloseRoomParams, CloseRoomParamsByUser, CloseRoomParamsByVisitor } from './localTypes';

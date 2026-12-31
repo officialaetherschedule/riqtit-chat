@@ -1,5 +1,5 @@
-import type { IMessage, IUser } from '@rocket.chat/core-typings';
-import { Rooms, Messages, Users } from '@rocket.chat/models';
+import type { IMessage, IUser } from '@riqtit/core-typings';
+import { Rooms, Messages, Users } from '@riqtit/models';
 import type { FindOptions } from 'mongodb';
 
 import { canAccessRoomAsync } from '../../lib/authorization/canAccessRoom';

@@ -1,5 +1,5 @@
-import type { IUserPhoneNumber } from '@rocket.chat/core-typings';
-import { Box } from '@rocket.chat/fuselage';
+import type { IUserPhoneNumber } from '@riqtit/core-typings';
+import { Box } from '@riqtit/fuselage';
 
 import UserInfoPhoneNumberItem from './UserInfoPhoneNumberItem';
 

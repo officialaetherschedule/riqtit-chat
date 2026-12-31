@@ -1,4 +1,4 @@
-import { useSetting } from '@rocket.chat/ui-contexts';
+import { useSetting } from '@riqtit/ui-contexts';
 import { useMutation } from '@tanstack/react-query';
 import { useEffect, useRef } from 'react';
 

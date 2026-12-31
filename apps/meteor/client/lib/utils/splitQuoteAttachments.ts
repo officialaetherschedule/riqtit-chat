@@ -1,5 +1,5 @@
-import type { MessageAttachment } from '@rocket.chat/core-typings';
-import { isQuoteAttachment } from '@rocket.chat/core-typings';
+import type { MessageAttachment } from '@riqtit/core-typings';
+import { isQuoteAttachment } from '@riqtit/core-typings';
 
 export const splitQuoteAttachments = (attachments: MessageAttachment[] = []) => ({
 	quotes: attachments.filter(isQuoteAttachment),

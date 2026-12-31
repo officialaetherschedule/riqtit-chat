@@ -1,7 +1,7 @@
-import { StatusVisibility, ClientSafeError } from '@rocket.chat/core-services';
-import type { ISidebarCategory, ISubscription, ThemePreference } from '@rocket.chat/core-typings';
-import { Subscriptions, Users } from '@rocket.chat/models';
-import type { FontSize } from '@rocket.chat/rest-typings';
+import { StatusVisibility, ClientSafeError } from '@riqtit/core-services';
+import type { ISidebarCategory, ISubscription, ThemePreference } from '@riqtit/core-typings';
+import { Subscriptions, Users } from '@riqtit/models';
+import type { FontSize } from '@riqtit/rest-typings';
 
 import {
 	notifyOnSubscriptionChangedByAutoTranslateAndUserId,

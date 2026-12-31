@@ -1,4 +1,4 @@
-import { Users } from '@rocket.chat/models';
+import { Users } from '@riqtit/models';
 
 import { readSecondaryPreferred } from '../../../database/readSecondaryPreferred';
 import { db } from '../../../database/utils';

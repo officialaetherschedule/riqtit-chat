@@ -1,4 +1,4 @@
-import { normalizeLanguage } from '@rocket.chat/tools';
+import { normalizeLanguage } from '@riqtit/tools';
 
 import type { ProxiedApp } from '../ProxiedApp';
 

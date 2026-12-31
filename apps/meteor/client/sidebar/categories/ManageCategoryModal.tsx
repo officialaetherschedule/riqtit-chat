@@ -1,7 +1,7 @@
-import type { ISidebarCategory } from '@rocket.chat/core-typings';
-import { Field, FieldError, FieldGroup, FieldLabel, FieldRow, TextInput } from '@rocket.chat/fuselage-forms';
-import { GenericModal } from '@rocket.chat/ui-client';
-import { useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import type { ISidebarCategory } from '@riqtit/core-typings';
+import { Field, FieldError, FieldGroup, FieldLabel, FieldRow, TextInput } from '@riqtit/fuselage-forms';
+import { GenericModal } from '@riqtit/ui-client';
+import { useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useEffect, useRef } from 'react';
 import { Controller, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

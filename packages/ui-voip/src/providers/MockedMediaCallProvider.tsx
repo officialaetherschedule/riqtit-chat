@@ -1,6 +1,6 @@
-import { UserStatus } from '@rocket.chat/core-typings';
-import type { CallFeature } from '@rocket.chat/media-signaling';
-import { callFeatureList } from '@rocket.chat/media-signaling';
+import { UserStatus } from '@riqtit/core-typings';
+import type { CallFeature } from '@riqtit/media-signaling';
+import { callFeatureList } from '@riqtit/media-signaling';
 import type { ReactNode } from 'react';
 import { useState } from 'react';
 

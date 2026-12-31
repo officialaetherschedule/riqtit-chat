@@ -55,7 +55,7 @@ export const LinkAction: Story = {
 	args: {
 		variant: 'info',
 		children: (
-			<SidebarBannerLink href='https://go.rocket.chat' target='_blank' rel='noopener noreferrer'>
+			<SidebarBannerLink href='https://github.com/officialaetherschedule/riqtit-chat' target='_blank' rel='noopener noreferrer'>
 				Learn more
 			</SidebarBannerLink>
 		),

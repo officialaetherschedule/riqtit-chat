@@ -1,5 +1,5 @@
-import { useUserDisplayName } from '@rocket.chat/ui-client';
-import { useUser } from '@rocket.chat/ui-contexts';
+import { useUserDisplayName } from '@riqtit/ui-client';
+import { useUser } from '@riqtit/ui-contexts';
 
 import { useVideoConfOpenCall } from '../../room/contextualBar/VideoConference/hooks/useVideoConfOpenCall';
 

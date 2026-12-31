@@ -126,7 +126,7 @@ for (const dir of DIRS) {
 	for (const file of files) {
 		const source = readFileSync(file, 'utf8');
 		const insideFuselage = file.startsWith(fuselageSrc);
-		if (!insideFuselage && !source.includes('@rocket.chat/fuselage')) continue;
+		if (!insideFuselage && !source.includes('@riqtit/fuselage')) continue;
 
 		let ast;
 		try {
@@ -139,7 +139,7 @@ for (const dir of DIRS) {
 		const imported = new Map();
 		for (const statement of ast.body) {
 			if (statement.type !== 'ImportDeclaration' || statement.importKind === 'type') continue;
-			const fromFuselage = statement.source.value === '@rocket.chat/fuselage' || (insideFuselage && statement.source.value.startsWith('.'));
+			const fromFuselage = statement.source.value === '@riqtit/fuselage' || (insideFuselage && statement.source.value.startsWith('.'));
 			if (!fromFuselage) continue;
 			for (const specifier of statement.specifiers) {
 				if (specifier.type === 'ImportSpecifier' && specifier.importKind !== 'type') {

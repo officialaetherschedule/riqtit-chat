@@ -1,4 +1,4 @@
-import type { CallState } from '@rocket.chat/media-signaling';
+import type { CallState } from '@riqtit/media-signaling';
 
 import { deriveWidgetStateFromCallState } from './deriveWidgetStateFromCallState';
 

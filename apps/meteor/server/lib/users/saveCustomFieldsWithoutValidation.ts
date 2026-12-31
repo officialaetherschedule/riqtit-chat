@@ -1,7 +1,7 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import type { Updater } from '@rocket.chat/models';
-import { Subscriptions, Users } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import type { Updater } from '@riqtit/models';
+import { Subscriptions, Users } from '@riqtit/models';
 import type { ClientSession } from 'mongodb';
 
 import { trim } from '../../../lib/utils/stringUtils';

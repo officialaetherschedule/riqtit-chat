@@ -1,6 +1,6 @@
-import { asciiList } from '@rocket.chat/message-parser';
-import { escapeHTML, escapeRegExp, unescapeHTML } from '@rocket.chat/tools';
-import type { EmojiPackages } from '@rocket.chat/ui-emoji-picker';
+import { asciiList } from '@riqtit/message-parser';
+import { escapeHTML, escapeRegExp, unescapeHTML } from '@riqtit/tools';
+import type { EmojiPackages } from '@riqtit/ui-emoji-picker';
 
 import type { EmojiEntry } from './generateEmojiData';
 import { getEmojiData } from './generateEmojiData';

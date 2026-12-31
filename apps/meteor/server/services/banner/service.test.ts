@@ -1,8 +1,8 @@
 import { afterEach, before, describe, it } from 'node:test';
 
-import type { BannerPlatform, IBanner, IBannerDismiss } from '@rocket.chat/core-typings';
-import { BaseRaw } from '@rocket.chat/models';
-import { mockModel } from '@rocket.chat/models/testing';
+import type { BannerPlatform, IBanner, IBannerDismiss } from '@riqtit/core-typings';
+import { BaseRaw } from '@riqtit/models';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import type { FindCursor, FindOptions } from 'mongodb';
 import proxyquire from 'proxyquire';

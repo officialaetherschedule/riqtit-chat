@@ -1,7 +1,7 @@
-import { api, ClientSafeError } from '@rocket.chat/core-services';
-import type { SlashCommandCallbackParams } from '@rocket.chat/core-typings';
-import { isRegisterUser } from '@rocket.chat/core-typings';
-import { Users, Rooms } from '@rocket.chat/models';
+import { api, ClientSafeError } from '@riqtit/core-services';
+import type { SlashCommandCallbackParams } from '@riqtit/core-typings';
+import { isRegisterUser } from '@riqtit/core-typings';
+import { Users, Rooms } from '@riqtit/models';
 
 import { RoomMemberActions } from '../../../definition/IRoomTypeConfig';
 import { hasPermissionAsync } from '../../lib/authorization/hasPermission';

@@ -1,6 +1,6 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box } from '@rocket.chat/fuselage';
-import type * as MessageParser from '@rocket.chat/message-parser';
+import { css } from '@riqtit/css-in-js';
+import { Box } from '@riqtit/fuselage';
+import type * as MessageParser from '@riqtit/message-parser';
 
 import Markup from '../Markup';
 

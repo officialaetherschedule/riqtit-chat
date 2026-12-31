@@ -25,7 +25,7 @@ jobs:
       - name: Check license attribution is preserved
         run: node scripts/ci/license-check.mjs
 
-      - name: Ensure tree stays free of Rocket.Chat EE code
+      - name: Ensure tree stays free of Riqtit EE code
         run: python3 scripts/ci/no-ee-imports.py .
 
       - name: Validate deployment compose file

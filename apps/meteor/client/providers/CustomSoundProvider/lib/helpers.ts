@@ -1,4 +1,4 @@
-import type { ICustomSound } from '@rocket.chat/core-typings';
+import type { ICustomSound } from '@riqtit/core-typings';
 
 import { getURL } from '../../../lib/getURL';
 

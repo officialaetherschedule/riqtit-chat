@@ -1,6 +1,6 @@
-import type { AtLeast, IRole, IRoom, ISubscription, IUser, RocketChatRecordDeleted, SpotlightUser } from '@rocket.chat/core-typings';
-import type { ISubscriptionsModel, DocumentWithProjection, FindOptionsWithProjection } from '@rocket.chat/model-typings';
-import { escapeRegExp } from '@rocket.chat/tools';
+import type { AtLeast, IRole, IRoom, ISubscription, IUser, RiqtitRecordDeleted, SpotlightUser } from '@riqtit/core-typings';
+import type { ISubscriptionsModel, DocumentWithProjection, FindOptionsWithProjection } from '@riqtit/model-typings';
+import { escapeRegExp } from '@riqtit/tools';
 import { compact } from 'lodash';
 import type {
 	Collection,
@@ -27,7 +27,7 @@ import { Rooms, Users } from '../proxies';
 import { BaseRaw } from './BaseRaw';
 
 export class SubscriptionsRaw extends BaseRaw<ISubscription> implements ISubscriptionsModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<ISubscription>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<ISubscription>>) {
 		super(db, 'subscription', trash);
 	}
 
@@ -429,7 +429,7 @@ export class SubscriptionsRaw extends BaseRaw<ISubscription> implements ISubscri
 					// find all subscriptions to the same rooms by other users
 					{
 						$lookup: {
-							from: 'rocketchat_subscription',
+							from: 'riqtit_subscription',
 							as: 'subscription',
 							let: {
 								rid: '$_id',
@@ -1973,7 +1973,7 @@ export class SubscriptionsRaw extends BaseRaw<ISubscription> implements ISubscri
 			},
 			{
 				$lookup: {
-					from: 'rocketchat_room',
+					from: 'riqtit_room',
 					localField: 'rid',
 					foreignField: '_id',
 					as: 'room',

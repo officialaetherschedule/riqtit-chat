@@ -1,4 +1,4 @@
-import type { Serialized } from '@rocket.chat/core-typings';
+import type { Serialized } from '@riqtit/core-typings';
 import {
 	IconButton,
 	Item,
@@ -15,10 +15,10 @@ import {
 	MessageGenericPreviewDescription,
 	MessageGenericPreviewTitle,
 	Icon,
-} from '@rocket.chat/fuselage';
-import type { ContactSearchChatsResult } from '@rocket.chat/rest-typings';
-import { useHasLicenseModule } from '@rocket.chat/ui-client';
-import { useSetModal } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import type { ContactSearchChatsResult } from '@riqtit/rest-typings';
+import { useHasLicenseModule } from '@riqtit/ui-client';
+import { useSetModal } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import { OmnichannelRoomIcon } from '../../../../../components/RoomIcon/OmnichannelRoomIcon';

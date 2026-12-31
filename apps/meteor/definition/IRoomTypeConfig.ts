@@ -8,9 +8,9 @@ import type {
 	ISubscription,
 	IOmnichannelRoom,
 	IUpload,
-} from '@rocket.chat/core-typings';
-import type { Keys as IconName } from '@rocket.chat/icons';
-import type { IRouterPaths, RouteName } from '@rocket.chat/ui-contexts';
+} from '@riqtit/core-typings';
+import type { Keys as IconName } from '@riqtit/icons';
+import type { IRouterPaths, RouteName } from '@riqtit/ui-contexts';
 
 export type RoomIdentification = { rid?: IRoom['_id']; name?: string; tab?: string };
 

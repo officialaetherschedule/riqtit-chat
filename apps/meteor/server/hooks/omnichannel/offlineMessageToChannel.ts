@@ -1,6 +1,6 @@
-import type { ILivechatDepartment } from '@rocket.chat/core-typings';
-import { isOmnichannelRoom } from '@rocket.chat/core-typings';
-import { LivechatDepartment, Users, Rooms } from '@rocket.chat/models';
+import type { ILivechatDepartment } from '@riqtit/core-typings';
+import { isOmnichannelRoom } from '@riqtit/core-typings';
+import { LivechatDepartment, Users, Rooms } from '@riqtit/models';
 
 import { callbacks } from '../../lib/callbacks';
 import { i18n } from '../../lib/i18n';
@@ -39,7 +39,7 @@ callbacks.add(
 			return data;
 		}
 
-		const user = await Users.findOneById('rocket.cat', { projection: { username: 1 } });
+		const user = await Users.findOneById('riqtit.bot', { projection: { username: 1 } });
 		if (!user) {
 			return data;
 		}

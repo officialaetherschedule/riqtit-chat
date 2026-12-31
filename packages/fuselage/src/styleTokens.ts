@@ -1,7 +1,7 @@
-import tokenBorder from '@rocket.chat/fuselage-tokens/dist/border.json';
-import tokenSpacing from '@rocket.chat/fuselage-tokens/dist/spacing.json';
-import tokenTypography from '@rocket.chat/fuselage-tokens/dist/typography.json';
-import { memoize } from '@rocket.chat/memo';
+import tokenBorder from '@riqtit/fuselage-tokens/dist/border.json';
+import tokenSpacing from '@riqtit/fuselage-tokens/dist/spacing.json';
+import tokenTypography from '@riqtit/fuselage-tokens/dist/typography.json';
+import { memoize } from '@riqtit/memo';
 import invariant from 'invariant';
 
 import {

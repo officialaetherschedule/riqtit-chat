@@ -1,7 +1,7 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { nodeHandler } from '@rocket.chat/http-router';
-import { Logger } from '@rocket.chat/logger';
-import { OAuthAccessTokens, Users } from '@rocket.chat/models';
+import type { IUser } from '@riqtit/core-typings';
+import { nodeHandler } from '@riqtit/http-router';
+import { Logger } from '@riqtit/logger';
+import { OAuthAccessTokens, Users } from '@riqtit/models';
 import type { NextFunction, Request, Response } from 'express';
 import type express from 'express';
 import rateLimit from 'express-rate-limit';
@@ -22,7 +22,7 @@ const oauth2server = new OAuth2Server({
 	debug: false,
 });
 
-// https://github.com/RocketChat/rocketchat-oauth2-server/blob/e758fd7ef69348c7ceceabe241747a986c32d036/model.coffee#L27-L27
+// https://github.com/officialaetherschedule/riqtit-chat/blob/e758fd7ef69348c7ceceabe241747a986c32d036/model.coffee#L27-L27
 async function getAccessToken(accessToken: string) {
 	return OAuthAccessTokens.findOneByAccessToken(accessToken);
 }

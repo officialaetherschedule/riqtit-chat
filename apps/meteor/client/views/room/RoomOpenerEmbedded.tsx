@@ -1,7 +1,7 @@
-import type { ISubscription, RoomType } from '@rocket.chat/core-typings';
-import { Box, States, StatesIcon, StatesSubtitle, StatesTitle } from '@rocket.chat/fuselage';
-import { Header } from '@rocket.chat/ui-client';
-import { useStream, useUserId } from '@rocket.chat/ui-contexts';
+import type { ISubscription, RoomType } from '@riqtit/core-typings';
+import { Box, States, StatesIcon, StatesSubtitle, StatesTitle } from '@riqtit/fuselage';
+import { Header } from '@riqtit/ui-client';
+import { useStream, useUserId } from '@riqtit/ui-contexts';
 import { lazy, Suspense, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 

@@ -1,10 +1,10 @@
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import url from 'node:url';
 
-import { validate } from '@rocket.chat/cas-validate';
-import type { ICredentialToken, RequiredField } from '@rocket.chat/core-typings';
-import { CredentialTokens } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
+import { validate } from '@riqtit/cas-validate';
+import type { ICredentialToken, RequiredField } from '@riqtit/core-typings';
+import { CredentialTokens } from '@riqtit/models';
+import { Random } from '@riqtit/random';
 import _ from 'underscore';
 
 import { logger } from './logger';

@@ -1,4 +1,4 @@
-import { AccordionItem, FieldGroup, Skeleton, Text } from '@rocket.chat/fuselage';
+import { AccordionItem, FieldGroup, Skeleton, Text } from '@riqtit/fuselage';
 
 import SettingSkeleton from '../Setting/SettingSkeleton';
 

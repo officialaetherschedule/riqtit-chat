@@ -1,5 +1,5 @@
-import type { IStats } from '@rocket.chat/core-typings';
-import { Card } from '@rocket.chat/fuselage';
+import type { IStats } from '@riqtit/core-typings';
+import { Card } from '@riqtit/fuselage';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';
 

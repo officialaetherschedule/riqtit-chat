@@ -1,5 +1,5 @@
 import { applyLicense } from '../../ee-stubs/license';
-import { Settings } from '@rocket.chat/models';
+import { Settings } from '@riqtit/models';
 
 import { settings } from '../../settings';
 import { syncCloudData } from './syncWorkspace/syncCloudData';

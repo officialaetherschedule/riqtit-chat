@@ -1,5 +1,5 @@
-import { CallSoundsContext } from '@rocket.chat/ui-conference';
-import { useCustomSound } from '@rocket.chat/ui-contexts';
+import { CallSoundsContext } from '@riqtit/ui-conference';
+import { useCustomSound } from '@riqtit/ui-contexts';
 import { useMemo, type ReactNode } from 'react';
 
 import { useSoundVolume } from '../hooks/useSoundVolume';

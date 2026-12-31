@@ -1,11 +1,11 @@
 import { generateKeyPairSync, sign } from 'node:crypto';
 
-import { serverFetch } from '@rocket.chat/server-fetch';
+import { serverFetch } from '@riqtit/server-fetch';
 import { Response } from 'node-fetch';
 
 import { handleIdentityToken } from './handleIdentityToken';
 
-jest.mock('@rocket.chat/server-fetch', () => ({
+jest.mock('@riqtit/server-fetch', () => ({
 	serverFetch: jest.fn(),
 }));
 
@@ -91,7 +91,7 @@ describe('handleIdentityToken', () => {
 		const headerB64 = toBase64Url({ alg: 'RS256', kid: 'mock-key-id' });
 		const payloadB64 = toBase64Url({
 			iss: 'https://appleid.apple.com',
-			aud: 'chat.rocket.ios',
+			aud: 'chat.riqtit.ios',
 			exp: Math.floor(Date.now() / 1000) + 3600,
 			sub: 'user123',
 		});
@@ -128,6 +128,6 @@ describe('handleIdentityToken', () => {
 		const result = await handleIdentityToken(validMockToken, '');
 
 		expect(result.id).toBe('user123');
-		expect(result.aud).toBe('chat.rocket.ios');
+		expect(result.aud).toBe('chat.riqtit.ios');
 	});
 });

@@ -1,7 +1,7 @@
-import { Box, Button, Chip } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { GenericMenu, GenericModal } from '@rocket.chat/ui-client';
-import { useEndpoint, usePermission, useSetModal, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import { Box, Button, Chip } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { GenericMenu, GenericModal } from '@riqtit/ui-client';
+import { useEndpoint, usePermission, useSetModal, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useQueryClient } from '@tanstack/react-query';
 import type { RefObject } from 'react';
 import { useTranslation } from 'react-i18next';

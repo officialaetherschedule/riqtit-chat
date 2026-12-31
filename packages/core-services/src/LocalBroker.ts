@@ -1,8 +1,8 @@
 import { EventEmitter } from 'node:events';
 
-import { Logger } from '@rocket.chat/logger';
-import { InstanceStatus } from '@rocket.chat/models';
-import { injectCurrentContext, tracerActiveSpan } from '@rocket.chat/tracing';
+import { Logger } from '@riqtit/logger';
+import { InstanceStatus } from '@riqtit/models';
+import { injectCurrentContext, tracerActiveSpan } from '@riqtit/tracing';
 
 import type { EventSignatures } from './events/Events';
 import { LocalServiceRegistry } from './lib/LocalServiceRegistry';

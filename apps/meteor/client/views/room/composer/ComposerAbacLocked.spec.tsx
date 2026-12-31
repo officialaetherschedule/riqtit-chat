@@ -1,7 +1,7 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import type { RoomToolboxActionConfig } from '@rocket.chat/ui-contexts';
-import { RoomToolboxContext } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import type { RoomToolboxActionConfig } from '@riqtit/ui-contexts';
+import { RoomToolboxContext } from '@riqtit/ui-contexts';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import type { ReactNode } from 'react';

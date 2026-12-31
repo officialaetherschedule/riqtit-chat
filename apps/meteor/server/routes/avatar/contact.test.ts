@@ -20,8 +20,8 @@ const mocks = {
 };
 
 const { contactAvatar } = proxyquire.noCallThru().load('./contact', {
-	'@rocket.chat/account-utils': { hashLoginToken: mocks.hashLoginToken },
-	'@rocket.chat/models': {
+	'@riqtit/account-utils': { hashLoginToken: mocks.hashLoginToken },
+	'@riqtit/models': {
 		Contacts: { findOneById: mocks.contactFindOneById },
 		Avatars: { findOneContactAvatar: mocks.findOneContactAvatar },
 		Users: { findOneByIdAndLoginToken: mocks.findOneByIdAndLoginToken },

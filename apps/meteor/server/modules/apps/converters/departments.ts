@@ -1,6 +1,6 @@
-import type { IAppDepartmentsConverter, IAppServerOrchestrator, IAppsDepartment } from '@rocket.chat/apps';
-import type { ILivechatDepartment } from '@rocket.chat/core-typings';
-import { LivechatDepartment } from '@rocket.chat/models';
+import type { IAppDepartmentsConverter, IAppServerOrchestrator, IAppsDepartment } from '@riqtit/apps';
+import type { ILivechatDepartment } from '@riqtit/core-typings';
+import { LivechatDepartment } from '@riqtit/models';
 import * as z from 'zod';
 
 import { DepartmentCodec } from './codecs';

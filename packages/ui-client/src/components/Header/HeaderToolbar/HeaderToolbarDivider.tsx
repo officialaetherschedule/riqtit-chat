@@ -1,4 +1,4 @@
-import { Divider } from '@rocket.chat/fuselage';
+import { Divider } from '@riqtit/fuselage';
 
 const HeaderToolbarDivider = () => <Divider vertical small />;
 

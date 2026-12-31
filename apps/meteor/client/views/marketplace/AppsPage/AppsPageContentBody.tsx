@@ -1,7 +1,7 @@
-import type { App } from '@rocket.chat/core-typings';
-import { Pagination, Stack } from '@rocket.chat/fuselage';
-import type { PaginatedResult } from '@rocket.chat/rest-typings';
-import { CustomScrollbars } from '@rocket.chat/ui-client';
+import type { App } from '@riqtit/core-typings';
+import { Pagination, Stack } from '@riqtit/fuselage';
+import type { PaginatedResult } from '@riqtit/rest-typings';
+import { CustomScrollbars } from '@riqtit/ui-client';
 import type { Dispatch, SetStateAction } from 'react';
 import { useId, useRef } from 'react';
 import { useTranslation } from 'react-i18next';

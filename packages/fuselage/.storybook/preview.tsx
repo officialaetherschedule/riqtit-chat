@@ -1,4 +1,4 @@
-import breakpointTokens from '@rocket.chat/fuselage-tokens/dist/breakpoints.json';
+import breakpointTokens from '@riqtit/fuselage-tokens/dist/breakpoints.json';
 import type { Preview } from '@storybook/react';
 import { useLayoutEffect, useSyncExternalStore } from 'react';
 
@@ -8,7 +8,7 @@ import { globalTypes, initialGlobals } from './globals';
 import { resolveThemeMode, subscribeToSystemColorScheme } from './theme';
 
 import 'normalize.css/normalize.css';
-import '@rocket.chat/icons/dist/rocketchat.css';
+import '@riqtit/icons/dist/riqtit.css';
 
 // A Docs page mounts several stories at once, so the document's direction is held while any RTL story is mounted
 let rtlStories = 0;

@@ -1,5 +1,5 @@
-import type { ISubscription } from '@rocket.chat/core-typings';
-import { useRouter } from '@rocket.chat/ui-contexts';
+import type { ISubscription } from '@riqtit/core-typings';
+import { useRouter } from '@riqtit/ui-contexts';
 import { useEffect } from 'react';
 
 import { LegacyRoomManager } from '../../../../lib/LegacyRoomManager';

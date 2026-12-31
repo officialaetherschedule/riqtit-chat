@@ -1,7 +1,7 @@
 import { ResponsiveBar } from '@nivo/bar';
 import { ResponsiveLine } from '@nivo/line';
 import { ResponsivePie } from '@nivo/pie';
-import { Box, Palette, Tooltip } from '@rocket.chat/fuselage';
+import { Box, Palette, Tooltip } from '@riqtit/fuselage';
 import { useMemo } from 'react';
 
 import Legend from './DataVisualizationLegend';

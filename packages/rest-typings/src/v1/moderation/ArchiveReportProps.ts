@@ -1,4 +1,4 @@
-import type { IMessage, IUser } from '@rocket.chat/core-typings';
+import type { IMessage, IUser } from '@riqtit/core-typings';
 
 import { ajv } from '../Ajv';
 

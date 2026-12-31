@@ -1,4 +1,4 @@
-import type { UserPresence } from '@rocket.chat/core-typings';
+import type { UserPresence } from '@riqtit/core-typings';
 import { createContext } from 'react';
 
 export type UserPresenceContextValue = {

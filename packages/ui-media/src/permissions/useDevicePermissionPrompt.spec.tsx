@@ -1,5 +1,5 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { ModalProvider, ModalRegion } from '@rocket.chat/ui-client';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { ModalProvider, ModalRegion } from '@riqtit/ui-client';
 import { renderHook, screen, waitFor, act } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import type { ReactNode } from 'react';

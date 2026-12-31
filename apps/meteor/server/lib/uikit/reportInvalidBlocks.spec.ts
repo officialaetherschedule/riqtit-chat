@@ -4,9 +4,9 @@ const mockWarn = jest.fn();
 const mockValidateLayoutBlocks = jest.fn();
 const mockSettingsGet = jest.fn();
 
-jest.mock('@rocket.chat/logger', () => ({ Logger: jest.fn(() => ({ warn: (...args: unknown[]) => mockWarn(...args) })) }));
+jest.mock('@riqtit/logger', () => ({ Logger: jest.fn(() => ({ warn: (...args: unknown[]) => mockWarn(...args) })) }));
 jest.mock(
-	'@rocket.chat/ui-kit/validateLayoutBlocks',
+	'@riqtit/ui-kit/validateLayoutBlocks',
 	() => ({
 		maxBlocksPerMessage: 50,
 		maxBlocksPerView: 100,

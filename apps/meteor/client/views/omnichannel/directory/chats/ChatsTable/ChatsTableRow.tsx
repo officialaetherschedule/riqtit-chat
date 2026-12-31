@@ -1,9 +1,9 @@
-import type { IOmnichannelRoomWithDepartment } from '@rocket.chat/core-typings';
-import { css } from '@rocket.chat/css-in-js';
-import { Box, Tag, Text, useStyle } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { GenericTableCell, GenericTableRow } from '@rocket.chat/ui-client';
-import { usePermission } from '@rocket.chat/ui-contexts';
+import type { IOmnichannelRoomWithDepartment } from '@riqtit/core-typings';
+import { css } from '@riqtit/css-in-js';
+import { Box, Tag, Text, useStyle } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { GenericTableCell, GenericTableRow } from '@riqtit/ui-client';
+import { usePermission } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import RemoveChatButton from './RemoveChatButton';

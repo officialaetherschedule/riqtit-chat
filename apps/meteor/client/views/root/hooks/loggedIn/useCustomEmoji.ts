@@ -1,4 +1,4 @@
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useEffect } from 'react';
 
@@ -14,13 +14,13 @@ export const useCustomEmoji = () => {
 
 	useEffect(() => {
 		emoji.packages.emojiCustom = {
-			emojiCategories: [{ key: 'rocket', i18n: 'Custom' }],
+			emojiCategories: [{ key: 'riqtit', i18n: 'Custom' }],
 			categoryIndex: 1,
 			toneList: {},
 			list: [],
 			_regexpSignature: null,
 			_regexp: null,
-			emojisByCategory: { rocket: [] },
+			emojisByCategory: { riqtit: [] },
 			render: customRender,
 			renderPicker: customRender,
 		};
@@ -36,7 +36,7 @@ export const useCustomEmoji = () => {
 
 			const addCustomEmojis = () => {
 				for (const currentEmoji of customEmojis) {
-					emoji.packages.emojiCustom.emojisByCategory.rocket.push(currentEmoji.name);
+					emoji.packages.emojiCustom.emojisByCategory.riqtit.push(currentEmoji.name);
 					emoji.packages.emojiCustom.list?.push(`:${currentEmoji.name}:`);
 					emoji.list[`:${currentEmoji.name}:`] = { ...currentEmoji, emojiPackage: 'emojiCustom' } as any;
 					for (const alias of currentEmoji.aliases) {

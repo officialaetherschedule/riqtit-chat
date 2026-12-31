@@ -1,6 +1,6 @@
-import type { JoinableVideoConference } from '@rocket.chat/core-typings';
-import { useEndpoint, useStream, useUserId } from '@rocket.chat/ui-contexts';
-import { useVideoConfIncomingCalls, useVideoConfWindowEnabled } from '@rocket.chat/ui-video-conf';
+import type { JoinableVideoConference } from '@riqtit/core-typings';
+import { useEndpoint, useStream, useUserId } from '@riqtit/ui-contexts';
+import { useVideoConfIncomingCalls, useVideoConfWindowEnabled } from '@riqtit/ui-video-conf';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { useEffect } from 'react';
 

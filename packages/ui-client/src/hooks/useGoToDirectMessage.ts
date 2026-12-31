@@ -1,8 +1,8 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { usePermission, useUserSubscriptionByName, useRouter } from '@rocket.chat/ui-contexts';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { usePermission, useUserSubscriptionByName, useRouter } from '@riqtit/ui-contexts';
 
 // TODO: Routes type definitions are declared in-file for most places, so this route doesn't exist in this package
-declare module '@rocket.chat/ui-contexts' {
+declare module '@riqtit/ui-contexts' {
 	export interface IRouterPaths {
 		direct: {
 			pathname: `/direct/:rid${`/${string}` | ''}${`/${string}` | ''}`;

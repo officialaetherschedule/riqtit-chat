@@ -1,5 +1,5 @@
-import type { VideoConferenceCapabilities } from '@rocket.chat/core-typings';
-import { createRequiredContext } from '@rocket.chat/ui-media';
+import type { VideoConferenceCapabilities } from '@riqtit/core-typings';
+import { createRequiredContext } from '@riqtit/ui-media';
 
 import type { useCallDevicePreview } from './useCallDevicePreview';
 

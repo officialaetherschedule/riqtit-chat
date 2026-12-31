@@ -1,5 +1,5 @@
-import type { INewIncomingIntegration } from '@rocket.chat/core-typings';
-import { useAbsoluteUrl } from '@rocket.chat/ui-contexts';
+import type { INewIncomingIntegration } from '@riqtit/core-typings';
+import { useAbsoluteUrl } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 
 type UseExampleDataParams = {
@@ -19,7 +19,7 @@ export function useExampleData({
 			attachments: [
 				{
 					title: 'Riqtit',
-					title_link: 'https://rocket.chat',
+					title_link: 'https://github.com/officialaetherschedule/riqtit-chat',
 					text: 'Riqtit, the best open source chat',
 					image_url: imageUrl,
 					color: '#764FA5',

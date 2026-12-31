@@ -1,5 +1,5 @@
-import type { SearchFilterSuggestion } from '@rocket.chat/ai-search';
-import { ItemMeta, SidebarItem, SidebarItemIcon, SidebarItemTitle } from '@rocket.chat/fuselage';
+import type { SearchFilterSuggestion } from '@riqtit/ai-search';
+import { ItemMeta, SidebarItem, SidebarItemIcon, SidebarItemTitle } from '@riqtit/fuselage';
 import type { SyntheticEvent } from 'react';
 
 import NavBarSearchFilterSuggestionIcon from './NavBarSearchFilterSuggestionIcon';

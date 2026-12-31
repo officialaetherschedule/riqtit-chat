@@ -1,5 +1,5 @@
-import { AppEvents, Apps } from '@rocket.chat/apps';
-import type { IUser } from '@rocket.chat/core-typings';
+import { AppEvents, Apps } from '@riqtit/apps';
+import type { IUser } from '@riqtit/core-typings';
 import { Accounts } from 'meteor/accounts-base';
 
 import { afterLogoutCleanUpCallback } from '../lib/callbacks/afterLogoutCleanUpCallback';

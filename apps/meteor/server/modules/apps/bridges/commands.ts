@@ -1,8 +1,8 @@
-import type { IAppServerOrchestrator, IAppsRoom, IAppsUser } from '@rocket.chat/apps';
-import { CommandBridge } from '@rocket.chat/apps/dist/server/bridges/CommandBridge';
-import type { ISlashCommand, ISlashCommandPreview, ISlashCommandPreviewItem } from '@rocket.chat/apps-engine/definition/slashcommands';
-import { SlashCommandContext } from '@rocket.chat/apps-engine/definition/slashcommands';
-import type { IMessage, RequiredField, SlashCommand, SlashCommandCallbackParams } from '@rocket.chat/core-typings';
+import type { IAppServerOrchestrator, IAppsRoom, IAppsUser } from '@riqtit/apps';
+import { CommandBridge } from '@riqtit/apps/dist/server/bridges/CommandBridge';
+import type { ISlashCommand, ISlashCommandPreview, ISlashCommandPreviewItem } from '@riqtit/apps-engine/definition/slashcommands';
+import { SlashCommandContext } from '@riqtit/apps-engine/definition/slashcommands';
+import type { IMessage, RequiredField, SlashCommand, SlashCommandCallbackParams } from '@riqtit/core-typings';
 
 import { Utilities } from '../../../ee-stubs/lib/misc/Utilities';
 import { parseParameters } from '../../../../lib/utils/parseParameters';

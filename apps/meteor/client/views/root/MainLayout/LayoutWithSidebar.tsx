@@ -1,7 +1,7 @@
-import { Box } from '@rocket.chat/fuselage';
-import { FeaturePreview, FeaturePreviewOff, FeaturePreviewOn } from '@rocket.chat/ui-client';
-import type { IRouterPaths } from '@rocket.chat/ui-contexts';
-import { useLayout, useSetting, useCurrentRoutePath, useRouter } from '@rocket.chat/ui-contexts';
+import { Box } from '@riqtit/fuselage';
+import { FeaturePreview, FeaturePreviewOff, FeaturePreviewOn } from '@riqtit/ui-client';
+import type { IRouterPaths } from '@riqtit/ui-contexts';
+import { useLayout, useSetting, useCurrentRoutePath, useRouter } from '@riqtit/ui-contexts';
 import type { ReactNode } from 'react';
 import { useEffect, useRef } from 'react';
 
@@ -73,7 +73,7 @@ const LayoutWithSidebar = ({ children }: LayoutWithSidebarProps) => {
 			)}
 			<Box
 				backgroundColor='surface-light'
-				id='rocket-chat'
+				id='riqtit'
 				className={[embeddedLayout ? 'embedded-view' : undefined, 'menu-nav'].filter(Boolean).join(' ')}
 			>
 				<MainLayoutStyleTags />

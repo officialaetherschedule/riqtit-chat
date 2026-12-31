@@ -1,4 +1,4 @@
-import type { IStats } from '@rocket.chat/core-typings';
+import type { IStats } from '@riqtit/core-typings';
 
 import { ajv } from './Ajv';
 import { paginationQueryProperties } from './pagination';

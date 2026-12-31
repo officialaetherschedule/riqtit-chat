@@ -1,5 +1,5 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { Rooms, Subscriptions } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import { Rooms, Subscriptions } from '@riqtit/models';
 
 import { notifyOnSubscriptionChangedById, notifyOnRoomChangedById } from '../../notifyListener';
 

@@ -1,6 +1,6 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useHasLicenseModule, useLicense } from '@rocket.chat/ui-client';
-import { useRole, useSetModal } from '@rocket.chat/ui-contexts';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useHasLicenseModule, useLicense } from '@riqtit/ui-client';
+import { useRole, useSetModal } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 
 import OutboundMessageUpsellModal from './OutboundMessageUpsellModal';

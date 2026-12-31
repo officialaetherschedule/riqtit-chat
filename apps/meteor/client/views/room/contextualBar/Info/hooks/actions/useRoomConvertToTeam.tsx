@@ -1,9 +1,9 @@
-import { isRoomFederated } from '@rocket.chat/core-typings';
-import type { IRoom } from '@rocket.chat/core-typings';
-import { Stack } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { GenericModal } from '@rocket.chat/ui-client';
-import { useSetModal, useToastMessageDispatch, useEndpoint, usePermission } from '@rocket.chat/ui-contexts';
+import { isRoomFederated } from '@riqtit/core-typings';
+import type { IRoom } from '@riqtit/core-typings';
+import { Stack } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { GenericModal } from '@riqtit/ui-client';
+import { useSetModal, useToastMessageDispatch, useEndpoint, usePermission } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import AbacAttributesRemovalWarning from '../../../../../../components/ABAC/AbacAttributesRemovalWarning';

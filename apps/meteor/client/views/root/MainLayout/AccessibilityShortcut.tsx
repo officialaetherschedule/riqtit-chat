@@ -1,6 +1,6 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Button, useStyle } from '@rocket.chat/fuselage';
-import { useRouter } from '@rocket.chat/ui-contexts';
+import { css } from '@riqtit/css-in-js';
+import { Button, useStyle } from '@riqtit/fuselage';
+import { useRouter } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 const AccessibilityShortcut = () => {

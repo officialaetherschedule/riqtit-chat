@@ -1,6 +1,6 @@
-import { AppsEngineUIHost } from '@rocket.chat/apps/dist/client/AppsEngineUIHost';
-import type { IExternalComponentRoomInfo } from '@rocket.chat/apps/dist/client/definition/IExternalComponentRoomInfo';
-import type { IExternalComponentUserInfo } from '@rocket.chat/apps/dist/client/definition/IExternalComponentUserInfo';
+import { AppsEngineUIHost } from '@riqtit/apps/dist/client/AppsEngineUIHost';
+import type { IExternalComponentRoomInfo } from '@riqtit/apps/dist/client/definition/IExternalComponentRoomInfo';
+import type { IExternalComponentUserInfo } from '@riqtit/apps/dist/client/definition/IExternalComponentUserInfo';
 
 import { Rooms } from '../../stores';
 import { RoomManager } from '../RoomManager';

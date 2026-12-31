@@ -1,6 +1,6 @@
-import { Button, ButtonGroup, Field, FieldGroup, FieldLabel, FieldRow, TextInput } from '@rocket.chat/fuselage';
-import { PageScrollableContent, Page, PageHeader, useSingleFileInput } from '@rocket.chat/ui-client';
-import { useRouter } from '@rocket.chat/ui-contexts';
+import { Button, ButtonGroup, Field, FieldGroup, FieldLabel, FieldRow, TextInput } from '@riqtit/fuselage';
+import { PageScrollableContent, Page, PageHeader, useSingleFileInput } from '@riqtit/ui-client';
+import { useRouter } from '@riqtit/ui-contexts';
 import { useCallback, useId } from 'react';
 import { useForm, Controller } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';

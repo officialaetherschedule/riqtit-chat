@@ -1,14 +1,14 @@
-import { isObject } from '@rocket.chat/tools';
+import { isObject } from '@riqtit/tools';
 import type { i18n, TFunction, TOptions } from 'i18next';
 
-import type { RocketchatI18nKeys } from './resources.ts';
+import type { RiqtitI18nKeys } from './resources.ts';
 
-export type { RocketchatI18nKeys };
+export type { RiqtitI18nKeys };
 
 declare module 'i18next' {
 	interface TFunction {
-		(key: RocketchatI18nKeys): string;
-		(key: RocketchatI18nKeys, options: TOptions): string;
+		(key: RiqtitI18nKeys): string;
+		(key: RiqtitI18nKeys, options: TOptions): string;
 	}
 }
 
@@ -111,7 +111,7 @@ export const extractTranslationKeys = (source: Record<string, string>, namespace
 };
 
 export type TranslationNamespace =
-	| (Extract<RocketchatI18nKeys, `${string}.${string}`> extends `${infer T}.${string}` ? (T extends Lowercase<T> ? T : never) : never)
+	| (Extract<RiqtitI18nKeys, `${string}.${string}`> extends `${infer T}.${string}` ? (T extends Lowercase<T> ? T : never) : never)
 	| 'core';
 
 const namespacesMap: Record<TranslationNamespace, true> = {

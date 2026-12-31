@@ -1,6 +1,6 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 
-export interface IInvite extends IRocketChatRecord {
+export interface IInvite extends IRiqtitRecord {
 	days: number;
 	maxUses: number;
 	rid: string;

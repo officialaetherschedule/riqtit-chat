@@ -1,5 +1,5 @@
-import type { ILivechatContact, Serialized } from '@rocket.chat/core-typings';
-import { Box, Option, OptionDescription, PaginatedSelectFiltered } from '@rocket.chat/fuselage';
+import type { ILivechatContact, Serialized } from '@riqtit/core-typings';
+import { Box, Option, OptionDescription, PaginatedSelectFiltered } from '@riqtit/fuselage';
 import type { ComponentProps } from 'react';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';

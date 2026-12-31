@@ -1,6 +1,6 @@
-import { Box } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useToastBarDispatch } from '@rocket.chat/fuselage-toastbar';
+import { Box } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useToastBarDispatch } from '@riqtit/fuselage-toastbar';
 import {
 	Wizard,
 	useWizard,
@@ -9,8 +9,8 @@ import {
 	useHasLicenseModule,
 	GenericError,
 	useEndpointMutation,
-} from '@rocket.chat/ui-client';
-import { usePermission, useSearchParameter } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { usePermission, useSearchParameter } from '@riqtit/ui-contexts';
 import { useQueryClient } from '@tanstack/react-query';
 import { useEffect, useLayoutEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';

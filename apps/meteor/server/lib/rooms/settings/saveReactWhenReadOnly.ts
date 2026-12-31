@@ -1,5 +1,5 @@
-import { Message } from '@rocket.chat/core-services';
-import { Rooms } from '@rocket.chat/models';
+import { Message } from '@riqtit/core-services';
+import { Rooms } from '@riqtit/models';
 
 export const saveReactWhenReadOnly = async function (
 	rid: string,

@@ -1,5 +1,5 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { useUserId, useUserPresence } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import { useUserId, useUserPresence } from '@riqtit/ui-contexts';
 import type { ReactElement } from 'react';
 
 import MarkdownText from '../../../components/MarkdownText';

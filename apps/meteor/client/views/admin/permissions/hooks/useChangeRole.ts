@@ -1,6 +1,6 @@
-import type { IRole, IPermission } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import type { IRole, IPermission } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { useToastMessageDispatch } from '@riqtit/ui-contexts';
 
 export const useChangeRole = ({
 	onGrant,

@@ -1,8 +1,8 @@
 import type http from 'node:http';
 import url from 'node:url';
 
-import type { RootMiddleware } from '@rocket.chat/http-router';
-import { Logger } from '@rocket.chat/logger';
+import type { RootMiddleware } from '@riqtit/http-router';
+import { Logger } from '@riqtit/logger';
 import type { StaticFiles } from 'meteor/webapp';
 import { WebApp, WebAppInternals } from 'meteor/webapp';
 
@@ -77,7 +77,7 @@ export const securityHeaders: RootMiddleware = async (c, next) => {
 		const inlineHashes = [
 			// Hash for `window.close()`, required by the CAS login popup.
 			"'sha256-jqxtvDkBbRAl9Hpqv68WdNOieepg8tJSYu1xIy7zT34='",
-			// Hash for /apps/meteor/packages/rocketchat-livechat/assets/demo.html:25
+			// Hash for /apps/meteor/packages/riqtit-livechat/assets/demo.html:25
 			"'sha256-aui5xYk3Lu1dQcnsPlNZI+qDTdfzdUv3fzsw80VLJgw='",
 		]
 			.filter(Boolean)

@@ -1,4 +1,4 @@
-import { api } from '@rocket.chat/core-services';
+import { api } from '@riqtit/core-services';
 
 import { localBroker } from './localBroker';
 

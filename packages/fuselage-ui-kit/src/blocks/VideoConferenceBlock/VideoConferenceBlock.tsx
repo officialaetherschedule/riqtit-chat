@@ -1,6 +1,6 @@
-import { getUserDisplayName, hasJoinedVideoConference, VideoConferenceStatus } from '@rocket.chat/core-typings';
-import { useSetting, useUserId, useUserPreference } from '@rocket.chat/ui-contexts';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { getUserDisplayName, hasJoinedVideoConference, VideoConferenceStatus } from '@riqtit/core-typings';
+import { useSetting, useUserId, useUserPreference } from '@riqtit/ui-contexts';
+import type * as UiKit from '@riqtit/ui-kit';
 import {
 	VideoConfMessageSkeleton,
 	VideoConfMessage,
@@ -15,7 +15,7 @@ import {
 	VideoConfMessageActions,
 	VideoConfMessageAction,
 	VideoConfContext,
-} from '@rocket.chat/ui-video-conf';
+} from '@riqtit/ui-video-conf';
 import type { MouseEventHandler } from 'react';
 import { useContext, memo, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';

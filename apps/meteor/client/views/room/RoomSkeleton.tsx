@@ -1,4 +1,4 @@
-import { ListSkeleton } from '@rocket.chat/ui-client';
+import { ListSkeleton } from '@riqtit/ui-client';
 
 import HeaderSkeleton from './Header/HeaderSkeleton';
 import RoomComposerSkeleton from './composer/RoomComposer/RoomComposerSkeleton';

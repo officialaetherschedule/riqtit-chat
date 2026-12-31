@@ -1,6 +1,8 @@
 {
 	"$schema": "./node_modules/oxlint/configuration_schema.json",
-	"extends": ["./packages/lint-config/oxlint.json"],
+	"extends": [
+		"./packages/lint-config/oxlint.json"
+	],
 	"settings": {
 		"react": {
 			"version": "19.2"
@@ -25,12 +27,13 @@
 		"packages/node-poplib/**",
 		"packages/storybook-config/*.{d.ts,js}",
 		"scripts/**",
-		".github/**",
-		".houston/**"
+		".github/**"
 	],
 	"overrides": [
 		{
-			"files": ["apps/meteor/**/*"],
+			"files": [
+				"apps/meteor/**/*"
+			],
 			"rules": {
 				"you-dont-need-lodash-underscore/concat": "error",
 				"you-dont-need-lodash-underscore/drop": "error",
@@ -133,7 +136,7 @@
 						"paths": [
 							{
 								"name": "meteor/check",
-								"message": "Validate with an ajv schema (endpoint `body`/`query` from @rocket.chat/rest-typings) or a type guard instead."
+								"message": "Validate with an ajv schema (endpoint `body`/`query` from @riqtit/rest-typings) or a type guard instead."
 							},
 							{
 								"name": "meteor/service-configuration",
@@ -154,29 +157,49 @@
 			"env": {
 				"browser": true
 			},
-			"jsPlugins": ["eslint-plugin-you-dont-need-lodash-underscore"]
+			"jsPlugins": [
+				"eslint-plugin-you-dont-need-lodash-underscore"
+			]
 		},
 		{
-			"files": ["apps/meteor/**/*.{ts,tsx}"],
+			"files": [
+				"apps/meteor/**/*.{ts,tsx}"
+			],
 			"rules": {
 				"no-unreachable-loop": "error"
 			}
 		},
 		{
-			"files": ["apps/meteor/**/*.tests.js"],
+			"files": [
+				"apps/meteor/**/*.tests.js"
+			],
 			"env": {
 				"mocha": true
 			}
 		},
 		{
-			"files": ["apps/meteor/**/*.{test,spec}.{ts,tsx,js,jsx,mjs,cjs}"],
+			"files": [
+				"apps/meteor/**/*.{test,spec}.{ts,tsx,js,jsx,mjs,cjs}"
+			],
 			"rules": {
-				"jest/expect-expect": ["warn", { "assertFunctionNames": ["expect", "expectListKeyboard"] }]
+				"jest/expect-expect": [
+					"warn",
+					{
+						"assertFunctionNames": [
+							"expect",
+							"expectListKeyboard"
+						]
+					}
+				]
 			},
-			"plugins": ["jest"]
+			"plugins": [
+				"jest"
+			]
 		},
 		{
-			"files": ["apps/meteor/tests/{end-to-end,unit}/**/*.spec.ts"],
+			"files": [
+				"apps/meteor/tests/{end-to-end,unit}/**/*.spec.ts"
+			],
 			"rules": {
 				"jest/expect-expect": "off",
 				"jest/no-conditional-expect": "off",
@@ -190,18 +213,38 @@
 				"jest/valid-expect": "off",
 				"jest/valid-title": "off"
 			},
-			"plugins": ["jest"]
+			"plugins": [
+				"jest"
+			]
 		},
 		{
-			"files": ["ee/packages/federation-matrix/tests/end-to-end/**/*.spec.ts"],
+			"files": [
+				"ee/packages/federation-matrix/tests/end-to-end/**/*.spec.ts"
+			],
 			"rules": {
 				"jest-js/no-standalone-expect": "off",
-				"jest/expect-expect": ["warn", { "assertFunctionNames": ["expect", "expectRemotePresence", "expectRemoteTyping", "expectLocalTypingIndicator", "assert"] }]
+				"jest/expect-expect": [
+					"warn",
+					{
+						"assertFunctionNames": [
+							"expect",
+							"expectRemotePresence",
+							"expectRemoteTyping",
+							"expectLocalTypingIndicator",
+							"assert"
+						]
+					}
+				]
 			},
-			"plugins": ["jest"]
+			"plugins": [
+				"jest"
+			]
 		},
 		{
-			"files": ["apps/meteor/tests/{end-to-end,unit}/**/*.ts", "apps/meteor/**/*.{test,spec}.ts"],
+			"files": [
+				"apps/meteor/tests/{end-to-end,unit}/**/*.ts",
+				"apps/meteor/**/*.{test,spec}.ts"
+			],
 			"rules": {
 				"no-unused-expressions": "off"
 			}
@@ -220,7 +263,9 @@
 			}
 		},
 		{
-			"files": ["apps/meteor/tests/e2e/**/*"],
+			"files": [
+				"apps/meteor/tests/e2e/**/*"
+			],
 			"rules": {
 				"testing-library/no-await-sync-events": "off",
 				"testing-library/no-container": "off",
@@ -237,14 +282,19 @@
 			}
 		},
 		{
-			"files": ["apps/meteor/packages/**/*"],
+			"files": [
+				"apps/meteor/packages/**/*"
+			],
 			"globals": {
 				"Package": "readonly",
 				"Npm": "readonly"
 			}
 		},
 		{
-			"files": ["packages/apps-engine/**/*", "packages/apps/**/*"],
+			"files": [
+				"packages/apps-engine/**/*",
+				"packages/apps/**/*"
+			],
 			"rules": {
 				"new-cap": "off",
 				"no-empty-function": "off",
@@ -262,13 +312,25 @@
 			}
 		},
 		{
-			"files": ["packages/apps/**/*.ts"],
+			"files": [
+				"packages/apps/**/*.ts"
+			],
 			"rules": {
-				"typescript/only-throw-error": ["warn", { "allow": ["JsonRpcError", "ErrorObject"] }]
+				"typescript/only-throw-error": [
+					"warn",
+					{
+						"allow": [
+							"JsonRpcError",
+							"ErrorObject"
+						]
+					}
+				]
 			}
 		},
 		{
-			"files": ["packages/apps/**/*.test.ts"],
+			"files": [
+				"packages/apps/**/*.test.ts"
+			],
 			"rules": {
 				"testing-library/no-await-sync-queries": "off",
 				"testing-library/no-debugging-utils": "off",
@@ -276,20 +338,27 @@
 			}
 		},
 		{
-			"files": ["packages/apps-engine/tests/**/*", "packages/apps/tests/**/*"],
+			"files": [
+				"packages/apps-engine/tests/**/*",
+				"packages/apps/tests/**/*"
+			],
 			"rules": {
 				"testing-library/no-await-sync-queries": "off",
 				"typescript/no-non-null-assertion": "off"
 			}
 		},
 		{
-			"files": ["packages/core-typings/**/*"],
+			"files": [
+				"packages/core-typings/**/*"
+			],
 			"rules": {
 				"typescript/no-empty-interface": "off"
 			}
 		},
 		{
-			"files": ["packages/livechat/**/*"],
+			"files": [
+				"packages/livechat/**/*"
+			],
 			"globals": {
 				"AsyncDisposableStack": "readonly",
 				"DisposableStack": "readonly",
@@ -337,28 +406,35 @@
 			}
 		},
 		{
-			"files": ["packages/{account-utils,sha256,models}/**/*"],
+			"files": [
+				"packages/{account-utils,sha256,models}/**/*"
+			],
 			"rules": {
 				"new-cap": [
 					"error",
 					{
-						"capIsNewExceptions": ["SHA256"]
+						"capIsNewExceptions": [
+							"SHA256"
+						]
 					}
 				]
 			}
 		},
 		{
-			"files": ["apps/meteor/server/**/*.{ts,js}", "apps/meteor/ee/server/**/*.{ts,js}"],
+			"files": [
+				"apps/meteor/server/**/*.{ts,js}",
+				"apps/meteor/ee/server/**/*.{ts,js}"
+			],
 			"rules": {
 				"eslint-js/no-restricted-syntax": [
 					"error",
 					{
 						"selector": "MemberExpression[object.name='Meteor'][property.name='Error']",
-						"message": "Use ClientSafeError from '@rocket.chat/core-services' instead."
+						"message": "Use ClientSafeError from '@riqtit/core-services' instead."
 					},
 					{
 						"selector": "TSQualifiedName[left.name='Meteor'][right.name='Error']",
-						"message": "Use ClientSafeError from '@rocket.chat/core-services' instead."
+						"message": "Use ClientSafeError from '@riqtit/core-services' instead."
 					},
 					{
 						"selector": "MemberExpression[object.name='Meteor'][property.name='absoluteUrl']",
@@ -370,7 +446,7 @@
 					},
 					{
 						"selector": "MemberExpression[object.name='Accounts'][property.name=/^_(generateStampedLoginToken|insertLoginToken|insertHashedLoginToken|hashStampedToken|hashLoginToken)$/]",
-						"message": "Use issueLoginToken from 'server/lib/auth/issueLoginToken', or the helpers in '@rocket.chat/account-utils', instead."
+						"message": "Use issueLoginToken from 'server/lib/auth/issueLoginToken', or the helpers in '@riqtit/account-utils', instead."
 					},
 					{
 						"selector": "MemberExpression[object.name='Accounts'][property.name='_clearAllLoginTokens']",
@@ -378,32 +454,40 @@
 					},
 					{
 						"selector": "MemberExpression[object.name='Accounts'][property.name=/^(_checkPassword|_checkPasswordAsync|_bcryptRounds)$/]",
-						"message": "Use compareUserPassword from 'server/lib/compareUserPassword', or verifyPassword and BCRYPT_ROUNDS from '@rocket.chat/account-utils', instead."
+						"message": "Use compareUserPassword from 'server/lib/compareUserPassword', or verifyPassword and BCRYPT_ROUNDS from '@riqtit/account-utils', instead."
 					},
 					{
 						"selector": "MemberExpression[object.name='Accounts'][property.name=/^setPassword(Async)?$/]",
-						"message": "Use Users.setPasswordHash(userId, await hashPassword(password)) with hashPassword from '@rocket.chat/account-utils' instead."
+						"message": "Use Users.setPasswordHash(userId, await hashPassword(password)) with hashPassword from '@riqtit/account-utils' instead."
 					}
 				]
 			}
 		},
 		{
-			"files": ["packages/ui-account/src/**/logic/**/*.{ts,tsx}"],
+			"files": [
+				"packages/ui-account/src/**/logic/**/*.{ts,tsx}"
+			],
 			"rules": {
 				"no-restricted-imports": [
 					"error",
 					{
 						"paths": [
 							{
-								"name": "@rocket.chat/ui-client",
+								"name": "@riqtit/ui-client",
 								"allowTypeImports": true,
-								"allowImportNames": ["usePreferenceFeaturePreviewList"],
+								"allowImportNames": [
+									"usePreferenceFeaturePreviewList"
+								],
 								"message": "logic/ may only use headless hooks from ui-client; add the hook to the allow list if it renders nothing."
 							}
 						],
 						"patterns": [
 							{
-								"group": ["@rocket.chat/fuselage", "react-dom", "**/views/**"],
+								"group": [
+									"@riqtit/fuselage",
+									"react-dom",
+									"**/views/**"
+								],
 								"message": "logic/ must not depend on rendering; move this to views/ or pass it in."
 							}
 						]
@@ -412,7 +496,9 @@
 			}
 		},
 		{
-			"files": ["apps/meteor/client/views/**/*.{ts,tsx}"],
+			"files": [
+				"apps/meteor/client/views/**/*.{ts,tsx}"
+			],
 			"rules": {
 				"no-restricted-imports": [
 					"error",
@@ -420,17 +506,19 @@
 						"paths": [
 							{
 								"name": "meteor/check",
-								"message": "Validate with an ajv schema (endpoint `body`/`query` from @rocket.chat/rest-typings) or a type guard instead."
+								"message": "Validate with an ajv schema (endpoint `body`/`query` from @riqtit/rest-typings) or a type guard instead."
 							}
 						],
 						"patterns": [
 							{
-								"group": ["meteor/*"],
-								"message": "Screens reach the app through @rocket.chat/ui-contexts, not Meteor. See docs/frontend/view-isolation.md."
+								"group": [
+									"meteor/*"
+								],
+								"message": "Screens reach the app through @riqtit/ui-contexts, not Meteor. See docs/frontend/view-isolation.md."
 							},
 							{
 								"regex": "^(?:(?:\\.\\./)+|/)(?:app|client/meteor)/|^(?:\\.\\./)+meteor/",
-								"message": "Screens reach the app through @rocket.chat/ui-contexts, not apps/meteor/app or client/meteor. See docs/frontend/view-isolation.md."
+								"message": "Screens reach the app through @riqtit/ui-contexts, not apps/meteor/app or client/meteor. See docs/frontend/view-isolation.md."
 							}
 						]
 					}
@@ -449,7 +537,7 @@
 						"paths": [
 							{
 								"name": "meteor/check",
-								"message": "Validate with an ajv schema (endpoint `body`/`query` from @rocket.chat/rest-typings) or a type guard instead."
+								"message": "Validate with an ajv schema (endpoint `body`/`query` from @riqtit/rest-typings) or a type guard instead."
 							}
 						]
 					}
@@ -481,25 +569,40 @@
 			}
 		},
 		{
-			"files": ["**/*.stories.{ts,tsx,js,jsx,mjs,cjs}"],
+			"files": [
+				"**/*.stories.{ts,tsx,js,jsx,mjs,cjs}"
+			],
 			"rules": {
 				"storybook/no-renderer-packages": "off"
 			}
 		},
 		{
-			"files": ["packages/mp3-encoder/src/lame/**/*.ts"],
+			"files": [
+				"packages/mp3-encoder/src/lame/**/*.ts"
+			],
 			"rules": {
 				"new-cap": "off"
 			}
 		},
 		{
-			"files": ["apps/meteor/tests/e2e/**/*"],
+			"files": [
+				"apps/meteor/tests/e2e/**/*"
+			],
 			"rules": {
 				"importx/order": [
 					"error",
 					{
 						"newlines-between": "always",
-						"groups": ["builtin", "external", "internal", ["parent", "sibling", "index"]],
+						"groups": [
+							"builtin",
+							"external",
+							"internal",
+							[
+								"parent",
+								"sibling",
+								"index"
+							]
+						],
 						"alphabetize": {
 							"order": "asc"
 						}
@@ -508,13 +611,17 @@
 			}
 		},
 		{
-			"files": ["ee/packages/federation-matrix/src/api/.well-known/server.ts"],
+			"files": [
+				"ee/packages/federation-matrix/src/api/.well-known/server.ts"
+			],
 			"rules": {
 				"importx/order": "warn"
 			}
 		},
 		{
-			"files": ["packages/livechat/**/*"],
+			"files": [
+				"packages/livechat/**/*"
+			],
 			"rules": {
 				"react/display-name": "off"
 			}

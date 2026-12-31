@@ -1,8 +1,8 @@
-import type { IAppServerOrchestrator } from '@rocket.chat/apps';
-import { VideoConferenceBridge } from '@rocket.chat/apps/dist/server/bridges/VideoConferenceBridge';
-import type { IVideoConfProvider } from '@rocket.chat/apps-engine/definition/videoConfProviders';
-import type { AppVideoConference, VideoConference } from '@rocket.chat/apps-engine/definition/videoConferences';
-import { VideoConf } from '@rocket.chat/core-services';
+import type { IAppServerOrchestrator } from '@riqtit/apps';
+import { VideoConferenceBridge } from '@riqtit/apps/dist/server/bridges/VideoConferenceBridge';
+import type { IVideoConfProvider } from '@riqtit/apps-engine/definition/videoConfProviders';
+import type { AppVideoConference, VideoConference } from '@riqtit/apps-engine/definition/videoConferences';
+import { VideoConf } from '@riqtit/core-services';
 
 import { videoConfProviders } from '../../../lib/videoConfProviders';
 import type { AppVideoConferencesConverter } from '../converters/videoConferences';

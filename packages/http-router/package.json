@@ -1,5 +1,5 @@
 {
-	"name": "@rocket.chat/http-router",
+	"name": "@riqtit/http-router",
 	"version": "7.9.26",
 	"private": true,
 	"main": "./dist/index.js",
@@ -18,16 +18,16 @@
 	},
 	"dependencies": {
 		"@hono/node-server": "2.1.5",
-		"@rocket.chat/core-typings": "workspace:^",
-		"@rocket.chat/logger": "workspace:^",
-		"@rocket.chat/rest-typings": "workspace:^",
+		"@riqtit/core-typings": "workspace:^",
+		"@riqtit/logger": "workspace:^",
+		"@riqtit/rest-typings": "workspace:^",
 		"ajv": "^8.20.0",
 		"hono": "4.13.13",
 		"qs": "^6.15.3"
 	},
 	"devDependencies": {
-		"@rocket.chat/jest-presets": "workspace:^",
-		"@rocket.chat/tsconfig": "workspace:*",
+		"@riqtit/jest-presets": "workspace:^",
+		"@riqtit/tsconfig": "workspace:*",
 		"@types/supertest": "~6.0.3",
 		"jest": "~30.5.2",
 		"supertest": "~7.1.4",

@@ -1,6 +1,6 @@
-import { useSession } from '@rocket.chat/ui-contexts';
-import type { LoginRoutes } from '@rocket.chat/ui-registration';
-import RegistrationRoute from '@rocket.chat/ui-registration';
+import { useSession } from '@riqtit/ui-contexts';
+import type { LoginRoutes } from '@riqtit/ui-registration';
+import RegistrationRoute from '@riqtit/ui-registration';
 import type { ReactNode } from 'react';
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';

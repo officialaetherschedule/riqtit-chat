@@ -1,5 +1,5 @@
-import { UserStatus } from '@rocket.chat/core-typings';
-import type { ICustomUserStatus } from '@rocket.chat/core-typings';
+import { UserStatus } from '@riqtit/core-typings';
+import type { ICustomUserStatus } from '@riqtit/core-typings';
 
 export type UserStatusDescriptor = {
 	id: string;

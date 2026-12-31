@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IMessage, IRoom } from '@rocket.chat/core-typings';
-import { Messages, Subscriptions } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IMessage, IRoom } from '@riqtit/core-typings';
+import { Messages, Subscriptions } from '@riqtit/models';
 
 import logger from './logger';
 import { notifyOnSubscriptionChangedByRoomIdAndUserId } from '../../notifyListener';

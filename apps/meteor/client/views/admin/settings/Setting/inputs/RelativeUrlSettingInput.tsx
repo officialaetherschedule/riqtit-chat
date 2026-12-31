@@ -1,5 +1,5 @@
-import { Field, FieldHint, FieldLabel, FieldRow, UrlInput } from '@rocket.chat/fuselage';
-import { useAbsoluteUrl } from '@rocket.chat/ui-contexts';
+import { Field, FieldHint, FieldLabel, FieldRow, UrlInput } from '@riqtit/fuselage';
+import { useAbsoluteUrl } from '@riqtit/ui-contexts';
 import type { ChangeEventHandler } from 'react';
 
 import ResetSettingButton from '../ResetSettingButton';

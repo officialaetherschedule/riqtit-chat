@@ -1,6 +1,6 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import type { GenericModalProps } from '@rocket.chat/ui-client';
-import { GenericModal } from '@rocket.chat/ui-client';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import type { GenericModalProps } from '@riqtit/ui-client';
+import { GenericModal } from '@riqtit/ui-client';
 import type { ReactNode } from 'react';
 import { useState } from 'react';
 

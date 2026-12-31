@@ -1,6 +1,6 @@
-import type { PreviewVideoProviderProps } from '@rocket.chat/ui-conference';
-import { PreviewVideoContext } from '@rocket.chat/ui-conference';
-import { useMediaDevices } from '@rocket.chat/ui-media';
+import type { PreviewVideoProviderProps } from '@riqtit/ui-conference';
+import { PreviewVideoContext } from '@riqtit/ui-conference';
+import { useMediaDevices } from '@riqtit/ui-media';
 
 import { usePreviewVideoTrack } from './usePreviewVideoTrack';
 

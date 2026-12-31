@@ -1,6 +1,6 @@
-import { useDebouncedState, useStableCallback, useLocalStorage } from '@rocket.chat/fuselage-hooks';
-import { useRoute } from '@rocket.chat/ui-contexts';
-import { EmojiPicker, EmojiPickerContext, EmojiRegistryContext } from '@rocket.chat/ui-emoji-picker';
+import { useDebouncedState, useStableCallback, useLocalStorage } from '@riqtit/fuselage-hooks';
+import { useRoute } from '@riqtit/ui-contexts';
+import { EmojiPicker, EmojiPickerContext, EmojiRegistryContext } from '@riqtit/ui-emoji-picker';
 import type { ReactNode, ContextType } from 'react';
 import { Suspense, useState, useCallback, useMemo, useRef, useSyncExternalStore } from 'react';
 

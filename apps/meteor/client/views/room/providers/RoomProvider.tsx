@@ -1,5 +1,5 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { LayoutContext, useLayout, useSearchParameter } from '@rocket.chat/ui-contexts';
+import type { IRoom } from '@riqtit/core-typings';
+import { LayoutContext, useLayout, useSearchParameter } from '@riqtit/ui-contexts';
 import type { ReactNode, ContextType } from 'react';
 import { useMemo, memo, useEffect } from 'react';
 
@@ -28,7 +28,7 @@ export type RoomProviderProps = {
 	rid: IRoom['_id'];
 	/**
 	 * Whether this room is rendered inside something else — a panel beside a call, rather than the workspace's
-	 * main content. It is the same answer the embedded *layout* gives (Rocket.Chat inside another application),
+	 * main content. It is the same answer the embedded *layout* gives (Riqtit inside another application),
 	 * and the room reads only this one: no header of its own, a composer sized for a narrow column, links that
 	 * stay where they are.
 	 *

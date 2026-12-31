@@ -1,5 +1,5 @@
-import { Calendar } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
+import { Calendar } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
 
 import { logger } from '../../logger';
 import { forEachWithConcurrency } from '../forEachWithConcurrency';

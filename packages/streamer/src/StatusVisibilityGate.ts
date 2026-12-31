@@ -1,7 +1,7 @@
-import type { IServiceClass } from '@rocket.chat/core-services';
-import { Settings, StatusVisibility } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
+import type { IServiceClass } from '@riqtit/core-services';
+import { Settings, StatusVisibility } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
 
 const logger = new Logger('StatusVisibilityGate');
 

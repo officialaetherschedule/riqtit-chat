@@ -1,6 +1,6 @@
-import type { IOmnichannelSystemMessage } from '@rocket.chat/core-typings';
-import { Messages } from '@rocket.chat/models';
-import type { PaginatedResult } from '@rocket.chat/rest-typings';
+import type { IOmnichannelSystemMessage } from '@riqtit/core-typings';
+import { Messages } from '@riqtit/models';
+import type { PaginatedResult } from '@riqtit/rest-typings';
 
 const normalizeTransferHistory = ({ transferData }: IOmnichannelSystemMessage): IOmnichannelSystemMessage['transferData'] => transferData;
 

@@ -1,7 +1,7 @@
-import type { IRoomWithRetentionPolicy } from '@rocket.chat/core-typings';
-import { cronJobs } from '@rocket.chat/cron';
-import { Logger } from '@rocket.chat/logger';
-import { Rooms } from '@rocket.chat/models';
+import type { IRoomWithRetentionPolicy } from '@riqtit/core-typings';
+import { cronJobs } from '@riqtit/cron';
+import { Logger } from '@riqtit/logger';
+import { Rooms } from '@riqtit/models';
 
 import { getCronAdvancedTimerFromPrecisionSetting } from '../../../../lib/getCronAdvancedTimerFromPrecisionSetting';
 import { settings } from '../../../settings';

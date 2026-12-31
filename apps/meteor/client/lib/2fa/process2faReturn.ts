@@ -1,5 +1,5 @@
-import { SHA256 } from '@rocket.chat/sha256';
-import { imperativeModal } from '@rocket.chat/ui-client';
+import { SHA256 } from '@riqtit/sha256';
+import { imperativeModal } from '@riqtit/ui-client';
 import { lazy } from 'react';
 
 import type { LoginCallback } from './overrideLoginMethod';

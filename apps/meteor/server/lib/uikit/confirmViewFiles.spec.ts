@@ -2,7 +2,7 @@ import { confirmViewFiles } from './confirmViewFiles';
 
 const mockConfirmTemporaryFile = jest.fn();
 
-jest.mock('@rocket.chat/models', () => ({
+jest.mock('@riqtit/models', () => ({
 	Uploads: { confirmTemporaryFile: (...args: unknown[]) => mockConfirmTemporaryFile(...args) },
 }));
 

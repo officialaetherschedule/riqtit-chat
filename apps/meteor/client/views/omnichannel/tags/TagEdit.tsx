@@ -1,5 +1,5 @@
-import type { ILivechatDepartment, ILivechatTag, Serialized } from '@rocket.chat/core-typings';
-import { Field, FieldLabel, FieldRow, FieldError, TextInput, Button, ButtonGroup, FieldGroup, Box } from '@rocket.chat/fuselage';
+import type { ILivechatDepartment, ILivechatTag, Serialized } from '@riqtit/core-typings';
+import { Field, FieldLabel, FieldRow, FieldError, TextInput, Button, ButtonGroup, FieldGroup, Box } from '@riqtit/fuselage';
 import {
 	ContextualbarScrollableContent,
 	ContextualbarFooter,
@@ -7,8 +7,8 @@ import {
 	ContextualbarHeader,
 	ContextualbarClose,
 	useFormSubmitWithDirtyCheck,
-} from '@rocket.chat/ui-client';
-import { useToastMessageDispatch, useEndpoint } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useToastMessageDispatch, useEndpoint } from '@riqtit/ui-contexts';
 import { useQueryClient } from '@tanstack/react-query';
 import { useId } from 'react';
 import { useForm, Controller } from 'react-hook-form';

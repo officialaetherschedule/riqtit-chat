@@ -2,13 +2,13 @@ import fs from 'node:fs';
 import type { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
 
-import { Import, ClientSafeError } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
+import { Import, ClientSafeError } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
 
 import { ProgressStep } from '../../../lib/importer/ImporterProgressStep';
 import { Importers } from '../../lib/import';
-import { RocketChatImportFileInstance } from '../../lib/import/startup/store';
+import { RiqtitImportFileInstance } from '../../lib/import/startup/store';
 import { SystemLogger } from '../../lib/logger/system';
 import { settings } from '../../settings';
 
@@ -59,7 +59,7 @@ export const executeDownloadPublicImportFile = async (userId: IUser['_id'], file
 	await instance.startFileUpload(newFileName);
 	await instance.updateProgress(ProgressStep.DOWNLOADING_FILE);
 
-	const writeStream = RocketChatImportFileInstance.createWriteStream(newFileName);
+	const writeStream = RiqtitImportFileInstance.createWriteStream(newFileName);
 	let errorProgressUpdate: Promise<unknown> | undefined;
 	const markImportAsFailed = (): Promise<unknown> => {
 		errorProgressUpdate ??= instance.updateProgress(ProgressStep.ERROR).catch((error) => {

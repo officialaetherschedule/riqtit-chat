@@ -1,4 +1,4 @@
-import { Palette } from '@rocket.chat/fuselage';
+import { Palette } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 import FeatureUsageCardBody from '../../layout/FeatureUsageCardBody';

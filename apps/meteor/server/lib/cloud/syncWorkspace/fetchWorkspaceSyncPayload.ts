@@ -1,5 +1,5 @@
-import { Cloud } from '@rocket.chat/core-typings';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
+import { Cloud } from '@riqtit/core-typings';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
 import * as z from 'zod';
 
 import { CloudWorkspaceConnectionError } from '../../../../lib/errors/CloudWorkspaceConnectionError';
@@ -25,7 +25,7 @@ export async function fetchWorkspaceSyncPayload({
 
 	if (!response.ok) {
 		const { error } = await response.json();
-		throw new CloudWorkspaceConnectionError(`Failed to connect to Rocket.Chat Cloud: ${error}`);
+		throw new CloudWorkspaceConnectionError(`Failed to connect to Riqtit Cloud: ${error}`);
 	}
 
 	const payload = await response.json();

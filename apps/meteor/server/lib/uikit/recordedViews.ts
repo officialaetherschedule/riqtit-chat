@@ -1,7 +1,7 @@
-import type { IUiKitView } from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
-import { UiKitViews } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
+import type { IUiKitView } from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
+import { UiKitViews } from '@riqtit/models';
+import { Random } from '@riqtit/random';
 
 const logger = new Logger('UiKit');
 

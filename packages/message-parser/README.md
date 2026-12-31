@@ -1,17 +1,17 @@
-# `@rocket.chat/message-parser`
+# `@riqtit/message-parser`
 
-> Parses Rocket.Chat message text into an abstract syntax tree.
+> Parses Riqtit message text into an abstract syntax tree.
 
-[![npm](https://img.shields.io/npm/v/@rocket.chat/message-parser?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/message-parser) [![downloads](https://img.shields.io/npm/dw/@rocket.chat/message-parser?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/message-parser)
+[![npm](https://img.shields.io/npm/v/@riqtit/message-parser?style=flat-square)](https://www.npmjs.com/package/@riqtit/message-parser) [![downloads](https://img.shields.io/npm/dw/@riqtit/message-parser?style=flat-square)](https://www.npmjs.com/package/@riqtit/message-parser)
 
-Rocket.Chat messages use a Markdown dialect with chat additions: user and channel mentions, emoji, timestamps, spoilers, colors and KaTeX. This package turns that text into a typed AST, so a client can render a message without parsing Markdown itself. Rocket.Chat stores the AST alongside each message and its clients render from it.
+Riqtit messages use a Markdown dialect with chat additions: user and channel mentions, emoji, timestamps, spoilers, colors and KaTeX. This package turns that text into a typed AST, so a client can render a message without parsing Markdown itself. Riqtit stores the AST alongside each message and its clients render from it.
 
 The parser is generated from a [Peggy](https://peggyjs.org/) grammar and has one runtime dependency, [`tldts`](https://github.com/remusao/tldts), used to recognize domain names in bare links.
 
 ## Installation
 
 ```sh
-npm install @rocket.chat/message-parser
+npm install @riqtit/message-parser
 ```
 
 The package ships a single ES module bundle with TypeScript declarations. It runs in browsers and in Node.js (`engines` requires Node.js 22.22.3+ on the 22 line, or 24.15.0+ on the 24 line).
@@ -21,7 +21,7 @@ The package ships a single ES module bundle with TypeScript declarations. It run
 ### Parsing a message
 
 ```ts
-import { parse } from '@rocket.chat/message-parser';
+import { parse } from '@riqtit/message-parser';
 
 const ast = parse('Hello *world*, @john! See #general :smile:');
 ```
@@ -51,7 +51,7 @@ Every node has a `type` and a `value`; some carry extra fields, such as `level` 
 ### Options
 
 ```ts
-import { parse } from '@rocket.chat/message-parser';
+import { parse } from '@riqtit/message-parser';
 
 const ast = parse(text, {
 	colors: true,
@@ -74,8 +74,8 @@ const ast = parse(text, {
 `isNodeOfType` narrows an unknown node to a specific type:
 
 ```ts
-import { isNodeOfType, parse } from '@rocket.chat/message-parser';
-import type { Inlines } from '@rocket.chat/message-parser';
+import { isNodeOfType, parse } from '@riqtit/message-parser';
+import type { Inlines } from '@riqtit/message-parser';
 
 const mentionedUsers = (inlines: Inlines[]): string[] =>
 	inlines.flatMap((node) => {
@@ -126,8 +126,8 @@ Inline:
 | Strikethrough                 | `~strike~`, `~~strike~~`                                       | `STRIKE`                   |
 | Inline code                   | `` `code` ``                                                   | `INLINE_CODE`              |
 | Spoiler                       | `\|\|hidden\|\|`                                               | `SPOILER`                  |
-| Link                          | `[label](https://rocket.chat)`, `<https://rocket.chat\|label>` | `LINK`                     |
-| Bare URL, email, phone number | `rocket.chat`, `a@b.com`, `+5511999999999`                     | `LINK` (`mailto:`, `tel:`) |
+| Link                          | `[label](https://github.com/officialaetherschedule/riqtit-chat)`, `<https://github.com/officialaetherschedule/riqtit-chat\|label>` | `LINK`                     |
+| Bare URL, email, phone number | `riqtit`, `a@b.com`, `+5511999999999`                     | `LINK` (`mailto:`, `tel:`) |
 | Image                         | `![alt](https://example.com/a.png)`                            | `IMAGE`                    |
 | User mention                  | `@john`, `@all`, `@user@server.com`                            | `MENTION_USER`             |
 | Channel mention               | `#general`                                                     | `MENTION_CHANNEL`          |
@@ -182,7 +182,7 @@ The node stores the time as a Unix timestamp string. `{format}` defaults to `t`:
 | `F`    | Full date and time (long) | Thursday, December 31, 2020 12:00:00 AM |
 | `R`    | Relative time             | 1 year ago                              |
 
-Formatting is up to the renderer; the examples show how Rocket.Chat displays them.
+Formatting is up to the renderer; the examples show how Riqtit displays them.
 
 ### Known limitations
 
@@ -218,18 +218,18 @@ The emoticon-to-emoji table used when `emoticons` is on, e.g. `':)'` → `'🙂'
 
 ## Development
 
-This package lives in the [Rocket.Chat monorepo](https://github.com/RocketChat/Rocket.Chat/tree/develop/packages/message-parser). From the repository root:
+This package lives in the [Riqtit monorepo](https://github.com/officialaetherschedule/riqtit-chat/tree/develop/packages/message-parser). From the repository root:
 
 ```sh
-yarn workspace @rocket.chat/message-parser build
-yarn workspace @rocket.chat/message-parser testunit
-yarn workspace @rocket.chat/message-parser lint
-yarn workspace @rocket.chat/message-parser typecheck
-yarn workspace @rocket.chat/message-parser bench
-yarn workspace @rocket.chat/message-parser bench:size
+yarn workspace @riqtit/message-parser build
+yarn workspace @riqtit/message-parser testunit
+yarn workspace @riqtit/message-parser lint
+yarn workspace @riqtit/message-parser typecheck
+yarn workspace @riqtit/message-parser bench
+yarn workspace @riqtit/message-parser bench:size
 ```
 
-The grammar is [`src/grammar.pegjs`](https://github.com/RocketChat/Rocket.Chat/blob/develop/packages/message-parser/src/grammar.pegjs). `build` bundles it with webpack and [`@rocket.chat/peggy-loader`](https://www.npmjs.com/package/@rocket.chat/peggy-loader) into `dist/messageParser.js`. `bench` runs parser benchmarks; `bench:size` prints the raw and gzipped size of the built bundle.
+The grammar is [`src/grammar.pegjs`](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/packages/message-parser/src/grammar.pegjs). `build` bundles it with webpack and [`@riqtit/peggy-loader`](https://www.npmjs.com/package/@riqtit/peggy-loader) into `dist/messageParser.js`. `bench` runs parser benchmarks; `bench:size` prints the raw and gzipped size of the built bundle.
 
 ### Changing the grammar
 
@@ -237,4 +237,4 @@ When you find a grammar bug, start by adding a test case under `tests/` that rep
 
 ## License
 
-MIT — see [LICENSE](https://github.com/RocketChat/Rocket.Chat/blob/develop/LICENSE).
+MIT — see [LICENSE](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/LICENSE).

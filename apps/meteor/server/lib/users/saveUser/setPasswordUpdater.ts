@@ -1,6 +1,6 @@
-import { hashPassword } from '@rocket.chat/account-utils';
-import type { IUser } from '@rocket.chat/core-typings';
-import type { Updater } from '@rocket.chat/model-typings';
+import { hashPassword } from '@riqtit/account-utils';
+import type { IUser } from '@riqtit/core-typings';
+import type { Updater } from '@riqtit/model-typings';
 
 export async function setPasswordUpdater(
 	updater: Updater<IUser>,

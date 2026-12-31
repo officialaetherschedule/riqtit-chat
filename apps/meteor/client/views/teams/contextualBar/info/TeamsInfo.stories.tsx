@@ -1,13 +1,13 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { Box } from '@rocket.chat/fuselage';
-import { Contextualbar } from '@rocket.chat/ui-client';
+import type { IRoom } from '@riqtit/core-typings';
+import { Box } from '@riqtit/fuselage';
+import { Contextualbar } from '@riqtit/ui-client';
 import type { Meta } from '@storybook/react';
 
 import TeamsInfo from './TeamsInfo';
 
 const room = {
 	_id: 'awdawd',
-	fname: 'rocketchat-frontend-team',
+	fname: 'riqtit-frontend-team',
 	description:
 		'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam mollis nisi vel arcu bibendum vehicula. Integer vitae suscipit libero',
 	announcement:

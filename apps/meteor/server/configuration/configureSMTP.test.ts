@@ -50,7 +50,7 @@ describe('configureSMTP', () => {
 		sendNoWrap.resetHistory();
 		applySettings(smtpSettings);
 
-		const mail = { to: 'someone@example.com', from: 'rocket.chat@example.com', subject: 'Reset your password', html: '<p>link</p>' };
+		const mail = { to: 'someone@example.com', from: 'riqtit@example.com', subject: 'Reset your password', html: '<p>link</p>' };
 		await Email.customTransport?.({ packageSettings: {}, text: 'Hello, To reset your password, simply click the link below.', ...mail });
 
 		sinon.assert.calledOnceWithExactly(sendNoWrap, mail);

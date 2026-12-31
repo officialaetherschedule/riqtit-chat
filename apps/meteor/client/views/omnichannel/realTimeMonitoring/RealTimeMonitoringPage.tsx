@@ -1,7 +1,7 @@
-import type { SelectOption } from '@rocket.chat/fuselage';
-import { Box, Field, FieldLabel, FieldRow, Select, Margins, Option } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { Page, PageHeader, PageScrollableContentWithShadow } from '@rocket.chat/ui-client';
+import type { SelectOption } from '@riqtit/fuselage';
+import { Box, Field, FieldLabel, FieldRow, Select, Margins, Option } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { Page, PageHeader, PageScrollableContentWithShadow } from '@riqtit/ui-client';
 import { useQueryClient } from '@tanstack/react-query';
 import type { Key } from 'react';
 import { useId, useState, useMemo, useEffect } from 'react';

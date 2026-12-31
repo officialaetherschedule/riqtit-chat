@@ -1,6 +1,6 @@
-import { Cloud } from '@rocket.chat/core-typings';
-import { Settings } from '@rocket.chat/models';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
+import { Cloud } from '@riqtit/core-typings';
+import { Settings } from '@riqtit/models';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
 import * as z from 'zod';
 
 import { getWorkspaceAccessToken } from './getWorkspaceAccessToken';
@@ -27,9 +27,9 @@ const fetchCloudWorkspaceLicensePayload = async ({ token }: { token: string }): 
 	if (!response.ok) {
 		try {
 			const { error } = await response.json();
-			throw new CloudWorkspaceConnectionError(`Failed to connect to Rocket.Chat Cloud: ${error}`);
+			throw new CloudWorkspaceConnectionError(`Failed to connect to Riqtit Cloud: ${error}`);
 		} catch (error) {
-			throw new CloudWorkspaceConnectionError(`Failed to connect to Rocket.Chat Cloud: ${response.statusText}`);
+			throw new CloudWorkspaceConnectionError(`Failed to connect to Riqtit Cloud: ${response.statusText}`);
 		}
 	}
 
@@ -70,7 +70,7 @@ export async function getWorkspaceLicense() {
 		return { updated: true, license: payload.license };
 	} catch (err) {
 		SystemLogger.error({
-			msg: 'Failed to update license from Rocket.Chat Cloud',
+			msg: 'Failed to update license from Riqtit Cloud',
 			url: '/license',
 			err,
 		});

@@ -1,6 +1,6 @@
-import type { ILivechatAgent, ISocketConnection } from '@rocket.chat/core-typings';
-import { cronJobs } from '@rocket.chat/cron';
-import { LivechatAgentActivity, Sessions, Users } from '@rocket.chat/models';
+import type { ILivechatAgent, ISocketConnection } from '@riqtit/core-typings';
+import { cronJobs } from '@riqtit/cron';
+import { LivechatAgentActivity, Sessions, Users } from '@riqtit/models';
 import { Meteor } from 'meteor/meteor';
 import moment from 'moment';
 

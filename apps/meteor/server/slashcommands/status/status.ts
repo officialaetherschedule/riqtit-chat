@@ -1,6 +1,6 @@
-import { api } from '@rocket.chat/core-services';
-import type { SlashCommandCallbackParams, IUser } from '@rocket.chat/core-typings';
-import { Users } from '@rocket.chat/models';
+import { api } from '@riqtit/core-services';
+import type { SlashCommandCallbackParams, IUser } from '@riqtit/core-typings';
+import { Users } from '@riqtit/models';
 
 import { i18n } from '../../lib/i18n';
 import { slashCommands } from '../../lib/utils/slashCommand';

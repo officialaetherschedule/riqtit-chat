@@ -1,12 +1,12 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { Users } from '@rocket.chat/models';
+import type { IUser } from '@riqtit/core-typings';
+import { Users } from '@riqtit/models';
 
 import { SystemLogger } from './logger/system';
 import { createDirectMessage } from '../meteor-methods/messages/createDirectMessage';
 import { executeSendMessage } from '../meteor-methods/messages/sendMessage';
 
 export async function sendDirectMessageToUsers(
-	fromId = 'rocket.cat',
+	fromId = 'riqtit.bot',
 	toIds: string[],
 	messageFn: (user: Pick<IUser, '_id' | 'username' | 'language'>) => string,
 ): Promise<string[]> {

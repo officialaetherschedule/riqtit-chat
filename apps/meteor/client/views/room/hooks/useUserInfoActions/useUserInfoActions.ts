@@ -1,8 +1,8 @@
-import type { IRoom, IUser } from '@rocket.chat/core-typings';
-import type { Icon } from '@rocket.chat/fuselage';
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { useEmbeddedLayout } from '@rocket.chat/ui-client';
-import { useLayoutHiddenActions } from '@rocket.chat/ui-contexts';
+import type { IRoom, IUser } from '@riqtit/core-typings';
+import type { Icon } from '@riqtit/fuselage';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { useEmbeddedLayout } from '@riqtit/ui-client';
+import { useLayoutHiddenActions } from '@riqtit/ui-contexts';
 import type { ComponentProps } from 'react';
 import { useMemo } from 'react';
 

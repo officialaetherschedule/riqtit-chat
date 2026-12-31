@@ -1,13 +1,13 @@
-## Rocket.Chat Slack Bridge
+## Riqtit Slack Bridge
 
-This package creates a bi-directional bridge between a single Slack installation and your Rocket.Chat installation.
+This package creates a bi-directional bridge between a single Slack installation and your Riqtit installation.
 
-* Configure Rocket.Chat with your Slack API token
-* Invite 'rocketbot' to your Slack channel
+* Configure Riqtit with your Slack API token
+* Invite 'riqtitbot' to your Slack channel
 
 ### Settings
 
-The following can be configured in your Rocket.Chat Administration SlackBridge panel.
+The following can be configured in your Riqtit Administration SlackBridge panel.
 
 #### Enabled
 
@@ -27,8 +27,8 @@ The following can be configured in your Rocket.Chat Administration SlackBridge p
 
 #### Group Chat Messages
 * Send and receive basic messages
-* Delete messages (Can't delete slack message from rocket)
-* Edit messages (Slack doesn't allow editing of BOT messages, so can't edit a Rocket msg in Slack)
+* Delete messages (Can't delete slack message from riqtit)
+* Edit messages (Slack doesn't allow editing of BOT messages, so can't edit a Riqtit msg in Slack)
 * React to messages (as BOT in Slack)
 
 #### Files

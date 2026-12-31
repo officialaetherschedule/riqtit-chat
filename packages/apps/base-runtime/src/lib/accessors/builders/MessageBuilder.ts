@@ -1,16 +1,16 @@
-import type { IMessageBuilder } from '@rocket.chat/apps-engine/definition/accessors/IMessageBuilder';
-import type { IMessage } from '@rocket.chat/apps-engine/definition/messages/IMessage';
-import type { IMessageAttachment } from '@rocket.chat/apps-engine/definition/messages/IMessageAttachment';
-import { RocketChatAssociationModel } from '@rocket.chat/apps-engine/definition/metadata/RocketChatAssociations';
-import type { IRoom } from '@rocket.chat/apps-engine/definition/rooms/IRoom';
-import type { IBlock } from '@rocket.chat/apps-engine/definition/uikit/blocks/Blocks';
-import type { IUser } from '@rocket.chat/apps-engine/definition/users/IUser';
-import type { LayoutBlock } from '@rocket.chat/ui-kit';
+import type { IMessageBuilder } from '@riqtit/apps-engine/definition/accessors/IMessageBuilder';
+import type { IMessage } from '@riqtit/apps-engine/definition/messages/IMessage';
+import type { IMessageAttachment } from '@riqtit/apps-engine/definition/messages/IMessageAttachment';
+import { RiqtitAssociationModel } from '@riqtit/apps-engine/definition/metadata/RiqtitAssociations';
+import type { IRoom } from '@riqtit/apps-engine/definition/rooms/IRoom';
+import type { IBlock } from '@riqtit/apps-engine/definition/uikit/blocks/Blocks';
+import type { IUser } from '@riqtit/apps-engine/definition/users/IUser';
+import type { LayoutBlock } from '@riqtit/ui-kit';
 
 import { BlockBuilder } from './BlockBuilder';
 
 export class MessageBuilder implements IMessageBuilder {
-	public kind: RocketChatAssociationModel.MESSAGE;
+	public kind: RiqtitAssociationModel.MESSAGE;
 
 	private msg: IMessage;
 
@@ -21,7 +21,7 @@ export class MessageBuilder implements IMessageBuilder {
 	private customFieldsChanged = false;
 
 	constructor(message?: IMessage) {
-		this.kind = RocketChatAssociationModel.MESSAGE;
+		this.kind = RiqtitAssociationModel.MESSAGE;
 		this.msg = message || ({} as IMessage);
 	}
 

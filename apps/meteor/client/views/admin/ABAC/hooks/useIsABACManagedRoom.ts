@@ -1,5 +1,5 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { isABACManagedRoom } from '@rocket.chat/core-typings';
+import type { IRoom } from '@riqtit/core-typings';
+import { isABACManagedRoom } from '@riqtit/core-typings';
 
 import { useIsABACAvailable } from './useIsABACAvailable';
 

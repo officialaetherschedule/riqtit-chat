@@ -1,6 +1,6 @@
-import { Team, ClientSafeError } from '@rocket.chat/core-services';
-import { Users } from '@rocket.chat/models';
-import { escapeRegExp } from '@rocket.chat/tools';
+import { Team, ClientSafeError } from '@riqtit/core-services';
+import { Users } from '@riqtit/models';
+import { escapeRegExp } from '@riqtit/tools';
 import _ from 'underscore';
 
 import { settings } from '../../settings';

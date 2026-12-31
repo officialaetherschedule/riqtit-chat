@@ -1,5 +1,5 @@
-import { AutoComplete } from '@rocket.chat/fuselage';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { AutoComplete } from '@riqtit/fuselage';
+import type * as UiKit from '@riqtit/ui-kit';
 import { memo, useCallback, useState } from 'react';
 
 import { useExternalSelectOptions } from './hooks/useExternalSelectOptions';

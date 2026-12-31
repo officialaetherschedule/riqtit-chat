@@ -9,8 +9,8 @@ import {
 	ModalHeader,
 	ModalHeaderText,
 	ModalTitle,
-} from '@rocket.chat/fuselage';
-import { links } from '@rocket.chat/ui-client';
+} from '@riqtit/fuselage';
+import { links } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import MarkdownText from '../../../../components/MarkdownText';

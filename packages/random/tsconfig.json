@@ -1,5 +1,5 @@
 {
-	"extends": "@rocket.chat/tsconfig/base.json",
+	"extends": "@riqtit/tsconfig/base.json",
 	"compilerOptions": {
 		"rootDir": "src",
 		"module": "nodenext",

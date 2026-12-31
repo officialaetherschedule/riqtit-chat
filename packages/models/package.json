@@ -1,5 +1,5 @@
 {
-	"name": "@rocket.chat/models",
+	"name": "@riqtit/models",
 	"version": "3.1.0",
 	"private": true,
 	"main": "./dist/index.js",
@@ -18,19 +18,19 @@
 		"unit": "jest"
 	},
 	"dependencies": {
-		"@rocket.chat/core-typings": "workspace:^",
-		"@rocket.chat/model-typings": "workspace:~",
-		"@rocket.chat/random": "workspace:^",
-		"@rocket.chat/rest-typings": "workspace:^",
-		"@rocket.chat/sha256": "workspace:^",
-		"@rocket.chat/tools": "workspace:~",
-		"@rocket.chat/tracing": "workspace:^",
+		"@riqtit/core-typings": "workspace:^",
+		"@riqtit/model-typings": "workspace:~",
+		"@riqtit/random": "workspace:^",
+		"@riqtit/rest-typings": "workspace:^",
+		"@riqtit/sha256": "workspace:^",
+		"@riqtit/tools": "workspace:~",
+		"@riqtit/tracing": "workspace:^",
 		"date-fns": "~4.1.0",
 		"node-rsa": "^1.1.1"
 	},
 	"devDependencies": {
-		"@rocket.chat/jest-presets": "workspace:~",
-		"@rocket.chat/tsconfig": "workspace:*",
+		"@riqtit/jest-presets": "workspace:~",
+		"@riqtit/tsconfig": "workspace:*",
 		"@types/node-rsa": "^1.1.4",
 		"jest": "~30.5.2",
 		"typescript": "~7.0.2"

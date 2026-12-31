@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IMessage, IRoom, MessageTypesValues } from '@rocket.chat/core-typings';
-import { Messages } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IMessage, IRoom, MessageTypesValues } from '@riqtit/core-typings';
+import { Messages } from '@riqtit/models';
 import type { FindOptions } from 'mongodb';
 
 import { settings } from '../../settings/cached';

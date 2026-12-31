@@ -1,9 +1,9 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { ICreateRoomParams } from '@rocket.chat/core-services';
-import type { ICreatedRoom, IUser } from '@rocket.chat/core-typings';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { ICreateRoomParams } from '@riqtit/core-services';
+import type { ICreatedRoom, IUser } from '@riqtit/core-typings';
 import { validateFederatedUsername } from '../../ee-stubs/federation-matrix';
-import { Rooms, Users } from '@rocket.chat/models';
-import { normalizeBareJid } from '@rocket.chat/tools';
+import { Rooms, Users } from '@riqtit/models';
+import { normalizeBareJid } from '@riqtit/tools';
 
 import { hasPermissionAsync } from '../../lib/authorization/hasPermission';
 import { callbacks } from '../../lib/callbacks';

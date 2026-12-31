@@ -1,5 +1,5 @@
-import type { ClientSafeError } from '@rocket.chat/core-services';
-import type { IMethodConnection, IUser } from '@rocket.chat/core-typings';
+import type { ClientSafeError } from '@riqtit/core-services';
+import type { IMethodConnection, IUser } from '@riqtit/core-typings';
 import Ajv from 'ajv';
 
 export interface IMethodArgument {

@@ -1,5 +1,5 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { Box, Field, FieldLabel, FieldRow, FieldError, Icon } from '@rocket.chat/fuselage';
+import type { IRoom } from '@riqtit/core-typings';
+import { Box, Field, FieldLabel, FieldRow, FieldError, Icon } from '@riqtit/fuselage';
 import type { Dispatch, SetStateAction } from 'react';
 import type { UseFormReturn } from 'react-hook-form';
 import { useController } from 'react-hook-form';

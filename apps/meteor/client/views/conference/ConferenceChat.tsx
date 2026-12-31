@@ -1,6 +1,6 @@
-import type { IRoom } from '@rocket.chat/core-typings';
-import { isInVideoConference } from '@rocket.chat/core-typings';
-import { Box, Icon, IconButton } from '@rocket.chat/fuselage';
+import type { IRoom } from '@riqtit/core-typings';
+import { isInVideoConference } from '@riqtit/core-typings';
+import { Box, Icon, IconButton } from '@riqtit/fuselage';
 import {
 	CallPanelHeader,
 	ChatAccessModal,
@@ -9,8 +9,8 @@ import {
 	hasConferenceChatAccess,
 	useConference,
 	useConferenceChatPanel,
-} from '@rocket.chat/ui-conference';
-import { useSetModal, useUserId } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-conference';
+import { useSetModal, useUserId } from '@riqtit/ui-contexts';
 import { Trans, useTranslation } from 'react-i18next';
 
 import ConferenceRoomPanel from './ConferenceRoomPanel';

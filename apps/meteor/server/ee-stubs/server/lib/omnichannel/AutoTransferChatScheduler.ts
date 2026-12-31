@@ -1,4 +1,4 @@
-// Riqtit CE: no-op stub replacing Rocket.Chat EE module "ee/server/lib/omnichannel/AutoTransferChatScheduler"
+// Riqtit CE: no-op stub replacing Riqtit EE module "ee/server/lib/omnichannel/AutoTransferChatScheduler"
 export class AutoTransferChatScheduler {
 	public static async init(): Promise<void> {}
 }

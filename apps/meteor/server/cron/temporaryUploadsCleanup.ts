@@ -1,5 +1,5 @@
-import { cronJobs } from '@rocket.chat/cron';
-import { Uploads } from '@rocket.chat/models';
+import { cronJobs } from '@riqtit/cron';
+import { Uploads } from '@riqtit/models';
 
 import { FileUpload } from '../lib/media/file-upload';
 

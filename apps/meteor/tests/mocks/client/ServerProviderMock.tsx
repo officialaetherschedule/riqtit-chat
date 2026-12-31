@@ -1,7 +1,7 @@
-import type { Serialized } from '@rocket.chat/core-typings';
-import type { Method, PathPattern, OperationParams, UrlParams, OperationResult } from '@rocket.chat/rest-typings';
-import type { EndpointFunction, ServerContextValue } from '@rocket.chat/ui-contexts';
-import { ServerContext } from '@rocket.chat/ui-contexts';
+import type { Serialized } from '@riqtit/core-typings';
+import type { Method, PathPattern, OperationParams, UrlParams, OperationResult } from '@riqtit/rest-typings';
+import type { EndpointFunction, ServerContextValue } from '@riqtit/ui-contexts';
+import { ServerContext } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 import type { ContextType, ReactNode } from 'react';
 

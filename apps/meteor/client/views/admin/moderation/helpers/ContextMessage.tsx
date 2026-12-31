@@ -1,5 +1,5 @@
-import type { IMessage, MessageReport, MessageAttachment } from '@rocket.chat/core-typings';
-import { isE2EEMessage, isQuoteAttachment } from '@rocket.chat/core-typings';
+import type { IMessage, MessageReport, MessageAttachment } from '@riqtit/core-typings';
+import { isE2EEMessage, isQuoteAttachment } from '@riqtit/core-typings';
 import {
 	Message,
 	MessageDivider,
@@ -14,10 +14,10 @@ import {
 	MessageToolbarItem,
 	MessageToolbarWrapper,
 	MessageUsername,
-} from '@rocket.chat/fuselage';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
-import { useFormatTime, useUserDisplayName, useFormatDateAndTime } from '@rocket.chat/ui-client';
-import { useSetting } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { UserAvatar } from '@riqtit/ui-avatar';
+import { useFormatTime, useUserDisplayName, useFormatDateAndTime } from '@riqtit/ui-client';
+import { useSetting } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import ReportReasonCollapsible from './ReportReasonCollapsible';

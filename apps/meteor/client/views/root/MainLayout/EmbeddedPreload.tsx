@@ -1,5 +1,5 @@
-import { getObjectKeys } from '@rocket.chat/tools';
-import { useEndpoint, useMethod, useRouter, useUserId } from '@rocket.chat/ui-contexts';
+import { getObjectKeys } from '@riqtit/tools';
+import { useEndpoint, useMethod, useRouter, useUserId } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import type { ReactNode } from 'react';
 import { useEffect, useMemo } from 'react';

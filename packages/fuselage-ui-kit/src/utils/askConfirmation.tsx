@@ -8,7 +8,7 @@ import {
 	ModalFooterControllers,
 	ModalHeader,
 	ModalTitle,
-} from '@rocket.chat/fuselage';
+} from '@riqtit/fuselage';
 import { createRoot } from 'react-dom/client';
 
 export type ConfirmationStrings = {

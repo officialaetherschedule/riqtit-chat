@@ -1,7 +1,7 @@
 import crypto from 'crypto';
 
-import type { ISamlUsedAssertions, RocketChatRecordDeleted } from '@rocket.chat/core-typings';
-import type { ISamlUsedAssertionsModel } from '@rocket.chat/model-typings';
+import type { ISamlUsedAssertions, RiqtitRecordDeleted } from '@riqtit/core-typings';
+import type { ISamlUsedAssertionsModel } from '@riqtit/model-typings';
 import type { MongoServerError, Collection, Db, IndexDescription } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';
@@ -9,7 +9,7 @@ import { BaseRaw } from './BaseRaw';
 const DUPLICATE_KEY_ERROR_CODE = 11000;
 
 export class SamlUsedAssertionsRaw extends BaseRaw<ISamlUsedAssertions> implements ISamlUsedAssertionsModel {
-	constructor(db: Db, trash?: Collection<RocketChatRecordDeleted<ISamlUsedAssertions>>) {
+	constructor(db: Db, trash?: Collection<RiqtitRecordDeleted<ISamlUsedAssertions>>) {
 		super(db, 'saml_used_assertions', trash);
 	}
 

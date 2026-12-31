@@ -1,5 +1,5 @@
-import type { IMessage } from '@rocket.chat/core-typings';
-import { GenericModal, imperativeModal } from '@rocket.chat/ui-client';
+import type { IMessage } from '@riqtit/core-typings';
+import { GenericModal, imperativeModal } from '@riqtit/ui-client';
 
 import { t } from '../../../../lib/i18n';
 import { settings } from '../../settings';

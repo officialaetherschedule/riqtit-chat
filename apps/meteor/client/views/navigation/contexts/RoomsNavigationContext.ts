@@ -1,8 +1,8 @@
-import { type ISubscription, type ILivechatInquiryRecord, type IRoom, isTeamRoom, isDirectMessageRoom } from '@rocket.chat/core-typings';
-import { useStableCallback, useLocalStorage } from '@rocket.chat/fuselage-hooks';
-import type { Keys as IconName } from '@rocket.chat/icons';
-import { isTruthy } from '@rocket.chat/tools';
-import type { SubscriptionWithRoom, TranslationKey } from '@rocket.chat/ui-contexts';
+import { type ISubscription, type ILivechatInquiryRecord, type IRoom, isTeamRoom, isDirectMessageRoom } from '@riqtit/core-typings';
+import { useStableCallback, useLocalStorage } from '@riqtit/fuselage-hooks';
+import type { Keys as IconName } from '@riqtit/icons';
+import { isTruthy } from '@riqtit/tools';
+import type { SubscriptionWithRoom, TranslationKey } from '@riqtit/ui-contexts';
 import { createContext, useCallback, useContext, useEffect, useMemo } from 'react';
 
 import { useCollapsedGroups } from '../hooks/useCollapsedGroups';

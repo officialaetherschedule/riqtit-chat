@@ -1,7 +1,7 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import type { FeaturePreviewProps } from '@rocket.chat/ui-client';
-import { usePreferenceFeaturePreviewList } from '@rocket.chat/ui-client';
-import { useEndpoint, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import type { FeaturePreviewProps } from '@riqtit/ui-client';
+import { usePreferenceFeaturePreviewList } from '@riqtit/ui-client';
+import { useEndpoint, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 

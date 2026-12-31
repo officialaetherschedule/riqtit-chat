@@ -1,5 +1,5 @@
 {
-	"name": "@rocket.chat/core-services",
+	"name": "@riqtit/core-services",
 	"version": "1.1.0",
 	"private": true,
 	"main": "./dist/index.js",
@@ -17,21 +17,21 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
-		"@rocket.chat/core-typings": "workspace:^",
-		"@rocket.chat/federation-sdk": "0.10.0",
-		"@rocket.chat/http-router": "workspace:^",
-		"@rocket.chat/icons": "workspace:~",
-		"@rocket.chat/media-signaling": "workspace:^",
-		"@rocket.chat/message-parser": "workspace:^",
-		"@rocket.chat/models": "workspace:^",
-		"@rocket.chat/rest-typings": "workspace:^",
-		"@rocket.chat/tracing": "workspace:^",
-		"@rocket.chat/ui-kit": "workspace:~"
+		"@riqtit/core-typings": "workspace:^",
+		"@riqtit/federation-sdk": "workspace:~",
+		"@riqtit/http-router": "workspace:^",
+		"@riqtit/icons": "workspace:~",
+		"@riqtit/media-signaling": "workspace:^",
+		"@riqtit/message-parser": "workspace:^",
+		"@riqtit/models": "workspace:^",
+		"@riqtit/rest-typings": "workspace:^",
+		"@riqtit/tracing": "workspace:^",
+		"@riqtit/ui-kit": "workspace:~"
 	},
 	"devDependencies": {
-		"@rocket.chat/apps": "workspace:^",
-		"@rocket.chat/jest-presets": "workspace:~",
-		"@rocket.chat/tsconfig": "workspace:*",
+		"@riqtit/apps": "workspace:^",
+		"@riqtit/jest-presets": "workspace:~",
+		"@riqtit/tsconfig": "workspace:*",
 		"jest": "~30.5.2",
 		"mongodb": "6.16.0",
 		"typescript": "~7.0.2"

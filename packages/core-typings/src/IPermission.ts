@@ -1,6 +1,6 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 
-export interface IPermission extends IRocketChatRecord {
+export interface IPermission extends IRiqtitRecord {
 	roles: string[];
 	// TODO: migrate settings with group and section with null to undefined
 	group?: string | null;

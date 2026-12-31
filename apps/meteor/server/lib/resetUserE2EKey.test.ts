@@ -1,7 +1,7 @@
 import { before, beforeEach, describe, it } from 'node:test';
 
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { mockModel } from '@rocket.chat/models/testing';
+import { ClientSafeError } from '@riqtit/core-services';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
@@ -20,7 +20,7 @@ const settingsGet = sandbox.stub();
 const getFixedT = sandbox.stub();
 
 const { resetUserE2EEncriptionKey } = proxyquire.noCallThru().load('./resetUserE2EKey', {
-	'@rocket.chat/core-services': { api: { broadcast }, ClientSafeError },
+	'@riqtit/core-services': { api: { broadcast }, ClientSafeError },
 	'./i18n': { i18n: { getFixedT } },
 	'./isUserIdFederated': { isUserIdFederated },
 	'./notifications/email/api': { send: sendEmail },

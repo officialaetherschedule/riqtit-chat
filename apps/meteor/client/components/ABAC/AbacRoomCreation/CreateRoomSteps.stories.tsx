@@ -1,5 +1,5 @@
-import { Field, FieldGroup, FieldLabel, FieldRow, Modal, ModalHeader, ModalTitle, TextInput } from '@rocket.chat/fuselage';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { Field, FieldGroup, FieldLabel, FieldRow, Modal, ModalHeader, ModalTitle, TextInput } from '@riqtit/fuselage';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import type { Meta, StoryObj } from '@storybook/react';
 import { action } from 'storybook/actions';
 import { userEvent, within } from 'storybook/test';

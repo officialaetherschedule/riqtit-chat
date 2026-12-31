@@ -1,5 +1,5 @@
-import type { SelectOption } from '@rocket.chat/fuselage';
-import { InputBoxSkeleton, Select } from '@rocket.chat/fuselage';
+import type { SelectOption } from '@riqtit/fuselage';
+import { InputBoxSkeleton, Select } from '@riqtit/fuselage';
 import type { ComponentProps } from 'react';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';

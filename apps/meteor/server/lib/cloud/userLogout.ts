@@ -1,6 +1,6 @@
 import { License } from '../../ee-stubs/license';
-import { Users } from '@rocket.chat/models';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
+import { Users } from '@riqtit/models';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
 
 import { retrieveRegistrationStatus } from './retrieveRegistrationStatus';
 import { userLoggedOut } from './userLoggedOut';
@@ -52,7 +52,7 @@ export async function userLogout(userId: string): Promise<string | boolean> {
 			});
 		} catch (err) {
 			SystemLogger.error({
-				msg: 'Failed to get Revoke refresh token to logout of Rocket.Chat Cloud',
+				msg: 'Failed to get Revoke refresh token to logout of Riqtit Cloud',
 				url: '/api/oauth/revoke',
 				err,
 			});

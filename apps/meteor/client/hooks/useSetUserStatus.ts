@@ -1,5 +1,5 @@
-import { clientCallbacks } from '@rocket.chat/ui-client';
-import { useEndpoint, useSetting } from '@rocket.chat/ui-contexts';
+import { clientCallbacks } from '@riqtit/ui-client';
+import { useEndpoint, useSetting } from '@riqtit/ui-contexts';
 import { useMutation } from '@tanstack/react-query';
 
 import { useFireGlobalEvent } from './useFireGlobalEvent';

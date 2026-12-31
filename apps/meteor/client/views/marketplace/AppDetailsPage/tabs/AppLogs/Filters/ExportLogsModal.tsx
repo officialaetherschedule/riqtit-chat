@@ -14,8 +14,8 @@ import {
 	NumberInput,
 	RadioButton,
 	Stack,
-} from '@rocket.chat/fuselage';
-import { useRouteParameter } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { useRouteParameter } from '@riqtit/ui-contexts';
 import { Controller, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 

@@ -1,5 +1,5 @@
-import { Box, Divider } from '@rocket.chat/fuselage';
-import { usePermission } from '@rocket.chat/ui-contexts';
+import { Box, Divider } from '@riqtit/fuselage';
+import { usePermission } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import RoomListFiltersItem from './RoomListFiltersItem';

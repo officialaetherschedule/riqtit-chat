@@ -1,7 +1,7 @@
 import { beforeEach, describe, it } from 'node:test';
 
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { mockModel } from '@rocket.chat/models/testing';
+import { ClientSafeError } from '@riqtit/core-services';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
@@ -23,9 +23,9 @@ const validateUserEditing = sinon.stub();
 const saveUserIdentity = sinon.stub();
 
 const { executeSaveUserProfile } = proxyquire.noCallThru().load('./saveUserProfile', {
-	'@rocket.chat/account-utils': { hashPassword },
-	'@rocket.chat/apps': { Apps: { self: { triggerEvent } }, AppEvents: { IPostUserUpdated: 'IPostUserUpdated' } },
-	'@rocket.chat/core-services': { ClientSafeError },
+	'@riqtit/account-utils': { hashPassword },
+	'@riqtit/apps': { Apps: { self: { triggerEvent } }, AppEvents: { IPostUserUpdated: 'IPostUserUpdated' } },
+	'@riqtit/core-services': { ClientSafeError },
 	'./setEmail': { setEmailFunction },
 	'./setUserStatus': { setUserStatusMethod },
 	'../../api/lib/getUserInfo': { getUserInfo },

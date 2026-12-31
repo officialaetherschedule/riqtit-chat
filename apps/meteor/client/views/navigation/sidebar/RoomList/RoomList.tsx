@@ -1,7 +1,7 @@
-import { Box } from '@rocket.chat/fuselage';
-import { useResizeObserver } from '@rocket.chat/fuselage-hooks';
-import { VirtualizedScrollbars, useMergedRefsV2 } from '@rocket.chat/ui-client';
-import { useUserId } from '@rocket.chat/ui-contexts';
+import { Box } from '@riqtit/fuselage';
+import { useResizeObserver } from '@riqtit/fuselage-hooks';
+import { VirtualizedScrollbars, useMergedRefsV2 } from '@riqtit/ui-client';
+import { useUserId } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import { GroupedVirtuoso } from 'react-virtuoso';

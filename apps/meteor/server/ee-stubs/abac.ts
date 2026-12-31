@@ -1,5 +1,5 @@
-// Riqtit CE: no-op stub replacing Rocket.Chat EE module "@rocket.chat/abac"
-import { ClientSafeError } from '@rocket.chat/core-services';
+// Riqtit CE: no-op stub replacing Riqtit EE module "@riqtit/abac"
+import { ClientSafeError } from '@riqtit/core-services';
 
 export enum AbacErrorCode {
 	NotEnabled = 'abac-not-enabled',

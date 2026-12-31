@@ -1,5 +1,5 @@
-import { Field, FieldLabel, FieldRow, Stack } from '@rocket.chat/fuselage';
-import { GenericModal } from '@rocket.chat/ui-client';
+import { Field, FieldLabel, FieldRow, Stack } from '@riqtit/fuselage';
+import { GenericModal } from '@riqtit/ui-client';
 import { useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 

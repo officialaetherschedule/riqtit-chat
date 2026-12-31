@@ -1,4 +1,4 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 import type { IUser } from './IUser';
 import type {
 	IServerEventAbacActionPerformed,
@@ -17,7 +17,7 @@ export enum ServerEventType {
 	LOGIN = 'login',
 }
 
-export interface IServerEvent extends IRocketChatRecord {
+export interface IServerEvent extends IRiqtitRecord {
 	t: ServerEventType | keyof IServerEvents;
 	ts: Date;
 

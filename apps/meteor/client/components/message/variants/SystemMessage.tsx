@@ -1,4 +1,4 @@
-import type { IMessage } from '@rocket.chat/core-typings';
+import type { IMessage } from '@riqtit/core-typings';
 import {
 	MessageSystem,
 	MessageSystemContainer,
@@ -9,11 +9,11 @@ import {
 	CheckBox,
 	MessageNameContainer,
 	MessageUsername,
-} from '@rocket.chat/fuselage';
-import { useButtonPattern } from '@rocket.chat/fuselage-hooks';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
-import { useUserDisplayName } from '@rocket.chat/ui-client';
-import { useUserPresence, useUserCard } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import { useButtonPattern } from '@riqtit/fuselage-hooks';
+import { UserAvatar } from '@riqtit/ui-avatar';
+import { useUserDisplayName } from '@riqtit/ui-client';
+import { useUserPresence, useUserCard } from '@riqtit/ui-contexts';
 import type { ComponentProps, KeyboardEvent, MouseEvent } from 'react';
 import { memo } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';

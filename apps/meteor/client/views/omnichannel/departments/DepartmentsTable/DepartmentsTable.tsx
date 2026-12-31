@@ -1,6 +1,6 @@
-import type { ILivechatDepartment } from '@rocket.chat/core-typings';
-import { Pagination, type TableColumnWidth } from '@rocket.chat/fuselage';
-import { useDebouncedValue, useStableCallback } from '@rocket.chat/fuselage-hooks';
+import type { ILivechatDepartment } from '@riqtit/core-typings';
+import { Pagination, type TableColumnWidth } from '@riqtit/fuselage';
+import { useDebouncedValue, useStableCallback } from '@riqtit/fuselage-hooks';
 import {
 	GenericTable,
 	GenericTableBody,
@@ -14,8 +14,8 @@ import {
 	useSort,
 	GenericNoResults,
 	links,
-} from '@rocket.chat/ui-client';
-import { useEndpoint, useRouter } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useEndpoint, useRouter } from '@riqtit/ui-contexts';
 import { hashKey, keepPreviousData } from '@tanstack/react-query';
 import { useState, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';

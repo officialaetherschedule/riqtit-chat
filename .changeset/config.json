@@ -1,8 +1,8 @@
 {
 	"$schema": "https://unpkg.com/@changesets/config@2.3.0/schema.json",
-	"changelog": ["@rocket.chat/release-changelog", { "repo": "RocketChat/Rocket.Chat" }],
+	"changelog": ["@riqtit/release-changelog", { "repo": "officialaetherschedule/riqtit-chat" }],
 	"commit": false,
-	"fixed": [["@rocket.chat/meteor", "@rocket.chat/core-typings", "@rocket.chat/rest-typings"]],
+	"fixed": [["@riqtit/meteor", "@riqtit/core-typings", "@riqtit/rest-typings"]],
 	"linked": [],
 	"access": "public",
 	"baseBranch": "develop",

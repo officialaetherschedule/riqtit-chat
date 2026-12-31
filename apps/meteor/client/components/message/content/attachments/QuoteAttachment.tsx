@@ -1,8 +1,8 @@
-import type { MessageQuoteAttachment } from '@rocket.chat/core-typings';
-import { css } from '@rocket.chat/css-in-js';
-import { Palette } from '@rocket.chat/fuselage';
-import { useTimeAgo } from '@rocket.chat/ui-client';
-import { useUserPreference } from '@rocket.chat/ui-contexts';
+import type { MessageQuoteAttachment } from '@riqtit/core-typings';
+import { css } from '@riqtit/css-in-js';
+import { Palette } from '@riqtit/fuselage';
+import { useTimeAgo } from '@riqtit/ui-client';
+import { useUserPreference } from '@riqtit/ui-contexts';
 
 import MessageContentBody from '../../MessageContentBody';
 import Attachments from '../Attachments';

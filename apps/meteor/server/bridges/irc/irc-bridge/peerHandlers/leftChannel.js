@@ -1,4 +1,4 @@
-import { Users, Rooms } from '@rocket.chat/models';
+import { Users, Rooms } from '@riqtit/models';
 
 import { removeUserFromRoom } from '../../../../lib/rooms/removeUserFromRoom';
 

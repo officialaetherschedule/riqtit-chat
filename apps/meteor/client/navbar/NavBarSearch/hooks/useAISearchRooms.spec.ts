@@ -1,5 +1,5 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import type { SubscriptionWithRoom } from '@rocket.chat/ui-contexts';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import type { SubscriptionWithRoom } from '@riqtit/ui-contexts';
 import { renderHook, waitFor } from '@testing-library/react';
 
 import { useAISearchRooms } from './useAISearchRooms';
@@ -17,7 +17,7 @@ describe('useAISearchRooms', () => {
 	});
 
 	it('should deduplicate a user if they already exist in local subscriptions as a self-DM', async () => {
-		const myUserName = 'rocketchat.internal.admin.test';
+		const myUserName = 'riqtit.internal.admin.test';
 		const myUserId = 'user_id_456';
 
 		const wrapper = mockAppRoot()
@@ -30,7 +30,7 @@ describe('useAISearchRooms', () => {
 				} as unknown as SubscriptionWithRoom,
 			])
 			.withEndpoint('GET', '/v1/spotlight', () => ({
-				users: [{ _id: myUserId, username: myUserName, name: 'Rocket Chat Test' }],
+				users: [{ _id: myUserId, username: myUserName, name: 'Riqtit Test' }],
 				rooms: [],
 			}))
 			.build();

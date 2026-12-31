@@ -1,5 +1,5 @@
-import type { ISetting, SettingValue } from '@rocket.chat/core-typings';
-import { Emitter } from '@rocket.chat/emitter';
+import type { ISetting, SettingValue } from '@riqtit/core-typings';
+import { Emitter } from '@riqtit/emitter';
 import _ from 'underscore';
 
 import { SystemLogger } from '../lib/logger/system';

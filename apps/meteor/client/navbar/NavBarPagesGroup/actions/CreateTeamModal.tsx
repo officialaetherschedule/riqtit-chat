@@ -1,7 +1,7 @@
-import type { IAbacAttributeDefinition } from '@rocket.chat/core-typings';
-import { Box, Icon, Modal, Callout, ModalHeader, ModalTitle, ModalClose } from '@rocket.chat/fuselage';
-import { TextInput, ToggleSwitch, Field, FieldGroup, FieldLabel, FieldRow, FieldError, FieldHint } from '@rocket.chat/fuselage-forms';
-import type { TeamsCreateProps } from '@rocket.chat/rest-typings';
+import type { IAbacAttributeDefinition } from '@riqtit/core-typings';
+import { Box, Icon, Modal, Callout, ModalHeader, ModalTitle, ModalClose } from '@riqtit/fuselage';
+import { TextInput, ToggleSwitch, Field, FieldGroup, FieldLabel, FieldRow, FieldError, FieldHint } from '@riqtit/fuselage-forms';
+import type { TeamsCreateProps } from '@riqtit/rest-typings';
 import {
 	useEndpoint,
 	usePermission,
@@ -9,7 +9,7 @@ import {
 	useSetting,
 	useToastMessageDispatch,
 	useTranslation,
-} from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-contexts';
 import type { ComponentProps } from 'react';
 import { useId, memo, useEffect, useMemo } from 'react';
 import { Controller, FormProvider, useForm } from 'react-hook-form';

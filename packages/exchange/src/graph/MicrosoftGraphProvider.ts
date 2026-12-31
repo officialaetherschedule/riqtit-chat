@@ -1,4 +1,4 @@
-import type { ExtendedFetchOptions, Response } from '@rocket.chat/server-fetch';
+import type { ExtendedFetchOptions, Response } from '@riqtit/server-fetch';
 
 import { DEFAULT_GRAPH_HOST, GraphTokenClient } from './GraphTokenClient';
 import type { GraphTokenClientConfig } from './GraphTokenClient';

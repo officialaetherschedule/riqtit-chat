@@ -1,7 +1,7 @@
-import type { Serialized } from '@rocket.chat/core-typings';
-import type { OperationResult } from '@rocket.chat/rest-typings';
-import { useHasLicenseModule } from '@rocket.chat/ui-client';
-import { useEndpoint, usePermission, useSetting } from '@rocket.chat/ui-contexts';
+import type { Serialized } from '@riqtit/core-typings';
+import type { OperationResult } from '@riqtit/rest-typings';
+import { useHasLicenseModule } from '@riqtit/ui-client';
+import { useEndpoint, usePermission, useSetting } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 
 import { ABACQueryKeys } from '../../../lib/queryKeys';

@@ -1502,7 +1502,7 @@ export const wordlist = [
 	'roast',
 	'robot',
 	'robust',
-	'rocket',
+	'riqtit',
 	'romance',
 	'roof',
 	'rookie',

@@ -1,5 +1,5 @@
-import type { SlashCommandCallbackParams } from '@rocket.chat/core-typings';
-import { clientCallbacks } from '@rocket.chat/ui-client';
+import type { SlashCommandCallbackParams } from '@riqtit/core-typings';
+import { clientCallbacks } from '@riqtit/ui-client';
 
 import { sdk } from '../../lib/SDKClient';
 import { hasPermission } from '../../lib/authorization';

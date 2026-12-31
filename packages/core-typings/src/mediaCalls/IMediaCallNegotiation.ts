@@ -1,4 +1,4 @@
-import type { IRocketChatRecord } from '../IRocketChatRecord';
+import type { IRiqtitRecord } from '../IRiqtitRecord';
 import type { RTCSessionDescriptionInit } from './RTCSessionDescription';
 
 export type MediaCallNegotiationStream = {
@@ -6,7 +6,7 @@ export type MediaCallNegotiationStream = {
 	id: string;
 };
 
-export interface IMediaCallNegotiation extends IRocketChatRecord {
+export interface IMediaCallNegotiation extends IRiqtitRecord {
 	callId: string;
 
 	offerer: 'caller' | 'callee';

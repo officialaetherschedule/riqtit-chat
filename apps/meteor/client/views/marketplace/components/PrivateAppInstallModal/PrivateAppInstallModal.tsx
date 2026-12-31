@@ -11,7 +11,7 @@ import {
 	ModalTitle,
 	Stack,
 	Text,
-} from '@rocket.chat/fuselage';
+} from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 import { useExternalLink } from '../../../../hooks/useExternalLink';

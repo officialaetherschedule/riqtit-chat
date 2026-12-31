@@ -6,7 +6,7 @@ import type {
 	MessageTypesValues,
 	MessageAttachment,
 	IMessageWithPendingFileImport,
-} from '@rocket.chat/core-typings';
+} from '@riqtit/core-typings';
 import type {
 	AggregationCursor,
 	CountDocumentsOptions,
@@ -151,9 +151,9 @@ export interface IMessagesModel extends IBaseModel<IMessage> {
 	unsetReactions(messageId: string): Promise<UpdateResult>;
 	addTranslations(messageId: string, translations: Record<string, string>, providerName: string): Promise<UpdateResult>;
 	addAttachmentTranslations(messageId: string, attachmentIndex: string, translations: Record<string, string>): Promise<UpdateResult>;
-	setImportFileRocketChatAttachment(
+	setImportFileRiqtitAttachment(
 		importFileId: string,
-		rocketChatUrl: string,
+		riqtitChatUrl: string,
 		attachment: MessageAttachment,
 	): Promise<UpdateResult | Document>;
 	countVisibleByRoomIdBetweenTimestampsInclusive(roomId: string, afterTimestamp: Date, beforeTimestamp: Date): Promise<number>;

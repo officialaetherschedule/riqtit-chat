@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { Rooms, Subscriptions } from '@rocket.chat/models';
-import { isRecord } from '@rocket.chat/tools';
+import { ClientSafeError } from '@riqtit/core-services';
+import { Rooms, Subscriptions } from '@riqtit/models';
+import { isRecord } from '@riqtit/tools';
 import type { UpdateResult } from 'mongodb';
 
 import { notifyOnSubscriptionChangedByRoomId } from '../../notifyListener';
@@ -8,7 +8,7 @@ import { notifyOnSubscriptionChangedByRoomId } from '../../notifyListener';
 export const saveRoomCustomFields = async function (rid: string, roomCustomFields: Record<string, any>): Promise<UpdateResult> {
 	if (!isRecord(roomCustomFields)) {
 		throw new ClientSafeError('invalid-roomCustomFields-type', 'Invalid roomCustomFields type', {
-			function: 'RocketChat.saveRoomCustomFields',
+			function: 'Riqtit.saveRoomCustomFields',
 		});
 	}
 

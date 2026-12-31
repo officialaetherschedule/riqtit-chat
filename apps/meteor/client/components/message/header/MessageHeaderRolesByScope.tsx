@@ -1,4 +1,4 @@
-import type { IMessage } from '@rocket.chat/core-typings';
+import type { IMessage } from '@riqtit/core-typings';
 
 import MessageRoles from './MessageRoles';
 import { useUserRolesByScope } from '../../../hooks/useUserRolesByScope';

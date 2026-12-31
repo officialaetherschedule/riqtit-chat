@@ -1,4 +1,4 @@
-import type { IRole } from '@rocket.chat/core-typings';
+import type { IRole } from '@riqtit/core-typings';
 
 import { sdk } from '../lib/SDKClient';
 import { onLoggedIn } from '../lib/loggedIn';

@@ -1,5 +1,5 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box, Button } from '@rocket.chat/fuselage';
+import { css } from '@riqtit/css-in-js';
+import { Box, Button } from '@riqtit/fuselage';
 import { useContext } from 'react';
 
 import { context, previewTabsToggleAction, templatesToggleAction } from '../../../Context';

@@ -1,6 +1,6 @@
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
-import { PageContent, usePagination } from '@rocket.chat/ui-client';
-import { useRouteParameter, useRouter } from '@rocket.chat/ui-contexts';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
+import { PageContent, usePagination } from '@riqtit/ui-client';
+import { useRouteParameter, useRouter } from '@riqtit/ui-contexts';
 import { useEffect, useMemo, useState, useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 

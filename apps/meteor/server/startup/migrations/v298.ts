@@ -1,4 +1,4 @@
-import { Integrations } from '@rocket.chat/models';
+import { Integrations } from '@riqtit/models';
 
 import { addMigration } from '../../lib/migrations';
 

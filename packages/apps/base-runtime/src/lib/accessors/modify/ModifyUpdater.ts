@@ -1,14 +1,14 @@
-import type { ILivechatUpdater } from '@rocket.chat/apps-engine/definition/accessors/ILivechatUpdater';
-import type { IMessageBuilder } from '@rocket.chat/apps-engine/definition/accessors/IMessageBuilder';
-import type { IMessageUpdater } from '@rocket.chat/apps-engine/definition/accessors/IMessageUpdater';
-import type { IModifyUpdater } from '@rocket.chat/apps-engine/definition/accessors/IModifyUpdater';
-import type { IRoomBuilder } from '@rocket.chat/apps-engine/definition/accessors/IRoomBuilder';
-import type { IUserUpdater } from '@rocket.chat/apps-engine/definition/accessors/IUserUpdater';
-import type { IMessage } from '@rocket.chat/apps-engine/definition/messages/IMessage';
-import { RocketChatAssociationModel } from '@rocket.chat/apps-engine/definition/metadata/RocketChatAssociations';
-import type { IRoom } from '@rocket.chat/apps-engine/definition/rooms/IRoom';
-import { RoomType } from '@rocket.chat/apps-engine/definition/rooms/RoomType.js';
-import type { IUser } from '@rocket.chat/apps-engine/definition/users/IUser';
+import type { ILivechatUpdater } from '@riqtit/apps-engine/definition/accessors/ILivechatUpdater';
+import type { IMessageBuilder } from '@riqtit/apps-engine/definition/accessors/IMessageBuilder';
+import type { IMessageUpdater } from '@riqtit/apps-engine/definition/accessors/IMessageUpdater';
+import type { IModifyUpdater } from '@riqtit/apps-engine/definition/accessors/IModifyUpdater';
+import type { IRoomBuilder } from '@riqtit/apps-engine/definition/accessors/IRoomBuilder';
+import type { IUserUpdater } from '@riqtit/apps-engine/definition/accessors/IUserUpdater';
+import type { IMessage } from '@riqtit/apps-engine/definition/messages/IMessage';
+import { RiqtitAssociationModel } from '@riqtit/apps-engine/definition/metadata/RiqtitAssociations';
+import type { IRoom } from '@riqtit/apps-engine/definition/rooms/IRoom';
+import { RoomType } from '@riqtit/apps-engine/definition/rooms/RoomType.js';
+import type { IUser } from '@riqtit/apps-engine/definition/users/IUser';
 
 import { LivechatUpdater } from './LivechatUpdater';
 import { MessageUpdater } from './MessageUpdater';
@@ -65,9 +65,9 @@ export class ModifyUpdater implements IModifyUpdater {
 
 	public finish(builder: IMessageBuilder | IRoomBuilder): Promise<void> {
 		switch (builder.kind) {
-			case RocketChatAssociationModel.MESSAGE:
+			case RiqtitAssociationModel.MESSAGE:
 				return this._finishMessage(builder as MessageBuilder);
-			case RocketChatAssociationModel.ROOM:
+			case RiqtitAssociationModel.ROOM:
 				return this._finishRoom(builder as RoomBuilder);
 			default:
 				throw new Error('Invalid builder passed to the ModifyUpdater.finish function.');

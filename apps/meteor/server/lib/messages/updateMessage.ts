@@ -1,7 +1,7 @@
-import { AppEvents, Apps } from '@rocket.chat/apps';
-import { Message, ClientSafeError } from '@rocket.chat/core-services';
-import type { IMessage, IUser, AtLeast } from '@rocket.chat/core-typings';
-import { Messages, Rooms } from '@rocket.chat/models';
+import { AppEvents, Apps } from '@riqtit/apps';
+import { Message, ClientSafeError } from '@riqtit/core-services';
+import type { IMessage, IUser, AtLeast } from '@riqtit/core-typings';
+import { Messages, Rooms } from '@riqtit/models';
 
 import { afterSaveMessage } from '../../hooks/messages/afterSaveMessage';
 import { settings } from '../../settings';
@@ -27,7 +27,7 @@ export const updateMessage = async function (
 
 	let messageData: IMessage = Object.assign({}, originalMessage, message);
 
-	// For the Rocket.Chat Apps :)
+	// For the Riqtit Apps :)
 	if (message && Apps.self && Apps.isLoaded()) {
 		const prevent = await Apps.self?.triggerEvent(AppEvents.IPreMessageUpdatedPrevent, messageData);
 		if (prevent) {

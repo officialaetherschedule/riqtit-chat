@@ -1,7 +1,7 @@
-import type { MessageQuoteAttachment, IMessage } from '@rocket.chat/core-typings';
-import { Box, Text } from '@rocket.chat/fuselage';
-import { useUserDisplayName, GenericModal } from '@rocket.chat/ui-client';
-import { useUserAvatarPath } from '@rocket.chat/ui-contexts';
+import type { MessageQuoteAttachment, IMessage } from '@riqtit/core-typings';
+import { Box, Text } from '@riqtit/fuselage';
+import { useUserDisplayName, GenericModal } from '@riqtit/ui-client';
+import { useUserAvatarPath } from '@riqtit/ui-contexts';
 import type { ComponentProps } from 'react';
 import { useTranslation } from 'react-i18next';
 

@@ -1,6 +1,6 @@
-import type { IAnalytics, IRoom } from '@rocket.chat/core-typings';
-import type { IAnalyticsModel, IChannelsWithNumberOfMessagesBetweenDate } from '@rocket.chat/model-typings';
-import { Random } from '@rocket.chat/random';
+import type { IAnalytics, IRoom } from '@riqtit/core-typings';
+import type { IAnalyticsModel, IChannelsWithNumberOfMessagesBetweenDate } from '@riqtit/model-typings';
+import { Random } from '@riqtit/random';
 import type { AggregationCursor, Db, IndexDescription, FindOptions, UpdateResult, Document, Collection } from 'mongodb';
 
 import { BaseRaw } from './BaseRaw';
@@ -250,7 +250,7 @@ export class AnalyticsRaw extends BaseRaw<IAnalytics> implements IAnalyticsModel
 		};
 		const lookup = {
 			$lookup: {
-				from: 'rocketchat_room',
+				from: 'riqtit_room',
 				localField: '_id',
 				foreignField: '_id',
 				as: 'room',

@@ -1,6 +1,6 @@
-import { Box, Callout } from '@rocket.chat/fuselage';
-import { Page, PageHeader, PageContent } from '@rocket.chat/ui-client';
-import { useRouteParameter } from '@rocket.chat/ui-contexts';
+import { Box, Callout } from '@riqtit/fuselage';
+import { Page, PageHeader, PageContent } from '@riqtit/ui-client';
+import { useRouteParameter } from '@riqtit/ui-contexts';
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 

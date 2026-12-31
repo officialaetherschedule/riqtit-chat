@@ -1,6 +1,6 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { ISetting } from '@rocket.chat/core-typings';
+import type { ISetting } from '@riqtit/core-typings';
 import { expect } from 'chai';
 
 import { sleep } from '../../../lib/utils/sleep';
@@ -10,7 +10,7 @@ import { updatePermission } from '../../data/permissions.helper';
 import { withTimeout } from '../../data/utils';
 
 const counterValue = async (settingId: string) =>
-	(await withDatabase((db) => db.collection<ISetting>('rocketchat_settings').findOne({ _id: settingId })))?.value as number;
+	(await withDatabase((db) => db.collection<ISetting>('riqtit_settings').findOne({ _id: settingId })))?.value as number;
 
 describe('[Statistics]', () => {
 	before((_t, done) => getCredentials(done));

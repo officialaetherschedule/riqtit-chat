@@ -1,4 +1,4 @@
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
 import type { Key } from 'react';
 
 import type { GenericMenuItemProps } from '../GenericMenuItem';

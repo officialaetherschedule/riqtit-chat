@@ -1,8 +1,8 @@
-// Riqtit CE: no-op stub replacing Rocket.Chat EE module "@rocket.chat/media-calls"
+// Riqtit CE: no-op stub replacing Riqtit EE module "@riqtit/media-calls"
 import { EventEmitter } from 'node:events';
 
-import type { CallPreventionRecord, IMediaCall, MediaCallContact } from '@rocket.chat/core-typings';
-import type { CallFeature, ServerMediaCallSignal } from '@rocket.chat/media-signaling';
+import type { CallPreventionRecord, IMediaCall, MediaCallContact } from '@riqtit/core-typings';
+import type { CallFeature, ServerMediaCallSignal } from '@riqtit/media-signaling';
 
 export type IceServerConfig = {
 	urls: string | string[];

@@ -1,4 +1,4 @@
-import { CheckBox, Option, OptionTitle, PopoverSurface } from '@rocket.chat/fuselage';
+import { CheckBox, Option, OptionTitle, PopoverSurface } from '@riqtit/fuselage';
 import { Fragment } from 'react';
 
 import type { CategoryDropDownListProps } from '../../definitions/CategoryDropdownDefinitions';

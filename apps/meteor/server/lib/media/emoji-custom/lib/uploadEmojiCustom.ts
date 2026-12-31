@@ -1,13 +1,13 @@
-import { api, Media, ClientSafeError } from '@rocket.chat/core-services';
-import { EmojiCustom } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
+import { api, Media, ClientSafeError } from '@riqtit/core-services';
+import { EmojiCustom } from '@riqtit/models';
+import { Random } from '@riqtit/random';
 import limax from 'limax';
 import sharp from 'sharp';
 
 import type { EmojiData } from './insertOrUpdateEmoji';
 import { hasPermissionAsync } from '../../../authorization/hasPermission';
-import { RocketChatFile } from '../../file';
-import { RocketChatFileEmojiCustomInstance } from '../startup/emoji-custom';
+import { RiqtitFile } from '../../file';
+import { RiqtitFileEmojiCustomInstance } from '../startup/emoji-custom';
 
 const getFile = async (file: Buffer, extension: string) => {
 	if (extension !== 'svg+xml') {
@@ -61,11 +61,11 @@ export async function uploadEmojiCustomWithBuffer(
 		fileBuffer = resizedEmojiBuffer;
 	}
 
-	const rs = RocketChatFile.bufferToStream(fileBuffer);
-	await RocketChatFileEmojiCustomInstance.deleteFile(encodeURIComponent(`${emojiData.name}.${emojiData.extension}`));
+	const rs = RiqtitFile.bufferToStream(fileBuffer);
+	await RiqtitFileEmojiCustomInstance.deleteFile(encodeURIComponent(`${emojiData.name}.${emojiData.extension}`));
 
 	return new Promise((resolve) => {
-		const ws = RocketChatFileEmojiCustomInstance.createWriteStream(
+		const ws = RiqtitFileEmojiCustomInstance.createWriteStream(
 			encodeURIComponent(`${emojiData.name}.${emojiData.extension}`),
 			contentType,
 		);

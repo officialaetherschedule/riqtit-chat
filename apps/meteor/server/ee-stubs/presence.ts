@@ -1,6 +1,6 @@
-// Riqtit CE: no-op stub replacing Rocket.Chat EE module "@rocket.chat/presence"
-import { ServiceClassInternal } from '@rocket.chat/core-services';
-import type { IUser, UserStatus } from '@rocket.chat/core-typings';
+// Riqtit CE: no-op stub replacing Riqtit EE module "@riqtit/presence"
+import { ServiceClassInternal } from '@riqtit/core-services';
+import type { IUser, UserStatus } from '@riqtit/core-typings';
 
 export class Presence extends ServiceClassInternal {
 	protected name = 'presence';

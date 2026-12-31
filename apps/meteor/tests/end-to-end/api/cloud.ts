@@ -352,7 +352,7 @@ describe('[Cloud]', () => {
 		it('should send a workspace that is not registered to the contact sales page instead of a checkout', async () => {
 			const res = await request.get(api('cloud.checkoutUrl')).set(credentials).expect(200);
 
-			expect(res.body).to.have.property('url', 'https://go.rocket.chat/i/contact-sales');
+			expect(res.body).to.have.property('url', 'https://github.com/officialaetherschedule/riqtit-chat/i/contact-sales');
 		});
 
 		it('should fail when user does not have the manage-cloud permission', async () => {

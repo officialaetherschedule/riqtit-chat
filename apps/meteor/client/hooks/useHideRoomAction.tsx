@@ -1,7 +1,7 @@
-import type { RoomType } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { GenericModalDoNotAskAgain, useDontAskAgain } from '@rocket.chat/ui-client';
-import { useEndpoint, useSetModal, useToastMessageDispatch, useRouter, useUserId } from '@rocket.chat/ui-contexts';
+import type { RoomType } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { GenericModalDoNotAskAgain, useDontAskAgain } from '@riqtit/ui-client';
+import { useEndpoint, useSetModal, useToastMessageDispatch, useRouter, useUserId } from '@riqtit/ui-contexts';
 import { useMutation } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 

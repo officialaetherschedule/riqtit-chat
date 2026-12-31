@@ -1,5 +1,5 @@
-import type { IIntegrationHistory, OutgoingIntegrationEvent, IIntegration, IMessage, AtLeast } from '@rocket.chat/core-typings';
-import { IntegrationHistory } from '@rocket.chat/models';
+import type { IIntegrationHistory, OutgoingIntegrationEvent, IIntegration, IMessage, AtLeast } from '@riqtit/core-typings';
+import { IntegrationHistory } from '@riqtit/models';
 
 import { omit } from '../../../../lib/utils/omit';
 import { notifyOnIntegrationHistoryChangedById, notifyOnIntegrationHistoryChanged } from '../../notifyListener';

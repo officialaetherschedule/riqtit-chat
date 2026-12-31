@@ -1,7 +1,7 @@
 import { before, beforeEach, describe, it } from 'node:test';
 
-import type { IAppServerOrchestrator } from '@rocket.chat/apps';
-import { mockModel } from '@rocket.chat/models/testing';
+import type { IAppServerOrchestrator } from '@riqtit/apps';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
@@ -40,7 +40,7 @@ const { AppUploadsConverter } = load('uploads', {
 	'./codecs/uploads': uploadsCodec,
 });
 const { AppVideoConferencesConverter } = load('videoConferences', {
-	'@rocket.chat/core-services': { VideoConf: { getUnfiltered: getVideoConf } },
+	'@riqtit/core-services': { VideoConf: { getUnfiltered: getVideoConf } },
 });
 
 const orch = {
@@ -170,9 +170,9 @@ const guards = [
 	{ name: 'AppRoomsConverter.convertRoomRaw', run: (value: any) => rooms.convertRoomRaw(value) },
 	{ name: 'AppRoomsConverter.convertAppRoom', run: (value: any) => rooms.convertAppRoom(value) },
 	{ name: 'AppUploadsConverter.convertToApp', run: (value: any) => uploads.convertToApp(value) },
-	{ name: 'AppUploadsConverter.convertToRocketChat', run: (value: any) => uploads.convertToRocketChat(value) },
+	{ name: 'AppUploadsConverter.convertToRiqtit', run: (value: any) => uploads.convertToRiqtit(value) },
 	{ name: 'AppUsersConverter.convertToApp', run: (value: any) => users.convertToApp(value) },
-	{ name: 'AppUsersConverter.convertToRocketChat', run: (value: any) => users.convertToRocketChat(value) },
+	{ name: 'AppUsersConverter.convertToRiqtit', run: (value: any) => users.convertToRiqtit(value) },
 	{ name: 'AppVideoConferencesConverter.convertVideoConference', run: (value: any) => videoConferences.convertVideoConference(value) },
 	{ name: 'AppVisitorsConverter.convertVisitor', run: (value: any) => visitors.convertVisitor(value) },
 	{ name: 'AppVisitorsConverter.convertAppVisitor', run: (value: any) => visitors.convertAppVisitor(value) },

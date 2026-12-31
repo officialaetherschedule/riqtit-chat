@@ -490,7 +490,7 @@ describe('ImageElement sanitization', () => {
 							{
 								type: 'IMAGE',
 								value: {
-									src: { type: 'PLAIN_TEXT', value: 'https://rocket.chat/logo.svg' },
+									src: { type: 'PLAIN_TEXT', value: 'https://github.com/officialaetherschedule/riqtit-chat/logo.svg' },
 									label: { type: 'PLAIN_TEXT', value: 'logo' },
 								},
 							},
@@ -500,7 +500,7 @@ describe('ImageElement sanitization', () => {
 			/>,
 		);
 
-		expect(screen.getByRole('link')).toHaveAttribute('href', 'https://rocket.chat/logo.svg');
-		expect(screen.getByRole('img')).toHaveAttribute('src', 'https://rocket.chat/logo.svg');
+		expect(screen.getByRole('link')).toHaveAttribute('href', 'https://github.com/officialaetherschedule/riqtit-chat/logo.svg');
+		expect(screen.getByRole('img')).toHaveAttribute('src', 'https://github.com/officialaetherschedule/riqtit-chat/logo.svg');
 	});
 });

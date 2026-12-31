@@ -2,7 +2,7 @@ import fs from 'fs';
 import { after, afterEach, before, beforeEach, describe, it } from 'node:test';
 import path from 'path';
 
-import type { Credentials } from '@rocket.chat/api-client';
+import type { Credentials } from '@riqtit/api-client';
 import type {
 	IMessage,
 	IRole,
@@ -14,9 +14,9 @@ import type {
 	ImageAttachmentProps,
 	MessageAttachment,
 	SettingValue,
-} from '@rocket.chat/core-typings';
-import { isFileAttachment, isQuoteAttachment, TeamType } from '@rocket.chat/core-typings';
-import { Random } from '@rocket.chat/random';
+} from '@riqtit/core-typings';
+import { isFileAttachment, isQuoteAttachment, TeamType } from '@riqtit/core-typings';
+import { Random } from '@riqtit/random';
 import { assert, expect } from 'chai';
 
 import { sleep } from '../../../lib/utils/sleep';
@@ -2188,7 +2188,7 @@ describe('[Rooms]', () => {
 					prid: testChannel._id,
 					t_name: `discussion-create-from-tests-${testChannel.name}`,
 					reply: 'reply from discussion tests',
-					users: ['rocket.cat'],
+					users: ['riqtit.bot'],
 				})
 				.expect(200);
 
@@ -2205,7 +2205,7 @@ describe('[Rooms]', () => {
 					prid: testChannel._id,
 					t_name: `discussion-create-from-tests-${testChannel.name}`,
 					reply: 'reply from discussion tests',
-					users: ['rocket.cat'],
+					users: ['riqtit.bot'],
 					pmid: messageSent._id,
 				})
 				.expect(200);
@@ -3521,7 +3521,7 @@ describe('[Rooms]', () => {
 				]);
 				dm = (await createRoom({ type: 'd', username: peer.username, credentials: memberCredentials })).body.room;
 				await withDatabase((db) =>
-					db.collection<Pick<ISubscription, '_id' | 'rid' | 't' | 'u' | 'status'>>('rocketchat_subscription').insertOne({
+					db.collection<Pick<ISubscription, '_id' | 'rid' | 't' | 'u' | 'status'>>('riqtit_subscription').insertOne({
 						_id: Random.id(),
 						rid: dm._id,
 						t: 'd',
@@ -4142,13 +4142,13 @@ describe('[Rooms]', () => {
 			await deleteRoom({ type: 'c', roomId: testChannel._id });
 		});
 
-		it('should invite rocket.cat user to room', async () => {
+		it('should invite riqtit.bot user to room', async () => {
 			await request
 				.post(api('channels.invite'))
 				.set(credentials)
 				.send({
 					roomId: testChannel._id,
-					username: 'rocket.cat',
+					username: 'riqtit.bot',
 				})
 				.expect('Content-Type', 'application/json')
 				.expect(200)
@@ -4158,13 +4158,13 @@ describe('[Rooms]', () => {
 				});
 		});
 
-		it('should mute the rocket.cat user', async () => {
+		it('should mute the riqtit.bot user', async () => {
 			await request
 				.post(api('rooms.muteUser'))
 				.set(credentials)
 				.send({
 					roomId: testChannel._id,
-					username: 'rocket.cat',
+					username: 'riqtit.bot',
 				})
 				.expect('Content-Type', 'application/json')
 				.expect(200)
@@ -4173,7 +4173,7 @@ describe('[Rooms]', () => {
 				});
 		});
 
-		it('should contain rocket.cat user in mute list', async () => {
+		it('should contain riqtit.bot user in mute list', async () => {
 			await request
 				.get(api('channels.info'))
 				.set(credentials)
@@ -4187,7 +4187,7 @@ describe('[Rooms]', () => {
 					expect(res.body).to.have.nested.property('channel.name', testChannel.name);
 					expect(res.body.channel).to.have.property('muted').and.to.be.an('array');
 					expect(res.body.channel.muted).to.have.lengthOf(1);
-					expect(res.body.channel.muted[0]).to.be.equal('rocket.cat');
+					expect(res.body.channel.muted[0]).to.be.equal('riqtit.bot');
 				});
 		});
 	});
@@ -4217,7 +4217,7 @@ describe('[Rooms]', () => {
 				.set(credentials)
 				.send({
 					roomId: testChannel._id,
-					username: 'rocket.cat',
+					username: 'riqtit.bot',
 				})
 				.expect('Content-Type', 'application/json')
 				.expect(200)
@@ -4231,13 +4231,13 @@ describe('[Rooms]', () => {
 			await deleteRoom({ type: 'c', roomId: testChannel._id });
 		});
 
-		it('should unmute the rocket.cat user in read-only room', async () => {
+		it('should unmute the riqtit.bot user in read-only room', async () => {
 			await request
 				.post(api('rooms.unmuteUser'))
 				.set(credentials)
 				.send({
 					roomId: testChannel._id,
-					username: 'rocket.cat',
+					username: 'riqtit.bot',
 				})
 				.expect('Content-Type', 'application/json')
 				.expect(200)
@@ -4246,7 +4246,7 @@ describe('[Rooms]', () => {
 				});
 		});
 
-		it('should contain rocket.cat user in unmute list', async () => {
+		it('should contain riqtit.bot user in unmute list', async () => {
 			await request
 				.get(api('channels.info'))
 				.set(credentials)
@@ -4260,7 +4260,7 @@ describe('[Rooms]', () => {
 					expect(res.body).to.have.nested.property('channel.name', testChannel.name);
 					expect(res.body.channel).to.have.property('unmuted').and.to.be.an('array');
 					expect(res.body.channel.unmuted).to.have.lengthOf(1);
-					expect(res.body.channel.unmuted[0]).to.be.equal('rocket.cat');
+					expect(res.body.channel.unmuted[0]).to.be.equal('riqtit.bot');
 				});
 		});
 	});
@@ -6225,7 +6225,7 @@ describe('[/rooms.history]', () => {
 		expect(groupRes.body).to.have.property('success', true);
 		expect(groupRes.body.messages[0].msg).to.equal('group message');
 
-		const dm = (await createRoom({ type: 'd', username: 'rocket.cat' })).body.room;
+		const dm = (await createRoom({ type: 'd', username: 'riqtit.bot' })).body.room;
 		await sendMessage({ message: { rid: dm._id, msg: 'dm message' } });
 
 		const dmRes = await request.get(api('rooms.history')).set(credentials).query({ roomId: dm._id }).expect(200);
@@ -6493,7 +6493,7 @@ describe('[/uploads.delete]', () => {
 
 		await request.post(api('uploads.delete')).set(memberCredentials).send({ fileId }).expect(200);
 
-		const message = await withDatabase((db) => db.collection<IMessage>('rocketchat_message').findOne({ _id: messageId }));
+		const message = await withDatabase((db) => db.collection<IMessage>('riqtit_message').findOne({ _id: messageId }));
 		expect(message?.files?.map(({ _id }) => _id)).to.not.include(fileId);
 		expect(message?.attachments).to.deep.include({ type: 'removed-file', color: '#FD745E', text: '_File removed_', fileId });
 	});

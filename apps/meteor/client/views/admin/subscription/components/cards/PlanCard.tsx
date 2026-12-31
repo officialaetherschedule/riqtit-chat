@@ -1,4 +1,4 @@
-import type { ILicenseV3 } from '@rocket.chat/core-typings';
+import type { ILicenseV3 } from '@riqtit/core-typings';
 
 import PlanCardCommunity from './PlanCard/PlanCardCommunity';
 import PlanCardPremium from './PlanCard/PlanCardPremium';

@@ -1,4 +1,4 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 
@@ -22,17 +22,17 @@ jest.mock('../../../../../hooks/useDownloadFromServiceWorker', () => ({
 	registerDownloadForUid: (...args: unknown[]) => mockRegisterDownloadForUid(...args),
 }));
 
-jest.mock('@rocket.chat/ui-contexts', () => ({
-	...jest.requireActual('@rocket.chat/ui-contexts'),
+jest.mock('@riqtit/ui-contexts', () => ({
+	...jest.requireActual('@riqtit/ui-contexts'),
 	useMediaUrl: () => (url: string) => url,
 	useToastMessageDispatch: () => mockDispatchToastMessage,
 }));
 
-// `GenericFileAttachment` reads `window.RocketChatDesktop` at module scope, so the stub has to be in
+// `GenericFileAttachment` reads `window.RiqtitDesktop` at module scope, so the stub has to be in
 // place before the module is first loaded. `import` is hoisted and would run too early, hence the
 // explicit `require` below. Tests vary behaviour through the stub's implementations rather than by
 // re-importing the module: an isolated re-import pulls in a second copy of React and breaks hooks.
-window.RocketChatDesktop = {
+window.RiqtitDesktop = {
 	openDocumentViewer: mockOpenDocumentViewer,
 	supportedDocumentViewerFormats: mockSupportedDocumentViewerFormats,
 } as any;

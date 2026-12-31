@@ -1,7 +1,7 @@
 import { afterEach, beforeEach, describe, it } from 'node:test';
 
-import type { IVideoConferenceUser, VideoConference, VideoConferenceCapabilities } from '@rocket.chat/core-typings';
-import { VideoConferenceStatus } from '@rocket.chat/core-typings';
+import type { IVideoConferenceUser, VideoConference, VideoConferenceCapabilities } from '@riqtit/core-typings';
+import { VideoConferenceStatus } from '@riqtit/core-typings';
 import { expect } from 'chai';
 import sinon from 'sinon';
 

@@ -1,6 +1,6 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { OmnichannelSourceType } from '@rocket.chat/core-typings';
-import { LivechatVisitors } from '@rocket.chat/models';
+import { ClientSafeError } from '@riqtit/core-services';
+import { OmnichannelSourceType } from '@riqtit/core-typings';
+import { LivechatVisitors } from '@riqtit/models';
 
 import type { ILivechatMessage } from '../../lib/omnichannel/localTypes';
 import { sendMessage } from '../../lib/omnichannel/messages';

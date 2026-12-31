@@ -1,4 +1,4 @@
-import type { ContactsSortableField } from '@rocket.chat/rest-typings';
+import type { ContactsSortableField } from '@riqtit/rest-typings';
 
 export const contactsQueryKeys = {
 	all: ['contacts'] as const,

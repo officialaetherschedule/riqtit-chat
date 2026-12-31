@@ -1,5 +1,5 @@
-import { AuthorizationUtils } from '@rocket.chat/authorization/dist/AuthorizationUtils';
-import type { IPermission, IRole } from '@rocket.chat/core-typings';
+import { AuthorizationUtils } from '@riqtit/authorization/dist/AuthorizationUtils';
+import type { IPermission, IRole } from '@riqtit/core-typings';
 
 import type { AuthorizationDeps } from './createAuthorizationFunctions';
 import { createAuthorizationFunctions } from './createAuthorizationFunctions';

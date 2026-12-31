@@ -1,5 +1,5 @@
-import type { SelectOption } from '@rocket.chat/fuselage';
-import { Box, Field, FieldLabel, FieldRow, Icon, TextInput, Select } from '@rocket.chat/fuselage';
+import type { SelectOption } from '@riqtit/fuselage';
+import { Box, Field, FieldLabel, FieldRow, Icon, TextInput, Select } from '@riqtit/fuselage';
 import type { ChangeEvent } from 'react';
 import { memo, useId } from 'react';
 import { useTranslation } from 'react-i18next';

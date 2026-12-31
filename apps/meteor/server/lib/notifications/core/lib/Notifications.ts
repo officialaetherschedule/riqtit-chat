@@ -1,6 +1,6 @@
-import { createStreamAdapter } from '@rocket.chat/ddp-server';
-import { InstanceStatus } from '@rocket.chat/instance-status';
-import { NotificationsModule } from '@rocket.chat/streamer';
+import { createStreamAdapter } from '@riqtit/ddp-server';
+import { InstanceStatus } from '@riqtit/instance-status';
+import { NotificationsModule } from '@riqtit/streamer';
 
 import { ddpServer } from '../../../realtime/ddpServer';
 

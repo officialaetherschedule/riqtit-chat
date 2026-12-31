@@ -1,6 +1,6 @@
-import { createAppliedFilter, type AppliedFilter, type NavBarSearchFormValues } from '@rocket.chat/ai-search';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import type { RouterContextValue } from '@rocket.chat/ui-contexts';
+import { createAppliedFilter, type AppliedFilter, type NavBarSearchFormValues } from '@riqtit/ai-search';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import type { RouterContextValue } from '@riqtit/ui-contexts';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import type { ReactNode } from 'react';

@@ -1,5 +1,5 @@
-import type { IVideoConferenceUser } from '@rocket.chat/core-typings';
-import { isInVideoConference } from '@rocket.chat/core-typings';
+import type { IVideoConferenceUser } from '@riqtit/core-typings';
+import { isInVideoConference } from '@riqtit/core-typings';
 
 export type ConferenceMemberStatus = 'joined' | 'left' | 'declined' | 'invited';
 

@@ -1,6 +1,6 @@
-import { AudioPlayerControls, Box, IconButton } from '@rocket.chat/fuselage';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
-import { useUserDisplayName } from '@rocket.chat/ui-client';
+import { AudioPlayerControls, Box, IconButton } from '@riqtit/fuselage';
+import { UserAvatar } from '@riqtit/ui-avatar';
+import { useUserDisplayName } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import SidebarCard from './SidebarCard';

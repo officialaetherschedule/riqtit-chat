@@ -6,7 +6,7 @@ import {
 	isPublicTeamRoom,
 	isPrivateDiscussion,
 	isPrivateRoom,
-} from '@rocket.chat/core-typings';
+} from '@riqtit/core-typings';
 
 import { t } from '../../lib/i18n';
 

@@ -1,4 +1,4 @@
-import { useNotificationSounds, useSetting, useUserSubscriptions } from '@rocket.chat/ui-contexts';
+import { useNotificationSounds, useSetting, useUserSubscriptions } from '@riqtit/ui-contexts';
 import { useEffect } from 'react';
 
 const query = { t: 'l', ls: { $exists: false }, open: true };

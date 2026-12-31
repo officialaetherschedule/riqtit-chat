@@ -1,15 +1,15 @@
-import { Banner } from '@rocket.chat/core-services';
+import { Banner } from '@riqtit/core-services';
 import type {
 	IUiKitCoreApp,
 	UiKitCoreAppBlockActionPayload,
 	UiKitCoreAppViewClosedPayload,
 	UiKitCoreAppViewSubmitPayload,
-} from '@rocket.chat/core-services';
-import type { Cloud, IUser } from '@rocket.chat/core-typings';
-import { Banners } from '@rocket.chat/models';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
-import { isTruthy } from '@rocket.chat/tools';
-import type * as UiKit from '@rocket.chat/ui-kit';
+} from '@riqtit/core-services';
+import type { Cloud, IUser } from '@riqtit/core-typings';
+import { Banners } from '@riqtit/models';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
+import { isTruthy } from '@riqtit/tools';
+import type * as UiKit from '@riqtit/ui-kit';
 
 import { CloudWorkspaceConnectionError } from '../../../lib/errors/CloudWorkspaceConnectionError';
 import { InvalidCloudAnnouncementInteractionError } from '../../../lib/errors/InvalidCloudAnnouncementInteractionError';
@@ -141,7 +141,7 @@ export class CloudAnnouncementsModule implements IUiKitCoreApp {
 			};
 		}
 
-		throw new CloudWorkspaceConnectionError(`Invalid user data received from Rocket.Chat Cloud`);
+		throw new CloudWorkspaceConnectionError(`Invalid user data received from Riqtit Cloud`);
 	}
 
 	/**
@@ -276,7 +276,7 @@ export class CloudAnnouncementsModule implements IUiKitCoreApp {
 
 		if (!response.ok) {
 			const { error } = await response.json();
-			throw new CloudWorkspaceConnectionError(`Failed to connect to Rocket.Chat Cloud: ${error}`);
+			throw new CloudWorkspaceConnectionError(`Failed to connect to Riqtit Cloud: ${error}`);
 		}
 
 		const payload: Cloud.WorkspaceInteractionResponsePayload = await response.json();

@@ -1,4 +1,4 @@
-import { HeroLayout, HeroLayoutSubtitle, HeroLayoutTitle } from '@rocket.chat/layout';
+import { HeroLayout, HeroLayoutSubtitle, HeroLayoutTitle } from '@riqtit/layout';
 import { useTranslation } from 'react-i18next';
 
 const EmailConfirmedPage = () => {

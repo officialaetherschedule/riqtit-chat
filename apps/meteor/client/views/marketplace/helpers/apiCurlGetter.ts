@@ -1,4 +1,4 @@
-import type { IApiEndpointMetadata } from '@rocket.chat/apps-engine/definition/api';
+import type { IApiEndpointMetadata } from '@riqtit/apps-engine/definition/api';
 
 import { Utilities } from '../../../ee-stubs/lib/misc/Utilities';
 

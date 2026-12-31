@@ -1,8 +1,8 @@
 import type { OutgoingIntegrationEvent } from './IIntegration';
 import type { IMessage } from './IMessage';
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 
-export interface IIntegrationHistory extends IRocketChatRecord {
+export interface IIntegrationHistory extends IRiqtitRecord {
 	type: string;
 	step: string;
 	integration: {

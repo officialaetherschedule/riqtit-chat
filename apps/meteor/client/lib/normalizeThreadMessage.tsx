@@ -1,8 +1,8 @@
-import { type IMessage } from '@rocket.chat/core-typings';
-import { Markup } from '@rocket.chat/gazzodown';
-import { parse } from '@rocket.chat/message-parser';
-import type { Root } from '@rocket.chat/message-parser';
-import { MessageTypes } from '@rocket.chat/message-types';
+import { type IMessage } from '@riqtit/core-typings';
+import { Markup } from '@riqtit/gazzodown';
+import { parse } from '@riqtit/message-parser';
+import type { Root } from '@riqtit/message-parser';
+import { MessageTypes } from '@riqtit/message-types';
 import type { TFunction } from 'i18next';
 
 import { getMarkdownParserLimit } from './getMarkdownParserLimit';

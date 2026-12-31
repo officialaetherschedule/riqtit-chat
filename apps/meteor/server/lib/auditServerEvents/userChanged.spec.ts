@@ -1,8 +1,8 @@
 import { faker } from '@faker-js/faker';
-import type { IAuditServerUserActor, IUser } from '@rocket.chat/core-typings';
-import type { Updater } from '@rocket.chat/models';
-import { UpdaterImpl } from '@rocket.chat/models';
-import { mockModel } from '@rocket.chat/models/testing';
+import type { IAuditServerUserActor, IUser } from '@riqtit/core-typings';
+import type { Updater } from '@riqtit/models';
+import { UpdaterImpl } from '@riqtit/models';
+import { mockModel } from '@riqtit/models/testing';
 
 import { UserChangedAuditStore } from './userChanged';
 import { createFakeUser } from '../../../tests/mocks/data';

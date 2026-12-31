@@ -1,4 +1,4 @@
-import { Avatar, Icon, Table, TableBody, TableCell, TableHead, TableRow } from '@rocket.chat/fuselage';
+import { Avatar, Icon, Table, TableBody, TableCell, TableHead, TableRow } from '@riqtit/fuselage';
 import {
 	ContextualbarHeader,
 	ContextualbarTitle,
@@ -6,8 +6,8 @@ import {
 	ContextualbarContent,
 	ContextualbarDialog,
 	ContextualbarSkeleton,
-} from '@rocket.chat/ui-client';
-import { useSetModal } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useSetModal } from '@riqtit/ui-contexts';
 import { memo, useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 

@@ -1,6 +1,6 @@
-import type { LicenseBehavior, LicenseLimitKind } from '@rocket.chat/core-typings';
+import type { LicenseBehavior, LicenseLimitKind } from '@riqtit/core-typings';
 import { validateWarnLimit } from '../ee-stubs/license';
-import { useLicense } from '@rocket.chat/ui-client';
+import { useLicense } from '@riqtit/ui-client';
 
 type LicenseLimitsByBehavior = Record<LicenseBehavior, LicenseLimitKind[]>;
 

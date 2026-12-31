@@ -1,6 +1,6 @@
-import type { RoomType } from '@rocket.chat/core-typings';
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { usePermission, useSetting, useUserSubscription } from '@rocket.chat/ui-contexts';
+import type { RoomType } from '@riqtit/core-typings';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { usePermission, useSetting, useUserSubscription } from '@riqtit/ui-contexts';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

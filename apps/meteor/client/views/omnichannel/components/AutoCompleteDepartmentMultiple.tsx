@@ -1,6 +1,6 @@
-import { CheckOption, Option, PaginatedMultiSelectFiltered } from '@rocket.chat/fuselage';
-import type { PaginatedMultiSelectOption } from '@rocket.chat/fuselage';
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
+import { CheckOption, Option, PaginatedMultiSelectFiltered } from '@riqtit/fuselage';
+import type { PaginatedMultiSelectOption } from '@riqtit/fuselage';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
 import type { ComponentProps } from 'react';
 import { memo, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';

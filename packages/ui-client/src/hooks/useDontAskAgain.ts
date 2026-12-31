@@ -1,4 +1,4 @@
-import { useUserPreference } from '@rocket.chat/ui-contexts';
+import { useUserPreference } from '@riqtit/ui-contexts';
 
 export type DontAskAgainList = Array<{ action: string; label: string }>;
 

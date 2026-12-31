@@ -1,5 +1,5 @@
-import { MessageFooterCallout, MessageFooterCalloutAction, MessageFooterCalloutContent } from '@rocket.chat/ui-composer';
-import { useEndpoint, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import { MessageFooterCallout, MessageFooterCalloutAction, MessageFooterCalloutContent } from '@riqtit/ui-composer';
+import { useEndpoint, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import { useOmnichannelRoom } from '../../contexts/RoomContext';

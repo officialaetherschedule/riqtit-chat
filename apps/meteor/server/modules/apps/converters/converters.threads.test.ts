@@ -1,8 +1,8 @@
 import { before, beforeEach, describe, it } from 'node:test';
 
-import type { IAppServerOrchestrator } from '@rocket.chat/apps';
-import type { IRoom } from '@rocket.chat/apps-engine/definition/rooms';
-import { mockModel } from '@rocket.chat/models/testing';
+import type { IAppServerOrchestrator } from '@riqtit/apps';
+import type { IRoom } from '@riqtit/apps-engine/definition/rooms';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import sinon from 'sinon';
 

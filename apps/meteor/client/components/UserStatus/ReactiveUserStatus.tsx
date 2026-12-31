@@ -1,6 +1,6 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { UserStatus } from '@rocket.chat/ui-client';
-import { useUserPresence } from '@rocket.chat/ui-contexts';
+import type { IUser } from '@riqtit/core-typings';
+import { UserStatus } from '@riqtit/ui-client';
+import { useUserPresence } from '@riqtit/ui-contexts';
 import type { ComponentProps } from 'react';
 import { memo } from 'react';
 

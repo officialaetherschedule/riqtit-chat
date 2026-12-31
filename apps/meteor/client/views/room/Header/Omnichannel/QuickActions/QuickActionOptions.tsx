@@ -1,7 +1,7 @@
-import type { IOmnichannelRoom } from '@rocket.chat/core-typings';
-import { Box, Dropdown, Option } from '@rocket.chat/fuselage';
-import type { Keys as IconName } from '@rocket.chat/icons';
-import { HeaderToolbarAction, useDropdownVisibility } from '@rocket.chat/ui-client';
+import type { IOmnichannelRoom } from '@riqtit/core-typings';
+import { Box, Dropdown, Option } from '@riqtit/fuselage';
+import type { Keys as IconName } from '@riqtit/icons';
+import { HeaderToolbarAction, useDropdownVisibility } from '@riqtit/ui-client';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';
 

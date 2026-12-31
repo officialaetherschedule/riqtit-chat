@@ -1,7 +1,7 @@
-import { parse } from '@rocket.chat/message-parser';
+import { parse } from '@riqtit/message-parser';
 import { Suspense, lazy } from 'preact/compat';
 
-const Markup = lazy(() => import('@rocket.chat/gazzodown/dist/Markup'));
+const Markup = lazy(() => import('@riqtit/gazzodown/dist/Markup'));
 
 export type MarkdownBlockProps = { text: string; emoticons?: boolean };
 

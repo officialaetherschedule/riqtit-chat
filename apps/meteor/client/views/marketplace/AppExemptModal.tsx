@@ -1,5 +1,5 @@
-import { ModalFooterAnnotation, Stack, Text } from '@rocket.chat/fuselage';
-import { GenericModal } from '@rocket.chat/ui-client';
+import { ModalFooterAnnotation, Stack, Text } from '@riqtit/fuselage';
+import { GenericModal } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import { useExternalLink } from '../../hooks/useExternalLink';

@@ -1,7 +1,7 @@
-import type { ILogItem } from '@rocket.chat/core-typings';
-import { Pagination, Stack } from '@rocket.chat/fuselage';
-import { CustomScrollbars, usePagination, GenericNoResults, GenericError } from '@rocket.chat/ui-client';
-import { useRouter } from '@rocket.chat/ui-contexts';
+import type { ILogItem } from '@riqtit/core-typings';
+import { Pagination, Stack } from '@riqtit/fuselage';
+import { CustomScrollbars, usePagination, GenericNoResults, GenericError } from '@riqtit/ui-client';
+import { useRouter } from '@riqtit/ui-contexts';
 import { useEffect, useMemo, useReducer } from 'react';
 import { useTranslation } from 'react-i18next';
 

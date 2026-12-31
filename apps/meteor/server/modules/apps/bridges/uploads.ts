@@ -1,8 +1,8 @@
-import type { IAppServerOrchestrator } from '@rocket.chat/apps';
-import { UploadBridge } from '@rocket.chat/apps/dist/server/bridges/UploadBridge';
-import type { IUpload } from '@rocket.chat/apps-engine/definition/uploads';
-import type { IUploadDetails } from '@rocket.chat/apps-engine/definition/uploads/IUploadDetails';
-import { Messages } from '@rocket.chat/models';
+import type { IAppServerOrchestrator } from '@riqtit/apps';
+import { UploadBridge } from '@riqtit/apps/dist/server/bridges/UploadBridge';
+import type { IUpload } from '@riqtit/apps-engine/definition/uploads';
+import type { IUploadDetails } from '@riqtit/apps-engine/definition/uploads/IUploadDetails';
+import { Messages } from '@riqtit/models';
 
 import { determineFileType } from '../../../ee-stubs/lib/misc/determineFileType';
 import { FileUpload } from '../../../lib/media/file-upload';
@@ -53,9 +53,9 @@ export class AppUploadBridge extends UploadBridge {
 	protected async getBuffer(upload: IUpload, appId: string): Promise<Buffer> {
 		this.orch.debugLog(`The App ${appId} is getting the upload: "${upload.id}"`);
 
-		const rocketChatUpload = this.orch.getConverters()?.get('uploads').convertToRocketChat(upload);
+		const riqtitChatUpload = this.orch.getConverters()?.get('uploads').convertToRiqtit(upload);
 
-		const result = await FileUpload.getBuffer(rocketChatUpload);
+		const result = await FileUpload.getBuffer(riqtitChatUpload);
 
 		if (!(result instanceof Buffer)) {
 			throw new Error('Unknown error');

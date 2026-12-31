@@ -1,8 +1,8 @@
 import { afterEach, before, beforeEach, describe, it } from 'node:test';
 
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IMessage } from '@rocket.chat/core-typings';
-import { mockModel } from '@rocket.chat/models/testing';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IMessage } from '@riqtit/core-typings';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
@@ -32,7 +32,7 @@ const {
 	'../meteor-methods/messages/getChannelHistory': {
 		getChannelHistory: getChannelHistoryStub,
 	},
-	'@rocket.chat/core-services': { ClientSafeError },
+	'@riqtit/core-services': { ClientSafeError },
 });
 
 describe('extractTimestampFromCursor', () => {

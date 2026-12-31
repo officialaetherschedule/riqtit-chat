@@ -1,6 +1,6 @@
-import { isRoomFederated } from '@rocket.chat/core-typings';
-import type { ISubscription, IRoom, IMessage } from '@rocket.chat/core-typings';
-import { useUser } from '@rocket.chat/ui-contexts';
+import { isRoomFederated } from '@riqtit/core-typings';
+import type { ISubscription, IRoom, IMessage } from '@riqtit/core-typings';
+import { useUser } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 
 import type { MessageActionConfig } from '../../../lib/MessageAction';

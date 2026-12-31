@@ -1,5 +1,5 @@
-import type { Box } from '@rocket.chat/fuselage';
-import { Skeleton } from '@rocket.chat/fuselage';
+import type { Box } from '@riqtit/fuselage';
+import { Skeleton } from '@riqtit/fuselage';
 import type { ComponentPropsWithoutRef } from 'react';
 import { useTranslation } from 'react-i18next';
 

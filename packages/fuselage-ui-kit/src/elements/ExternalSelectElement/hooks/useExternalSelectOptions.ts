@@ -1,5 +1,5 @@
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
+import type * as UiKit from '@riqtit/ui-kit';
 import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import { useContext, useMemo, useRef } from 'react';
 

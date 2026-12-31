@@ -1,6 +1,6 @@
-import { Message, ClientSafeError } from '@rocket.chat/core-services';
-import type { IRoom } from '@rocket.chat/core-typings';
-import { Subscriptions, Rooms, Users } from '@rocket.chat/models';
+import { Message, ClientSafeError } from '@riqtit/core-services';
+import type { IRoom } from '@riqtit/core-typings';
+import { Subscriptions, Rooms, Users } from '@riqtit/models';
 
 import { beforeAddUserToRoom } from '../../hooks/rooms/beforeAddUserToRoom';
 import { hasPermissionAsync } from '../../lib/authorization/hasPermission';

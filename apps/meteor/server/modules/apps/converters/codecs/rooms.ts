@@ -1,7 +1,7 @@
-import type { IAppServerOrchestrator, IAppsRoom, IAppsLivechatRoom, IAppsRoomRaw } from '@rocket.chat/apps';
-import { secureFieldsMapper } from '@rocket.chat/apps/dist/lib/SecureFields';
-import type { IRoom } from '@rocket.chat/core-typings';
-import { LivechatVisitors, LivechatDepartment, Users, LivechatContacts } from '@rocket.chat/models';
+import type { IAppServerOrchestrator, IAppsRoom, IAppsLivechatRoom, IAppsRoomRaw } from '@riqtit/apps';
+import { secureFieldsMapper } from '@riqtit/apps/dist/lib/SecureFields';
+import type { IRoom } from '@riqtit/core-typings';
+import { LivechatVisitors, LivechatDepartment, Users, LivechatContacts } from '@riqtit/models';
 import * as z from 'zod';
 
 import { RoomTypeCodec } from './enums';
@@ -19,7 +19,7 @@ const mapUserLookup = (user: any) =>
 	};
 
 /**
- * Rocket.Chat -> Apps-Engine "raw" room transform (no cross-converter resolution). Mirrors the
+ * Riqtit -> Apps-Engine "raw" room transform (no cross-converter resolution). Mirrors the
  * legacy `convertRoomRaw`.
  */
 export async function decodeRoomRaw(room: IRoom): Promise<IAppsRoomRaw> {
@@ -229,11 +229,11 @@ function mapAppRoomBaseFields(room: any): Record<string, unknown> {
 }
 
 /**
- * Apps-Engine -> Rocket.Chat room transform. Mirrors the legacy `convertAppRoom`, including the
+ * Apps-Engine -> Riqtit room transform. Mirrors the legacy `convertAppRoom`, including the
  * `isPartial` behaviour (skip `_unmappedProperties_` merge). Cross-converter independent — it reads
  * the models directly.
  */
-export async function appRoomToRocketChat(room: any, isPartial = false): Promise<Partial<IRoom>> {
+export async function appRoomToRiqtit(room: any, isPartial = false): Promise<Partial<IRoom>> {
 	const u = await getCreator(room.creator?.id);
 
 	const v = await getVisitor(room);
@@ -280,7 +280,7 @@ export async function appRoomToRocketChat(room: any, isPartial = false): Promise
 }
 
 /**
- * Rocket.Chat `IRoom` <-> Apps-Engine room. Cross-converter dependent, so built via a factory closing
+ * Riqtit `IRoom` <-> Apps-Engine room. Cross-converter dependent, so built via a factory closing
  * over the orchestrator. `decode` mirrors `convertRoom` (resolves creator/visitor/contact/department/
  * closedBy/servedBy/responseBy/parentRoom through their converters, plus secure fields). `encode`
  * mirrors the non-partial `convertAppRoom`; the class handles the `isPartial` variant.
@@ -463,6 +463,6 @@ export function createRoomCodec(orch: IAppServerOrchestrator) {
 
 			return mappedDecodeAsync<IAppsRoom | IAppsLivechatRoom>(originalRoom, map);
 		},
-		encode: (room): Promise<IRoom> => appRoomToRocketChat(room, false) as unknown as Promise<IRoom>,
+		encode: (room): Promise<IRoom> => appRoomToRiqtit(room, false) as unknown as Promise<IRoom>,
 	});
 }

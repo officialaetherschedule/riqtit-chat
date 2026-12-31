@@ -1,5 +1,5 @@
 import { ResponsivePie } from '@nivo/pie';
-import { Icon, Palette, Skeleton, Stack, Table, TableBody, TableCell, TableHead, TableRow, Text, Tooltip } from '@rocket.chat/fuselage';
+import { Icon, Palette, Skeleton, Stack, Table, TableBody, TableCell, TableHead, TableRow, Text, Tooltip } from '@riqtit/fuselage';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

@@ -1,19 +1,19 @@
 {
-	"name": "@rocket.chat/stylis-logical-props-middleware",
+	"name": "@riqtit/stylis-logical-props-middleware",
 	"version": "0.32.0",
 	"description": "Stylis middleware to handle CSS Logical Properties and their fallbacks",
 	"bugs": {
-		"url": "https://github.com/RocketChat/Rocket.Chat/issues"
+		"url": "https://github.com/officialaetherschedule/riqtit-chat/issues"
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/RocketChat/Rocket.Chat.git",
+		"url": "git+https://github.com/officialaetherschedule/riqtit-chat.git",
 		"directory": "packages/stylis-logical-props-middleware"
 	},
 	"license": "MIT",
 	"author": {
-		"name": "Rocket.Chat",
-		"url": "https://rocket.chat/"
+		"name": "Riqtit",
+		"url": "https://github.com/officialaetherschedule/riqtit-chat/"
 	},
 	"type": "module",
 	"exports": {
@@ -36,11 +36,11 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
-		"@rocket.chat/css-supports": "workspace:~"
+		"@riqtit/css-supports": "workspace:~"
 	},
 	"devDependencies": {
-		"@rocket.chat/jest-presets": "workspace:~",
-		"@rocket.chat/tsconfig": "workspace:~",
+		"@riqtit/jest-presets": "workspace:~",
+		"@riqtit/tsconfig": "workspace:~",
 		"@types/stylis": "^4.2.7",
 		"jest": "~30.5.2",
 		"stylis": "~4.4.0",

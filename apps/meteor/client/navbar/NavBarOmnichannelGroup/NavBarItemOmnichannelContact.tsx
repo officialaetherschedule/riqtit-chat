@@ -1,4 +1,4 @@
-import { NavBarItem } from '@rocket.chat/fuselage';
+import { NavBarItem } from '@riqtit/fuselage';
 import type { HTMLAttributes } from 'react';
 
 import { useOmnichannelContactAction } from './hooks/useOmnichannelContactAction';

@@ -1,5 +1,5 @@
-import type { Button } from '@rocket.chat/fuselage';
-import { useToggle } from '@rocket.chat/fuselage-hooks';
+import type { Button } from '@riqtit/fuselage';
+import { useToggle } from '@riqtit/fuselage-hooks';
 import type { ComponentProps } from 'react';
 import { useCallback, useRef } from 'react';
 

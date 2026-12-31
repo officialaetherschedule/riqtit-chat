@@ -1,5 +1,5 @@
-import { Team } from '@rocket.chat/core-services';
-import type { MessageMention } from '@rocket.chat/core-typings';
+import { Team } from '@riqtit/core-services';
+import type { MessageMention } from '@riqtit/core-typings';
 
 import { settings } from '../../../settings';
 import { callbacks } from '../../callbacks';

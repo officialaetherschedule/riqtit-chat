@@ -1,5 +1,5 @@
-import { useLicenseName } from '@rocket.chat/ui-client';
-import { useSetModal } from '@rocket.chat/ui-contexts';
+import { useLicenseName } from '@riqtit/ui-client';
+import { useSetModal } from '@riqtit/ui-contexts';
 import { useCallback } from 'react';
 
 import { useRemoveLicense } from './useRemoveLicense';

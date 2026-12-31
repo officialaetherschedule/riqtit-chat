@@ -1,6 +1,6 @@
-import { Message } from '@rocket.chat/core-services';
-import type { IMessage } from '@rocket.chat/core-typings';
-import { Rooms, Subscriptions, Users } from '@rocket.chat/models';
+import { Message } from '@riqtit/core-services';
+import type { IMessage } from '@riqtit/core-typings';
+import { Rooms, Subscriptions, Users } from '@riqtit/models';
 
 import { notifyOnRoomChangedById, notifyOnSubscriptionChangedByRoomId } from '../notifyListener';
 

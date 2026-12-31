@@ -1,5 +1,5 @@
-import { LivechatRooms } from '@rocket.chat/models';
-import { isGETLivechatRoomsParams } from '@rocket.chat/rest-typings';
+import { LivechatRooms } from '@riqtit/models';
+import { isGETLivechatRoomsParams } from '@riqtit/rest-typings';
 
 import { API } from '../..';
 import { findRooms } from './lib/rooms';

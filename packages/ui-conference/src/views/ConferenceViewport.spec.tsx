@@ -1,5 +1,5 @@
-import { PaletteStyleTag } from '@rocket.chat/fuselage';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { PaletteStyleTag } from '@riqtit/fuselage';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { render, screen } from '@testing-library/react';
 
 import ConferenceViewport from './ConferenceViewport';

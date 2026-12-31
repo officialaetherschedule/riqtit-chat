@@ -1,5 +1,5 @@
-import type { IThreadMainMessage } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import type { IThreadMainMessage } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { renderHook } from '@testing-library/react';
 
 import { useNormalizedThreadTitleHtml } from './useNormalizedThreadTitleHtml';

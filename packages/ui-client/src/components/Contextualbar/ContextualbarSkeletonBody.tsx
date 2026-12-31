@@ -1,4 +1,4 @@
-import { Box, ContextualbarHeader, Skeleton } from '@rocket.chat/fuselage';
+import { Box, ContextualbarHeader, Skeleton } from '@riqtit/fuselage';
 
 const ContextualbarSkeletonBody = () => (
 	<>

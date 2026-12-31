@@ -1,6 +1,6 @@
-import type { IMediaCall, IUser, MediaCallContact, MediaCallActorType } from '@rocket.chat/core-typings';
+import type { IMediaCall, IUser, MediaCallContact, MediaCallActorType } from '@riqtit/core-typings';
 import type { VoipPushNotificationEventType } from '../../../ee-stubs/media-calls';
-import { MediaCalls, Users } from '@rocket.chat/models';
+import { MediaCalls, Users } from '@riqtit/models';
 
 import { getPushNotificationType } from './getPushNotificationType';
 import { metrics } from '../../../lib/metrics/lib/metrics';

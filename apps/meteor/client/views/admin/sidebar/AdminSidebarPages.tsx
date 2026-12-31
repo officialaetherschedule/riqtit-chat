@@ -1,4 +1,4 @@
-import { Box } from '@rocket.chat/fuselage';
+import { Box } from '@riqtit/fuselage';
 import { memo, useSyncExternalStore } from 'react';
 
 import SidebarItemsAssembler from '../../../components/Sidebar/SidebarItemsAssembler';

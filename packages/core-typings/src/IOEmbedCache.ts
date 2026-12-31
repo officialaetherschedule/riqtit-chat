@@ -1,6 +1,6 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 
-export interface IOEmbedCache extends IRocketChatRecord {
+export interface IOEmbedCache extends IRiqtitRecord {
 	data: any;
-	updatedAt: Date; // TODO: this field name differs from `_updatedAt` on `IRocketChatRecord`, should we unify this?
+	updatedAt: Date; // TODO: this field name differs from `_updatedAt` on `IRiqtitRecord`, should we unify this?
 }

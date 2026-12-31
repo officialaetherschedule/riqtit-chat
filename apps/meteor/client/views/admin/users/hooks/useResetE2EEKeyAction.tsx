@@ -1,6 +1,6 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { GenericModal } from '@rocket.chat/ui-client';
-import { useSetModal, usePermission, useEndpoint, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import type { IUser } from '@riqtit/core-typings';
+import { GenericModal } from '@riqtit/ui-client';
+import { useSetModal, usePermission, useEndpoint, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 

@@ -1,6 +1,6 @@
-import { Banner } from '@rocket.chat/core-services';
-import type { IUiKitCoreApp, UiKitCoreAppViewClosedPayload } from '@rocket.chat/core-services';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { Banner } from '@riqtit/core-services';
+import type { IUiKitCoreApp, UiKitCoreAppViewClosedPayload } from '@riqtit/core-services';
+import type * as UiKit from '@riqtit/ui-kit';
 
 export class BannerModule implements IUiKitCoreApp {
 	appId = 'banner-core';

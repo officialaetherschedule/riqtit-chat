@@ -1,6 +1,6 @@
-import { css } from '@rocket.chat/css-in-js';
-import { Box } from '@rocket.chat/fuselage';
-import { useToastBarDispatch } from '@rocket.chat/fuselage-toastbar';
+import { css } from '@riqtit/css-in-js';
+import { Box } from '@riqtit/fuselage';
+import { useToastBarDispatch } from '@riqtit/fuselage-toastbar';
 import { type ChangeEvent, useContext, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 

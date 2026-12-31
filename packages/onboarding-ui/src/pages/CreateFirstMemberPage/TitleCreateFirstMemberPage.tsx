@@ -1,4 +1,4 @@
-import { FormPageLayout } from '@rocket.chat/layout';
+import { FormPageLayout } from '@riqtit/layout';
 import { Trans } from 'react-i18next';
 
 const TitleCreateFirstMemberPage = () => (

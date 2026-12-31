@@ -1,4 +1,4 @@
-import { States, StatesIcon, StatesTitle, StatesSubtitle, StatesActions, StatesAction, Stack } from '@rocket.chat/fuselage';
+import { States, StatesIcon, StatesTitle, StatesSubtitle, StatesActions, StatesAction, Stack } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 const AppsPageContentError = ({ onButtonClick }: { onButtonClick: () => void }) => {

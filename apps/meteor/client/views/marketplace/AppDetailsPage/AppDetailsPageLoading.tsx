@@ -1,4 +1,4 @@
-import { Skeleton, Stack } from '@rocket.chat/fuselage';
+import { Skeleton, Stack } from '@riqtit/fuselage';
 
 const AppDetailsPageLoading = () => (
 	<Stack direction='row' gap='x32'>

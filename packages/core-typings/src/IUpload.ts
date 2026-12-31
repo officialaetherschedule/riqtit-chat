@@ -1,8 +1,8 @@
 import type { EncryptedContent } from './IMessage';
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 import type { IUser } from './IUser';
 
-export interface IUpload extends IRocketChatRecord {
+export interface IUpload extends IRiqtitRecord {
 	typeGroup?: string;
 	description?: string;
 	type?: string;

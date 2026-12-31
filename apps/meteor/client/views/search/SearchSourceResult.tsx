@@ -1,5 +1,5 @@
-import { MAX_SOURCE_MESSAGE_LENGTH } from '@rocket.chat/ai-search';
-import type { IRoom } from '@rocket.chat/core-typings';
+import { MAX_SOURCE_MESSAGE_LENGTH } from '@riqtit/ai-search';
+import type { IRoom } from '@riqtit/core-typings';
 import {
 	Box,
 	Icon,
@@ -14,10 +14,10 @@ import {
 	MessageTimestamp,
 	MessageUsername,
 	MessageNameContainer,
-} from '@rocket.chat/fuselage';
-import type { AISearchResult } from '@rocket.chat/rest-typings';
-import { MessageAvatar } from '@rocket.chat/ui-avatar';
-import { useUserPreference, useLayout } from '@rocket.chat/ui-contexts';
+} from '@riqtit/fuselage';
+import type { AISearchResult } from '@riqtit/rest-typings';
+import { MessageAvatar } from '@riqtit/ui-avatar';
+import { useUserPreference, useLayout } from '@riqtit/ui-contexts';
 import type { ComponentProps, ReactElement } from 'react';
 import { useRef } from 'react';
 import { useTranslation } from 'react-i18next';

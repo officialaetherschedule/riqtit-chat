@@ -1,8 +1,8 @@
-import type { IRoom, IMessage } from '@rocket.chat/core-typings';
-import { isTruthy } from '@rocket.chat/tools';
-import { GenericMenu, type GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { MessageComposerAction, MessageComposerActionsDivider } from '@rocket.chat/ui-composer';
-import { useLayoutHiddenActions } from '@rocket.chat/ui-contexts';
+import type { IRoom, IMessage } from '@riqtit/core-typings';
+import { isTruthy } from '@riqtit/tools';
+import { GenericMenu, type GenericMenuItemProps } from '@riqtit/ui-client';
+import { MessageComposerAction, MessageComposerActionsDivider } from '@riqtit/ui-composer';
+import { useLayoutHiddenActions } from '@riqtit/ui-contexts';
 import type { MouseEvent } from 'react';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';

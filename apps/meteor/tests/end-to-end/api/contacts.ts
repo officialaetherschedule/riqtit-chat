@@ -1,7 +1,7 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import type { IContact, IExchangeContactSyncState, ISetting, IUser } from '@rocket.chat/core-typings';
+import type { Credentials } from '@riqtit/api-client';
+import type { IContact, IExchangeContactSyncState, ISetting, IUser } from '@riqtit/core-typings';
 import { expect } from 'chai';
 import { MongoClient } from 'mongodb';
 
@@ -19,8 +19,8 @@ describe('[Contacts]', () => {
 	let connection: MongoClient;
 	let ownLocalContactId: string;
 
-	const contacts = () => connection.db().collection<IContact>('rocketchat_contacts');
-	const syncStates = () => connection.db().collection<IExchangeContactSyncState>('rocketchat_exchange_contact_sync_state');
+	const contacts = () => connection.db().collection<IContact>('riqtit_contacts');
+	const syncStates = () => connection.db().collection<IExchangeContactSyncState>('riqtit_exchange_contact_sync_state');
 
 	const createContact = async (as: Credentials, payload: Record<string, unknown>): Promise<string> => {
 		const res = await request.post(api('contacts.create')).set(as).send(payload).expect(200);

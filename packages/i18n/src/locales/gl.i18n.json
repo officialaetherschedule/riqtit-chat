@@ -237,7 +237,7 @@
   "onboarding.form.adminInfoForm.fields.email.placeholder": "Email",
   "onboarding.form.adminInfoForm.fields.fullName.label": "Nome completo",
   "onboarding.form.adminInfoForm.fields.fullName.placeholder": "Nome e apelidos",
-  "onboarding.form.adminInfoForm.fields.keepPosted.label": "Mantéñame informado sobre as actualizacións de Rocket.Chat",
+  "onboarding.form.adminInfoForm.fields.keepPosted.label": "Mantéñame informado sobre as actualizacións de Riqtit",
   "onboarding.form.adminInfoForm.fields.password.label": "Contrasinal",
   "onboarding.form.adminInfoForm.fields.password.placeholder": "Crear contrasinal",
   "onboarding.form.adminInfoForm.fields.username.label": "Nome de usuario",

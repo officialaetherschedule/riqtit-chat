@@ -1,7 +1,7 @@
-import type { ILivechatBusinessHour, Serialized } from '@rocket.chat/core-typings';
-import { IconButton } from '@rocket.chat/fuselage';
-import { GenericTableRow, GenericTableCell } from '@rocket.chat/ui-client';
-import { useRouter } from '@rocket.chat/ui-contexts';
+import type { ILivechatBusinessHour, Serialized } from '@riqtit/core-typings';
+import { IconButton } from '@riqtit/fuselage';
+import { GenericTableRow, GenericTableCell } from '@riqtit/ui-client';
+import { useRouter } from '@riqtit/ui-contexts';
 import type { KeyboardEvent } from 'react';
 import { memo, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';

@@ -1,6 +1,6 @@
-import { Box, Icon } from '@rocket.chat/fuselage';
-import { useAbsoluteUrl } from '@rocket.chat/ui-contexts';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { Box, Icon } from '@riqtit/fuselage';
+import { useAbsoluteUrl } from '@riqtit/ui-contexts';
+import type * as UiKit from '@riqtit/ui-kit';
 
 import { useAppTranslation } from '../hooks/useAppTranslation';
 import type { BlockProps } from '../utils/BlockProps';

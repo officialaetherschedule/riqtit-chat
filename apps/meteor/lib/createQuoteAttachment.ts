@@ -1,5 +1,5 @@
-import { isTranslatedMessage, getUserDisplayName } from '@rocket.chat/core-typings';
-import type { ITranslatedMessage, IMessage } from '@rocket.chat/core-typings';
+import { isTranslatedMessage, getUserDisplayName } from '@riqtit/core-typings';
+import type { ITranslatedMessage, IMessage } from '@riqtit/core-typings';
 
 export function createQuoteAttachment(
 	message: IMessage | ITranslatedMessage,

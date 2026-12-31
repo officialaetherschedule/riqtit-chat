@@ -1,4 +1,4 @@
-import { MockedServerContext, mockAppRoot } from '@rocket.chat/mock-providers';
+import { MockedServerContext, mockAppRoot } from '@riqtit/mock-providers';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 

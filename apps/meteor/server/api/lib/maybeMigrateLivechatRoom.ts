@@ -1,6 +1,6 @@
-import { isOmnichannelRoom } from '@rocket.chat/core-typings';
-import type { IOmnichannelRoom, IRoom } from '@rocket.chat/core-typings';
-import { LivechatRooms } from '@rocket.chat/models';
+import { isOmnichannelRoom } from '@riqtit/core-typings';
+import type { IOmnichannelRoom, IRoom } from '@riqtit/core-typings';
+import { LivechatRooms } from '@riqtit/models';
 import type { FindOptions } from 'mongodb';
 
 import { projectionAllowsAttribute } from './projectionAllowsAttribute';

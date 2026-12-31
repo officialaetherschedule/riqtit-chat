@@ -1,5 +1,5 @@
-import { MockedServerContext, MockedUserContext } from '@rocket.chat/mock-providers';
-import { AuthenticationContext } from '@rocket.chat/ui-contexts';
+import { MockedServerContext, MockedUserContext } from '@riqtit/mock-providers';
+import { AuthenticationContext } from '@riqtit/ui-contexts';
 import { render as rtlRender } from '@testing-library/react';
 import type { ReactElement, ReactNode } from 'react';
 import { useContext } from 'react';
@@ -51,7 +51,7 @@ it('should redirect to /home when userId is null and the stored invite token is 
 	mockUseSamlInviteToken.mockReturnValue([null, () => ({})]);
 	render(
 		<MockedServerContext>
-			<RouterContextMock searchParameters={{ redirectUrl: 'http://rocket.chat' }} navigate={navigateStub}>
+			<RouterContextMock searchParameters={{ redirectUrl: 'https://github.com/officialaetherschedule/riqtit-chat' }} navigate={navigateStub}>
 				<SAMLLoginRoute />
 			</RouterContextMock>
 		</MockedServerContext>,

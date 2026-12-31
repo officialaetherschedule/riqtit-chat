@@ -1,4 +1,4 @@
-import { PageContent } from '@rocket.chat/ui-client';
+import { PageContent } from '@riqtit/ui-client';
 import type { Meta } from '@storybook/react';
 
 import UsersInRoleTable from './UsersInRoleTable';

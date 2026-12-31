@@ -1,4 +1,4 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 import type { IUser } from './IUser';
 
 export type ContactSource = 'outlook' | 'local';
@@ -20,7 +20,7 @@ export interface IContactEmail {
 }
 
 /** A personal contact. Distinct from `ILivechatContact` */
-export interface IContact extends IRocketChatRecord {
+export interface IContact extends IRiqtitRecord {
 	uid: IUser['_id'];
 	source: ContactSource;
 	displayName: string;

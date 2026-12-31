@@ -1,6 +1,6 @@
-import type { IMessage, IUser } from '@rocket.chat/core-typings';
-import { Messages, Users } from '@rocket.chat/models';
-import { escapeHTML } from '@rocket.chat/tools';
+import type { IMessage, IUser } from '@riqtit/core-typings';
+import { Messages, Users } from '@riqtit/models';
+import { escapeHTML } from '@riqtit/tools';
 import moment from 'moment';
 
 import { settings } from '../../settings';

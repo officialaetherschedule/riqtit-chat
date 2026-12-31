@@ -1,5 +1,5 @@
-import type { RoomType, IRoom } from '@rocket.chat/core-typings';
-import type { RoomToolboxActionConfig } from '@rocket.chat/ui-contexts';
+import type { RoomType, IRoom } from '@riqtit/core-typings';
+import type { RoomToolboxActionConfig } from '@riqtit/ui-contexts';
 
 const groupsDict = {
 	l: 'live',

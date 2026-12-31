@@ -1,10 +1,10 @@
 {
 	"$schema": "https://www.schemastore.org/package",
-	"name": "@rocket.chat/desktop-api",
+	"name": "@riqtit/desktop-api",
 	"version": "1.6.0",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/RocketChat/Rocket.Chat.git",
+		"url": "git+https://github.com/officialaetherschedule/riqtit-chat.git",
 		"directory": "packages/desktop-api"
 	},
 	"license": "MIT",

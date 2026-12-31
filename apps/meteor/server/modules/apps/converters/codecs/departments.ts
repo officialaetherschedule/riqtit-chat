@@ -1,11 +1,11 @@
-import type { IAppsDepartment } from '@rocket.chat/apps';
-import type { ILivechatDepartment } from '@rocket.chat/core-typings';
+import type { IAppsDepartment } from '@riqtit/apps';
+import type { ILivechatDepartment } from '@riqtit/core-typings';
 import * as z from 'zod';
 
 import { mappedDecode } from './mappedData';
 
 /**
- * Rocket.Chat `ILivechatDepartment` <-> Apps-Engine `IAppsDepartment`.
+ * Riqtit `ILivechatDepartment` <-> Apps-Engine `IAppsDepartment`.
  *
  * `decode` is a plain field-rename with an `_unmappedProperties_` bucket (mirrors the legacy
  * `convertDepartment`). `encode` mirrors `convertAppDepartment`: the inverse rename written

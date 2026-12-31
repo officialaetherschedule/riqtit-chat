@@ -1,5 +1,5 @@
-import { Emitter } from '@rocket.chat/emitter';
-import type { CallContact } from '@rocket.chat/media-signaling';
+import { Emitter } from '@riqtit/emitter';
+import type { CallContact } from '@riqtit/media-signaling';
 import { renderHook, act } from '@testing-library/react';
 import type { ReactNode } from 'react';
 

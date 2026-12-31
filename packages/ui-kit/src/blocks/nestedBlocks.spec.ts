@@ -13,7 +13,7 @@ it('walks container, layout and conditional blocks, giving each block the blockI
 					{ type: 'layout', rows: [{ items: [null, { block: { type: 'input', blockId: 'own' } }, { block: { type: 'input' } }] }] },
 					{ type: 'conditional', blockId: 'cond', render: [{ type: 'input' }] },
 					{ type: 'conditional', when: { engine: ['livechat'] }, render: [{ type: 'input', blockId: 'skipped' }] },
-					{ type: 'conditional', when: { engine: ['rocket.chat'] }, render: [{ type: 'input', blockId: 'web' }] },
+					{ type: 'conditional', when: { engine: ['riqtit'] }, render: [{ type: 'input', blockId: 'web' }] },
 				],
 			},
 			{ type: 'input' },

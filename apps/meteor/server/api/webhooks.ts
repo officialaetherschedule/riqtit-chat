@@ -1,9 +1,9 @@
-import { isClientSafeError } from '@rocket.chat/core-services';
-import type { IIncomingIntegration, IIntegration, IOutgoingIntegration, IUser, RequiredField } from '@rocket.chat/core-typings';
-import { mountRouter } from '@rocket.chat/http-router';
-import { Integrations, Users } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
-import { isIntegrationsHooksAddSchema, isIntegrationsHooksRemoveSchema } from '@rocket.chat/rest-typings';
+import { isClientSafeError } from '@riqtit/core-services';
+import type { IIncomingIntegration, IIntegration, IOutgoingIntegration, IUser, RequiredField } from '@riqtit/core-typings';
+import { mountRouter } from '@riqtit/http-router';
+import { Integrations, Users } from '@riqtit/models';
+import { Random } from '@riqtit/random';
+import { isIntegrationsHooksAddSchema, isIntegrationsHooksRemoveSchema } from '@riqtit/rest-typings';
 import type { RateLimiterOptionsToCheck } from 'meteor/rate-limit';
 import _ from 'underscore';
 
@@ -72,7 +72,7 @@ async function createIntegration(options: IntegrationOptions, user: IUser): Prom
 				options.data.channel_name = `#${options.data.channel_name}`;
 			}
 			return addOutgoingIntegration(user._id, {
-				username: 'rocket.cat',
+				username: 'riqtit.bot',
 				urls: [options.target_url],
 				name: options.name,
 				channel: options.data.channel_name,
@@ -95,7 +95,7 @@ async function createIntegration(options: IntegrationOptions, user: IUser): Prom
 			}
 
 			return addOutgoingIntegration(user._id, {
-				username: 'rocket.cat',
+				username: 'riqtit.bot',
 				urls: [options.target_url],
 				name: options.name,
 				channel: options.data.username,
@@ -358,7 +358,7 @@ function integrationSampleRest(): { statusCode: number; body: IntegrationSampleB
 				channel_name: 'general',
 				timestamp: new Date(),
 				user_id: Random.id(),
-				user_name: 'rocket.cat',
+				user_name: 'riqtit.bot',
 				text: 'Sample text 1',
 				trigger_word: 'Sample',
 			},
@@ -368,7 +368,7 @@ function integrationSampleRest(): { statusCode: number; body: IntegrationSampleB
 				channel_name: 'general',
 				timestamp: new Date(),
 				user_id: Random.id(),
-				user_name: 'rocket.cat',
+				user_name: 'riqtit.bot',
 				text: 'Sample text 2',
 				trigger_word: 'Sample',
 			},
@@ -378,7 +378,7 @@ function integrationSampleRest(): { statusCode: number; body: IntegrationSampleB
 				channel_name: 'general',
 				timestamp: new Date(),
 				user_id: Random.id(),
-				user_name: 'rocket.cat',
+				user_name: 'riqtit.bot',
 				text: 'Sample text 3',
 				trigger_word: 'Sample',
 			},
@@ -470,10 +470,10 @@ Api.router
 			basePathRegex: new RegExp(/^\/hooks\//),
 			api: Api,
 			settings,
-			endpointTimeSummary: metrics.rocketchatRestApi,
-			endpointTimeHistogram: metrics.rocketchatRestApiSeconds,
-			responseSizeHistogram: metrics.rocketchatRestApiResponseSizeBytes,
-			activeRequestsGauge: metrics.rocketchatRestApiActiveRequests,
+			endpointTimeSummary: metrics.riqtitRestApi,
+			endpointTimeHistogram: metrics.riqtitRestApiSeconds,
+			responseSizeHistogram: metrics.riqtitRestApiResponseSizeBytes,
+			activeRequestsGauge: metrics.riqtitRestApiActiveRequests,
 		}),
 	)
 	.use(tracerSpanMiddleware)

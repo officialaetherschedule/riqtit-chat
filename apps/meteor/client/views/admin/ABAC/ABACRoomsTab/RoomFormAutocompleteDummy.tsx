@@ -1,4 +1,4 @@
-import { Input } from '@rocket.chat/fuselage';
+import { Input } from '@riqtit/fuselage';
 
 export type RoomFormAutocompleteDummyProps = {
 	roomInfo: { rid: string; name: string };

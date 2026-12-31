@@ -1,7 +1,7 @@
-import type { IWorkspaceInfo, IStats } from '@rocket.chat/core-typings';
-import { Button, ButtonGroup, Callout, CardGrid, Stack } from '@rocket.chat/fuselage';
-import type { IInstance } from '@rocket.chat/rest-typings';
-import { Page, PageHeader, PageScrollableContentWithShadow, useIsEnterprise } from '@rocket.chat/ui-client';
+import type { IWorkspaceInfo, IStats } from '@riqtit/core-typings';
+import { Button, ButtonGroup, Callout, CardGrid, Stack } from '@riqtit/fuselage';
+import type { IInstance } from '@riqtit/rest-typings';
+import { Page, PageHeader, PageScrollableContentWithShadow, useIsEnterprise } from '@riqtit/ui-client';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';
 

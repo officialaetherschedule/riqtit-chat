@@ -1,4 +1,4 @@
-import { Text } from '@rocket.chat/fuselage';
+import { Text } from '@riqtit/fuselage';
 
 export type WorkspaceCardSectionTitleProps = {
 	variant?: 'p2b' | 'h4';

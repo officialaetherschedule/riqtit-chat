@@ -1,6 +1,6 @@
-import type { IRocketChatRecord } from '../IRocketChatRecord';
+import type { IRiqtitRecord } from '../IRiqtitRecord';
 
-export interface IControl extends IRocketChatRecord {
+export interface IControl extends IRiqtitRecord {
 	version: number;
 	locked: boolean;
 	hash?: string;

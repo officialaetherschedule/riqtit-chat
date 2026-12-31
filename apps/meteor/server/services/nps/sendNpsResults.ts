@@ -1,5 +1,5 @@
-import type { INpsVote } from '@rocket.chat/core-typings';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
+import type { INpsVote } from '@riqtit/core-typings';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
 
 import { getWorkspaceAccessToken } from '../../lib/cloud';
 import { SystemLogger } from '../../lib/logger/system';

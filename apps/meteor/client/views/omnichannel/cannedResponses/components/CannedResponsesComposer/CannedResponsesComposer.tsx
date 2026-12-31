@@ -1,4 +1,4 @@
-import { Box, Button, PopoverSurface, PositionAnimated } from '@rocket.chat/fuselage';
+import { Box, Button, PopoverSurface, PositionAnimated } from '@riqtit/fuselage';
 import {
 	MessageComposerAction,
 	MessageComposerToolbarActions,
@@ -6,9 +6,9 @@ import {
 	MessageComposerInput,
 	MessageComposerToolbar,
 	MessageComposerActionsDivider,
-} from '@rocket.chat/ui-composer';
-import { useUserPreference } from '@rocket.chat/ui-contexts';
-import { useEmojiPicker } from '@rocket.chat/ui-emoji-picker';
+} from '@riqtit/ui-composer';
+import { useUserPreference } from '@riqtit/ui-contexts';
+import { useEmojiPicker } from '@riqtit/ui-emoji-picker';
 import type { ComponentProps, ChangeEvent } from 'react';
 import { memo, useCallback, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';

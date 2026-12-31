@@ -1,11 +1,11 @@
-import type { CallHistoryItem, IInternalMediaCallHistoryItem, IMediaCall, Serialized } from '@rocket.chat/core-typings';
+import type { CallHistoryItem, IInternalMediaCallHistoryItem, IMediaCall, Serialized } from '@riqtit/core-typings';
 import {
 	CallHistoryContextualBar,
 	useWidgetExternalControls,
 	usePeekMediaSessionState,
 	type CallHistoryExternalContact,
 	type CallHistoryUnknownContact,
-} from '@rocket.chat/ui-voip';
+} from '@riqtit/ui-voip';
 import { useMemo } from 'react';
 
 type ExternalCallEndpointData = Serialized<{

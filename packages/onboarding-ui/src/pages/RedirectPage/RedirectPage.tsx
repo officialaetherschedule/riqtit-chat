@@ -1,5 +1,5 @@
-import { Box, Margins } from '@rocket.chat/fuselage';
-import { ActionLink, LayoutLogo, BackgroundLayer } from '@rocket.chat/layout';
+import { Box, Margins } from '@riqtit/fuselage';
+import { ActionLink, LayoutLogo, BackgroundLayer } from '@riqtit/layout';
 import { useEffect, useState } from 'react';
 import { useTranslation, Trans } from 'react-i18next';
 

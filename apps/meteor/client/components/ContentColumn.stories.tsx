@@ -1,5 +1,5 @@
-import { Field, FieldGroup, FieldLabel, FieldRow, TextInput } from '@rocket.chat/fuselage';
-import { Page, PageHeader, PageScrollableContent } from '@rocket.chat/ui-client';
+import { Field, FieldGroup, FieldLabel, FieldRow, TextInput } from '@riqtit/fuselage';
+import { Page, PageHeader, PageScrollableContent } from '@riqtit/ui-client';
 import type { Meta, StoryObj } from '@storybook/react';
 
 import ContentColumn from './ContentColumn';

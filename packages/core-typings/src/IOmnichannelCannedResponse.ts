@@ -1,8 +1,8 @@
 import type { ILivechatDepartment } from './ILivechatDepartment';
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 import type { IUser } from './IUser';
 
-export interface IOmnichannelCannedResponse extends IRocketChatRecord {
+export interface IOmnichannelCannedResponse extends IRiqtitRecord {
 	shortcut: string;
 	text: string;
 	scope: string;

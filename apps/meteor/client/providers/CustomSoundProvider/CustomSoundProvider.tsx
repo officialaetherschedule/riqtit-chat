@@ -1,6 +1,6 @@
-import type { ICustomSound } from '@rocket.chat/core-typings';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { CustomSoundContext, useEndpoint, useStream } from '@rocket.chat/ui-contexts';
+import type { ICustomSound } from '@riqtit/core-typings';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { CustomSoundContext, useEndpoint, useStream } from '@riqtit/ui-contexts';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { useEffect, useMemo, useRef, type ReactNode } from 'react';
 

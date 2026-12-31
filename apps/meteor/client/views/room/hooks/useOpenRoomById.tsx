@@ -1,6 +1,6 @@
-import { isPublicRoom, type IRoom } from '@rocket.chat/core-typings';
-import { getObjectKeys } from '@rocket.chat/tools';
-import { useEndpoint, usePermission, useUser } from '@rocket.chat/ui-contexts';
+import { isPublicRoom, type IRoom } from '@riqtit/core-typings';
+import { getObjectKeys } from '@riqtit/tools';
+import { useEndpoint, usePermission, useUser } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useCallback } from 'react';
 

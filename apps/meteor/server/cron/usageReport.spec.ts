@@ -1,5 +1,5 @@
 import { AirGappedRestriction } from '../ee-stubs/license';
-import { mockModel } from '@rocket.chat/models/testing';
+import { mockModel } from '@riqtit/models/testing';
 
 import { sendUsageReportAndComputeRestriction } from './usageReport';
 

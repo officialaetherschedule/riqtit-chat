@@ -1,10 +1,10 @@
-import { api, ClientSafeError } from '@rocket.chat/core-services';
-import { EmojiCustom } from '@rocket.chat/models';
+import { api, ClientSafeError } from '@riqtit/core-services';
+import { EmojiCustom } from '@riqtit/models';
 import limax from 'limax';
 
 import { trim } from '../../../../../lib/utils/stringUtils';
 import { hasPermissionAsync } from '../../../authorization/hasPermission';
-import { RocketChatFileEmojiCustomInstance } from '../startup/emoji-custom';
+import { RiqtitFileEmojiCustomInstance } from '../startup/emoji-custom';
 
 export type EmojiData = {
 	_id?: string;
@@ -104,25 +104,25 @@ export async function insertOrUpdateEmoji(userId: string | null, emojiData: Emoj
 
 	// update emoji
 	if (emojiData.newFile) {
-		await RocketChatFileEmojiCustomInstance.deleteFile(encodeURIComponent(`${emojiData.name}.${emojiData.extension}`));
-		await RocketChatFileEmojiCustomInstance.deleteFile(encodeURIComponent(`${emojiData.name}.${emojiData.previousExtension}`));
-		await RocketChatFileEmojiCustomInstance.deleteFile(encodeURIComponent(`${emojiData.previousName}.${emojiData.extension}`));
-		await RocketChatFileEmojiCustomInstance.deleteFile(encodeURIComponent(`${emojiData.previousName}.${emojiData.previousExtension}`));
+		await RiqtitFileEmojiCustomInstance.deleteFile(encodeURIComponent(`${emojiData.name}.${emojiData.extension}`));
+		await RiqtitFileEmojiCustomInstance.deleteFile(encodeURIComponent(`${emojiData.name}.${emojiData.previousExtension}`));
+		await RiqtitFileEmojiCustomInstance.deleteFile(encodeURIComponent(`${emojiData.previousName}.${emojiData.extension}`));
+		await RiqtitFileEmojiCustomInstance.deleteFile(encodeURIComponent(`${emojiData.previousName}.${emojiData.previousExtension}`));
 
 		await EmojiCustom.setExtension(emojiData._id, emojiData.extension);
 	} else if (emojiData.name !== emojiData.previousName) {
-		const rs = await RocketChatFileEmojiCustomInstance.getFileWithReadStream(
+		const rs = await RiqtitFileEmojiCustomInstance.getFileWithReadStream(
 			encodeURIComponent(`${emojiData.previousName}.${emojiData.previousExtension}`),
 		);
 
 		if (rs) {
-			await RocketChatFileEmojiCustomInstance.deleteFile(encodeURIComponent(`${emojiData.name}.${emojiData.extension}`));
-			const ws = RocketChatFileEmojiCustomInstance.createWriteStream(
+			await RiqtitFileEmojiCustomInstance.deleteFile(encodeURIComponent(`${emojiData.name}.${emojiData.extension}`));
+			const ws = RiqtitFileEmojiCustomInstance.createWriteStream(
 				encodeURIComponent(`${emojiData.name}.${emojiData.previousExtension}`),
 				rs.contentType,
 			);
 			ws.on('end', () =>
-				RocketChatFileEmojiCustomInstance.deleteFile(encodeURIComponent(`${emojiData.previousName}.${emojiData.previousExtension}`)),
+				RiqtitFileEmojiCustomInstance.deleteFile(encodeURIComponent(`${emojiData.previousName}.${emojiData.previousExtension}`)),
 			);
 			rs.readStream.pipe(ws);
 		}

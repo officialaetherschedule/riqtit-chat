@@ -1,4 +1,4 @@
-import type { ContactSyncProvider, IContact, IContactPublic, IUser } from '@rocket.chat/core-typings';
+import type { ContactSyncProvider, IContact, IContactPublic, IUser } from '@riqtit/core-typings';
 import type { DeleteResult, Document, FindCursor, UpdateResult } from 'mongodb';
 
 import type { FindPaginated, IBaseModel, InsertionModel } from './IBaseModel';

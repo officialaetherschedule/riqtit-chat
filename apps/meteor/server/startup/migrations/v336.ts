@@ -1,4 +1,4 @@
-import { Settings } from '@rocket.chat/models';
+import { Settings } from '@riqtit/models';
 
 import { addMigration } from '../../lib/migrations';
 
@@ -21,7 +21,7 @@ export async function up(): Promise<void> {
 				'  4. Upgrade again.',
 				'',
 				'Alternatively, update the "FileUpload_Storage_Type" value directly in MongoDB:',
-				'  db.rocketchat_settings.updateOne({ _id: "FileUpload_Storage_Type" }, { $set: { value: "GridFS" } })',
+				'  db.riqtit_settings.updateOne({ _id: "FileUpload_Storage_Type" }, { $set: { value: "GridFS" } })',
 				'Note: this will not migrate your existing files.',
 			].join('\n'),
 		);

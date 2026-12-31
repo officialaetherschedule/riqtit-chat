@@ -1,5 +1,5 @@
-import { States, StatesIcon, StatesTitle, StatesActions, StatesAction, type TableColumnWidth } from '@rocket.chat/fuselage';
-import { useMediaQuery } from '@rocket.chat/fuselage-hooks';
+import { States, StatesIcon, StatesTitle, StatesActions, StatesAction, type TableColumnWidth } from '@riqtit/fuselage';
+import { useMediaQuery } from '@riqtit/fuselage-hooks';
 import {
 	GenericModal,
 	GenericTable,
@@ -11,8 +11,8 @@ import {
 	PageHeader,
 	PageContent,
 	GenericNoResults,
-} from '@rocket.chat/ui-client';
-import { useSetModal, useToastMessageDispatch, useEndpoint } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { useSetModal, useToastMessageDispatch, useEndpoint } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';

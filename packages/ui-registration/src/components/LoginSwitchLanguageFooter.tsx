@@ -1,8 +1,8 @@
-import { Box, Button } from '@rocket.chat/fuselage';
-import { useLocalStorage } from '@rocket.chat/fuselage-hooks';
-import { HorizontalWizardLayoutCaption } from '@rocket.chat/layout';
-import { normalizeLanguage } from '@rocket.chat/tools';
-import { type TranslationLanguage, useSetting, useLoadLanguage, useLanguage, useLanguages } from '@rocket.chat/ui-contexts';
+import { Box, Button } from '@riqtit/fuselage';
+import { useLocalStorage } from '@riqtit/fuselage-hooks';
+import { HorizontalWizardLayoutCaption } from '@riqtit/layout';
+import { normalizeLanguage } from '@riqtit/tools';
+import { type TranslationLanguage, useSetting, useLoadLanguage, useLanguage, useLanguages } from '@riqtit/ui-contexts';
 import { useMemo, useEffect } from 'react';
 import type { UIEvent } from 'react';
 import { Trans, useTranslation } from 'react-i18next';

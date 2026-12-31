@@ -1,9 +1,9 @@
 import type { IMessage } from './IMessage/IMessage';
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 import type { IRoom } from './IRoom';
 import type { IUser } from './IUser';
 
-export interface IReadReceipt extends IRocketChatRecord {
+export interface IReadReceipt extends IRiqtitRecord {
 	token?: string;
 	messageId: IMessage['_id'];
 	roomId: IRoom['_id'];

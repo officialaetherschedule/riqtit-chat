@@ -369,7 +369,7 @@ function onNewMessageHandler(event: MessageEvent<LivechatMessageEventData<HooksW
 		return;
 	}
 
-	if (event.data?.src !== 'rocketchat') {
+	if (event.data?.src !== 'riqtit') {
 		return;
 	}
 

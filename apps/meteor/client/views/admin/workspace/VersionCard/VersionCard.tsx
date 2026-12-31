@@ -1,11 +1,11 @@
-import type { IWorkspaceInfo } from '@rocket.chat/core-typings';
-import { css } from '@rocket.chat/css-in-js';
-import { Card, CardBody, CardCol, CardControls, CardHeader, CardTitle, Icon, Text, useStyle } from '@rocket.chat/fuselage';
-import { useBreakpoints } from '@rocket.chat/fuselage-hooks';
-import type { SupportedVersions } from '@rocket.chat/server-cloud-communication';
-import { ExternalLink, links, useLicense, useLicenseName } from '@rocket.chat/ui-client';
-import type { LocationPathname } from '@rocket.chat/ui-contexts';
-import { useSetModal, useMediaUrl } from '@rocket.chat/ui-contexts';
+import type { IWorkspaceInfo } from '@riqtit/core-typings';
+import { css } from '@riqtit/css-in-js';
+import { Card, CardBody, CardCol, CardControls, CardHeader, CardTitle, Icon, Text, useStyle } from '@riqtit/fuselage';
+import { useBreakpoints } from '@riqtit/fuselage-hooks';
+import type { SupportedVersions } from '@riqtit/server-cloud-communication';
+import { ExternalLink, links, useLicense, useLicenseName } from '@riqtit/ui-client';
+import type { LocationPathname } from '@riqtit/ui-contexts';
+import { useSetModal, useMediaUrl } from '@riqtit/ui-contexts';
 import type { ReactNode } from 'react';
 import { useMemo } from 'react';
 import { Trans, useTranslation } from 'react-i18next';
@@ -198,7 +198,7 @@ const VersionCard = ({ serverInfo }: VersionCardProps) => {
 				</CardHeader>
 
 				<Text color='secondary-info'>
-					<Icon name='rocketchat' size={16} /> {licenseName.data}
+					<Icon name='riqtit' size={16} /> {licenseName.data}
 				</Text>
 			</CardCol>
 

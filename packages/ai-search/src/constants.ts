@@ -1,4 +1,4 @@
-export const AI_LICENSE_MODULE = 'chat.rocket.rc-ai';
+export const AI_LICENSE_MODULE = 'riqtit.ai-search';
 
 export const AI_SEARCH_PAGE_SIZE = 5;
 export const AI_SEARCH_RESULTS_PAGE_SIZE = 8;

@@ -1,4 +1,4 @@
-import { Emitter } from '@rocket.chat/emitter';
+import { Emitter } from '@riqtit/emitter';
 
 import { NegotiationManager } from './NegotiationManager.js';
 import type { IClientMediaCall, IWebRTCProcessor, NegotiationManagerEvents, WebRTCProcessorEvents } from '../definition/index.js';

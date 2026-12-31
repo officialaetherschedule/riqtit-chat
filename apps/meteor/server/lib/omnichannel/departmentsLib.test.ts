@@ -1,7 +1,7 @@
 import { before, beforeEach, describe, it } from 'node:test';
 
-import { ClientSafeError } from '@rocket.chat/core-services';
-import { mockModel } from '@rocket.chat/models/testing';
+import { ClientSafeError } from '@riqtit/core-services';
+import { mockModel } from '@riqtit/models/testing';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
@@ -21,12 +21,12 @@ const updateDepartmentAgents = sinon.stub();
 const notifyOnLivechatDepartmentAgentChangedByDepartmentId = sinon.stub();
 
 const { saveDepartment } = proxyquire.noCallThru().load('./departmentsLib', {
-	'@rocket.chat/apps': {
+	'@riqtit/apps': {
 		Apps: { self: { triggerEvent } },
 		AppEvents: { IPostLivechatDepartmentDisabled: 'IPostLivechatDepartmentDisabled' },
 	},
-	'@rocket.chat/core-services': { ClientSafeError },
-	'@rocket.chat/omni-core': { isDepartmentCreationAvailable },
+	'@riqtit/core-services': { ClientSafeError },
+	'@riqtit/omni-core': { isDepartmentCreationAvailable },
 	'./Helper': { updateDepartmentAgents },
 	'./hooks': { afterDepartmentArchived: sinon.stub(), afterDepartmentUnarchived: sinon.stub() },
 	'./logger': { livechatLogger: { debug: sinon.stub() } },

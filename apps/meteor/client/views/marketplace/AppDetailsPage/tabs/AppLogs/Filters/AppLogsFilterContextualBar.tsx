@@ -1,4 +1,4 @@
-import { Button, ButtonGroup, Field, FieldLabel, FieldRow } from '@rocket.chat/fuselage';
+import { Button, ButtonGroup, Field, FieldLabel, FieldRow } from '@riqtit/fuselage';
 import {
 	ContextualbarHeader,
 	ContextualbarIcon,
@@ -7,7 +7,7 @@ import {
 	ContextualbarScrollableContent,
 	ContextualbarDialog,
 	ContextualbarFooter,
-} from '@rocket.chat/ui-client';
+} from '@riqtit/ui-client';
 import { Controller } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 

@@ -1,5 +1,5 @@
-import { createSurfaceRenderer, Surface, FuselageSurfaceRenderer, renderTextObject } from '@rocket.chat/fuselage-ui-kit';
-import type { CalloutBlock, ContextBlock, DividerBlock, ImageBlock, SectionBlock } from '@rocket.chat/ui-kit';
+import { createSurfaceRenderer, Surface, FuselageSurfaceRenderer, renderTextObject } from '@riqtit/fuselage-ui-kit';
+import type { CalloutBlock, ContextBlock, DividerBlock, ImageBlock, SectionBlock } from '@riqtit/ui-kit';
 import type { ReactNode } from 'react';
 
 export type SubscriptionLicenseSurfaceProps = {

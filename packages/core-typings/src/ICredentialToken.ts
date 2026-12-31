@@ -1,6 +1,6 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 
-export interface ICredentialToken extends IRocketChatRecord {
+export interface ICredentialToken extends IRiqtitRecord {
 	userInfo: {
 		username?: string;
 		attributes?: any;

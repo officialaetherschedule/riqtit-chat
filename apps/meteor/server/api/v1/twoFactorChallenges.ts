@@ -1,8 +1,8 @@
-import { hashLoginToken } from '@rocket.chat/account-utils';
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IMethodConnection } from '@rocket.chat/core-typings';
-import { TwoFactorChallenges } from '@rocket.chat/models';
-import { isTwoFactorChallengesSendEmailCodeParamsPOST, isTwoFactorChallengesVerifyChallengeParamsPOST } from '@rocket.chat/rest-typings';
+import { hashLoginToken } from '@riqtit/account-utils';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IMethodConnection } from '@riqtit/core-typings';
+import { TwoFactorChallenges } from '@riqtit/models';
+import { isTwoFactorChallengesSendEmailCodeParamsPOST, isTwoFactorChallengesVerifyChallengeParamsPOST } from '@riqtit/rest-typings';
 
 import { getUserForCheck, rememberAuthorizationByToken } from '../../lib/2fa/code';
 import { issueLoginToken } from '../../lib/auth/issueLoginToken';

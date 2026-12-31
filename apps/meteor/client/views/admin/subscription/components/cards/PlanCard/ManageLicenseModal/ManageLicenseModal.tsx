@@ -1,9 +1,9 @@
-import { css } from '@rocket.chat/css-in-js';
-import { backgroundColor, Button, ButtonGroup, Stack, strokeColor, Text, useStyle } from '@rocket.chat/fuselage';
-import { FieldLabel, Field, FieldRow, TextAreaInput } from '@rocket.chat/fuselage-forms';
-import { useDebouncedValue } from '@rocket.chat/fuselage-hooks';
-import { GenericModal, useInvalidateLicense } from '@rocket.chat/ui-client';
-import { useSettingSetValue, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import { css } from '@riqtit/css-in-js';
+import { backgroundColor, Button, ButtonGroup, Stack, strokeColor, Text, useStyle } from '@riqtit/fuselage';
+import { FieldLabel, Field, FieldRow, TextAreaInput } from '@riqtit/fuselage-forms';
+import { useDebouncedValue } from '@riqtit/fuselage-hooks';
+import { GenericModal, useInvalidateLicense } from '@riqtit/ui-client';
+import { useSettingSetValue, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import type { ChangeEvent } from 'react';
 import { useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';

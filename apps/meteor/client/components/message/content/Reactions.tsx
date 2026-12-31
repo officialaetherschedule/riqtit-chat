@@ -1,7 +1,7 @@
 import { useToolbar } from '@react-aria/toolbar';
-import type { IMessage } from '@rocket.chat/core-typings';
-import { MessageReactions, MessageReactionAction } from '@rocket.chat/fuselage';
-import { useButtonPattern } from '@rocket.chat/fuselage-hooks';
+import type { IMessage } from '@riqtit/core-typings';
+import { MessageReactions, MessageReactionAction } from '@riqtit/fuselage';
+import { useButtonPattern } from '@riqtit/fuselage-hooks';
 import type { HTMLAttributes } from 'react';
 import { useContext, useRef } from 'react';
 import { useTranslation } from 'react-i18next';

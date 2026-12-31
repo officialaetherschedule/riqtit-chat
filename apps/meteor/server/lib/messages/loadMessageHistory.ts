@@ -1,5 +1,5 @@
-import type { IMessage, IRoom, MessageTypesValues } from '@rocket.chat/core-typings';
-import { Messages, Rooms } from '@rocket.chat/models';
+import type { IMessage, IRoom, MessageTypesValues } from '@riqtit/core-typings';
+import { Messages, Rooms } from '@riqtit/models';
 import type { FindOptions } from 'mongodb';
 
 import { settings } from '../../settings/cached';

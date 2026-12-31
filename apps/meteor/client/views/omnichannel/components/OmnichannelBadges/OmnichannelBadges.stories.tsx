@@ -1,6 +1,6 @@
-import { LivechatPriorityWeight } from '@rocket.chat/core-typings';
-import type { IRoom, ISubscription } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { LivechatPriorityWeight } from '@riqtit/core-typings';
+import type { IRoom, ISubscription } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import type { Meta } from '@storybook/react';
 
 import OmnichannelBadges from './OmnichannelBadges';

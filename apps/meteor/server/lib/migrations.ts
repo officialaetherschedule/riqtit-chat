@@ -1,10 +1,10 @@
-import type { IControl } from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
-import { Migrations } from '@rocket.chat/models';
+import type { IControl } from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
+import { Migrations } from '@riqtit/models';
 
 import { showErrorBox } from './logger/showBox';
 import { sleep } from '../../lib/utils/sleep';
-import { Info } from '../../rocketchat.info';
+import { Info } from '../../riqtit.info';
 
 type IMigration = {
 	name?: string;

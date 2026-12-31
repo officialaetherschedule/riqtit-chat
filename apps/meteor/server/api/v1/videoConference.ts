@@ -1,5 +1,5 @@
-import { Authorization, VideoConf } from '@rocket.chat/core-services';
-import type { VideoConference, VideoConferenceCapabilities, VideoConferenceInstructions } from '@rocket.chat/core-typings';
+import { Authorization, VideoConf } from '@riqtit/core-services';
+import type { VideoConference, VideoConferenceCapabilities, VideoConferenceInstructions } from '@riqtit/core-typings';
 import {
 	ajv,
 	isVideoConfAddParticipantsProps,
@@ -16,7 +16,7 @@ import {
 	validateForbiddenErrorResponse,
 	validateNotFoundErrorResponse,
 	validateUnauthorizedErrorResponse,
-} from '@rocket.chat/rest-typings';
+} from '@riqtit/rest-typings';
 
 import { availabilityErrors } from '../../../lib/videoConference/constants';
 import { canAccessRoomIdAsync } from '../../lib/authorization/canAccessRoom';

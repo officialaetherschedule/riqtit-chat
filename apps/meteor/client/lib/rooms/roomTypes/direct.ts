@@ -1,6 +1,6 @@
-import type { AtLeast } from '@rocket.chat/core-typings';
-import { isRoomFederated, isRoomXMPPFederated } from '@rocket.chat/core-typings';
-import type { SubscriptionWithRoom } from '@rocket.chat/ui-contexts';
+import type { AtLeast } from '@riqtit/core-typings';
+import { isRoomFederated, isRoomXMPPFederated } from '@riqtit/core-typings';
+import type { SubscriptionWithRoom } from '@riqtit/ui-contexts';
 
 import type { IRoomTypeClientDirectives } from '../../../../definition/IRoomTypeConfig';
 import { RoomSettingsEnum, RoomMemberActions, UiTextContext } from '../../../../definition/IRoomTypeConfig';

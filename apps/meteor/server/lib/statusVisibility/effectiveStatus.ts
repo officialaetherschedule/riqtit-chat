@@ -1,7 +1,7 @@
-import type { PresenceScope } from '@rocket.chat/core-services';
-import type { IUser } from '@rocket.chat/core-typings';
-import { UserStatus } from '@rocket.chat/core-typings';
-import { hiddenIds } from '@rocket.chat/streamer';
+import type { PresenceScope } from '@riqtit/core-services';
+import type { IUser } from '@riqtit/core-typings';
+import { UserStatus } from '@riqtit/core-typings';
+import { hiddenIds } from '@riqtit/streamer';
 import type { Filter } from 'mongodb';
 
 const matchesNobody = (): Filter<IUser> => ({ $nor: [{}] });

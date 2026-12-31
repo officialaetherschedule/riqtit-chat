@@ -1,9 +1,9 @@
 import { after, before, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import type { IInstanceStatus, IRoom, ITeam, IUser } from '@rocket.chat/core-typings';
-import { TeamType } from '@rocket.chat/core-typings';
-import type { IInstance } from '@rocket.chat/rest-typings';
+import type { Credentials } from '@riqtit/api-client';
+import type { IInstanceStatus, IRoom, ITeam, IUser } from '@riqtit/core-typings';
+import { TeamType } from '@riqtit/core-typings';
+import type { IInstance } from '@riqtit/rest-typings';
 import { AssertionError, expect } from 'chai';
 import { MongoClient } from 'mongodb';
 
@@ -668,7 +668,7 @@ describe('miscellaneous', () => {
 
 			const instances = res.body.instances as IInstance[];
 
-			const instanceName = IS_EE ? 'ddp-streamer' : 'rocket.chat';
+			const instanceName = IS_EE ? 'ddp-streamer' : 'riqtit';
 
 			const instance = instances.find((i): i is IInstance & { instanceRecord: IInstanceStatus } => i.instanceRecord?.name === instanceName);
 
@@ -712,7 +712,7 @@ describe('miscellaneous', () => {
 					type: 'online',
 					icon: true,
 					channel: 'general',
-					name: 'Rocket.Chat',
+					name: 'Riqtit',
 				})
 				.expect('Content-Type', 'application/json')
 				.expect(400);
@@ -730,7 +730,7 @@ describe('miscellaneous', () => {
 					type: 'online',
 					icon: true,
 					channel: 'general',
-					name: 'Rocket.Chat',
+					name: 'Riqtit',
 				})
 				.expect('Content-Type', 'image/svg+xml;charset=utf-8')
 				.expect(200);

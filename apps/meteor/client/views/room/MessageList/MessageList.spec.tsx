@@ -1,5 +1,5 @@
-import type { IMessage, IRoom, IUser } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import type { IMessage, IRoom, IUser } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { axe } from 'jest-axe';
 import type { ReactNode } from 'react';
@@ -67,7 +67,7 @@ jest.mock('virtua', () => {
 	};
 });
 
-jest.mock('@rocket.chat/fuselage-hooks', () => ({
+jest.mock('@riqtit/fuselage-hooks', () => ({
 	useDebouncedCallback: (callback: (...args: any[]) => void) => callback,
 }));
 

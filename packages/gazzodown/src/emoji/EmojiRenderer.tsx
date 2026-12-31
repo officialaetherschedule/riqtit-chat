@@ -1,5 +1,5 @@
-import { MessageEmoji, ThreadMessageEmoji } from '@rocket.chat/fuselage';
-import type * as MessageParser from '@rocket.chat/message-parser';
+import { MessageEmoji, ThreadMessageEmoji } from '@riqtit/fuselage';
+import type * as MessageParser from '@riqtit/message-parser';
 import { useContext, memo } from 'react';
 
 import { MarkupInteractionContext } from '../MarkupInteractionContext';

@@ -1,15 +1,15 @@
-# `@rocket.chat/peggy-loader`
+# `@riqtit/peggy-loader`
 
 > A webpack loader that compiles Peggy grammars into parser modules.
 
-[![npm](https://img.shields.io/npm/v/@rocket.chat/peggy-loader?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/peggy-loader) [![downloads](https://img.shields.io/npm/dw/@rocket.chat/peggy-loader?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/peggy-loader)
+[![npm](https://img.shields.io/npm/v/@riqtit/peggy-loader?style=flat-square)](https://www.npmjs.com/package/@riqtit/peggy-loader) [![downloads](https://img.shields.io/npm/dw/@riqtit/peggy-loader?style=flat-square)](https://www.npmjs.com/package/@riqtit/peggy-loader)
 
-The loader lets you import a [Peggy](https://peggyjs.org/) grammar file as if it were a JavaScript module. At build time it runs `peggy.generate()` on the grammar and hands webpack the generated parser source. Rocket.Chat uses it to build [`@rocket.chat/message-parser`](https://www.npmjs.com/package/@rocket.chat/message-parser).
+The loader lets you import a [Peggy](https://peggyjs.org/) grammar file as if it were a JavaScript module. At build time it runs `peggy.generate()` on the grammar and hands webpack the generated parser source. Riqtit uses it to build [`@riqtit/message-parser`](https://www.npmjs.com/package/@riqtit/message-parser).
 
 ## Installation
 
 ```sh
-npm install --save-dev @rocket.chat/peggy-loader peggy webpack
+npm install --save-dev @riqtit/peggy-loader peggy webpack
 ```
 
 `peggy` and `webpack` are peer dependencies. The loader uses the `peggy` version you install.
@@ -25,7 +25,7 @@ module.exports = {
 		rules: [
 			{
 				test: /\.pegjs$/,
-				use: '@rocket.chat/peggy-loader',
+				use: '@riqtit/peggy-loader',
 			},
 		],
 	},
@@ -60,7 +60,7 @@ Options set on the rule are passed to `peggy.generate()`. By default the loader 
 {
 	test: /\.pegjs$/,
 	use: {
-		loader: '@rocket.chat/peggy-loader',
+		loader: '@riqtit/peggy-loader',
 		options: {
 			allowedStartRules: ['Start', 'Inline'],
 			cache: true,
@@ -73,16 +73,16 @@ Useful options include `allowedStartRules`, `cache`, `trace`, `plugins`, `depend
 
 ## Development
 
-This package lives in the [Rocket.Chat monorepo](https://github.com/RocketChat/Rocket.Chat/tree/develop/packages/peggy-loader). From the repository root:
+This package lives in the [Riqtit monorepo](https://github.com/officialaetherschedule/riqtit-chat/tree/develop/packages/peggy-loader). From the repository root:
 
 ```sh
-yarn workspace @rocket.chat/peggy-loader build
-yarn workspace @rocket.chat/peggy-loader lint
-yarn workspace @rocket.chat/peggy-loader typecheck
+yarn workspace @riqtit/peggy-loader build
+yarn workspace @riqtit/peggy-loader lint
+yarn workspace @riqtit/peggy-loader typecheck
 ```
 
-There are no tests in this package; it is exercised by the `@rocket.chat/message-parser` build.
+There are no tests in this package; it is exercised by the `@riqtit/message-parser` build.
 
 ## License
 
-MIT — see [LICENSE](https://github.com/RocketChat/Rocket.Chat/blob/develop/LICENSE).
+MIT — see [LICENSE](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/LICENSE).

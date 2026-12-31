@@ -1,7 +1,7 @@
-import type { RoomType } from '@rocket.chat/core-typings';
-import { Box } from '@rocket.chat/fuselage';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { Contextualbar } from '@rocket.chat/ui-client';
+import type { RoomType } from '@riqtit/core-typings';
+import { Box } from '@riqtit/fuselage';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { Contextualbar } from '@riqtit/ui-client';
 import type { Meta, StoryObj } from '@storybook/react';
 
 import RoomInfo from './RoomInfo';
@@ -33,13 +33,13 @@ const roomArgs = {
 	msgs: 5,
 	usersCount: 1,
 	u: {
-		_id: 'rocketchat.internal.admin.test',
-		username: 'rocketchat.internal.admin.test',
+		_id: 'riqtit.internal.admin.test',
+		username: 'riqtit.internal.admin.test',
 	},
 	ts: new Date(),
 	autoTranslateLanguage: 'en',
 	_updatedAt: new Date(),
-	fname: 'rocketchat-frontend-team',
+	fname: 'riqtit-frontend-team',
 	description:
 		'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam mollis nisi vel arcu bibendum vehicula. Integer vitae suscipit libero',
 	announcement:

@@ -1,6 +1,6 @@
-import type { ILivechatBusinessHour, IUser } from '@rocket.chat/core-typings';
-import { Users } from '@rocket.chat/models';
-import { makeFunction } from '@rocket.chat/patch-injection';
+import type { ILivechatBusinessHour, IUser } from '@riqtit/core-typings';
+import { Users } from '@riqtit/models';
+import { makeFunction } from '@riqtit/patch-injection';
 
 import { makeAgentsUnavailableBasedOnBusinessHour } from './Helper';
 import { getAgentIdsForBusinessHour } from './getAgentIdsForBusinessHour';

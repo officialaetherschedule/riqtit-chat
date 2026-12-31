@@ -1,9 +1,9 @@
-import { isContactFavoriteEditable } from '@rocket.chat/core-typings';
-import type { IContactPublic, Serialized } from '@rocket.chat/core-typings';
-import { Text } from '@rocket.chat/fuselage';
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { GenericMenu, GenericModal } from '@rocket.chat/ui-client';
-import { useEndpoint, useSetModal, useToastMessageDispatch } from '@rocket.chat/ui-contexts';
+import { isContactFavoriteEditable } from '@riqtit/core-typings';
+import type { IContactPublic, Serialized } from '@riqtit/core-typings';
+import { Text } from '@riqtit/fuselage';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { GenericMenu, GenericModal } from '@riqtit/ui-client';
+import { useEndpoint, useSetModal, useToastMessageDispatch } from '@riqtit/ui-contexts';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 

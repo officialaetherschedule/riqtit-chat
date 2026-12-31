@@ -1,7 +1,7 @@
-import type { ISettingsService } from '@rocket.chat/core-services';
-import { ServiceClassInternal } from '@rocket.chat/core-services';
-import type { SettingValue } from '@rocket.chat/core-typings';
-import { Settings } from '@rocket.chat/models';
+import type { ISettingsService } from '@riqtit/core-services';
+import { ServiceClassInternal } from '@riqtit/core-services';
+import type { SettingValue } from '@riqtit/core-typings';
+import { Settings } from '@riqtit/models';
 
 import { notifyOnSettingChangedById } from '../../lib/notifyListener';
 import { settings } from '../../settings';

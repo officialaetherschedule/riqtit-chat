@@ -1,8 +1,8 @@
-import { isRoomFederated } from '@rocket.chat/core-typings';
-import type { IRoom, IUser } from '@rocket.chat/core-typings';
-import { useUserDisplayName } from '@rocket.chat/ui-client';
-import { useUserAvatarPath, useUserId, useUserSubscription, useUserCard, useUserRoom } from '@rocket.chat/ui-contexts';
-import { usePeekMediaSessionState, useWidgetExternalControls } from '@rocket.chat/ui-voip';
+import { isRoomFederated } from '@riqtit/core-typings';
+import type { IRoom, IUser } from '@riqtit/core-typings';
+import { useUserDisplayName } from '@riqtit/ui-client';
+import { useUserAvatarPath, useUserId, useUserSubscription, useUserCard, useUserRoom } from '@riqtit/ui-contexts';
+import { usePeekMediaSessionState, useWidgetExternalControls } from '@riqtit/ui-voip';
 import { useTranslation } from 'react-i18next';
 
 import type { UserInfoAction } from '../useUserInfoActions';

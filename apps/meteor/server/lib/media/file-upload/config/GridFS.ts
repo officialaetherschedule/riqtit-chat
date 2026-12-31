@@ -3,8 +3,8 @@ import type { TransformCallback, TransformOptions } from 'node:stream';
 import stream from 'node:stream';
 import zlib from 'node:zlib';
 
-import type { IUpload } from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
+import type { IUpload } from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
 
 import { getContentDisposition } from './helper';
 import { UploadFS } from '../../../../ufs';
@@ -144,15 +144,15 @@ const copyFromGridFS = async function (storeName: string | undefined, fileId: st
 };
 
 FileUpload.configureUploadsStore('GridFS', 'GridFS:Uploads', {
-	collectionName: 'rocketchat_uploads',
+	collectionName: 'riqtit_uploads',
 });
 
 FileUpload.configureUploadsStore('GridFS', 'GridFS:UserDataFiles', {
-	collectionName: 'rocketchat_userDataFiles',
+	collectionName: 'riqtit_userDataFiles',
 });
 
 FileUpload.configureUploadsStore('GridFS', 'GridFS:Avatars', {
-	collectionName: 'rocketchat_avatars',
+	collectionName: 'riqtit_avatars',
 });
 
 new FileUploadClass({

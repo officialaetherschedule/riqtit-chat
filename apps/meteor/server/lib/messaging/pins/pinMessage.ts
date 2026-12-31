@@ -1,9 +1,9 @@
-import { Apps, AppEvents } from '@rocket.chat/apps';
-import { Message, ClientSafeError } from '@rocket.chat/core-services';
-import { isQuoteAttachment, isRegisterUser } from '@rocket.chat/core-typings';
-import type { IMessage, MessageAttachment, MessageQuoteAttachment } from '@rocket.chat/core-typings';
-import { Messages, Rooms, Subscriptions, Users } from '@rocket.chat/models';
-import { isTruthy } from '@rocket.chat/tools';
+import { Apps, AppEvents } from '@riqtit/apps';
+import { Message, ClientSafeError } from '@riqtit/core-services';
+import { isQuoteAttachment, isRegisterUser } from '@riqtit/core-typings';
+import type { IMessage, MessageAttachment, MessageQuoteAttachment } from '@riqtit/core-typings';
+import { Messages, Rooms, Subscriptions, Users } from '@riqtit/models';
+import { isTruthy } from '@riqtit/tools';
 
 import { settings } from '../../../settings';
 import { canAccessRoomAsync, roomAccessAttributes } from '../../authorization';

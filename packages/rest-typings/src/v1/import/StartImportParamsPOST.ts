@@ -1,4 +1,4 @@
-import type { IImporterShortSelection } from '@rocket.chat/core-typings';
+import type { IImporterShortSelection } from '@riqtit/core-typings';
 
 import { ajv } from '../Ajv';
 

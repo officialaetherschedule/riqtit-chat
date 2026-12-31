@@ -1,8 +1,8 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { INewIncomingIntegration, IIncomingIntegration } from '@rocket.chat/core-typings';
-import { Integrations, Subscriptions, Users, Rooms } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
-import { removeEmpty } from '@rocket.chat/tools';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { INewIncomingIntegration, IIncomingIntegration } from '@riqtit/core-typings';
+import { Integrations, Subscriptions, Users, Rooms } from '@riqtit/models';
+import { Random } from '@riqtit/random';
+import { removeEmpty } from '@riqtit/tools';
 
 import { hasPermissionAsync, hasAllPermissionAsync } from '../../../lib/authorization/hasPermission';
 import { validateScriptEngine, isScriptEngineFrozen } from '../../../lib/integrations/lib/validateScriptEngine';

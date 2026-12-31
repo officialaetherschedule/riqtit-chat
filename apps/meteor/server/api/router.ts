@@ -1,9 +1,9 @@
 import type { IncomingMessage } from 'node:http';
 
-import type { IUser } from '@rocket.chat/core-typings';
-import type { ResponseSchema } from '@rocket.chat/http-router';
-import { Router } from '@rocket.chat/http-router';
-import { type Logger } from '@rocket.chat/logger';
+import type { IUser } from '@riqtit/core-typings';
+import type { ResponseSchema } from '@riqtit/http-router';
+import { Router } from '@riqtit/http-router';
+import { type Logger } from '@riqtit/logger';
 import type { Context } from 'hono';
 
 import type { TypedOptions } from './definition';
@@ -33,7 +33,7 @@ export type APIActionContext = {
 
 export type APIActionHandler = (this: APIActionContext, request: Request) => Promise<ResponseSchema<TypedOptions>>;
 
-export class RocketChatAPIRouter<
+export class RiqtitAPIRouter<
 	TBasePath extends string,
 	TOperations extends {
 		[x: string]: unknown;
@@ -77,5 +77,5 @@ export const convertHonoContextToApiActionContext = (
 	};
 };
 
-export type ExtractRouterEndpoints<TRoute extends RocketChatAPIRouter<any, any>> =
-	TRoute extends RocketChatAPIRouter<any, infer TOperations> ? TOperations : never;
+export type ExtractRouterEndpoints<TRoute extends RiqtitAPIRouter<any, any>> =
+	TRoute extends RiqtitAPIRouter<any, infer TOperations> ? TOperations : never;

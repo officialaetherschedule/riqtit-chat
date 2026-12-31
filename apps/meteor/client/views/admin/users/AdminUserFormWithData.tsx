@@ -1,7 +1,7 @@
-import type { IRole, IUser, Serialized } from '@rocket.chat/core-typings';
-import { Box, Callout } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { FormSkeleton } from '@rocket.chat/ui-client';
+import type { IRole, IUser, Serialized } from '@riqtit/core-typings';
+import { Box, Callout } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { FormSkeleton } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import AdminUserForm from './AdminUserForm';

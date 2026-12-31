@@ -1,5 +1,5 @@
-import { Box, Callout, Icon, Scrollable, Skeleton, Text } from '@rocket.chat/fuselage';
-import { links } from '@rocket.chat/ui-client';
+import { Box, Callout, Icon, Scrollable, Skeleton, Text } from '@riqtit/fuselage';
+import { links } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import MarkdownText from '../../../components/MarkdownText';

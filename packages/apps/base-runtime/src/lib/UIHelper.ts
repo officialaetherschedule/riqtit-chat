@@ -1,7 +1,7 @@
 import { randomUUID } from 'node:crypto';
 
-import type { IBlock } from '@rocket.chat/apps-engine/definition/uikit';
-import type { LayoutBlock } from '@rocket.chat/ui-kit';
+import type { IBlock } from '@riqtit/apps-engine/definition/uikit';
+import type { LayoutBlock } from '@riqtit/ui-kit';
 
 /**
  * Duplicated from `packages/apps/src/server/misc/UIHelper.ts` so the base-runtime

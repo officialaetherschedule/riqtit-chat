@@ -1,6 +1,6 @@
-import type { IRocketChatRecord } from './IRocketChatRecord';
+import type { IRiqtitRecord } from './IRiqtitRecord';
 
-export interface IOAuthRefreshToken extends IRocketChatRecord {
+export interface IOAuthRefreshToken extends IRiqtitRecord {
 	refreshToken: string;
 	expires?: Date;
 	clientId: string;

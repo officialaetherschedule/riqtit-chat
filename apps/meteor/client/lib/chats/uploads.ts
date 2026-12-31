@@ -1,6 +1,6 @@
-import type { IMessage, IRoom } from '@rocket.chat/core-typings';
-import { Emitter } from '@rocket.chat/emitter';
-import { Random } from '@rocket.chat/random';
+import type { IMessage, IRoom } from '@riqtit/core-typings';
+import { Emitter } from '@riqtit/emitter';
+import { Random } from '@riqtit/random';
 import fileSize from 'filesize';
 
 import { getErrorMessage } from '../errorHandling';

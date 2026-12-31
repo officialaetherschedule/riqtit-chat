@@ -1,6 +1,6 @@
-import { MockedServerContext } from '@rocket.chat/mock-providers';
-import type * as UiKit from '@rocket.chat/ui-kit';
-import { BlockContext } from '@rocket.chat/ui-kit';
+import { MockedServerContext } from '@riqtit/mock-providers';
+import type * as UiKit from '@riqtit/ui-kit';
+import { BlockContext } from '@riqtit/ui-kit';
 import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 
@@ -82,7 +82,7 @@ it('does not dispatch the action when the user presses Escape', async () => {
 
 it('opens the url only after the user confirms', async () => {
 	const open = jest.spyOn(window, 'open').mockImplementation(() => null);
-	const { action } = renderButton(true, 'https://rocket.chat');
+	const { action } = renderButton(true, 'https://github.com/officialaetherschedule/riqtit-chat');
 
 	await userEvent.click(screen.getByRole('link', { name: 'Delete' }));
 	expect(open).not.toHaveBeenCalled();
@@ -90,7 +90,7 @@ it('opens the url only after the user confirms', async () => {
 	await userEvent.click(await screen.findByRole('button', { name: 'Yes, delete' }));
 
 	await waitFor(() => expect(action).toHaveBeenCalledTimes(1));
-	expect(open).toHaveBeenCalledWith('https://rocket.chat', '_blank', 'noopener');
+	expect(open).toHaveBeenCalledWith('https://github.com/officialaetherschedule/riqtit-chat', '_blank', 'noopener');
 	open.mockRestore();
 });
 

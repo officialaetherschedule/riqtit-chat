@@ -1,6 +1,6 @@
-import { Box, Button, IconButton } from '@rocket.chat/fuselage';
-import { useSafely } from '@rocket.chat/fuselage-hooks';
-import type * as UiKit from '@rocket.chat/ui-kit';
+import { Box, Button, IconButton } from '@riqtit/fuselage';
+import { useSafely } from '@riqtit/fuselage-hooks';
+import type * as UiKit from '@riqtit/ui-kit';
 import type { ChangeEvent } from 'react';
 import { memo, useContext, useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';

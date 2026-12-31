@@ -1,4 +1,4 @@
-import type { Serialized } from '@rocket.chat/core-typings';
+import type { Serialized } from '@riqtit/core-typings';
 import type {
 	ServerMethodName,
 	ServerMethodParameters,
@@ -6,11 +6,11 @@ import type {
 	StreamerCallbackArgs,
 	StreamNames,
 	StreamKeys,
-} from '@rocket.chat/ddp-client';
-import { Emitter } from '@rocket.chat/emitter';
-import type { Method, PathFor, OperationParams, OperationResult, UrlParams, PathPattern } from '@rocket.chat/rest-typings';
-import type { ServerContextValue, UploadResult } from '@rocket.chat/ui-contexts';
-import { ServerContext } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ddp-client';
+import { Emitter } from '@riqtit/emitter';
+import type { Method, PathFor, OperationParams, OperationResult, UrlParams, PathPattern } from '@riqtit/rest-typings';
+import type { ServerContextValue, UploadResult } from '@riqtit/ui-contexts';
+import { ServerContext } from '@riqtit/ui-contexts';
 import { compile } from 'path-to-regexp';
 import type { ComponentChildren } from 'preact';
 import { useMemo } from 'preact/hooks';

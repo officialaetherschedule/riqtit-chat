@@ -1,5 +1,5 @@
-import { Button } from '@rocket.chat/fuselage';
-import type { Keys as IconName } from '@rocket.chat/icons';
+import { Button } from '@riqtit/fuselage';
+import type { Keys as IconName } from '@riqtit/icons';
 import type { HTMLAttributes } from 'react';
 
 export type AgentInfoActionProps = {

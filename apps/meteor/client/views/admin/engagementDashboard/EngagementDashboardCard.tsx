@@ -1,4 +1,4 @@
-import { Card, CardTitle, CardBody, Stack } from '@rocket.chat/fuselage';
+import { Card, CardTitle, CardBody, Stack } from '@riqtit/fuselage';
 import type { ReactNode } from 'react';
 
 import EngagementDashboardCardErrorBoundary from './EngagementDashboardCardErrorBoundary';

@@ -23,7 +23,7 @@ describe('Mailer', () => {
 				.post(api('mailer'))
 				.set(credentials)
 				.send({
-					from: 'rocketchat.internal.admin.test@rocket.chat',
+					from: 'riqtit.internal.admin.test@riqtit.chat',
 					subject: 'Test email subject',
 					body: 'Test email body [unsubscribe]',
 					dryrun: true,

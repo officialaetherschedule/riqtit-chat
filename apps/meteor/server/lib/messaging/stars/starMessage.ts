@@ -1,7 +1,7 @@
-import { Apps, AppEvents } from '@rocket.chat/apps';
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IMessage, IUser } from '@rocket.chat/core-typings';
-import { Messages, Subscriptions, Rooms } from '@rocket.chat/models';
+import { Apps, AppEvents } from '@riqtit/apps';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IMessage, IUser } from '@riqtit/core-typings';
+import { Messages, Subscriptions, Rooms } from '@riqtit/models';
 
 import { settings } from '../../../settings';
 import { canAccessRoomAsync, roomAccessAttributes } from '../../authorization';

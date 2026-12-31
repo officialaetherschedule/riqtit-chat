@@ -1,4 +1,4 @@
-import type { IOAuthApps } from '@rocket.chat/core-typings';
+import type { IOAuthApps } from '@riqtit/core-typings';
 import type { Document } from 'mongodb';
 
 import type { IBaseModel } from './IBaseModel';

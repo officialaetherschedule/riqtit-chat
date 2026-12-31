@@ -1,8 +1,8 @@
 import { after, afterEach, before, beforeEach, describe, it } from 'node:test';
 
-import type { Credentials } from '@rocket.chat/api-client';
-import type { IMessage, IRoom, ISubscription, IThreadMessage, IUser } from '@rocket.chat/core-typings';
-import { Random } from '@rocket.chat/random';
+import type { Credentials } from '@riqtit/api-client';
+import type { IMessage, IRoom, ISubscription, IThreadMessage, IUser } from '@riqtit/core-typings';
+import { Random } from '@riqtit/random';
 import { expect } from 'chai';
 import type { Response } from 'supertest';
 
@@ -95,7 +95,7 @@ describe('[Chat]', () => {
 							message_link: 12,
 							collapsed: false,
 							author_name: 'Bradley Hilton',
-							author_link: 'https://rocket.chat/',
+							author_link: 'https://github.com/officialaetherschedule/riqtit-chat/',
 							author_icon: 'https://avatars.githubusercontent.com/u/850391?v=3',
 							title: 'Attachment Example',
 							title_link: 'https://youtube.com',
@@ -457,7 +457,7 @@ describe('[Chat]', () => {
 							message_link: 'https://google.com',
 							collapsed: false,
 							author_name: 'Bradley Hilton',
-							author_link: 'https://rocket.chat/',
+							author_link: 'https://github.com/officialaetherschedule/riqtit-chat/',
 							author_icon: 'https://avatars.githubusercontent.com/u/850391?v=3',
 							title: 'Attachment Example',
 							title_link: 'https://youtube.com',
@@ -501,7 +501,7 @@ describe('[Chat]', () => {
 							message_link: 'https://google.com',
 							collapsed: false,
 							author_name: 'Bradley Hilton',
-							author_link: 'https://rocket.chat/',
+							author_link: 'https://github.com/officialaetherschedule/riqtit-chat/',
 							author_icon: 'https://avatars.githubusercontent.com/u/850391?v=3',
 							title: 'Attachment Example',
 							title_link: 'https://youtube.com',
@@ -544,7 +544,7 @@ describe('[Chat]', () => {
 							message_link: 'https://google.com',
 							collapsed: false,
 							author_name: 'Bradley Hilton',
-							author_link: 'https://rocket.chat/',
+							author_link: 'https://github.com/officialaetherschedule/riqtit-chat/',
 							author_icon: 'https://avatars.githubusercontent.com/u/850391?v=3',
 							title: 'Attachment Example',
 							title_link: 'https://youtube.com',
@@ -641,7 +641,7 @@ describe('[Chat]', () => {
 							message_link: 'https://google.com',
 							collapsed: false,
 							author_name: 'Bradley Hilton',
-							author_link: 'https://rocket.chat/',
+							author_link: 'https://github.com/officialaetherschedule/riqtit-chat/',
 							author_icon: 'https://avatars.githubusercontent.com/u/850391?v=3',
 							title: 'Attachment Example',
 							title_link: 'https://youtube.com',
@@ -770,7 +770,7 @@ describe('[Chat]', () => {
 								message_link: 'https://google.com',
 								collapsed: false,
 								author_name: 'Bradley Hilton',
-								author_link: 'https://rocket.chat/',
+								author_link: 'https://github.com/officialaetherschedule/riqtit-chat/',
 								author_icon: 'https://avatars.githubusercontent.com/u/850391?v=3',
 								title: 'Attachment Example',
 								title_link: 'https://youtube.com',
@@ -806,7 +806,7 @@ describe('[Chat]', () => {
 								message_link: 'https://google.com',
 								collapsed: false,
 								author_name: 'Bradley Hilton',
-								author_link: 'https://rocket.chat/',
+								author_link: 'https://github.com/officialaetherschedule/riqtit-chat/',
 								author_icon: 'https://avatars.githubusercontent.com/u/850391?v=3',
 								title: 'Attachment Example',
 								title_link: 'https://youtube.com',
@@ -824,7 +824,7 @@ describe('[Chat]', () => {
 								message_link: 'https://google.com',
 								collapsed: false,
 								author_name: 'Bradley Hilton',
-								author_link: 'https://rocket.chat/',
+								author_link: 'https://github.com/officialaetherschedule/riqtit-chat/',
 								author_icon: 'https://avatars.githubusercontent.com/u/850391?v=3',
 								title: 'Attachment Example',
 								title_link: 'https://youtube.com',
@@ -860,7 +860,7 @@ describe('[Chat]', () => {
 								message_link: 'https://google.com',
 								collapsed: false,
 								author_name: 'Bradley Hilton',
-								author_link: 'https://rocket.chat/',
+								author_link: 'https://github.com/officialaetherschedule/riqtit-chat/',
 								author_icon: 'https://avatars.githubusercontent.com/u/850391?v=3',
 								title: 'Attachment Example',
 								title_link: 'https://youtube.com',
@@ -1009,7 +1009,7 @@ describe('[Chat]', () => {
 				const res = await send({
 					rid: testChannel._id,
 					msg: '',
-					md: [{ type: 'HIDDEN_BLOCK', value: [{ type: 'MENTION_USER', value: { type: 'PLAIN_TEXT', value: 'rocket.cat' } }] }],
+					md: [{ type: 'HIDDEN_BLOCK', value: [{ type: 'MENTION_USER', value: { type: 'PLAIN_TEXT', value: 'riqtit.bot' } }] }],
 				}).expect(400);
 
 				expect(res.body).to.have.property('success', false);
@@ -1221,7 +1221,7 @@ describe('[Chat]', () => {
 								message_link: 12,
 								collapsed: false,
 								author_name: 'Bradley Hilton',
-								author_link: 'https://rocket.chat/',
+								author_link: 'https://github.com/officialaetherschedule/riqtit-chat/',
 								author_icon: 'https://avatars.githubusercontent.com/u/850391?v=3',
 								title: 'Attachment Example',
 								title_link: 'https://youtube.com',
@@ -1261,7 +1261,7 @@ describe('[Chat]', () => {
 								message_link: 'https://google.com',
 								collapsed: false,
 								author_name: 'Bradley Hilton',
-								author_link: 'https://rocket.chat/',
+								author_link: 'https://github.com/officialaetherschedule/riqtit-chat/',
 								author_icon: 'https://avatars.githubusercontent.com/u/850391?v=3',
 								title: 'Attachment Example',
 								title_link: 'https://youtube.com',
@@ -1368,9 +1368,9 @@ describe('[Chat]', () => {
 			const oembedProcessingMs = 500;
 
 			const youtubeOembedResponse = {
-				title: 'Rocket.Chat Demo',
-				author_name: 'Rocket.Chat',
-				author_url: 'https://www.youtube.com/@RocketChatApp',
+				title: 'Riqtit Demo',
+				author_name: 'Riqtit',
+				author_url: 'https://www.youtube.com/@RiqtitApp',
 				type: 'video',
 				height: 150,
 				width: 200,
@@ -1380,7 +1380,7 @@ describe('[Chat]', () => {
 				thumbnail_height: 360,
 				thumbnail_width: 480,
 				thumbnail_url: 'https://i.ytimg.com/vi/T2v29gK8fP4/hqdefault.jpg',
-				html: '<iframe width="200" height="150" src="https://www.youtube.com/embed/T2v29gK8fP4?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Rocket.Chat Demo"></iframe>',
+				html: '<iframe width="200" height="150" src="https://www.youtube.com/embed/T2v29gK8fP4?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Riqtit Demo"></iframe>',
 			};
 
 			const spotifyOembedResponse = {
@@ -2521,7 +2521,7 @@ describe('[Chat]', () => {
 				beforeEach(() =>
 					withDatabase((db) =>
 						db
-							.collection<IMessage>('rocketchat_message')
+							.collection<IMessage>('riqtit_message')
 							.updateOne({ _id: msgId }, { $set: { ts: new Date(Date.now() - 10 * 60 * 1000) } }),
 					),
 				);
@@ -3684,7 +3684,7 @@ describe('[Chat]', () => {
 				.set(credentials)
 				.query({
 					rid: 'invalid',
-					userId: 'rocket.cat',
+					userId: 'riqtit.bot',
 					ignore: true,
 				})
 				.expect('Content-Type', 'application/json')

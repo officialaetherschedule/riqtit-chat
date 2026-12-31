@@ -1,5 +1,5 @@
-import { IconButton, Text } from '@rocket.chat/fuselage';
-import { FilePreviewIcon } from '@rocket.chat/ui-client';
+import { IconButton, Text } from '@riqtit/fuselage';
+import { FilePreviewIcon } from '@riqtit/ui-client';
 import { useTranslation } from 'react-i18next';
 
 import { getFileExtension } from '../../../../../../../../lib/utils/getFileExtension';

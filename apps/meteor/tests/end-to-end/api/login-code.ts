@@ -1,7 +1,7 @@
 import { randomBytes } from 'crypto';
 import { after, before, describe, it } from 'node:test';
 
-import type { ILoginCode, IUser } from '@rocket.chat/core-typings';
+import type { ILoginCode, IUser } from '@riqtit/core-typings';
 import { expect } from 'chai';
 import { MongoClient } from 'mongodb';
 
@@ -22,7 +22,7 @@ async function insertLoginCode(connection: MongoClient, userId: string, insertEx
 		expireAt = new Date(now.getTime() - 1);
 	}
 
-	await connection.db().collection<ILoginCode>('rocketchat_login_codes').insertOne({
+	await connection.db().collection<ILoginCode>('riqtit_login_codes').insertOne({
 		_id: code,
 		userId,
 		createdAt: now,

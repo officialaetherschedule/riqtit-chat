@@ -1,4 +1,4 @@
-import { FieldGroup, Box } from '@rocket.chat/fuselage';
+import { FieldGroup, Box } from '@riqtit/fuselage';
 import type { StoryObj, Meta } from '@storybook/react';
 
 import EditTrigger from './EditTrigger';

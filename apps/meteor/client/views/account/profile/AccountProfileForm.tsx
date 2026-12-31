@@ -1,11 +1,11 @@
 import { VisuallyHidden } from '@react-aria/visually-hidden';
-import type { AvatarObject, IUser } from '@rocket.chat/core-typings';
-import { UserStatus } from '@rocket.chat/core-typings';
-import type { SelectOption } from '@rocket.chat/fuselage';
-import { Button, Divider, Icon, Stack } from '@rocket.chat/fuselage';
-import { Field, FieldGroup, FieldLabel, FieldRow, FieldError, FieldHint, TextInput, TextAreaInput } from '@rocket.chat/fuselage-forms';
-import { validateEmail } from '@rocket.chat/tools';
-import { CustomFieldsForm } from '@rocket.chat/ui-client';
+import type { AvatarObject, IUser } from '@riqtit/core-typings';
+import { UserStatus } from '@riqtit/core-typings';
+import type { SelectOption } from '@riqtit/fuselage';
+import { Button, Divider, Icon, Stack } from '@riqtit/fuselage';
+import { Field, FieldGroup, FieldLabel, FieldRow, FieldError, FieldHint, TextInput, TextAreaInput } from '@riqtit/fuselage-forms';
+import { validateEmail } from '@riqtit/tools';
+import { CustomFieldsForm } from '@riqtit/ui-client';
 import {
 	useAccountsCustomFields,
 	useToastMessageDispatch,
@@ -14,7 +14,7 @@ import {
 	useUser,
 	useLayout,
 	useSetting,
-} from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-contexts';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import type { AllHTMLAttributes } from 'react';
 import { useCallback, useEffect, useMemo } from 'react';

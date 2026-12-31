@@ -1,7 +1,7 @@
-import { AppEvents, Apps } from '@rocket.chat/apps';
-import { AppsEngineException } from '@rocket.chat/apps-engine/definition/exceptions';
-import { FederationMatrix, Message, Room, Team, ClientSafeError, XMPPServer } from '@rocket.chat/core-services';
-import type { ICreateRoomParams, ISubscriptionExtraData } from '@rocket.chat/core-services';
+import { AppEvents, Apps } from '@riqtit/apps';
+import { AppsEngineException } from '@riqtit/apps-engine/definition/exceptions';
+import { FederationMatrix, Message, Room, Team, ClientSafeError, XMPPServer } from '@riqtit/core-services';
+import type { ICreateRoomParams, ISubscriptionExtraData } from '@riqtit/core-services';
 import {
 	type ICreatedRoom,
 	type IUser,
@@ -9,9 +9,9 @@ import {
 	type RoomType,
 	isRoomXMPPHostedMuc,
 	isUserNativeFederated,
-} from '@rocket.chat/core-typings';
-import { Rooms, Subscriptions, Users } from '@rocket.chat/models';
-import { isBareJid, normalizeBareJid } from '@rocket.chat/tools';
+} from '@riqtit/core-typings';
+import { Rooms, Subscriptions, Users } from '@riqtit/models';
+import { isBareJid, normalizeBareJid } from '@riqtit/tools';
 
 import { createDirectRoom } from './createDirectRoom';
 import { filterUsersAllowedInRoom } from './filterUsersAllowedInRoom';
@@ -295,13 +295,13 @@ export const createRoom = async <T extends RoomType>(
 
 	if (!isValidName(name)) {
 		throw new ClientSafeError('error-invalid-name', 'Invalid name', {
-			function: 'RocketChat.createRoom',
+			function: 'Riqtit.createRoom',
 		});
 	}
 
 	if (!owner?.username) {
 		throw new ClientSafeError('error-invalid-user', 'Invalid user', {
-			function: 'RocketChat.createRoom',
+			function: 'Riqtit.createRoom',
 		});
 	}
 

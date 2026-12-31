@@ -3,7 +3,7 @@ import { ExchangeError } from '../errors';
 
 const serverFetch = jest.fn();
 
-jest.mock('@rocket.chat/server-fetch', () => ({
+jest.mock('@riqtit/server-fetch', () => ({
 	serverFetch: (...args: unknown[]) => serverFetch(...args),
 }));
 

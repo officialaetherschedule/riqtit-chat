@@ -1,7 +1,7 @@
-import { isOmnichannelRoom } from '@rocket.chat/core-typings';
-import { Icon, SidebarItemIcon } from '@rocket.chat/fuselage';
-import { RoomAvatar } from '@rocket.chat/ui-avatar';
-import { useUserId, type SubscriptionWithRoom } from '@rocket.chat/ui-contexts';
+import { isOmnichannelRoom } from '@riqtit/core-typings';
+import { Icon, SidebarItemIcon } from '@riqtit/fuselage';
+import { RoomAvatar } from '@riqtit/ui-avatar';
+import { useUserId, type SubscriptionWithRoom } from '@riqtit/ui-contexts';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';
 

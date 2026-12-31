@@ -1,4 +1,4 @@
-import { FieldGroup } from '@rocket.chat/fuselage';
+import { FieldGroup } from '@riqtit/fuselage';
 import type { StoryObj, Meta } from '@storybook/react';
 
 import MemoizedSetting from './MemoizedSetting';

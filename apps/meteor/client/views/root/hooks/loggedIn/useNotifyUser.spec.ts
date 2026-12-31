@@ -1,4 +1,4 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { act, renderHook } from '@testing-library/react';
 
 import { useNotifyUser } from './useNotifyUser';
@@ -7,8 +7,8 @@ import { openNotifications } from '../../../../lib/openNotifications';
 
 const mockStreamCallbacks = new Map<string, (...args: unknown[]) => void>();
 
-jest.mock('@rocket.chat/ui-contexts', () => ({
-	...jest.requireActual('@rocket.chat/ui-contexts'),
+jest.mock('@riqtit/ui-contexts', () => ({
+	...jest.requireActual('@riqtit/ui-contexts'),
 	useStream: () => (key: string, callback: (...args: unknown[]) => void) => {
 		mockStreamCallbacks.set(key, callback);
 		return () => undefined;

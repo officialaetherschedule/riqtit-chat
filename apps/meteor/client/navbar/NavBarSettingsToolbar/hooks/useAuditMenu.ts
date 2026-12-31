@@ -1,6 +1,6 @@
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { useHasLicenseModule } from '@rocket.chat/ui-client';
-import { usePermission, useRouter } from '@rocket.chat/ui-contexts';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { useHasLicenseModule } from '@riqtit/ui-client';
+import { usePermission, useRouter } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 export const useAuditMenu = () => {

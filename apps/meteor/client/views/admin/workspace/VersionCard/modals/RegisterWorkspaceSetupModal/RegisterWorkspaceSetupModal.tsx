@@ -1,5 +1,5 @@
-import { validateEmail } from '@rocket.chat/tools';
-import { useSetModal } from '@rocket.chat/ui-contexts';
+import { validateEmail } from '@riqtit/tools';
+import { useSetModal } from '@riqtit/ui-contexts';
 import { useEffect, useState } from 'react';
 
 import RegisteredWorkspaceModal from '../RegisteredWorkspaceModal';

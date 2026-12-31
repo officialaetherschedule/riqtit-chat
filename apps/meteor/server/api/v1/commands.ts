@@ -1,7 +1,7 @@
-import { Apps } from '@rocket.chat/apps';
-import type { SlashCommand, SlashCommandPreviewItem } from '@rocket.chat/core-typings';
-import { Messages } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
+import { Apps } from '@riqtit/apps';
+import type { SlashCommand, SlashCommandPreviewItem } from '@riqtit/core-typings';
+import { Messages } from '@riqtit/models';
+import { Random } from '@riqtit/random';
 import {
 	ajv,
 	ajvQuery,
@@ -10,7 +10,7 @@ import {
 	validateBadRequestErrorResponse,
 	validateForbiddenErrorResponse,
 	validateUnauthorizedErrorResponse,
-} from '@rocket.chat/rest-typings';
+} from '@riqtit/rest-typings';
 import objectPath from 'object-path';
 
 import { canAccessRoomIdAsync } from '../../lib/authorization/canAccessRoom';
@@ -511,7 +511,7 @@ API.v1.post(
 
 export type CommandsEndpoints = ExtractRoutesFromAPI<typeof commandsEndpoints>;
 
-declare module '@rocket.chat/rest-typings' {
+declare module '@riqtit/rest-typings' {
 	// oxlint-disable-next-line @typescript-eslint/no-empty-interface
 	interface Endpoints extends CommandsEndpoints {}
 }

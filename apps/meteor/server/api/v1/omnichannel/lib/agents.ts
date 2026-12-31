@@ -1,5 +1,5 @@
-import type { ILivechatDepartmentAgents } from '@rocket.chat/core-typings';
-import { LivechatDepartmentAgents } from '@rocket.chat/models';
+import type { ILivechatDepartmentAgents } from '@riqtit/core-typings';
+import { LivechatDepartmentAgents } from '@riqtit/models';
 
 export async function findAgentDepartments({
 	enabledDepartmentsOnly,

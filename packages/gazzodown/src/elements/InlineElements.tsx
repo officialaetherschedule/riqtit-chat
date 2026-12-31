@@ -1,4 +1,4 @@
-import type * as MessageParser from '@rocket.chat/message-parser';
+import type * as MessageParser from '@riqtit/message-parser';
 import { lazy } from 'react';
 
 import BoldSpan from './BoldSpan';

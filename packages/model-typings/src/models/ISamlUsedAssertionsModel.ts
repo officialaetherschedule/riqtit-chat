@@ -1,4 +1,4 @@
-import type { ISamlUsedAssertions } from '@rocket.chat/core-typings';
+import type { ISamlUsedAssertions } from '@riqtit/core-typings';
 
 import type { IBaseModel } from './IBaseModel';
 

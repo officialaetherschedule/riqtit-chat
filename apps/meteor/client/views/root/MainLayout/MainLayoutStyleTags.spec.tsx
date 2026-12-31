@@ -1,4 +1,4 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { render, queryByAttribute } from '@testing-library/react';
 
 import { MainLayoutStyleTags } from './MainLayoutStyleTags';

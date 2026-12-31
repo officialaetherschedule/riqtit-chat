@@ -1,5 +1,5 @@
-import { createNodeServer } from '@rocket.chat/http-router';
-import { mockModel } from '@rocket.chat/models/testing';
+import { createNodeServer } from '@riqtit/http-router';
+import { mockModel } from '@riqtit/models/testing';
 import request from 'supertest';
 
 import { httpApp } from '../lib/http/httpServer';
@@ -54,13 +54,13 @@ class MockRateLimiter {
 }
 
 jest.mock('meteor/meteor', () => ({ Meteor: {} }), { virtual: true });
-jest.mock('../lib/http/httpServer', () => ({ httpApp: jest.requireActual('@rocket.chat/http-router').createRootApp() }));
+jest.mock('../lib/http/httpServer', () => ({ httpApp: jest.requireActual('@riqtit/http-router').createRootApp() }));
 jest.mock('meteor/rate-limit', () => ({ RateLimiter: MockRateLimiter }), { virtual: true });
 jest.mock('meteor/accounts-base', () => ({ Accounts: { _accountData: {} as Record<string, unknown> } }), { virtual: true });
 jest.mock('meteor/ddp', () => ({ DDP: {} }), { virtual: true });
 jest.mock('meteor/ddp-common', () => ({ DDPCommon: {} }), { virtual: true });
 
-jest.mock('../../rocketchat.info', () => ({ Info: { version: '0.0.0' } }));
+jest.mock('../../riqtit.info', () => ({ Info: { version: '0.0.0' } }));
 
 jest.mock('../settings', () => ({
 	settings: {
@@ -98,7 +98,7 @@ const INTEGRATION = {
 	_updatedAt: new Date(0),
 };
 
-const ASSIGNED_USER = { _id: 'assigned-user-id', username: 'rocket.cat', name: 'Rocket Cat' };
+const ASSIGNED_USER = { _id: 'assigned-user-id', username: 'riqtit.bot', name: 'Riqtit Bot' };
 
 const HOOK_URL = '/hooks/integration-id/the-token';
 const LEGACY_HOOK_URL = '/hooks/integration-id/legacy-user-id/the-token';
@@ -106,7 +106,7 @@ const LEGACY_HOOK_URL = '/hooks/integration-id/legacy-user-id/the-token';
 jest.requireActual('./api');
 jest.requireActual('./webhooks');
 
-const { ClientSafeError } = jest.requireActual<typeof import('@rocket.chat/core-services')>('@rocket.chat/core-services');
+const { ClientSafeError } = jest.requireActual<typeof import('@riqtit/core-services')>('@riqtit/core-services');
 
 const app = createNodeServer(httpApp).listen(0);
 
@@ -494,7 +494,7 @@ describe('Webhooks API', () => {
 						pathname: HOOK_URL,
 						query: { a: '1' },
 						host: 'example.com',
-						user: { _id: 'assigned-user-id', name: 'Rocket Cat', username: 'rocket.cat' },
+						user: { _id: 'assigned-user-id', name: 'Riqtit Bot', username: 'riqtit.bot' },
 					},
 				}),
 				expect.anything(),
@@ -638,7 +638,7 @@ describe('Webhooks API', () => {
 			expect(response.statusCode).toBe(200);
 			expect(response.body).toHaveLength(3);
 			expect(response.body[0]).toEqual(
-				expect.objectContaining({ channel_name: 'general', user_name: 'rocket.cat', text: 'Sample text 1', trigger_word: 'Sample' }),
+				expect.objectContaining({ channel_name: 'general', user_name: 'riqtit.bot', text: 'Sample text 1', trigger_word: 'Sample' }),
 			);
 		});
 
@@ -700,10 +700,10 @@ describe('Webhooks API', () => {
 					event: 'newMessageToUser',
 					name: 'my hook',
 					target_url: 'https://example.com/hook',
-					data: { username: 'rocket.cat' },
+					data: { username: 'riqtit.bot' },
 				});
 
-			expect(mockAddOutgoingIntegration).toHaveBeenCalledWith('assigned-user-id', expect.objectContaining({ channel: '@rocket.cat' }));
+			expect(mockAddOutgoingIntegration).toHaveBeenCalledWith('assigned-user-id', expect.objectContaining({ channel: '@riqtit.bot' }));
 		});
 
 		it('keeps a username that already starts with @', async () => {
@@ -713,10 +713,10 @@ describe('Webhooks API', () => {
 					event: 'newMessageToUser',
 					name: 'my hook',
 					target_url: 'https://example.com/hook',
-					data: { username: '@rocket.cat' },
+					data: { username: '@riqtit.bot' },
 				});
 
-			expect(mockAddOutgoingIntegration).toHaveBeenCalledWith('assigned-user-id', expect.objectContaining({ channel: '@rocket.cat' }));
+			expect(mockAddOutgoingIntegration).toHaveBeenCalledWith('assigned-user-id', expect.objectContaining({ channel: '@riqtit.bot' }));
 		});
 
 		it('refuses a user integration with no username', async () => {

@@ -46,7 +46,7 @@ describe('getForwardChatFieldStates', () => {
 	});
 
 	it('closes off the department once an agent is chosen', () => {
-		expect(getForwardChatFieldStates({ username: 'rocket.cat' })).toEqual({
+		expect(getForwardChatFieldStates({ username: 'riqtit.bot' })).toEqual({
 			canPickDepartment: false,
 			canPickAgent: true,
 			canForward: true,

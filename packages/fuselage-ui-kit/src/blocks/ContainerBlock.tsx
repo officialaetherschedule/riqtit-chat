@@ -1,5 +1,5 @@
-import { Box, Divider, IconButton } from '@rocket.chat/fuselage';
-import * as UiKit from '@rocket.chat/ui-kit';
+import { Box, Divider, IconButton } from '@riqtit/fuselage';
+import * as UiKit from '@riqtit/ui-kit';
 import { memo, useId, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 

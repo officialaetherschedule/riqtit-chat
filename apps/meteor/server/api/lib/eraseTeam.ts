@@ -1,7 +1,7 @@
-import { AppEvents, Apps } from '@rocket.chat/apps';
-import { ClientSafeError, Team } from '@rocket.chat/core-services';
-import type { IRoom, ITeam, IUser, AtLeast } from '@rocket.chat/core-typings';
-import { Rooms } from '@rocket.chat/models';
+import { AppEvents, Apps } from '@riqtit/apps';
+import { ClientSafeError, Team } from '@riqtit/core-services';
+import type { IRoom, ITeam, IUser, AtLeast } from '@riqtit/core-typings';
+import { Rooms } from '@riqtit/models';
 
 import { eraseRoom } from '../../lib/eraseRoom';
 import { SystemLogger } from '../../lib/logger/system';
@@ -56,7 +56,7 @@ export const eraseTeam = async (user: IUser, team: ITeam, roomsToRemove: IRoom['
  */
 export const eraseTeamOnRelinquishRoomOwnerships = async (team: ITeam, roomsToRemove: IRoom['_id'][] = []): Promise<string[]> => {
 	const deletedRooms = new Set<string>();
-	await eraseTeamShared({ _id: 'rocket.cat', username: 'rocket.cat', name: 'Rocket.Cat' } as IUser, team, roomsToRemove, async (rid) => {
+	await eraseTeamShared({ _id: 'riqtit.bot', username: 'riqtit.bot', name: 'Riqtit Bot' } as IUser, team, roomsToRemove, async (rid) => {
 		const isDeleted = await eraseRoomLooseValidation(rid);
 		if (isDeleted) {
 			deletedRooms.add(rid);

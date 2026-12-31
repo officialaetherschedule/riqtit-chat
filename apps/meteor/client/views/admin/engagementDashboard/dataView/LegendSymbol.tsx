@@ -1,4 +1,4 @@
-import { Box, Margins } from '@rocket.chat/fuselage';
+import { Box, Margins } from '@riqtit/fuselage';
 import type { CSSProperties } from 'react';
 
 export type LegendSymbolProps = {

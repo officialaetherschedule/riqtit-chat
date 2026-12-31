@@ -1,4 +1,4 @@
-import type { IUpload } from '@rocket.chat/core-typings';
+import type { IUpload } from '@riqtit/core-typings';
 import type { ObjectId } from 'mongodb';
 
 import { UploadFS } from './ufs';

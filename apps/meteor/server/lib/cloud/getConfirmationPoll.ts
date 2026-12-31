@@ -1,5 +1,5 @@
-import type { CloudConfirmationPollData } from '@rocket.chat/core-typings';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
+import type { CloudConfirmationPollData } from '@riqtit/core-typings';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
 
 import { assertNotOfflineLicense } from './offlineLicense';
 import { settings } from '../../settings';
@@ -27,7 +27,7 @@ export async function getConfirmationPoll(deviceCode: string): Promise<CloudConf
 		}
 	} catch (err: any) {
 		SystemLogger.error({
-			msg: 'Failed to get confirmation poll from Rocket.Chat Cloud',
+			msg: 'Failed to get confirmation poll from Riqtit Cloud',
 			url: '/api/v2/register/workspace/poll',
 			err,
 		});

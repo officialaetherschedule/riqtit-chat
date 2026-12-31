@@ -1,5 +1,5 @@
-import type { Serialized } from '@rocket.chat/core-typings';
-import type { OperationParams, OperationResult } from '@rocket.chat/rest-typings';
+import type { Serialized } from '@riqtit/core-typings';
+import type { OperationParams, OperationResult } from '@riqtit/rest-typings';
 
 import type { StreamerCallbackArgs } from '../../types/streams';
 

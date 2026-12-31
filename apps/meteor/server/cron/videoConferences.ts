@@ -1,8 +1,8 @@
-import { VideoConf } from '@rocket.chat/core-services';
-import type { VideoConference } from '@rocket.chat/core-typings';
-import { VideoConferenceStatus } from '@rocket.chat/core-typings';
-import { cronJobs } from '@rocket.chat/cron';
-import { VideoConference as VideoConferenceModel } from '@rocket.chat/models';
+import { VideoConf } from '@riqtit/core-services';
+import type { VideoConference } from '@riqtit/core-typings';
+import { VideoConferenceStatus } from '@riqtit/core-typings';
+import { cronJobs } from '@riqtit/cron';
+import { VideoConference as VideoConferenceModel } from '@riqtit/models';
 
 import { isPresenceSweepDue } from '../../lib/videoConference/presence';
 

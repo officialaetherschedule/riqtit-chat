@@ -1,8 +1,8 @@
-import { ClientSafeError } from '@rocket.chat/core-services';
-import type { IRoom } from '@rocket.chat/core-typings';
-import { LivechatVisitors as VisitorsRaw, LivechatRooms } from '@rocket.chat/models';
-import { registerGuest } from '@rocket.chat/omni-core';
-import { isLivechatVisitorStatusProps, isPOSTLivechatVisitorProps } from '@rocket.chat/rest-typings';
+import { ClientSafeError } from '@riqtit/core-services';
+import type { IRoom } from '@riqtit/core-typings';
+import { LivechatVisitors as VisitorsRaw, LivechatRooms } from '@riqtit/models';
+import { registerGuest } from '@riqtit/omni-core';
+import { isLivechatVisitorStatusProps, isPOSTLivechatVisitorProps } from '@riqtit/rest-typings';
 
 import { API } from '../..';
 import { findGuest, normalizeHttpHeaderData } from './lib/livechat';

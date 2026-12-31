@@ -1,15 +1,15 @@
-import { useIsEnterprise } from '@rocket.chat/ui-client';
-import { useUserPreference } from '@rocket.chat/ui-contexts';
+import { useIsEnterprise } from '@riqtit/ui-client';
+import { useUserPreference } from '@riqtit/ui-contexts';
 import { renderHook } from '@testing-library/react';
 
 import { useUserSidebarCategories } from './useUserSidebarCategories';
 
-jest.mock('@rocket.chat/ui-contexts', () => ({
+jest.mock('@riqtit/ui-contexts', () => ({
 	useUserPreference: jest.fn(),
 }));
 
-jest.mock('@rocket.chat/ui-client', () => ({
-	...jest.requireActual('@rocket.chat/ui-client'),
+jest.mock('@riqtit/ui-client', () => ({
+	...jest.requireActual('@riqtit/ui-client'),
 	useIsEnterprise: jest.fn(),
 }));
 

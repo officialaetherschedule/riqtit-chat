@@ -1,7 +1,7 @@
-import type { IServerEvent } from '@rocket.chat/core-typings';
-import { ServerEventType } from '@rocket.chat/core-typings';
-import { Logger } from '@rocket.chat/logger';
-import { Rooms, ServerEvents, Users } from '@rocket.chat/models';
+import type { IServerEvent } from '@riqtit/core-typings';
+import { ServerEventType } from '@riqtit/core-typings';
+import { Logger } from '@riqtit/logger';
+import { Rooms, ServerEvents, Users } from '@riqtit/models';
 
 import { addMinutesToADate } from '../../../lib/utils/addMinutesToADate';
 import { settings } from '../../settings';
@@ -27,7 +27,7 @@ const notifyFailedLogin = async (ipOrUsername: string, blockedUntil: Date, faile
 		return;
 	}
 
-	const rocketCat = await Users.findOneById('rocket.cat');
+	const riqtitBot = await Users.findOneById('riqtit.bot');
 	// send message
 	const message = {
 		attachments: [
@@ -44,7 +44,7 @@ const notifyFailedLogin = async (ipOrUsername: string, blockedUntil: Date, faile
 		],
 	};
 
-	await sendMessage(rocketCat, message, room);
+	await sendMessage(riqtitBot, message, room);
 };
 
 export const isValidLoginAttemptByIp = async (ip: string): Promise<boolean> => {

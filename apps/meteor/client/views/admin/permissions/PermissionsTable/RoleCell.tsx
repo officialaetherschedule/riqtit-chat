@@ -1,9 +1,9 @@
-import { AuthorizationUtils } from '@rocket.chat/authorization/dist/AuthorizationUtils';
-import type { IRole } from '@rocket.chat/core-typings';
-import { Box, CheckBox, Throbber } from '@rocket.chat/fuselage';
-import { useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { GenericModal, GenericTableCell } from '@rocket.chat/ui-client';
-import { useSetModal } from '@rocket.chat/ui-contexts';
+import { AuthorizationUtils } from '@riqtit/authorization/dist/AuthorizationUtils';
+import type { IRole } from '@riqtit/core-typings';
+import { Box, CheckBox, Throbber } from '@riqtit/fuselage';
+import { useStableCallback } from '@riqtit/fuselage-hooks';
+import { GenericModal, GenericTableCell } from '@riqtit/ui-client';
+import { useSetModal } from '@riqtit/ui-contexts';
 import { useState, memo } from 'react';
 import { useTranslation } from 'react-i18next';
 

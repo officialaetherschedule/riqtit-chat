@@ -1,10 +1,10 @@
-import { ServerContext } from '@rocket.chat/ui-contexts';
+import { ServerContext } from '@riqtit/ui-contexts';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import type { ContextType, ReactNode } from 'react';
 import { useState } from 'react';
 
 const users = [
-	{ _id: 'u1', username: 'rocket.cat', name: 'Rocket Cat' },
+	{ _id: 'u1', username: 'riqtit.bot', name: 'Riqtit Bot' },
 	{ _id: 'u2', username: 'john.doe', name: 'John Doe' },
 	{ _id: 'u3', username: 'jane.roe', name: 'Jane Roe' },
 ];
@@ -29,7 +29,7 @@ const searchTerm = (selector: unknown, key: string): string | undefined => {
 	}
 };
 
-// The playground has no Rocket.Chat server; elements that fetch users or rooms read this sample data instead.
+// The playground has no Riqtit server; elements that fetch users or rooms read this sample data instead.
 const respond = (pathPattern: string, params: Record<string, unknown> | undefined) => {
 	switch (pathPattern) {
 		case '/v1/users.autocomplete': {

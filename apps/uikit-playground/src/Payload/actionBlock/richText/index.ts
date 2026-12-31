@@ -1,4 +1,4 @@
-import type { LayoutBlock } from '@rocket.chat/ui-kit';
+import type { LayoutBlock } from '@riqtit/ui-kit';
 
 export const richText: readonly LayoutBlock[] = [
 	{
@@ -9,7 +9,7 @@ export const richText: readonly LayoutBlock[] = [
 				elements: [
 					{ type: 'text', text: 'Release ', style: { bold: true } },
 					{ type: 'text', text: 'is out, thanks ' },
-					{ type: 'user', user_id: 'rocket.cat' },
+					{ type: 'user', user_id: 'riqtit.bot' },
 					{ type: 'text', text: ' ' },
 					{ type: 'emoji', name: 'tada' },
 				],
@@ -19,7 +19,7 @@ export const richText: readonly LayoutBlock[] = [
 				style: 'bullet',
 				elements: [
 					{ type: 'rich_text_section', elements: [{ type: 'text', text: 'Faster search' }] },
-					{ type: 'rich_text_section', elements: [{ type: 'link', url: 'https://docs.rocket.chat', text: 'Read the docs' }] },
+					{ type: 'rich_text_section', elements: [{ type: 'link', url: 'https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs', text: 'Read the docs' }] },
 				],
 			},
 			{ type: 'rich_text_quote', elements: [{ type: 'text', text: 'Ship it.' }] },
@@ -30,7 +30,7 @@ export const richText: readonly LayoutBlock[] = [
 					{ type: 'text', text: ' ' },
 					{ type: 'color', value: '#F405B3' },
 					{ type: 'text', text: ' ' },
-					{ type: 'citation', url: 'https://docs.rocket.chat', text: 'Rocket.Chat docs', index: 1 },
+					{ type: 'citation', url: 'https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs', text: 'Riqtit docs', index: 1 },
 				],
 			},
 		],

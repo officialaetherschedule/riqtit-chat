@@ -1,5 +1,5 @@
-import { ButtonGroup, IconButton } from '@rocket.chat/fuselage';
-import { GenericMenu, UserInfoAction } from '@rocket.chat/ui-client';
+import { ButtonGroup, IconButton } from '@riqtit/fuselage';
+import { GenericMenu, UserInfoAction } from '@riqtit/ui-client';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 

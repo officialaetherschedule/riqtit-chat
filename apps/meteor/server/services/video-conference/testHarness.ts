@@ -4,9 +4,9 @@ import type {
 	IVideoConferenceUser,
 	VideoConference,
 	VideoConferenceCapabilities,
-} from '@rocket.chat/core-typings';
-import { VideoConferenceStatus } from '@rocket.chat/core-typings';
-import { mockModel, type ModelName } from '@rocket.chat/models/testing';
+} from '@riqtit/core-typings';
+import { VideoConferenceStatus } from '@riqtit/core-typings';
+import { mockModel, type ModelName } from '@riqtit/models/testing';
 import proxyquire from 'proxyquire';
 import sinon from 'sinon';
 
@@ -23,7 +23,7 @@ export const providerCapabilities: { current: VideoConferenceCapabilities | unde
 // The stubs below never vary between specs in this directory — they satisfy imports the service file needs
 // at load time but that no test here actually exercises. Kept in one place so a new spec doesn't have to
 // re-list all ~25 of them just to get the module to load; only the modules a spec actually cares about
-// (`@rocket.chat/models`, `@rocket.chat/core-services`, and anything else under test) are assembled by the
+// (`@riqtit/models`, `@riqtit/core-services`, and anything else under test) are assembled by the
 // spec itself.
 /**
  * Settings the service reads, per test. Mutable so a spec can turn one on without rebuilding the module — the
@@ -32,10 +32,10 @@ export const providerCapabilities: { current: VideoConferenceCapabilities | unde
 export const settingValues: Record<string, unknown> = {};
 
 export const commonServiceStubs = {
-	'@rocket.chat/apps': { Apps: {} },
+	'@riqtit/apps': { Apps: {} },
 	// Every level, not just `error`: a missing one throws where the service only meant to say something, and the
 	// service catches around its logging — so the failure surfaces as the work silently not happening.
-	'@rocket.chat/logger': {
+	'@riqtit/logger': {
 		Logger: class {
 			error() {
 				/* no-op */
@@ -54,8 +54,8 @@ export const commonServiceStubs = {
 			}
 		},
 	},
-	'@rocket.chat/random': { Random: { id: () => 'randomId' } },
-	'@rocket.chat/tools': { wrapExceptions: (fn: () => unknown) => fn() },
+	'@riqtit/random': { Random: { id: () => 'randomId' } },
+	'@riqtit/tools': { wrapExceptions: (fn: () => unknown) => fn() },
 	'../../../definition/IRoomTypeConfig': { RoomMemberActions: {} },
 	'../../../lib/videoConference/chatAccess': { resolveChatAccessMode: () => undefined },
 	'../../database/readSecondaryPreferred': { readSecondaryPreferred: () => undefined },
@@ -65,7 +65,7 @@ export const commonServiceStubs = {
 	'../../lib/callbacks': { callbacks: { runAsync: () => undefined, run: () => undefined } },
 	'../../lib/i18n': { i18n: { t: (s: string) => s } },
 	'../../lib/isRoomCompatibleWithVideoConfRinging': { isRoomCompatibleWithVideoConfRinging: () => true },
-	'../../lib/media/assets': { RocketChatAssets: { getURL: () => '' } },
+	'../../lib/media/assets': { RiqtitAssets: { getURL: () => '' } },
 	'../../lib/messages/sendMessage': { sendMessage: async () => ({ _id: 'msg1' }) },
 	// Loaded for real this would drag in `server/settings` (top-level await), which tsx-in-CJS cannot transform.
 	'../../lib/messaging/threads/functions': { follow: async () => undefined },
@@ -102,12 +102,12 @@ export const commonServiceStubs = {
  * Loads the service with the stubs a spec actually cares about, and the inert ones filled in.
  *
  * Every spec here needs the same three things beyond `commonServiceStubs`: a `broadcast` it can read, the
- * do-nothing `ServiceClassInternal`/`Message`/`Room` the service calls into, and a `@rocket.chat/models` map with
+ * do-nothing `ServiceClassInternal`/`Message`/`Room` the service calls into, and a `@riqtit/models` map with
  * only the collections that spec exercises. Nine copies of that arrangement is nine places to update when the
  * service reaches for one more module.
  *
  * @param broadcast the stub to observe `api.broadcast` through.
- * @param models the `@rocket.chat/models` collections this spec stubs; the rest default to inert. They are registered
+ * @param models the `@riqtit/models` collections this spec stubs; the rest default to inert. They are registered
  * each time the service is constructed, because the model registry is shared by every spec file in the run.
  * @param overrides any other module to replace — where a spec is testing something `commonServiceStubs` fakes.
  */
@@ -122,7 +122,7 @@ export const createService = ({
 } = {}) => {
 	const { VideoConfService } = proxyquire.noCallThru().load('./service', {
 		...commonServiceStubs,
-		'@rocket.chat/core-services': {
+		'@riqtit/core-services': {
 			api: { broadcast },
 			ServiceClassInternal: class {
 				onEvent() {

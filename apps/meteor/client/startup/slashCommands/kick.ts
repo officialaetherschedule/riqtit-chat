@@ -1,4 +1,4 @@
-import type { SlashCommandCallbackParams } from '@rocket.chat/core-typings';
+import type { SlashCommandCallbackParams } from '@riqtit/core-typings';
 
 import { queryClient } from '../../lib/queryClient';
 import { roomsQueryKeys } from '../../lib/queryKeys';

@@ -1,5 +1,5 @@
-import type { IUser } from '@rocket.chat/core-typings';
-import { mockAppRoot } from '@rocket.chat/mock-providers';
+import type { IUser } from '@riqtit/core-typings';
+import { mockAppRoot } from '@riqtit/mock-providers';
 import { QueryClient } from '@tanstack/react-query';
 import { renderHook, waitFor } from '@testing-library/react';
 

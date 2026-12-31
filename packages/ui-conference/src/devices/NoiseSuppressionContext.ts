@@ -1,4 +1,4 @@
-import { createRequiredContext } from '@rocket.chat/ui-media';
+import { createRequiredContext } from '@riqtit/ui-media';
 
 import type { NoiseMethod } from '../hooks/useCallDevicesInitialState';
 

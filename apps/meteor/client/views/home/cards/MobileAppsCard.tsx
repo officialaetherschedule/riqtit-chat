@@ -1,5 +1,5 @@
-import type { Card } from '@rocket.chat/fuselage';
-import { links } from '@rocket.chat/ui-client';
+import type { Card } from '@riqtit/fuselage';
+import { links } from '@riqtit/ui-client';
 import type { ComponentProps } from 'react';
 import { useTranslation } from 'react-i18next';
 
@@ -16,7 +16,7 @@ const MobileAppsCard = (props: Omit<ComponentProps<typeof Card>, 'type'>) => {
 	return (
 		<GenericCard
 			title={t('Mobile_apps')}
-			body={t('Take_rocket_chat_with_you_with_mobile_applications')}
+			body={t('Take_riqtit_with_you_with_mobile_applications')}
 			buttons={[
 				<GenericCardButton key={1} onClick={() => handleOpenLink(GOOGLE_PLAY_URL)} role='link'>
 					{t('Google_Play')}

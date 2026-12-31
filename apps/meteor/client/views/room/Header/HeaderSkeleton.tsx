@@ -1,5 +1,5 @@
-import { Skeleton } from '@rocket.chat/fuselage';
-import { Header, HeaderContent, HeaderContentRow } from '@rocket.chat/ui-client';
+import { Skeleton } from '@riqtit/fuselage';
+import { Header, HeaderContent, HeaderContentRow } from '@riqtit/ui-client';
 
 const HeaderSkeleton = () => {
 	return (

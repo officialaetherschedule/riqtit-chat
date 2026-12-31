@@ -1,5 +1,5 @@
-import { css } from '@rocket.chat/css-in-js';
-import { IconButton, useStyle } from '@rocket.chat/fuselage';
+import { css } from '@riqtit/css-in-js';
+import { IconButton, useStyle } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 export type RetryButtonProps = {
@@ -10,7 +10,7 @@ export type RetryButtonProps = {
 /* NOTE: Necessary hack due to Field styles interfering with icons */
 const btnStyle = css`
 	i {
-		font-family: 'RocketChat';
+		font-family: 'Riqtit';
 		font-style: normal;
 	}
 `;

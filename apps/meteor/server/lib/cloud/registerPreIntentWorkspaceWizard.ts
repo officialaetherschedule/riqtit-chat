@@ -1,7 +1,7 @@
-import type { IUser } from '@rocket.chat/core-typings';
+import type { IUser } from '@riqtit/core-typings';
 import { License } from '../../ee-stubs/license';
-import { Users } from '@rocket.chat/models';
-import { serverFetch as fetch } from '@rocket.chat/server-fetch';
+import { Users } from '@riqtit/models';
+import { serverFetch as fetch } from '@riqtit/server-fetch';
 
 import { buildWorkspaceRegistrationData } from './buildRegistrationData';
 import { settings } from '../../settings';
@@ -43,7 +43,7 @@ export async function registerPreIntentWorkspaceWizard(): Promise<boolean> {
 		return true;
 	} catch (err: any) {
 		SystemLogger.error({
-			msg: 'Failed to register workspace pre-intent with Rocket.Chat Cloud',
+			msg: 'Failed to register workspace pre-intent with Riqtit Cloud',
 			url: '/api/v2/register/workspace/pre-intent',
 			err,
 		});

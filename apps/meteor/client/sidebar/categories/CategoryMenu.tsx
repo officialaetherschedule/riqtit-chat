@@ -1,9 +1,9 @@
-import type { ISidebarCategory } from '@rocket.chat/core-typings';
-import { Menu, MenuItem, MenuSection, MenuSubmenuTrigger, ToggleSwitch } from '@rocket.chat/fuselage';
-import { useToggle } from '@rocket.chat/fuselage-hooks';
-import { GenericMenuItem, useHandleMenuAction } from '@rocket.chat/ui-client';
-import type { GenericMenuItemProps } from '@rocket.chat/ui-client';
-import { useUserPreference } from '@rocket.chat/ui-contexts';
+import type { ISidebarCategory } from '@riqtit/core-typings';
+import { Menu, MenuItem, MenuSection, MenuSubmenuTrigger, ToggleSwitch } from '@riqtit/fuselage';
+import { useToggle } from '@riqtit/fuselage-hooks';
+import { GenericMenuItem, useHandleMenuAction } from '@riqtit/ui-client';
+import type { GenericMenuItemProps } from '@riqtit/ui-client';
+import { useUserPreference } from '@riqtit/ui-contexts';
 import { memo } from 'react';
 import { useTranslation } from 'react-i18next';
 

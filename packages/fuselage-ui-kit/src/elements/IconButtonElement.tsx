@@ -1,5 +1,5 @@
-import { IconButton } from '@rocket.chat/fuselage';
-import * as UiKit from '@rocket.chat/ui-kit';
+import { IconButton } from '@riqtit/fuselage';
+import * as UiKit from '@riqtit/ui-kit';
 import type { MouseEventHandler } from 'react';
 
 import { useUiKitState } from '../hooks/useUiKitState';

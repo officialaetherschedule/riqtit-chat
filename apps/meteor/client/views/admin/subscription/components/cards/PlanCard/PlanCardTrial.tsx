@@ -1,6 +1,6 @@
-import type { ILicenseV3 } from '@rocket.chat/core-typings';
-import { Card, CardBody, CardControls, CardRow, Stack, Tag, Text } from '@rocket.chat/fuselage';
-import { ExternalLink, useLicenseName } from '@rocket.chat/ui-client';
+import type { ILicenseV3 } from '@riqtit/core-typings';
+import { Card, CardBody, CardControls, CardRow, Stack, Tag, Text } from '@riqtit/fuselage';
+import { ExternalLink, useLicenseName } from '@riqtit/ui-client';
 import { differenceInDays } from 'date-fns/differenceInDays';
 import { Trans, useTranslation } from 'react-i18next';
 

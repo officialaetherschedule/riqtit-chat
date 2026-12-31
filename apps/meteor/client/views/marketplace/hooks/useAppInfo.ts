@@ -1,5 +1,5 @@
-import type { App } from '@rocket.chat/core-typings';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import type { App } from '@riqtit/core-typings';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useState, useEffect } from 'react';
 
 import { useApps } from './useApps';

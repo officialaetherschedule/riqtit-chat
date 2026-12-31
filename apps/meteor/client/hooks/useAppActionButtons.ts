@@ -1,6 +1,6 @@
-import type { IUIActionButton, UIActionButtonContext } from '@rocket.chat/apps-engine/definition/ui';
-import { useDebouncedCallback } from '@rocket.chat/fuselage-hooks';
-import { useConnectionStatus, useEndpoint, useStream, useUserId } from '@rocket.chat/ui-contexts';
+import type { IUIActionButton, UIActionButtonContext } from '@riqtit/apps-engine/definition/ui';
+import { useDebouncedCallback } from '@riqtit/fuselage-hooks';
+import { useConnectionStatus, useEndpoint, useStream, useUserId } from '@riqtit/ui-contexts';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { useEffect } from 'react';
 

@@ -1,4 +1,4 @@
-import type { IOAuthAccessToken } from '@rocket.chat/core-typings';
+import type { IOAuthAccessToken } from '@riqtit/core-typings';
 import type { DeleteResult, Document } from 'mongodb';
 
 import type { IBaseModel } from './IBaseModel';

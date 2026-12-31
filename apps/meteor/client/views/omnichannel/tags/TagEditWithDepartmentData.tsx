@@ -1,6 +1,6 @@
-import type { ILivechatTag, Serialized } from '@rocket.chat/core-typings';
-import { ContextualbarSkeletonBody } from '@rocket.chat/ui-client';
-import { useEndpoint } from '@rocket.chat/ui-contexts';
+import type { ILivechatTag, Serialized } from '@riqtit/core-typings';
+import { ContextualbarSkeletonBody } from '@riqtit/ui-client';
+import { useEndpoint } from '@riqtit/ui-contexts';
 import { useQuery } from '@tanstack/react-query';
 
 import TagEdit from './TagEdit';

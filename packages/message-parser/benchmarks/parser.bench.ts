@@ -1,5 +1,5 @@
 /**
- * Benchmark suite for @rocket.chat/message-parser
+ * Benchmark suite for @riqtit/message-parser
  *
  * Measures parsing performance (ops/sec) across various message categories.
  * Run with: `yarn bench` from packages/message-parser/
@@ -66,11 +66,11 @@ const categories: BenchCategory[] = [
 	{
 		name: 'URLs & Links',
 		fixtures: [
-			{ name: 'single', input: 'Check out https://rocket.chat for more info' },
-			{ name: 'multiple', input: 'Visit https://rocket.chat or https://github.com/RocketChat/Rocket.Chat or https://open.rocket.chat' },
-			{ name: 'markdown link', input: '[Rocket.Chat](https://rocket.chat)' },
-			{ name: 'autolinked domain', input: 'Visit rocket.chat for more info' },
-			{ name: 'with path', input: 'See https://github.com/RocketChat/Rocket.Chat/tree/develop/packages/message-parser for details' },
+			{ name: 'single', input: 'Check out https://github.com/officialaetherschedule/riqtit-chat for more info' },
+			{ name: 'multiple', input: 'Visit https://github.com/officialaetherschedule/riqtit-chat or https://github.com/officialaetherschedule/riqtit-chat or https://github.com/officialaetherschedule/riqtit-chat' },
+			{ name: 'markdown link', input: '[Riqtit](https://github.com/officialaetherschedule/riqtit-chat)' },
+			{ name: 'autolinked domain', input: 'Visit riqtit for more info' },
+			{ name: 'with path', input: 'See https://github.com/officialaetherschedule/riqtit-chat/tree/develop/packages/message-parser for details' },
 		],
 	},
 	{
@@ -155,12 +155,12 @@ const categories: BenchCategory[] = [
 			{
 				name: 'medium',
 				input:
-					'@admin I pushed the fix to `develop` branch. Check https://github.com/RocketChat/Rocket.Chat/pull/12345 for details. :thumbsup:',
+					'@admin I pushed the fix to `develop` branch. Check https://github.com/officialaetherschedule/riqtit-chat/pull/12345 for details. :thumbsup:',
 			},
 			{
 				name: 'complex',
 				input:
-					'**Release Notes v7.0**\n- [x] Fix #12345\n- [ ] Update docs\n\n> Important: check https://docs.rocket.chat\n\ncc @admin @devlead #releases :rocket:',
+					'**Release Notes v7.0**\n- [x] Fix #12345\n- [ ] Update docs\n\n> Important: check https://github.com/officialaetherschedule/riqtit-chat/tree/main/docs\n\ncc @admin @devlead #releases :rocket:',
 				options: fullOptions,
 			},
 			{
@@ -194,7 +194,7 @@ function formatResults(tasks: Task[]) {
 
 async function run() {
 	console.log('='.repeat(72));
-	console.log('  @rocket.chat/message-parser — Performance Benchmark Suite');
+	console.log('  @riqtit/message-parser — Performance Benchmark Suite');
 	console.log('='.repeat(72));
 	console.log();
 

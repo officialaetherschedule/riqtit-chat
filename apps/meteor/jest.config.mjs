@@ -1,5 +1,5 @@
-import client from '@rocket.chat/jest-presets/client';
-import server from '@rocket.chat/jest-presets/server';
+import client from '@riqtit/jest-presets/client';
+import server from '@riqtit/jest-presets/server';
 
 /** @type {import('jest').Config} */
 export default {
@@ -16,7 +16,7 @@ export default {
 				'^react-virtuoso($|/.+)': '<rootDir>/node_modules/react-virtuoso$1',
 				'^react-dom($|/.+)': '<rootDir>/node_modules/react-dom$1',
 				'^react-i18next($|/.+)': '<rootDir>/node_modules/react-i18next$1',
-				'^@rocket.chat/(.+)': '<rootDir>/node_modules/@rocket.chat/$1',
+				'^@riqtit/(.+)': '<rootDir>/node_modules/@riqtit/$1',
 				'^@tanstack/(.+)': '<rootDir>/node_modules/@tanstack/$1',
 				'^meteor/(.*)': '<rootDir>/tests/mocks/client/meteor.ts',
 			},

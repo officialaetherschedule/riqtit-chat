@@ -1,7 +1,7 @@
 import { FocusScope } from '@react-aria/focus';
-import { NavBarGroup, NavBarItem, Box } from '@rocket.chat/fuselage';
-import { FeaturePreview, FeaturePreviewOff, FeaturePreviewOn } from '@rocket.chat/ui-client';
-import { useLayout, useRouter } from '@rocket.chat/ui-contexts';
+import { NavBarGroup, NavBarItem, Box } from '@riqtit/fuselage';
+import { FeaturePreview, FeaturePreviewOff, FeaturePreviewOn } from '@riqtit/ui-client';
+import { useLayout, useRouter } from '@riqtit/ui-contexts';
 import { useTranslation } from 'react-i18next';
 
 import NavBarSearch from './NavBarSearch';

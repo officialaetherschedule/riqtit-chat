@@ -1,8 +1,8 @@
 import { AbacContractError } from '../../ee-stubs/abac';
-import { ClientSafeError, Message } from '@rocket.chat/core-services';
-import type { IMessage, IRoom, IUser, MessageAttachmentDefault } from '@rocket.chat/core-typings';
-import { Messages, Rooms, Subscriptions, Users } from '@rocket.chat/models';
-import { Random } from '@rocket.chat/random';
+import { ClientSafeError, Message } from '@riqtit/core-services';
+import type { IMessage, IRoom, IUser, MessageAttachmentDefault } from '@riqtit/core-typings';
+import { Messages, Rooms, Subscriptions, Users } from '@riqtit/models';
+import { Random } from '@riqtit/random';
 
 import { afterSaveMessageAsync } from '../../hooks/messages/afterSaveMessage';
 import { canSendMessageAsync } from '../../lib/authorization/canSendMessage';

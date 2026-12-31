@@ -1,11 +1,11 @@
-import { useSetModal, useSetting } from '@rocket.chat/ui-contexts';
+import { useSetModal, useSetting } from '@riqtit/ui-contexts';
 import { useCallback } from 'react';
 
 import { asCallUrl } from '../../../../../lib/utils/asCallUrl';
 import VideoConfBlockModal from '../VideoConfBlockModal';
 
 // Named, so a reload that loses the reference below still finds the window instead of stacking a second one.
-const CONFERENCE_WINDOW_NAME = 'rocketchat-conference';
+const CONFERENCE_WINDOW_NAME = 'riqtit-conference';
 
 let conferenceWindow: Window | null = null;
 
@@ -130,7 +130,7 @@ export const useVideoConfOpenCall = () => {
 
 	const handleOpenCall = useCallback(
 		(callUrl: string, providerName?: string): Window | null | undefined => {
-			const desktopApp = window.RocketChatDesktop;
+			const desktopApp = window.RiqtitDesktop;
 
 			if (desktopApp?.openInternalVideoChatWindow) {
 				desktopApp.openInternalVideoChatWindow(callUrl, { providerName });

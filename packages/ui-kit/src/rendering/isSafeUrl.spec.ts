@@ -1,14 +1,14 @@
 import { isSafeUrl } from './isSafeUrl.js';
 
 it.each([
-	'https://rocket.chat',
+	'https://github.com/officialaetherschedule/riqtit-chat',
 	'http://localhost:3000/path?q=1',
-	'mailto:someone@rocket.chat',
+	'mailto:someone@riqtit.chat',
 	'tel:+5511999999999',
 	'zoommtg://zoom.us/join?confno=123',
 	'msteams:/l/meetup-join/abc',
 	'sip:alice@example.com',
-	'rocketchat://room?host=open.rocket.chat&rid=GENERAL',
+	'riqtit://room?host=open.riqtit&rid=GENERAL',
 	'//cdn.example.com/file.pdf',
 	'/admin/apps',
 	'admin/apps',

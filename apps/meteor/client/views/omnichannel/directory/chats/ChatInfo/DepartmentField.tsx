@@ -1,4 +1,4 @@
-import { Skeleton, Text } from '@rocket.chat/fuselage';
+import { Skeleton, Text } from '@riqtit/fuselage';
 import { useTranslation } from 'react-i18next';
 
 import Field from '../../../components/Field';

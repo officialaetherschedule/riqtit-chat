@@ -1,6 +1,6 @@
-import { Box, Pagination, type TableColumnWidth, Text } from '@rocket.chat/fuselage';
-import { useDebouncedValue, useStableCallback } from '@rocket.chat/fuselage-hooks';
-import { UserAvatar } from '@rocket.chat/ui-avatar';
+import { Box, Pagination, type TableColumnWidth, Text } from '@riqtit/fuselage';
+import { useDebouncedValue, useStableCallback } from '@riqtit/fuselage-hooks';
+import { UserAvatar } from '@riqtit/ui-avatar';
 import {
 	GenericTable,
 	GenericTableBody,
@@ -15,8 +15,8 @@ import {
 	GenericNoResults,
 	useFormatDateAndTime,
 	links,
-} from '@rocket.chat/ui-client';
-import { usePermission, useToastMessageDispatch, useEndpoint, useRouter } from '@rocket.chat/ui-contexts';
+} from '@riqtit/ui-client';
+import { usePermission, useToastMessageDispatch, useEndpoint, useRouter } from '@riqtit/ui-contexts';
 import { hashKey } from '@tanstack/react-query';
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';

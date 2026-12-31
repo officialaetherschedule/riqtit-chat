@@ -1,5 +1,5 @@
-import { mockAppRoot } from '@rocket.chat/mock-providers';
-import { WizardContext, StepsLinkedList } from '@rocket.chat/ui-client';
+import { mockAppRoot } from '@riqtit/mock-providers';
+import { WizardContext, StepsLinkedList } from '@riqtit/ui-client';
 import { composeStories } from '@storybook/react';
 import { act, render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';

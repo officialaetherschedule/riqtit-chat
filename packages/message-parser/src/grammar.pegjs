@@ -413,8 +413,8 @@ SpoilerContentItem = !"||" @InlineItemPattern / !"||" @Any
  *
  * URL
  * e.g:
- * Reference: [Rocket.Chat Website](https://rocket.chat), [](https://rocket.chat), <rocket.chat|Rocket.Chat Website>
- * Image: ![](https://rocket.chat/logo.png)
+ * Reference: [Riqtit Website](https://github.com/officialaetherschedule/riqtit-chat), [](https://github.com/officialaetherschedule/riqtit-chat), <riqtit|Riqtit Website>
+ * Image: ![](https://github.com/officialaetherschedule/riqtit-chat/logo.png)
  *
  */
 References
@@ -521,7 +521,7 @@ AutolinkedPhone = p:Phone { return phoneChecker(p.text, p.number); }
 /**
  *
  * Email
- * e.g: contact@rocket.chat
+ * e.g: contact@riqtit.chat
  *
  */
 Email = "mailto:"? @$(LocalPart "@" DomainName)
@@ -538,7 +538,7 @@ AutolinkedEmail = &([^ \t\r\n@]* "@") e:Email { return autoEmail(e); }
 /**
  *
  * Auto Link URL
- * e.g: rocket.chat, https://rocket.chat,
+ * e.g: riqtit, https://github.com/officialaetherschedule/riqtit-chat,
  * with customDomains options as intranet: protocol://internaltool.intranet
  *
  */

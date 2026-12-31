@@ -1,4 +1,4 @@
-import { useSession } from '@rocket.chat/ui-contexts';
+import { useSession } from '@riqtit/ui-contexts';
 import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 

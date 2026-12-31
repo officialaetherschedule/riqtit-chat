@@ -1,5 +1,5 @@
-import { Logger } from '@rocket.chat/logger';
-import type { PathPattern } from '@rocket.chat/rest-typings';
+import { Logger } from '@riqtit/logger';
+import type { PathPattern } from '@riqtit/rest-typings';
 import semver from 'semver';
 
 import { metrics } from './metrics/lib/metrics';
@@ -8,7 +8,7 @@ const deprecationLogger = new Logger('DeprecationWarning');
 
 type MessageFn<T> = (params: { parameter: string; version: string } & T) => string;
 
-const throwErrorsForVersionsUnder = process.env.ROCKET_CHAT_DEPRECATION_THROW_ERRORS_FOR_VERSIONS_UNDER;
+const throwErrorsForVersionsUnder = process.env.RIQTIT_DEPRECATION_THROW_ERRORS_FOR_VERSIONS_UNDER;
 
 const writeDeprecationHeader = (res: Response | undefined, type: string, message: string, version: string) => {
 	if (res) {
