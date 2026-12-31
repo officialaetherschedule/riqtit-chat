@@ -1,4 +1,4 @@
-import { AbacContractError } from '@rocket.chat/abac';
+import { AbacContractError } from '../../ee-stubs/abac';
 import { Apps, AppEvents } from '@rocket.chat/apps';
 import { AppsEngineException } from '@rocket.chat/apps-engine/definition/exceptions';
 import { Message, Team, Room, ClientSafeError, isClientSafeError } from '@rocket.chat/core-services';

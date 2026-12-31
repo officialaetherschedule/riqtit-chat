@@ -12,7 +12,7 @@ import type {
 } from '@rocket.chat/apps-engine/definition/mediaCalls';
 import { AppMethod } from '@rocket.chat/apps-engine/definition/metadata';
 import type { CallPreventionRecord, IMediaCall, MediaCallActor, MediaCallContact, ServerActor } from '@rocket.chat/core-typings';
-import type { PreCallCreatedHookParams, PreCallCreatedHookResult } from '@rocket.chat/media-calls';
+import type { PreCallCreatedHookParams, PreCallCreatedHookResult } from '../../ee-stubs/media-calls';
 import { callFeatureList, type CallFeature } from '@rocket.chat/media-signaling';
 
 import { logger } from './logger';

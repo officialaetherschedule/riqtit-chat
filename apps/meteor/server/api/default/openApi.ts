@@ -65,9 +65,9 @@ const siteUrl = () => settings.get<string>('Site_Url')?.replace(/\/$/, '');
 const makeOpenAPIResponse = (paths: Record<string, Record<string, Route>>) => ({
 	openapi: '3.1.0',
 	info: {
-		title: 'Rocket.Chat API',
+		title: 'Riqtit API',
 		description:
-			'REST API of this Rocket.Chat workspace. Authenticate by sending the `X-User-Id` and `X-Auth-Token` headers obtained from `/api/v1/login`.',
+			'REST API of this Riqtit workspace. Authenticate by sending the `X-User-Id` and `X-Auth-Token` headers obtained from `/api/v1/login`.',
 		version: getTrimmedServerVersion(),
 	},
 	externalDocs: {

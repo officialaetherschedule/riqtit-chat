@@ -1,5 +1,5 @@
 import type { IMediaCall } from '@rocket.chat/core-typings';
-import type { VoipPushNotificationType } from '@rocket.chat/media-calls';
+import type { VoipPushNotificationType } from '../../../ee-stubs/media-calls';
 
 export function getPushNotificationType(call: IMediaCall): VoipPushNotificationType {
 	if (call.acceptedAt) {

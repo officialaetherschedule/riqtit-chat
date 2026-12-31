@@ -1,6 +1,6 @@
 import debounce from 'lodash.debounce';
 
-import { initCustomOAuthServices } from '../../ee/server/lib/oauth/initCustomOAuthServices';
+import { initCustomOAuthServices } from '../ee-stubs/server/lib/oauth/initCustomOAuthServices';
 import { removeOAuthService } from '../lib/oauth/removeOAuthService';
 import { updateOAuthServices } from '../lib/oauth/updateOAuthServices';
 import type { ICachedSettings } from '../settings/CachedSettings';

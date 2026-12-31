@@ -15,7 +15,7 @@ export async function up(): Promise<void> {
 				'(GridFS, AmazonS3, GoogleCloudStorage, or FileSystem) before upgrading.',
 				'',
 				'To fix this:',
-				'  1. Downgrade to your previous Rocket.Chat version.',
+				'  1. Downgrade to your previous Riqtit version.',
 				'  2. Go to Admin > File Upload and change the Storage Type.',
 				'  3. Migrate existing files to the new storage provider.',
 				'  4. Upgrade again.',

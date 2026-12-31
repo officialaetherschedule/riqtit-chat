@@ -58,7 +58,7 @@ settings.watch<string>('theme-color-sidebar-background', (value) => {
 	);
 });
 
-settings.watch<string>('Site_Name', (value = 'Rocket.Chat') => {
+settings.watch<string>('Site_Name', (value = 'Riqtit') => {
 	const escapedValue = escapeHTML(value);
 	injectIntoHead(
 		'Site_Name',

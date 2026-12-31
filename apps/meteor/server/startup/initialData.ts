@@ -231,11 +231,11 @@ export const insertInitialData = async (): Promise<void> => {
 		console.log(colors.green(`Password: ${adminUser._id}`));
 
 		if (await Users.findOneByEmailAddress(adminUser.emails![0].address)) {
-			throw new ClientSafeError(`Email ${adminUser.emails![0].address} already exists`, "Rocket.Chat can't run in test mode");
+			throw new ClientSafeError(`Email ${adminUser.emails![0].address} already exists`, "Riqtit can't run in test mode");
 		}
 
 		if (!(await checkUsernameAvailability(adminUser.username!))) {
-			throw new ClientSafeError(`Username ${adminUser.username} already exists`, "Rocket.Chat can't run in test mode");
+			throw new ClientSafeError(`Username ${adminUser.username} already exists`, "Riqtit can't run in test mode");
 		}
 
 		await Users.create(adminUser);

@@ -1,5 +1,5 @@
 import type { IUser } from '@rocket.chat/core-typings';
-import { License } from '@rocket.chat/license';
+import { License } from '../../ee-stubs/license';
 import { Users } from '@rocket.chat/models';
 import { serverFetch as fetch } from '@rocket.chat/server-fetch';
 

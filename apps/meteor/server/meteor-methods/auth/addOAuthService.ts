@@ -1,7 +1,7 @@
 import { ClientSafeError } from '@rocket.chat/core-services';
-import { License } from '@rocket.chat/license';
+import { License } from '../../ee-stubs/license';
 
-import { addOAuthService } from '../../../ee/server/lib/oauth/addOAuthService';
+import { addOAuthService } from '../../ee-stubs/server/lib/oauth/addOAuthService';
 import { hasPermissionAsync } from '../../lib/authorization/hasPermission';
 
 export const addOAuthServiceMethod = async (userId: string, name: string): Promise<void> => {

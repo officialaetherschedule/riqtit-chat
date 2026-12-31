@@ -16,7 +16,7 @@ import { registerServices } from './services/startup';
 import { settings } from './settings';
 import { startup } from './startup';
 import { startCronJobs } from './startup/cron';
-import { startupApp } from '../ee/server';
+import { startupApp } from './ee-stubs/server';
 import { startRocketChat } from '../startRocketChat';
 
 import './routes';

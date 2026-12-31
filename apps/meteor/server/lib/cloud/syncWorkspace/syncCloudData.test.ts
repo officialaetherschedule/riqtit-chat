@@ -12,7 +12,7 @@ const models = {
 const mockedFetchWorkspaceSyncPayload = sinon.stub();
 
 const { syncCloudData } = proxyquire.noCallThru().load('./syncCloudData.ts', {
-	'@rocket.chat/license': { DuplicatedLicenseError: sinon.stub() },
+	'../../../ee-stubs/license': { DuplicatedLicenseError: sinon.stub() },
 	'../../callbacks': { callbacks: { run: sinon.stub() } },
 	'../../../../lib/errors/CloudWorkspaceAccessError': { CloudWorkspaceAccessError: sinon.stub() },
 	'../../../../lib/errors/CloudWorkspaceRegistrationError': { CloudWorkspaceRegistrationError: sinon.stub() },

@@ -58,7 +58,7 @@ const { OmnichannelQueue } = p.noCallThru().load('./queue', {
 	'../../lib/notifyListener': { notifyOnLivechatInquiryChangedByRoom: Sinon.stub() },
 	'../../settings': { settings },
 	'./logger': { queueLogger },
-	'@rocket.chat/license': { License: license },
+	'../../ee-stubs/license': { License: license },
 	'../../lib/metrics': {
 		metrics: {
 			timeToQueueProcessingByQueue: { observe: Sinon.stub() },

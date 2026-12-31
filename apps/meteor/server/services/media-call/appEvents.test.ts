@@ -15,7 +15,7 @@ import type {
 } from '@rocket.chat/apps-engine/definition/mediaCalls';
 import { AppInterface, AppMethod } from '@rocket.chat/apps-engine/definition/metadata';
 import type { IMediaCall } from '@rocket.chat/core-typings';
-import type { PreCallCreatedHookParams } from '@rocket.chat/media-calls';
+import type { PreCallCreatedHookParams } from '../../ee-stubs/media-calls';
 import { callHangupReasonList } from '@rocket.chat/media-signaling';
 import { expect } from 'chai';
 import proxyquire from 'proxyquire';

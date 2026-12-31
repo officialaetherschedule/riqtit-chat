@@ -1,119 +1,123 @@
-<p align="center"> 
-  <img  src="https://github.com/RocketChat/Rocket.Chat.Artwork/raw/master/Logos/2020/png/logo-horizontal-red.png" data-canonical-src="https://github.com/RocketChat/Rocket.Chat.Artwork/raw/master/Logos/2020/png/logo-horizontal-red.png" width="400" />
+<p align="center">
+  <img src="branding/riqtit-logo.png" alt="Riqtit logo" width="360" />
 </p>
 
-<h1 align="center">
-  The ultimate secure open-source solution for team communications
-</h1>
+<h1 align="center">Riqtit</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/github/v/release/RocketChat/Rocket.Chat?label=version">
-  <img src="https://img.shields.io/github/actions/workflow/status/RocketChat/Rocket.Chat/build_and_test.yml">
-  <img src="https://img.shields.io/badge/license-MIT-green">
-  <img alt="Codecov branch" src="https://img.shields.io/codecov/c/github/RocketChat/Rocket.Chat/develop">
+  Self-hosted team chat that stays on infrastructure you control.<br/>
+  <img src="https://img.shields.io/badge/version-9.1.2-blue" alt="Version 9.1.2" />
+  <img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT" />
 </p>
 
+Riqtit is a self-hosted communications platform for teams that want their conversations to stay on servers they own. It is written in TypeScript, runs on the Meteor platform, and stores its data in MongoDB.
 
+## Features
 
-[Rocket.Chat](https://rocket.chat) is an open-source, secure, fully customizable communications platform developed in TypeScript for organizations with high standards of data protection.
+- **Channels and direct messages** — public and private rooms for team collaboration, direct messages for one-on-one conversations, and threads for focused discussions.
+- **Voice and video calls** — audio calls, video conferencing, and screen sharing.
+- **File sharing** — drag-and-drop uploads with configurable storage backends.
+- **Livechat** — talk to customers, users, or citizens right from your workspace.
+- **Roles and permissions** — role-based access control for administration and moderation.
+- **Integrations** — incoming and outgoing webhooks plus a REST API to connect external systems.
+- **Internationalization** — the interface is translated into many languages.
 
-We are the ultimate solution for team communications, enabling real-time conversations between colleagues, with other companies, and with your customers or citizens, regardless of how they connect with you. The result is an increase in productivity and user satisfaction rates.
+## Quick start (Docker Compose)
 
-Every day, tens of millions of users in over 150 countries and in organizations such as Deutsche Bahn, The US Navy, and Credit Suisse trust Rocket.Chat to keep their communications completely private and secure.
+The repository ships a one-command production stack in [`deploy/docker-compose.yml`](deploy/docker-compose.yml): the app on port 3000 and a bundled MongoDB 7 configured as a single-node replica set, with its data kept in a named Docker volume.
 
-# 🚀 Platform overview
+```bash
+git clone https://github.com/officialaetherschedule/riqtit-chat.git
+cd riqtit-chat
+docker compose -f deploy/docker-compose.yml up -d
+```
 
-Rocket.Chat provides endless possibilities. Here’s an overview of the features you benefit from:
+Then open <http://localhost:3000>. Before exposing the service beyond localhost, set `ROOT_URL` in the compose file to the URL users will actually visit.
 
-- [**Deployment and workspace management**](https://docs.rocket.chat/docs/deploy-rocketchat): Flexible and reliable self-hosted, cloud, and air-gapped deployment options with scalable architecture and performance monitoring.
+### Plain Docker alternative
 
-- [**Security and sovereignty**](https://docs.rocket.chat/docs/secure-rocketchat): Rocket.Chat is secure by design, with features such as identity management, end-to-end encryption, and role and attribute-based access control.
+If you prefer not to use Compose, run MongoDB and the app as two containers on a shared network:
 
-- [**Team collaboration**](https://docs.rocket.chat/docs/collaborate-using-rocketchat): Unified collaboration experience for asynchronous and real-time communication with seamless messaging options, voice calls, and federation.
+```bash
+docker network create riqtit
 
-- [**Extend and integrate**](https://docs.rocket.chat/docs/extend-and-integrate-rocketchat-capabilities): Install public apps from the Rocket.Chat Marketplace, build your own apps with Apps-Engine, and integrate with external systems.
+# MongoDB as a single-node replica set (required)
+docker run -d --name riqtit-mongo --network riqtit \
+  docker.io/bitnami/mongodb:7.0 \
+  mongod --replSet rs0 --bind_ip_all
+docker exec riqtit-mongo mongosh --quiet --eval 'rs.initiate()'
 
-<img src="https://global-uploads.webflow.com/611a19b9853b7414a0f6b3f6/6319c72bbd8af5c8c22efab6_heroImage.webp" data-canonical-src="https://global-uploads.webflow.com/611a19b9853b7414a0f6b3f6/6319c72bbd8af5c8c22efab6_heroImage.webp"  />
+# Riqtit app
+RIQTIT_IMAGE=registry.rocket.chat/rocketchat/rocket.chat:9.1.2  # the community edition build of the upstream version this fork is based on; see DEPLOYMENT.md to build your own image instead
+docker run -d --name riqtit --network riqtit -p 3000:3000 \
+  -e ROOT_URL='http://localhost:3000' \
+  -e MONGO_URL='mongodb://riqtit-mongo:27017/riqtit?replicaSet=rs0' \
+  -e MONGO_OPLOG_URL='mongodb://riqtit-mongo:27017/local?replicaSet=rs0' \
+  "$RIQTIT_IMAGE"
+```
 
-# 💻 Deploy Rocket.Chat
+### First run
 
-We support different methods of deployment for different needs. Choose your method:
+On the first visit the setup wizard walks you through creating the first admin account and the initial workspace settings.
 
-- Are you deploying Rocket.Chat on your own servers? You can deploy using one of the recommended methods: Docker, Podman, or Kubernetes. Refer to the [Deployment Guide](https://docs.rocket.chat/docs/deploy-rocketchat) for details. Before you deploy, make sure to check the [system requirements](https://docs.rocket.chat/docs/system-requirements) to deploy a workspace successfully. Alternatively, deploy Rocket.Chat using [Launchpad](https://docs.rocket.chat/docs/deploy-with-launchpad) for a quick and straightforward Kubernetes setup where you don't have to manage each dependency.
+You can also bootstrap the first admin non-interactively with environment variables; they only take effect while no admin user exists yet. Setting `ADMIN_PASS` triggers the bootstrap, optionally combined with `ADMIN_USERNAME`, `ADMIN_NAME`, `ADMIN_EMAIL` (and `ADMIN_EMAIL_VERIFIED=true` to pre-verify the address).
 
-- Do you need to run the workspace on an isolated network? Set up an [air-gapped workspace](https://docs.rocket.chat/docs/rocketchat-air-gapped-deployment) to use Rocket.Chat without internet access, suitable for high-security or regulated environments.
+## Configuration
 
-- Looking for a custom cloud-hosted solution without handling infrastructure? Check out our premium, dedicated [cloud hosting options](https://docs.rocket.chat/docs/rocketchat-cloud-hosting-service-level-agreement-sla) that adapt to your needs.
+Riqtit is configured through environment variables. The most used ones:
 
-- Interested in decentralized communication? Enable [federation](https://docs.rocket.chat/docs/rocketchat-native-federation) to securely communicate and share resources across a federated network.
+| Variable | Purpose |
+|----------|---------|
+| `MONGO_URL` | MongoDB connection string for the application database. |
+| `MONGO_OPLOG_URL` | Connection string for the replica set's `local` (oplog) database. |
+| `ROOT_URL` | The public URL of the deployment; affects generated links, OAuth callbacks, and email content. |
+| `PORT` | HTTP port the server listens on (default `3000`). |
+| `OVERWRITE_SETTING_<SettingId>` | Overrides an admin setting by its ID on startup, e.g. `OVERWRITE_SETTING_Log_Level=2`. |
+| `ADMIN_PASS` | Triggers the first-admin bootstrap on startup when no admin user exists; combine with `ADMIN_USERNAME`, `ADMIN_NAME`, `ADMIN_EMAIL`, `ADMIN_EMAIL_VERIFIED`. |
 
-# 📱 Desktop and mobile apps
+## Development
 
-In addition to the web app, you can also download the Rocket.Chat mobile app:
+Prerequisites:
 
-[![Rocket.Chat on Apple App Store](https://user-images.githubusercontent.com/551004/29770691-a2082ff4-8bc6-11e7-89a6-964cd405ea8e.png)](https://itunes.apple.com/us/app/rocket-chat/id1148741252?mt=8) [![Rocket.Chat on Google Play](https://user-images.githubusercontent.com/551004/29770692-a20975c6-8bc6-11e7-8ab0-1cde275496e0.png)](https://play.google.com/store/apps/details?id=chat.rocket.android)
+- Node.js `>=22.22.3 <23` or `>=24.15.0 <25` (pinned range in the root `package.json`; Volta users get `24.22.3` automatically)
+- Yarn `4.18.1` (shipped via Corepack: `corepack enable`)
+- Meteor `3.5.2` (pinned in `apps/meteor/.meteor/release`)
+- MongoDB — see the replica-set note below
+- 16 GB of RAM or more for building from source
 
-Download the desktop app:
-- [Download on the Mac App Store](https://apps.apple.com/us/app/rocket-chat/id1086818840?mt=12)
-- [Install from the Windows Store](https://apps.microsoft.com/detail/9nblggh52jv6?hl=en-us&gl=NG&ocid=pdpshare)
-- [Get from Snapcraft for Linux](https://snapcraft.io/rocketchat-desktop) or use the command `sudo snap install rocketchat-desktop`
+```bash
+./scripts/check-deps.sh --install   # optional helper that checks Node, Yarn and Meteor versions
+yarn                                # install all workspaces (slow the first time)
+yarn build                          # build the workspace packages the app loads
+cd apps/meteor
+yarn dev                            # Meteor server + web client with hot reload
+```
 
-Refer to the [Installation guide](https://docs.rocket.chat/docs/desktop-mobile-apps) for further details.
+Then open <http://localhost:3000> and complete the setup wizard.
 
-# 📖 Rocket.Chat documentation
+A MongoDB replica set is required, in development as in production: MongoDB transactions and change streams — both used by the app — only work against a replica set. For local development, Meteor can start a bundled single-node replica set automatically; to use an external MongoDB instead, export `MONGO_URL` (and `MONGO_OPLOG_URL`) in your shell before starting the app. Production deployments should always provide `MONGO_OPLOG_URL` pointing at the replica set's `local` database.
 
-- [User documentation](https://docs.rocket.chat/docs/rocketchat)
-- [Administrator's guide](https://docs.rocket.chat/docs/administrators-guide)
-- [Developer documentation](https://developer.rocket.chat/docs/rocketchat-developer)
-- [API documentation](https://developer.rocket.chat/apidocs)
-- [YouTube Rocket.Chat Learning Center](https://www.youtube.com/playlist?list=PLee3gqXJQrFVXnNs5GiuoTMy269ydvcOB)
+For a deeper developer guide see [docs/getting-started.md](docs/getting-started.md), and [docs/local-dev/troubleshooting.md](docs/local-dev/troubleshooting.md) when something does not work.
 
-# 🛡️ Trust and compliance
+## Deployment
 
-The architecture of Rocket.Chat is designed to protect sensitive data, enforce rigorous compliance, and ensure secure, reliable communications for governments, defense, and critical infrastructure organizations operating in high-stakes environments.
+See [DEPLOYMENT.md](DEPLOYMENT.md) for production guidance: the bundled Compose stack, the MongoDB replica-set requirement, reverse proxy and TLS, persistent volumes, backup and restore, upgrades, and building your own image from this source.
 
-- **[Trust Center](https://trust.rocket.chat/)**: The Trust Center provides a comprehensive view of how we protect data and maintain transparency. You will find details on our security practices, privacy commitments, compliance certifications, and governance policies.
+## Contributing
 
-- **[Compliance Center](https://docs.rocket.chat/docs/compliance-center)**: Explore the Compliance Center for additional information on how we commit to providing modern collaboration while protecting sensitive data.
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report issues, propose features, and open pull requests.
 
-# 🛠️ Additional resources for developers
+## Security
 
-You can set up a Rocket.Chat development environment by following the guides below:
+Please report vulnerabilities responsibly — see [SECURITY.md](SECURITY.md). Do not open public issues for security problems.
 
-- **[Server](https://developer.rocket.chat/docs/server)**: See how to set up a Rocket.Chat server development environment on Linux distributions, Windows, Mac, and Gitpod.
+## License
 
-- **[Desktop](https://developer.rocket.chat/docs/desktop-app)**: Learn how to set up and customize a desktop development environment. You can follow and contribute to the [Rocket.Chat.Electron](https://github.com/RocketChat/Rocket.Chat.Electron) repository.
+Riqtit is released under the [MIT license](LICENSE).
 
-- **[Mobile](https://developer.rocket.chat/docs/mobile-app)**: Learn about mobile app development and configuring push notifications. You can follow and contribute to the [Rocket.Chat.ReactNative](https://github.com/RocketChat/Rocket.Chat.ReactNative) repository.
+## Acknowledgements
 
-# 🧩 Apps-Engine
+Riqtit is a fork of [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat), an open-source team communications platform licensed under the MIT license. Riqtit builds on the work of Rocket.Chat Technologies Corp. and the upstream project's contributors — thank you.
 
-Develop your own apps that can be integrated with Rocket.Chat. We provide an [open-source Apps-Engine framework](https://developer.rocket.chat/docs/rocketchat-apps-engine) which expands the integration possibilities within the Rocket.Chat ecosystem.
-
-# 🆕 Feature request
-
-[Rocket.Chat/feature-requests](https://github.com/RocketChat/feature-requests) is used to track Rocket.Chat feature requests and discussions. Click [here](https://github.com/RocketChat/feature-requests/issues/new?template=feature_request.md) to open a new feature request. [Feature Request Forums](https://forums.rocket.chat/c/feature-requests/8) stores the historical archives of old feature requests (up to 2018).
-
-# 🤝 Community
-
-Join thousands of members worldwide in our [community server](https://open.rocket.chat).
-Join [#support](https://open.rocket.chat/channel/support) and [#general](https://open.rocket.chat/channel/general) for help from the community.
-
-![Alt](https://repobeats.axiom.co/api/embed/1efe0f0a7c366bd58068a1ab1f555ab912ec3895.svg "Repobeats analytics image")
-
-# 👥 Contributions
-
-Rocket.Chat is an open-source project, and we are very happy to accept community contributions. Refer to the [Contribution guide](https://developer.rocket.chat/docs/contribute-to-rocketchat) for more details.
-
-
-# 💼 Become a Rocketeer
-
-We're hiring developers, technical support, and product managers all the time. Check out our [jobs page](https://rocket.chat/jobs).
-
-# 🗞️ Get the Latest News
-
-- [Blog](https://rocket.chat/blog)
-- [Twitter](https://twitter.com/RocketChat)
-- [Facebook](https://www.facebook.com/RocketChatApp)
-- [LinkedIn](https://www.linkedin.com/company/rocket-chat)
-- [YouTube](https://www.youtube.com/channel/UCin9nv7mUjoqrRiwrzS5UVQ)
+- [CREDITS.md](CREDITS.md) — attribution details for the upstream project
+- [LICENSE](LICENSE) — the MIT license text for this repository

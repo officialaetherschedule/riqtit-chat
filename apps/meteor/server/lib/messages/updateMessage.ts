@@ -31,7 +31,7 @@ export const updateMessage = async function (
 	if (message && Apps.self && Apps.isLoaded()) {
 		const prevent = await Apps.self?.triggerEvent(AppEvents.IPreMessageUpdatedPrevent, messageData);
 		if (prevent) {
-			throw new ClientSafeError('error-app-prevented-updating', 'A Rocket.Chat App prevented the message updating.');
+			throw new ClientSafeError('error-app-prevented-updating', 'A Riqtit App prevented the message updating.');
 		}
 
 		let result = await Apps.self?.triggerEvent(AppEvents.IPreMessageUpdatedExtend, messageData);

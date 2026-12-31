@@ -11,7 +11,7 @@ const fetchStub = sinon.stub();
 const buildRegistrationDataStub = sinon.stub();
 
 const { registerPreIntentWorkspaceWizard } = proxyquire.noCallThru().load('./registerPreIntentWorkspaceWizard.ts', {
-	'@rocket.chat/license': { License: { hasOfflineLicense: hasOfflineLicenseStub } },
+	'../../ee-stubs/license': { License: { hasOfflineLicense: hasOfflineLicenseStub } },
 	'@rocket.chat/server-fetch': { serverFetch: fetchStub },
 	'./buildRegistrationData': { buildWorkspaceRegistrationData: buildRegistrationDataStub },
 	'../../settings': { settings: { get: sinon.stub().returns('https://cloud.rocket.chat') } },

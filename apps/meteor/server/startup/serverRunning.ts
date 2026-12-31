@@ -2,7 +2,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 
-import { License } from '@rocket.chat/license';
+import { License } from '../ee-stubs/license';
 // import { Users } from '@rocket.chat/models';
 import semver from 'semver';
 
@@ -43,7 +43,7 @@ export const reportServerRunning = async (): Promise<void> => {
 
 	setTimeout(async () => {
 		let msg: string | string[] = [
-			`Rocket.Chat Version: ${Info.version}`,
+			`Riqtit Version: ${Info.version}`,
 			`     NodeJS Version: ${process.versions.node} - ${process.arch}`,
 			`    MongoDB Version: ${mongoVersion}`,
 			`     MongoDB Engine: ${mongoStorageEngine}`,

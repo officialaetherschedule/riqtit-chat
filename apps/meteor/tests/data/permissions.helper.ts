@@ -1,7 +1,7 @@
 import type { ISetting } from '@rocket.chat/core-typings';
 
 import { api, credentials, request } from './api-data';
-import { omnichannelEEPermissions } from '../../ee/server/lib/omnichannel/permissions';
+import { omnichannelEEPermissions } from '../../server/ee-stubs/server/lib/omnichannel/permissions';
 import { permissions } from '../../server/lib/authorization/constant/permissions';
 import { IS_EE } from '../e2e/config/constants';
 

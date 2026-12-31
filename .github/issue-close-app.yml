@@ -12,7 +12,7 @@ comment: |
     * Expected behavior
     * Actual behavior
     * Server Setup Information
-    * Version of Rocket.Chat Server
+    * Version
 issueConfigs:
 # There can be several configs for different kind of issues.
 - content:
@@ -21,7 +21,7 @@ issueConfigs:
   - "Expected behavior"
   - "Actual behavior"
   - "Server Setup Information"
-  - "Version of Rocket.Chat Server"
+  - "Version"
 - content:
 # Release issue
   - "Before Release - Preparation"

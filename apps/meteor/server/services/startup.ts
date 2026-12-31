@@ -1,6 +1,6 @@
 import { api } from '@rocket.chat/core-services';
 import { Logger } from '@rocket.chat/logger';
-import { OmnichannelTranscript, QueueWorker } from '@rocket.chat/omnichannel-services';
+import { OmnichannelTranscript, QueueWorker } from '../ee-stubs/omnichannel-services';
 
 import { db } from '../database/utils';
 import { isRunningMs } from '../lib/isRunningMs';
@@ -66,7 +66,7 @@ export const registerServices = async (): Promise<void> => {
 
 	// if the process is running in micro services mode we don't need to register services that will run separately
 	if (!isRunningMs()) {
-		const { Presence } = await import('@rocket.chat/presence');
+		const { Presence } = await import('../ee-stubs/presence');
 
 		const { Authorization } = await import('@rocket.chat/authorization');
 

@@ -1,4 +1,4 @@
-import { AbacContractError, AbacErrorCode } from '@rocket.chat/abac';
+import { AbacContractError, AbacErrorCode } from '../../../ee-stubs/abac';
 import type { IAppServerOrchestrator } from '@rocket.chat/apps';
 import type { GetMessagesOptions, GetRoomsFilters, GetRoomsOptions } from '@rocket.chat/apps/dist/server/bridges/RoomBridge';
 import { RoomBridge, suppliesAbacAttributes } from '@rocket.chat/apps/dist/server/bridges/RoomBridge';

@@ -31,7 +31,7 @@ const { createDirectMessage } = p.noCallThru().load('./createDirectMessage', {
 			methods: sandbox.stub(),
 		},
 	},
-	'@rocket.chat/federation-matrix': { validateFederatedUsername: validateFederatedUsernameMock },
+	'../../ee-stubs/federation-matrix': { validateFederatedUsername: validateFederatedUsernameMock },
 	'../../lib/RateLimiter': { RateLimiterClass: { limitMethod: sandbox.stub() } },
 	'../../lib/authorization/hasPermission': { hasPermissionAsync: hasPermissionMock },
 	'../../lib/callbacks': { callbacks: { run: sandbox.stub() } },

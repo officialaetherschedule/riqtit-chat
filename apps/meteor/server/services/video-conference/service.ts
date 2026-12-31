@@ -1117,7 +1117,7 @@ export class VideoConfService extends ServiceClassInternal implements IVideoConf
 		}
 
 		const room = await Rooms.findOneById(call.rid);
-		return room?.fname || room?.name || 'Rocket.Chat';
+		return room?.fname || room?.name || 'Riqtit';
 	}
 
 	private async getCallTitle(call: VideoConference): Promise<string> {
@@ -1140,7 +1140,7 @@ export class VideoConfService extends ServiceClassInternal implements IVideoConf
 			}
 		}
 
-		return 'Rocket.Chat';
+		return 'Riqtit';
 	}
 
 	private async getUrl(

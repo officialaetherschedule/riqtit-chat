@@ -1,5 +1,5 @@
 import type { IWorkspaceInfo } from '@rocket.chat/core-typings';
-import { License } from '@rocket.chat/license';
+import { License } from '../../ee-stubs/license';
 
 import { getTrimmedServerVersion } from './getTrimmedServerVersion';
 import { Info, minimumClientVersions } from '../../../rocketchat.info';

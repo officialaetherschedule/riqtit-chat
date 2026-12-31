@@ -1,4 +1,4 @@
-import { AbacContractError, AbacErrorCode } from '@rocket.chat/abac';
+import { AbacContractError, AbacErrorCode } from '../../ee-stubs/abac';
 import { Team } from '@rocket.chat/core-services';
 import type { ITeamAutocompleteResult, ITeamMemberInfo } from '@rocket.chat/core-services';
 import type { IRoom, ITeam, IUser, UserStatus } from '@rocket.chat/core-typings';

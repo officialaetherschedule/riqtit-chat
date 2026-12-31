@@ -9,7 +9,7 @@ import type {
 	IExternalMediaCallHistoryItem,
 } from '@rocket.chat/core-typings';
 import { UserStatus } from '@rocket.chat/core-typings';
-import { callServer, type IceServerConfig, type IMediaCallServerSettings, getSignalsForExistingCall } from '@rocket.chat/media-calls';
+import { callServer, type IceServerConfig, type IMediaCallServerSettings, getSignalsForExistingCall } from '../../ee-stubs/media-calls';
 import type {
 	CallFeature,
 	ClientMediaSignal,
@@ -31,8 +31,8 @@ import {
 } from './appEvents';
 import { logger } from './logger';
 import { sendVoipPushNotification } from './push/sendVoipPushNotification';
-import { resolveCallerContact } from '../../../ee/server/lib/contacts/resolveCallerContact';
-import { turnServersSchema } from '../../../ee/server/settings/turnServersSchema';
+import { resolveCallerContact } from '../../ee-stubs/server/lib/contacts/resolveCallerContact';
+import { turnServersSchema } from '../../ee-stubs/server/settings/turnServersSchema';
 import { i18n } from '../../lib/i18n';
 import { sendMessage } from '../../lib/messages/sendMessage';
 import { createDirectMessage } from '../../meteor-methods/messages/createDirectMessage';

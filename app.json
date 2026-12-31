@@ -1,10 +1,10 @@
 {
-  "name": "Rocket.Chat",
-  "description": "Have your own open-source Slack-like online chat platform.",
-  "repository": "https://github.com/RocketChat/Rocket.Chat",
-  "logo": "https://raw.githubusercontent.com/RocketChat/Rocket.Chat.Artwork/master/Logos/2020/png/logo-horizontal-red.png",
-  "keywords": ["meteor", "social", "community", "chat"],
-  "website": "https://rocket.chat",
+  "name": "Riqtit",
+  "description": "Self-hosted team chat — channels, direct messages, threads, voice and video calls, file sharing, and livechat.",
+  "repository": "https://github.com/officialaetherschedule/riqtit-chat",
+  "logo": "https://raw.githubusercontent.com/officialaetherschedule/riqtit-chat/main/branding/riqtit-logo.png",
+  "keywords": ["meteor", "chat", "self-hosted", "team-communication"],
+  "website": "https://github.com/officialaetherschedule/riqtit-chat",
   "env": {
     "BUILDPACK_URL": "https://github.com/RocketChat/meteor-buildpack-horse.git",
     "METEOR_APP_DIR": "apps/meteor/",

@@ -1,10 +1,10 @@
-import { License } from '@rocket.chat/license';
+import { License } from '../../../ee-stubs/license';
 import { mockModel } from '@rocket.chat/models/testing';
 
 import { registerOAuthClient } from './registerOAuthClient';
 import { settings } from '../../../settings/cached';
 
-jest.mock('@rocket.chat/license', () => ({
+jest.mock('../../../ee-stubs/license', () => ({
 	License: { hasModule: jest.fn() },
 }));
 

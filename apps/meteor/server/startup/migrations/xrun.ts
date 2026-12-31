@@ -1,7 +1,7 @@
 import { Permissions, Roles, Settings, Users } from '@rocket.chat/models';
 import type { UpdateResult } from 'mongodb';
 
-import { gateCustomOAuthSettings } from '../../../ee/server/lib/oauth/gateCustomOAuthSettings';
+import { gateCustomOAuthSettings } from '../../ee-stubs/server/lib/oauth/gateCustomOAuthSettings';
 import { upsertPermissions } from '../../lib/authorization/upsertPermissions';
 import { migrateDatabase, onServerVersionChange } from '../../lib/migrations';
 import { settings } from '../../settings';

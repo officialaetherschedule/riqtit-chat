@@ -1,6 +1,6 @@
 import { Calendar } from '@rocket.chat/core-services';
 import type { ICalendarEvent } from '@rocket.chat/core-typings';
-import { License } from '@rocket.chat/license';
+import { License } from '../../ee-stubs/license';
 import {
 	ajv,
 	isCalendarEventListProps,

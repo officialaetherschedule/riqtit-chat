@@ -1,4 +1,4 @@
-import { applyLicense } from '@rocket.chat/license';
+import { applyLicense } from '../../ee-stubs/license';
 import { Settings } from '@rocket.chat/models';
 
 import { settings } from '../../settings';
