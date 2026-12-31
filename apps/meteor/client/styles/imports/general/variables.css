@@ -9,9 +9,9 @@
 	/*
 	* General Colors
 	*/
-	--color-gray: #9ea2a8;
-	--color-gray-medium: #cbced1;
-	--color-gray-lightest: #f2f3f5;
+	--color-gray: #9c8dce;
+	--color-gray-medium: #8577b8;
+	--color-gray-lightest: #170e3f;
 
 	/* Colors */
 	--rc-color-error: var(--color-red);
@@ -20,11 +20,11 @@
 	--rc-color-primary-light: var(--color-gray);
 
 	/* Old Colors */
-	--content-background-color: #ffffff;
-	--primary-font-color: #444444;
-	--primary-action-color: #400D9D;
-	--secondary-font-color: #a0a0a0;
-	--component-color: #f2f3f5;
+	--content-background-color: #0b072e;
+	--primary-font-color: #ede9fb;
+	--primary-action-color: #9b6df7;
+	--secondary-font-color: #b3a6e2;
+	--component-color: #1d124b;
 
 	/* Fonts */
 	--body-font-family: -apple-system, blinkmacsystemfont, 'Segoe UI', roboto, oxygen, ubuntu, cantarell, 'Helvetica Neue', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Meiryo UI', arial, sans-serif;
@@ -67,19 +67,19 @@
 	/*
 	* Loading
 	*/
-	--page-loading-background-light: var(--rcx-color-surface-tint, #f7f8fa);
-	--page-loading-background-dark: var(--rcx-color-surface-tint, #1f2329);
-	--loading-bounce-color-light: var(--rcx-color-font-default, #2f343d);
-	--loading-bounce-color-dark: var(--rcx-color-font-default, #e4e7ea);
+	--page-loading-background-light: var(--rcx-color-surface-tint, #110b3b);
+	--page-loading-background-dark: var(--rcx-color-surface-tint, #110b3b);
+	--loading-bounce-color-light: var(--rcx-color-font-default, #ede9fb);
+	--loading-bounce-color-dark: var(--rcx-color-font-default, #ede9fb);
 
 	/*
 	* Scrollbar
 	*/
-	--custom-scrollbar-color: var(--rcx-color-stroke-dark, #6C737A);
+	--custom-scrollbar-color: var(--rcx-color-stroke-dark, #4c3a94);
 }
 
 .rcx-sidebar {
 	&--main {
-		--sidebar-background: var(--rcx-color-surface-tint, #262931);
+		--sidebar-background: var(--rcx-color-surface-sidebar, #100a38);
 	}
 }

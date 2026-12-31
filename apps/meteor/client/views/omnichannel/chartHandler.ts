@@ -129,7 +129,7 @@ export const drawLineChart = async (
 	}
 	chartContext?.destroy();
 
-	const colors = ['#2de0a5', '#ffd21f', '#f5455c', '#cbced1'];
+	const colors = ['#2de0a5', '#ffd21f', '#f5455c', '#6348b8'];
 
 	const datasets: ChartDataSet[] = [];
 
@@ -175,7 +175,7 @@ export const drawDoughnutChart = async (
 			datasets: [
 				{
 					data: dataPoints, // data points corresponding to data labels, x-axis points
-					backgroundColor: ['#2de0a5', '#cbced1', '#f5455c', '#ffd21f'],
+					backgroundColor: ['#2de0a5', '#6348b8', '#f5455c', '#ffd21f'],
 					borderWidth: 0,
 				},
 			],

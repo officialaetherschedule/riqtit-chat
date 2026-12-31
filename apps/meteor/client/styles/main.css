@@ -16,3 +16,6 @@
 /* Legacy theming */
 @import url('./imports/general/theme_old.css');
 @import url('./imports/fuselage.css');
+
+/* Riqtit signature theme (purple brand layer, must come last) */
+@import url('./imports/general/riqtit.css');

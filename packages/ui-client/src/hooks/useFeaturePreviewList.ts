@@ -25,7 +25,7 @@ export const defaultFeaturesPreview: FeaturePreviewProps[] = [
 		description: 'Filters_and_secondary_sidebar_description',
 		group: 'Navigation',
 		imageUrl: 'images/featurePreview/secondary-sidebar.png',
-		value: false,
+		value: true,
 		enabled: true,
 	},
 	{
@@ -57,7 +57,7 @@ export const defaultFeaturesPreview: FeaturePreviewProps[] = [
 		i18n: 'Sidebar_rail',
 		description: 'Sidebar_rail_description',
 		group: 'Navigation',
-		value: false,
+		value: true,
 		enabled: true,
 	},
 ];

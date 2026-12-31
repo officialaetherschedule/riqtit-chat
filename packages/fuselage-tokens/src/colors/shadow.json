@@ -1,28 +1,82 @@
 {
   "shadow": {
     "light": {
-      "highlight": { "value": "{colors.b200}" },
-      "danger": { "value": "{colors.r100}" },
-      "elevation-border": { "value": "{colors.n250}" },
-      "elevation-1": { "value": "rgba(47, 52, 61, 0.1)", "type": "color" },
-      "elevation-2x": { "value": "rgba(47, 52, 61, 0.08)", "type": "color" },
-      "elevation-2y": { "value": "rgba(47, 52, 61, 0.12)", "type": "color" }
+      "highlight": {
+        "value": "rgba(143, 92, 247, 0.30)",
+        "type": "color"
+      },
+      "danger": {
+        "value": "rgba(245, 69, 92, 0.30)",
+        "type": "color"
+      },
+      "elevation-border": {
+        "value": "#2A1D60",
+        "type": "color"
+      },
+      "elevation-1": {
+        "value": "rgba(2, 1, 12, 0.42)",
+        "type": "color"
+      },
+      "elevation-2x": {
+        "value": "rgba(2, 1, 12, 0.36)",
+        "type": "color"
+      },
+      "elevation-2y": {
+        "value": "rgba(2, 1, 12, 0.50)",
+        "type": "color"
+      }
     },
     "high-contrast": {
-      "highlight": { "value": "{colors.b200}" },
-      "danger": { "value": "{colors.r100}" },
-      "elevation-border": { "value": "{colors.n250}" },
-      "elevation-1": { "value": "rgba(47, 52, 61, 0.1)", "type": "color" },
-      "elevation-2x": { "value": "rgba(47, 52, 61, 0.08)", "type": "color" },
-      "elevation-2y": { "value": "rgba(47, 52, 61, 0.12)", "type": "color" }
+      "highlight": {
+        "value": "rgba(143, 92, 247, 0.30)",
+        "type": "color"
+      },
+      "danger": {
+        "value": "rgba(245, 69, 92, 0.30)",
+        "type": "color"
+      },
+      "elevation-border": {
+        "value": "#2A1D60",
+        "type": "color"
+      },
+      "elevation-1": {
+        "value": "rgba(2, 1, 12, 0.42)",
+        "type": "color"
+      },
+      "elevation-2x": {
+        "value": "rgba(2, 1, 12, 0.36)",
+        "type": "color"
+      },
+      "elevation-2y": {
+        "value": "rgba(2, 1, 12, 0.50)",
+        "type": "color"
+      }
     },
     "dark": {
-      "highlight": { "value": "{colors.b200}" },
-      "danger": { "value": "{colors.r100}" },
-      "elevation-border": { "value": "#2F343D", "type": "color" },
-      "elevation-1": { "value": "rgba(9, 9, 9, 0.35)", "type": "color" },
-      "elevation-2x": { "value": "rgba(9, 9, 9, 0.3)", "type": "color" },
-      "elevation-2y": { "value": "rgba(9, 9, 9, 0.45)", "type": "color" }
+      "highlight": {
+        "value": "rgba(143, 92, 247, 0.30)",
+        "type": "color"
+      },
+      "danger": {
+        "value": "rgba(245, 69, 92, 0.30)",
+        "type": "color"
+      },
+      "elevation-border": {
+        "value": "#2A1D60",
+        "type": "color"
+      },
+      "elevation-1": {
+        "value": "rgba(2, 1, 12, 0.42)",
+        "type": "color"
+      },
+      "elevation-2x": {
+        "value": "rgba(2, 1, 12, 0.36)",
+        "type": "color"
+      },
+      "elevation-2y": {
+        "value": "rgba(2, 1, 12, 0.50)",
+        "type": "color"
+      }
     }
   }
 }

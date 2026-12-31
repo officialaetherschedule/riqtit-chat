@@ -2,159 +2,191 @@
   "status": {
     "light": {
       "info": {
-        "value": "{colors.b200}"
+        "value": "#2B1C6B",
+        "type": "color"
       },
       "font-on-info": {
-        "value": "{colors.b600}"
+        "value": "#D4C5FF",
+        "type": "color"
       },
       "success": {
-        "value": "{colors.g200}"
+        "value": "#0F3D2D",
+        "type": "color"
       },
       "font-on-success": {
-        "value": "{colors.g800}"
+        "value": "#7BEBC4",
+        "type": "color"
       },
       "danger": {
-        "value": "{colors.r200}"
+        "value": "#481421",
+        "type": "color"
       },
       "font-on-danger": {
-        "value": "{colors.r800}"
+        "value": "#FCA3B1",
+        "type": "color"
       },
       "warning": {
-        "value": "{colors.y200}"
+        "value": "#4A3A10",
+        "type": "color"
       },
       "font-on-warning": {
-        "value": "{colors.y950}"
+        "value": "#FFD95A",
+        "type": "color"
       },
       "warning-2": {
-        "value": "{colors.y100}"
+        "value": "#342A11",
+        "type": "color"
       },
       "font-on-warning-2": {
-        "value": "{colors.n800}"
+        "value": "#FFE79A",
+        "type": "color"
       },
       "service-1": {
-        "value": "{colors.o200}"
+        "value": "#422B15",
+        "type": "color"
       },
       "font-on-service-1": {
-        "value": "{colors.o800}"
+        "value": "#F7B27B",
+        "type": "color"
       },
       "service-2": {
-        "value": "{colors.p200}"
+        "value": "#2E195B",
+        "type": "color"
       },
       "font-on-service-2": {
-        "value": "{colors.p600}"
+        "value": "#DCA0EF",
+        "type": "color"
       },
       "service-3": {
-        "value": "{colors.p700}"
+        "value": "#5F1477",
+        "type": "color"
       },
       "font-on-service-3": {
-        "value": "{colors.white}"
+        "value": "#FFFFFF",
+        "type": "color"
       }
     },
     "high-contrast": {
       "info": {
-        "value": "{colors.b200}"
+        "value": "#2B1C6B",
+        "type": "color"
       },
       "font-on-info": {
-        "value": "{colors.b800}"
+        "value": "#D4C5FF",
+        "type": "color"
       },
       "success": {
-        "value": "{colors.g200}"
+        "value": "#0F3D2D",
+        "type": "color"
       },
       "font-on-success": {
-        "value": "{colors.g1000}"
+        "value": "#7BEBC4",
+        "type": "color"
       },
       "danger": {
-        "value": "{colors.r200}"
+        "value": "#481421",
+        "type": "color"
       },
       "font-on-danger": {
-        "value": "{colors.r1000}"
+        "value": "#FCA3B1",
+        "type": "color"
       },
       "warning": {
-        "value": "{colors.y200}"
+        "value": "#4A3A10",
+        "type": "color"
       },
       "font-on-warning": {
-        "value": "{colors.y1000}"
+        "value": "#FFD95A",
+        "type": "color"
       },
       "warning-2": {
-        "value": "{colors.y100}"
+        "value": "#342A11",
+        "type": "color"
       },
       "font-on-warning-2": {
-        "value": "{colors.n800}"
+        "value": "#FFE79A",
+        "type": "color"
       },
       "service-1": {
-        "value": "{colors.o200}"
+        "value": "#422B15",
+        "type": "color"
       },
       "font-on-service-1": {
-        "value": "{colors.o1000}"
+        "value": "#F7B27B",
+        "type": "color"
       },
       "service-2": {
-        "value": "{colors.p200}"
+        "value": "#2E195B",
+        "type": "color"
       },
       "font-on-service-2": {
-        "value": "{colors.p600}"
+        "value": "#DCA0EF",
+        "type": "color"
       },
       "service-3": {
-        "value": "{colors.p700}"
+        "value": "#5F1477",
+        "type": "color"
       },
       "font-on-service-3": {
-        "value": "{colors.white}"
+        "value": "#FFFFFF",
+        "type": "color"
       }
     },
     "dark": {
       "info": {
-        "value": "#C4B0EE",
+        "value": "#2B1C6B",
         "type": "color"
       },
       "font-on-info": {
-        "value": "#A887E8",
+        "value": "#D4C5FF",
         "type": "color"
       },
       "success": {
-        "value": "#C1EBDD",
+        "value": "#0F3D2D",
         "type": "color"
       },
       "font-on-success": {
-        "value": "#58AD90",
+        "value": "#7BEBC4",
         "type": "color"
       },
       "danger": {
-        "value": "#F7CFD4",
+        "value": "#481421",
         "type": "color"
       },
       "font-on-danger": {
-        "value": "#D88892",
+        "value": "#FCA3B1",
         "type": "color"
       },
       "warning": {
-        "value": "#FEEFBE",
+        "value": "#4A3A10",
         "type": "color"
       },
       "font-on-warning": {
-        "value": "#CFB26C",
+        "value": "#FFD95A",
         "type": "color"
       },
       "warning-2": {
-        "value": "#3C3625",
+        "value": "#342A11",
         "type": "color"
       },
       "font-on-warning-2": {
-        "value": "#FFFFFF",
+        "value": "#FFE79A",
         "type": "color"
       },
       "service-1": {
-        "value": "#FCE3CF",
+        "value": "#422B15",
         "type": "color"
       },
       "font-on-service-1": {
-        "value": "#CA9163",
+        "value": "#F7B27B",
         "type": "color"
       },
       "service-2": {
-        "value": "#EDD0F7",
+        "value": "#2E195B",
         "type": "color"
       },
       "font-on-service-2": {
-        "value": "#C393D2",
+        "value": "#DCA0EF",
         "type": "color"
       },
       "service-3": {

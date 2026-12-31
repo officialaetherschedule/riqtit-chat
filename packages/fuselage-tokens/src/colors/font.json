@@ -2,116 +2,140 @@
   "font": {
     "light": {
       "white": {
-        "value": "{colors.white}"
+        "value": "#FFFFFF",
+        "type": "color"
       },
       "disabled": {
-        "value": "{colors.n500}"
+        "value": "#6E60A8",
+        "type": "color"
       },
       "annotation": {
-        "value": "{colors.n600}"
+        "value": "#9C8DCE",
+        "type": "color"
       },
       "hint": {
-        "value": "{colors.n700}"
+        "value": "#A89BD8",
+        "type": "color"
       },
       "secondaryInfo": {
-        "value": "{colors.n700}"
+        "value": "#B3A6E2",
+        "type": "color"
       },
       "default": {
-        "value": "{colors.n800}"
+        "value": "#EDE9FB",
+        "type": "color"
       },
       "titlesLabels": {
-        "value": "{colors.n900}"
+        "value": "#F6F3FE",
+        "type": "color"
       },
       "info": {
-        "value": "{colors.b600}"
+        "value": "#C3ACF9",
+        "type": "color"
       },
       "danger": {
-        "value": "{colors.r600}"
+        "value": "#FB8195",
+        "type": "color"
       },
       "pureWhite": {
-        "value": "{colors.white}"
+        "value": "#FFFFFF",
+        "type": "color"
       },
       "pureBlack": {
-        "value": "{colors.n800}"
+        "value": "#0B072E",
+        "type": "color"
       }
     },
     "high-contrast": {
       "white": {
-        "value": "{colors.white}"
+        "value": "#FFFFFF",
+        "type": "color"
       },
       "disabled": {
-        "value": "{colors.n500}"
+        "value": "#6E60A8",
+        "type": "color"
       },
       "annotation": {
-        "value": "{colors.n900}"
+        "value": "#9C8DCE",
+        "type": "color"
       },
       "hint": {
-        "value": "{colors.n900}"
+        "value": "#A89BD8",
+        "type": "color"
       },
       "secondaryInfo": {
-        "value": "{colors.n900}"
+        "value": "#B3A6E2",
+        "type": "color"
       },
       "default": {
-        "value": "{colors.n900}"
+        "value": "#EDE9FB",
+        "type": "color"
       },
       "titlesLabels": {
-        "value": "{colors.n900}"
+        "value": "#F6F3FE",
+        "type": "color"
       },
       "info": {
-        "value": "{colors.b800}"
+        "value": "#C3ACF9",
+        "type": "color"
       },
       "danger": {
-        "value": "{colors.r800}"
+        "value": "#FB8195",
+        "type": "color"
       },
       "pureWhite": {
-        "value": "{colors.white}"
+        "value": "#FFFFFF",
+        "type": "color"
       },
       "pureBlack": {
-        "value": "{colors.n900}"
+        "value": "#0B072E",
+        "type": "color"
       }
     },
     "dark": {
       "white": {
-        "value": "#2F343D",
+        "value": "#FFFFFF",
         "type": "color"
       },
       "disabled": {
-        "value": "#60646C",
+        "value": "#6E60A8",
         "type": "color"
       },
       "annotation": {
-        "value": "#9EA2A8",
+        "value": "#9C8DCE",
         "type": "color"
       },
       "hint": {
-        "value": "#9EA2A8",
+        "value": "#A89BD8",
         "type": "color"
       },
       "secondaryInfo": {
-        "value": "#9EA2A8",
+        "value": "#B3A6E2",
         "type": "color"
       },
       "default": {
-        "value": "#C1C7D0",
+        "value": "#EDE9FB",
         "type": "color"
       },
       "titlesLabels": {
-        "value": "#F2F3F5",
+        "value": "#F6F3FE",
         "type": "color"
       },
       "info": {
-        "value": "#A887E8",
+        "value": "#C3ACF9",
         "type": "color"
       },
       "danger": {
-        "value": "#D88892",
+        "value": "#FB8195",
         "type": "color"
       },
       "pureWhite": {
-        "value": "{colors.white}"
+        "value": "#FFFFFF",
+        "type": "color"
       },
       "pureBlack": {
-        "value": "{colors.n900}"
+        "value": "#0B072E",
+        "type": "color"
       }
     }
   }

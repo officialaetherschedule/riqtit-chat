@@ -51,7 +51,7 @@ const UploadProgressIndicator = ({ uploads }: UploadProgressIndicatorProps) => {
 					width: ${percentage}%;
 					height: 100%;
 					transition: width 0.3s ease-out;
-					background-color: var(--rcx-color-button-background-primary-press, #10529e);
+					background-color: var(--rcx-color-button-background-primary-press, #6b1bc7);
 				}
 			}
 		`,

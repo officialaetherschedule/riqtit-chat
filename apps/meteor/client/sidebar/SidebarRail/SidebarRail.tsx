@@ -36,7 +36,7 @@ const SidebarRail = () => {
 			display='flex'
 			flexDirection='column'
 			alignItems='stretch'
-			width='x44'
+			width='x72'
 			height='full'
 			// secondarySidebar Feature Preview animates transitions between panels.
 			// This zIndex ensures the panels transition stays behind the SideRail
@@ -44,10 +44,10 @@ const SidebarRail = () => {
 		>
 			<Box flexGrow={1} minHeight={0} overflow='hidden auto' padding={8}>
 				<NavBarGroup vertical aria-label={t('Pages_and_actions')}>
-					<NavBarItemHomePage title={t('Home')} />
+					<NavBarItemHomePage className='rcx-navbar-item--labeled' title={t('Home')}>{t('Home')}</NavBarItemHomePage>
 					<SidebarRailSort />
 					<SidebarRailCreateNew />
-					<NavBarItemDirectoryPage title={t('Directory')} />
+					<NavBarItemDirectoryPage className='rcx-navbar-item--labeled' title={t('Directory')}>{t('Directory')}</NavBarItemDirectoryPage>
 					{showMarketplace && <NavBarItemMarketPlaceMenu />}
 				</NavBarGroup>
 				<SidebarRailDivider />

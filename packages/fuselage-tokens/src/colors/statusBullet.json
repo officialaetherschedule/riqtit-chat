@@ -1,28 +1,82 @@
 {
   "statusBullet": {
     "light": {
-      "online": { "value": "{colors.g800}" },
-      "away": { "value": "{colors.y800}" },
-      "busy": { "value": "{colors.r600}" },
-      "disabled": { "value": "{colors.o500}" },
-      "offline": { "value": "{colors.n700}" },
-      "loading": { "value": "{colors.n700}" }
+      "online": {
+        "value": "#2DE0A5",
+        "type": "color"
+      },
+      "away": {
+        "value": "#FFD21F",
+        "type": "color"
+      },
+      "busy": {
+        "value": "#F5455C",
+        "type": "color"
+      },
+      "disabled": {
+        "value": "#8577B8",
+        "type": "color"
+      },
+      "offline": {
+        "value": "#8577B8",
+        "type": "color"
+      },
+      "loading": {
+        "value": "#A89BD8",
+        "type": "color"
+      }
     },
     "high-contrast": {
-      "online": { "value": "{colors.g1000}" },
-      "away": { "value": "{colors.y800}" },
-      "busy": { "value": "{colors.r1000}" },
-      "disabled": { "value": "{colors.o700}" },
-      "offline": { "value": "{colors.n900}" },
-      "loading": { "value": "{colors.n900}" }
+      "online": {
+        "value": "#2DE0A5",
+        "type": "color"
+      },
+      "away": {
+        "value": "#FFD21F",
+        "type": "color"
+      },
+      "busy": {
+        "value": "#F5455C",
+        "type": "color"
+      },
+      "disabled": {
+        "value": "#8577B8",
+        "type": "color"
+      },
+      "offline": {
+        "value": "#8577B8",
+        "type": "color"
+      },
+      "loading": {
+        "value": "#A89BD8",
+        "type": "color"
+      }
     },
     "dark": {
-      "online": { "value": "#1CBF89", "type": "color" },
-      "away": { "value": "#B08C30", "type": "color" },
-      "busy": { "value": "#C75765", "type": "color" },
-      "disabled": { "value": "#CC7F42", "type": "color" },
-      "offline": { "value": "#8B9098", "type": "color" },
-      "loading": { "value": "#8B9098", "type": "color" }
+      "online": {
+        "value": "#2DE0A5",
+        "type": "color"
+      },
+      "away": {
+        "value": "#FFD21F",
+        "type": "color"
+      },
+      "busy": {
+        "value": "#F5455C",
+        "type": "color"
+      },
+      "disabled": {
+        "value": "#8577B8",
+        "type": "color"
+      },
+      "offline": {
+        "value": "#8577B8",
+        "type": "color"
+      },
+      "loading": {
+        "value": "#A89BD8",
+        "type": "color"
+      }
     }
   }
 }
