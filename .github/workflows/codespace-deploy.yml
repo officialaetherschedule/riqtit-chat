@@ -91,11 +91,36 @@ jobs:
 
       - name: Run deploy script + keepalive loop
         run: |
+          cs_state() {
+            gh api "user/codespaces?per_page=100" --jq ".codespaces[] | select(.name==\"$CODESPACE\") | .state"
+          }
+          ensure_running() {
+            local STATE
+            STATE=$(cs_state)
+            if [ -z "$STATE" ]; then
+              CODESPACE=$(gh cs create -R "$REPO" -b feat/riqtit-purple-ui -m standardLinux32gb --json name --jq .name)
+              echo "recreated codespace: $CODESPACE"
+              echo "CODESPACE=$CODESPACE" >> "$GITHUB_ENV"
+              sleep 20
+            elif [ "$STATE" != "Available" ]; then
+              gh api -X PATCH "user/codespaces/$CODESPACE" -f action=start >/dev/null || true
+              for i in $(seq 1 20); do
+                sleep 10
+                STATE=$(cs_state)
+                [ "$STATE" = "Available" ] && break
+              done
+            fi
+          }
           sshping() {
-            gh cs ssh -c "$CODESPACE" -R "$REPO" -- "$1" 2>&1 || true
+            gh cs ssh -c "$CODESPACE" -- "$1" 2>&1 || true
           }
           sshping 'echo connected: $(whoami) @ $(hostname)'
           for i in $(seq 1 340); do
+            STATE=$(cs_state || true)
+            if [ "$STATE" != "Available" ]; then
+              echo "codespace state: '$STATE' — restarting"
+              ensure_running
+            fi
             OUT=$(sshping 'cat /tmp/riqtit-status.json 2>/dev/null | tail -1; tail -3 /tmp/riqtit-setup.log 2>/dev/null')
             echo "--- poll $i $(date -u +%FT%TZ) ---"
             echo "$OUT" | tail -6
