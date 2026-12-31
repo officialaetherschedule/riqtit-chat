@@ -1,0 +1,76 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  build-publish:
+    name: Build bundle & publish image
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: package.json
+
+      - name: Enable corepack (yarn 4)
+        run: corepack enable
+
+      - name: Install Meteor CLI
+        run: curl https://install.meteor.com/?release=3.5.2 | sh
+
+      - name: Install dependencies
+        run: yarn install --immutable
+        env:
+          # CI buffers memory for the Meteor build afterwards
+          NODE_OPTIONS: --max-old-space-size=4096
+
+      - name: Build app bundle
+        run: yarn workspace @riqtit/meteor run build:ci
+        env:
+          NODE_OPTIONS: --max-old-space-size=6144
+
+      - name: Stage docker build context
+        run: |
+          mkdir -p docker-context
+          cp -r /tmp/dist/bundle docker-context/bundle
+          cp apps/meteor/riqtit.info docker-context/riqtit.info
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Log in to GHCR
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Read app version
+        id: version
+        run: echo "version=$(node -p "require('./package.json').version")" >> "$GITHUB_OUTPUT"
+
+      - name: Build & push image
+        uses: docker/build-push-action@v6
+        with:
+          context: docker-context
+          file: apps/meteor/.docker/Dockerfile.debian
+          platforms: linux/amd64
+          push: true
+          tags: |
+            ghcr.io/${{ github.repository }}:${{ steps.version.outputs.version }}
+            ghcr.io/${{ github.repository }}:latest
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
