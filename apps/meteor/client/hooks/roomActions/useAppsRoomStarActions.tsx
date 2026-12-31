@@ -5,7 +5,7 @@ import type { RoomToolboxActionConfig } from '@rocket.chat/ui-contexts';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { Utilities } from '../../../ee/lib/misc/Utilities';
+import { Utilities } from '../../ee-stubs/lib/misc/Utilities';
 import { UiKitTriggerTimeoutError } from '../../lib/errors/UiKitTriggerTimeoutError';
 import { useRoom } from '../../views/room/contexts/RoomContext';
 import { useUiKitActionManager } from '../uikit/useUiKitActionManager';

@@ -1,5 +1,5 @@
 import type { IStats } from '@rocket.chat/core-typings';
-import { License } from '@rocket.chat/license';
+import { License } from '../../../ee-stubs/license';
 import type { Logger } from '@rocket.chat/logger';
 import { Statistics } from '@rocket.chat/models';
 import { serverFetch as fetch } from '@rocket.chat/server-fetch';

@@ -24,7 +24,7 @@ import { checkOnlineForDepartment } from './departmentsLib';
 import { afterInquiryQueued, afterRoomQueued, beforeDelegateAgent, beforeRouteChat, onNewRoom } from './hooks';
 import { checkOnlineAgents, getOnlineAgents } from './service-status';
 import { getInquirySortMechanismSetting } from './settings';
-import { dispatchInquiryPosition } from '../../../ee/server/lib/omnichannel/Helper';
+import { dispatchInquiryPosition } from '../../ee-stubs/server/lib/omnichannel/Helper';
 import { i18n } from '../../../lib/i18n';
 import { getOmniChatSortQuery } from '../../../lib/livechat/inquiries';
 import { client, shouldRetryTransaction } from '../../database/utils';

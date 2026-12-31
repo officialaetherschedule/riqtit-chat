@@ -7,7 +7,7 @@ import { useTranslation } from 'react-i18next';
 import { useUiKitActionManager } from './uikit/useUiKitActionManager';
 import { useAppActionButtons } from './useAppActionButtons';
 import { useApplyButtonAuthFilter } from './useApplyButtonFilters';
-import { Utilities } from '../../ee/lib/misc/Utilities';
+import { Utilities } from '../ee-stubs/lib/misc/Utilities';
 import { UiKitTriggerTimeoutError } from '../lib/errors/UiKitTriggerTimeoutError';
 
 export const useUserDropdownAppsActionButtons = () => {

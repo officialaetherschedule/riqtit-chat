@@ -1,9 +1,9 @@
-import { AirGappedRestriction } from '@rocket.chat/license';
+import { AirGappedRestriction } from '../ee-stubs/license';
 import { mockModel } from '@rocket.chat/models/testing';
 
 import { sendUsageReportAndComputeRestriction } from './usageReport';
 
-jest.mock('@rocket.chat/license', () => ({
+jest.mock('../ee-stubs/license', () => ({
 	AirGappedRestriction: {
 		computeRestriction: jest.fn(),
 	},

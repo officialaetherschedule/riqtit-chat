@@ -4,7 +4,7 @@ import { useToastMessageDispatch } from '@rocket.chat/ui-contexts';
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { Utilities } from '../../../../ee/lib/misc/Utilities';
+import { Utilities } from '../../../ee-stubs/lib/misc/Utilities';
 import { useUiKitActionManager } from '../../../hooks/uikit/useUiKitActionManager';
 import { useAppActionButtons, getIdForActionButton } from '../../../hooks/useAppActionButtons';
 import { useApplyButtonFilters } from '../../../hooks/useApplyButtonFilters';

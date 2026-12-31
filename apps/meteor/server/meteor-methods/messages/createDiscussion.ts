@@ -1,4 +1,4 @@
-import { AbacContractError } from '@rocket.chat/abac';
+import { AbacContractError } from '../../ee-stubs/abac';
 import { ClientSafeError, Message } from '@rocket.chat/core-services';
 import type { IMessage, IRoom, IUser, MessageAttachmentDefault } from '@rocket.chat/core-typings';
 import { Messages, Rooms, Subscriptions, Users } from '@rocket.chat/models';

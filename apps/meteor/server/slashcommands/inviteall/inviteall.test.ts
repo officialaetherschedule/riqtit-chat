@@ -1,6 +1,6 @@
 import { beforeEach, describe, it } from 'node:test';
 
-import { AbacContractError, AbacErrorCode } from '@rocket.chat/abac';
+import { AbacContractError, AbacErrorCode } from '../../ee-stubs/abac';
 import { ClientSafeError, isClientSafeError } from '@rocket.chat/core-services';
 import { mockModel } from '@rocket.chat/models/testing';
 import { expect } from 'chai';

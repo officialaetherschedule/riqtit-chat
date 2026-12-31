@@ -4,7 +4,7 @@ import type { IUpload } from '@rocket.chat/apps-engine/definition/uploads';
 import type { IUploadDetails } from '@rocket.chat/apps-engine/definition/uploads/IUploadDetails';
 import { Messages } from '@rocket.chat/models';
 
-import { determineFileType } from '../../../../ee/lib/misc/determineFileType';
+import { determineFileType } from '../../../ee-stubs/lib/misc/determineFileType';
 import { FileUpload } from '../../../lib/media/file-upload';
 import { sendFileMessage } from '../../../meteor-methods/messages/sendFileMessage';
 import { sendFileLivechatMessage } from '../../../meteor-methods/omnichannel/sendFileLivechatMessage';

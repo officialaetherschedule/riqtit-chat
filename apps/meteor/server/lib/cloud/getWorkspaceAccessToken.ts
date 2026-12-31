@@ -1,5 +1,5 @@
 import type { IWorkspaceCredentials } from '@rocket.chat/core-typings';
-import { License } from '@rocket.chat/license';
+import { License } from '../../ee-stubs/license';
 import { WorkspaceCredentials } from '@rocket.chat/models';
 
 import { getWorkspaceAccessTokenWithScope } from './getWorkspaceAccessTokenWithScope';

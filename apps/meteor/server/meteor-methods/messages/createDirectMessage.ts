@@ -1,7 +1,7 @@
 import { ClientSafeError } from '@rocket.chat/core-services';
 import type { ICreateRoomParams } from '@rocket.chat/core-services';
 import type { ICreatedRoom, IUser } from '@rocket.chat/core-typings';
-import { validateFederatedUsername } from '@rocket.chat/federation-matrix';
+import { validateFederatedUsername } from '../../ee-stubs/federation-matrix';
 import { Rooms, Users } from '@rocket.chat/models';
 import { normalizeBareJid } from '@rocket.chat/tools';
 

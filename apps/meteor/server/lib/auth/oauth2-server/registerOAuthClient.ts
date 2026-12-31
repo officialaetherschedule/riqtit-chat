@@ -1,5 +1,5 @@
 import { AI_LICENSE_MODULE } from '@rocket.chat/ai-search';
-import { License } from '@rocket.chat/license';
+import { License } from '../../../ee-stubs/license';
 import { OAuthApps } from '@rocket.chat/models';
 import { Random } from '@rocket.chat/random';
 

@@ -1,5 +1,5 @@
 import type { IPushToken, RequiredField, Optional, IPushNotificationConfig } from '@rocket.chat/core-typings';
-import { License } from '@rocket.chat/license';
+import { License } from '../../../ee-stubs/license';
 import { PushToken } from '@rocket.chat/models';
 import { ajv } from '@rocket.chat/rest-typings';
 import type { ExtendedFetchOptions } from '@rocket.chat/server-fetch';

@@ -1,4 +1,4 @@
-import { AbacContractError, AbacErrorCode } from '@rocket.chat/abac';
+import { AbacContractError, AbacErrorCode } from '../../ee-stubs/abac';
 import { Team, isClientSafeError, ClientSafeError } from '@rocket.chat/core-services';
 import {
 	type IIntegration,

@@ -20,7 +20,7 @@ import {
 	getCalendarSyncWindowDays,
 	DEFAULT_INTERVAL_HOURS,
 	DEFAULT_WINDOW_DAYS,
-} from '../../../../ee/lib/exchange/calendarSyncSchedule';
+} from '../../../ee-stubs/lib/exchange/calendarSyncSchedule';
 import { useExternalLink } from '../../../hooks/useExternalLink';
 import { useItemListNavigation } from '../../../hooks/useItemListNavigation';
 import { getErrorMessage } from '../../../lib/errorHandling';

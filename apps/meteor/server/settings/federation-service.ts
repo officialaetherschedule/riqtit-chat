@@ -1,6 +1,6 @@
-import { generateEd25519RandomSecretKey } from '@rocket.chat/federation-matrix';
+import { generateEd25519RandomSecretKey } from '../ee-stubs/federation-matrix';
 import { Random } from '@rocket.chat/random';
-import { XMPP_SERVER_DEFAULTS } from '@rocket.chat/xmpp-server';
+import { XMPP_SERVER_DEFAULTS } from '../ee-stubs/xmpp-server';
 
 import { settingsRegistry } from '.';
 

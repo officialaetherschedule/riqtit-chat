@@ -1,7 +1,7 @@
 import { useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { Utilities } from '../../../../ee/lib/misc/Utilities';
+import { Utilities } from '../../../ee-stubs/lib/misc/Utilities';
 
 type AppTranslationFunction = {
 	(key: string): string;
