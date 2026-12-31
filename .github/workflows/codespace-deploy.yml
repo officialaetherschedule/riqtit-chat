@@ -14,6 +14,16 @@ on:
       hold_minutes:
         description: 'Keep alive after the app is up'
         default: '300'
+  push:
+    branches:
+      - 'feat/riqtit-purple-ui'
+    paths:
+      - '.github/workflows/codespace-deploy.yml'
+      - '.devcontainer/**'
+
+concurrency:
+  group: codespace-deploy
+  cancel-in-progress: false
 
 permissions: {}
 
