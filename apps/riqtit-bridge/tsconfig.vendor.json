@@ -1,0 +1,21 @@
+{
+	"compilerOptions": {
+		"target": "ES2020",
+		"module": "commonjs",
+		"moduleResolution": "bundler",
+		"declaration": true,
+		"declarationMap": false,
+		"sourceMap": false,
+		"skipLibCheck": true,
+		"esModuleInterop": true,
+		"strict": false,
+		"typeRoots": ["../../node_modules/@types"],
+		"types": ["node"],
+		"paths": {
+			"@riqtit/ui-kit": ["./vendor/ui-kit/index.d.ts"]
+		},
+		"rootDir": "../../packages/apps-engine/src",
+		"outDir": "vendor/apps-engine"
+	},
+	"include": ["../../packages/apps-engine/src/definition/**/*"]
+}

@@ -9,10 +9,9 @@ router = APIRouter()
 
 @router.get("/auth/login")
 def login(request: Request):
-    state = auth.new_state()
-    request.session = {}  # unused; state is single-use via signed redirect
     from .. import chat_api
 
+    state = auth.new_state()
     return RedirectResponse(chat_api.authorize_url(state), status_code=302)
 
 

@@ -1,0 +1,14 @@
+{
+	"name": "riqtit-bridge",
+	"version": "1.0.0",
+	"private": true,
+	"main": "dist/index.js",
+	"scripts": {
+		"build": "tsc -p tsconfig.json",
+		"build:vendor": "tsc -p tsconfig.vendor.ui-kit.json && tsc -p tsconfig.vendor.json"
+	},
+	"devDependencies": {
+		"@riqtit/apps-engine": "workspace:*",
+		"typescript": "workspace:*"
+	}
+}

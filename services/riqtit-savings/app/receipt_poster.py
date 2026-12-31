@@ -56,7 +56,8 @@ def post_receipt(
         "x-riqtit-timestamp": ts,
         "Content-Type": "application/json",
     }
-    url = f"{chat_url}/api/apps/public/riqtit-bridge/receipts"
+    app_id = get_setting("bridge_app_id", "riqtit-bridge")
+    url = f"{chat_url}/api/apps/public/{app_id}/receipts"
     try:
         with httpx.Client(timeout=10) as client:
             resp = client.post(url, content=raw, headers=headers)

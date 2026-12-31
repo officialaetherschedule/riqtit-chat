@@ -93,9 +93,12 @@ Financial routes additionally enforce profile completion for the acting user
 
 ### 4.2 Service → bridge (receipt cards, posted to the bridge's app API)
 
-The bridge registers a chat App API endpoint at
-`POST {CHAT_INTERNAL_URL}/api/apps/public/riqtit-bridge/receipts`
-(actual mount path per Apps-Engine `IApi`), HMAC-signed per §4, body:
+The bridge registers a chat App API endpoint — Apps-Engine mounts app APIs
+under the app's installed id, so the service posts to
+`POST {CHAT_INTERNAL_URL}/api/apps/public/{bridge_app_id}/receipts`
+where `bridge_app_id` is the `bridge_app_id` system setting (seeded with the
+bridge manifest's id; adjust it in the Control Plane if the app is installed
+under a different id), HMAC-signed per §4, body:
 
 ```json
 {

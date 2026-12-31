@@ -15,6 +15,8 @@ DEFAULT_SETTINGS: list[tuple[str, str, object, bool, str]] = [
     ("paystack_secret_key", "secret", "", True, "Paystack secret key (sk_test_… / sk_live_…)"),
     ("paystack_webhook_secret", "secret", "", True, "Paystack webhook signing secret (whsec_…)"),
     ("bridge_webhook_secret", "secret", "", True, "Shared HMAC-SHA256 secret with the chat bridge app"),
+    ("bridge_app_id", "string", "870575fb-6e8a-4639-9bcc-b136792da234", False,
+     "Installed id of the Riqtit Bridge app on the chat server (its app API mounts under this id)"),
     ("auto_payout_enabled", "bool", True, False, "Global auto-payout switch"),
     ("payout_schedule_mode", "string", "INSTANT_ON_POT_FULL", False,
      "INSTANT_ON_POT_FULL | SCHEDULED_TIME_GMT | MANUAL_ADMIN_APPROVAL_ABOVE_THRESHOLD"),
