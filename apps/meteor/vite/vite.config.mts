@@ -325,7 +325,10 @@ const findWorkspaceSources = (): { name: string; root: string; entry: string | u
 		return [];
 	}
 
-	return ['packages', 'ee/packages'].flatMap((dir) =>
+	return ['packages', 'ee/packages']
+		// `ee/` may not exist (Community Edition trees strip it per the license).
+		.filter((dir) => existsSync(join(monorepoRoot, dir)))
+		.flatMap((dir) =>
 		readdirSync(join(monorepoRoot, dir)).flatMap((folder) => {
 			const root = join(monorepoRoot, dir, folder);
 			const manifest = join(root, 'package.json');
