@@ -1,5 +1,9 @@
+# Riqtit — local development stack.
+# Runs the app and its microservices in containers, backed by a MongoDB replica
+# set and NATS, fronted by Traefik. The image names are supplied by the image
+# build/publish pipeline via LOWERCASE_REPOSITORY and DOCKER_TAG.
 services:
-  rocketchat:
+  riqtit:
     platform: linux/amd64
     image: ghcr.io/${LOWERCASE_REPOSITORY}/rocket.chat:${DOCKER_TAG}
     environment:
@@ -18,9 +22,9 @@ services:
       - mongo
     labels:
       traefik.enable: true
-      traefik.http.services.rocketchat.loadbalancer.server.port: 3000
-      traefik.http.routers.rocketchat.service: rocketchat
-      traefik.http.routers.rocketchat.rule: PathPrefix(`/`)
+      traefik.http.services.riqtit.loadbalancer.server.port: 3000
+      traefik.http.routers.riqtit.service: riqtit
+      traefik.http.routers.riqtit.rule: PathPrefix(`/`)
 
   authorization-service:
     platform: linux/amd64
