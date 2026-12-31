@@ -1,13 +1,13 @@
 # UiKit
 
-UiKit is the JSON block language Rocket.Chat Apps use to draw UI inside the client: message blocks, modals, banners and the contextual bar.
+UiKit is the JSON block language Riqtit Apps use to draw UI inside the client: message blocks, modals, banners and the contextual bar.
 
 ## Where it lives
 
 | Layer | Package | Role |
 | --- | --- | --- |
 | Types and rendering contract | [`packages/ui-kit`](../../../packages/ui-kit) | Block, element and text-object types; one `UiKitParser*` per surface; the `SurfaceRenderer` base class; interaction payload types. |
-| App-facing API | [`packages/apps-engine`](../../../packages/apps-engine/src/definition/uikit) | What apps import. Messages and surfaces take `LayoutBlock[]` from `@rocket.chat/ui-kit`; `BlockBuilder` and the `I*Block` interfaces are deprecated. Interaction handlers (`executeBlockActionHandler`, `executeViewSubmitHandler`, ...) live here. |
+| App-facing API | [`packages/apps-engine`](../../../packages/apps-engine/src/definition/uikit) | What apps import. Messages and surfaces take `LayoutBlock[]` from `@riqtit/ui-kit`; `BlockBuilder` and the `I*Block` interfaces are deprecated. Interaction handlers (`executeBlockActionHandler`, `executeViewSubmitHandler`, ...) live here. |
 | Web renderer | [`packages/fuselage-ui-kit`](../../../packages/fuselage-ui-kit) | React components for every block and element, one `*SurfaceRenderer` per surface. Its Storybook is the UiKit playground. |
 | Livechat renderer | [`packages/livechat/src/components/uiKit`](../../../packages/livechat/src/components/uiKit) | Preact renderer for message blocks in the Livechat widget. Covers a subset of message blocks (see the support matrix), plus modals with simple inputs. |
 | Host | `apps/meteor` | Mounts each surface, sends user interactions to the app and applies the app's responses. |

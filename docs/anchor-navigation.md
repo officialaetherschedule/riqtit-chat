@@ -4,20 +4,20 @@ This document describes the pattern for navigating directly to a specific field 
 
 ## Problem
 
-Rocket.Chat uses a custom SPA router that intercepts link clicks via `e.preventDefault()` and navigates with `history.pushState()`. This means the browser's native hash-based scrolling does not work for cross-page navigation. When a user clicks a link like `/page-b#field`, the router renders the new page but does not scroll to the target element.
+Riqtit uses a custom SPA router that intercepts link clicks via `e.preventDefault()` and navigates with `history.pushState()`. This means the browser's native hash-based scrolling does not work for cross-page navigation. When a user clicks a link like `/page-b#field`, the router renders the new page but does not scroll to the target element.
 
 ## Solution
 
 Scrolling to hash targets is handled automatically by `RouterProvider` via `useRouterScrollToHash`. Any element with an `id` matching the URL hash will be scrolled into view on navigation.
 
-For pages that need to adjust layout based on the hash (e.g., expanding an accordion section), `useLocationHash()` from `@rocket.chat/ui-contexts` provides the current hash value.
+For pages that need to adjust layout based on the hash (e.g., expanding an accordion section), `useLocationHash()` from `@riqtit/ui-contexts` provides the current hash value.
 
 ### Key files
 
 | File | Purpose |
 |------|---------|
 | `apps/meteor/client/hooks/useRouterScrollToHash.ts` | Scroll logic, called by `RouterProvider` |
-| `packages/ui-contexts/src/hooks/useLocationHash.ts` | Generic `useLocationHash()` hook from `@rocket.chat/ui-contexts` |
+| `packages/ui-contexts/src/hooks/useLocationHash.ts` | Generic `useLocationHash()` hook from `@riqtit/ui-contexts` |
 
 ## How it works
 
@@ -55,7 +55,7 @@ On the destination page, set the `id` on the element you want to scroll to:
 If the target field is inside a collapsed section, use `useLocationHash()` to expand it:
 
 ```tsx
-import { useLocationHash } from '@rocket.chat/ui-contexts';
+import { useLocationHash } from '@riqtit/ui-contexts';
 
 const MyPage = () => {
   const shouldExpand = useLocationHash().length > 1;

@@ -48,7 +48,7 @@ docker run -d --name riqtit-mongo --network riqtit \
 docker exec riqtit-mongo mongosh --quiet --eval 'rs.initiate()'
 
 # Riqtit app
-RIQTIT_IMAGE=registry.rocket.chat/rocketchat/rocket.chat:9.1.2  # the community edition build of the upstream version this fork is based on; see DEPLOYMENT.md to build your own image instead
+RIQTIT_IMAGE=ghcr.io/officialaetherschedule/riqtit-chat:9.1.2  # image published from this source by CI; see DEPLOYMENT.md to build your own image instead
 docker run -d --name riqtit --network riqtit -p 3000:3000 \
   -e ROOT_URL='http://localhost:3000' \
   -e MONGO_URL='mongodb://riqtit-mongo:27017/riqtit?replicaSet=rs0' \

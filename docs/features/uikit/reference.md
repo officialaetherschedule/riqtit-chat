@@ -2,7 +2,7 @@
 
 # UiKit reference
 
-Every block, element, text object, composition object and view that `@rocket.chat/ui-kit` defines, with its fields as the types declare them. For where each one is accepted and rendered, see [support-matrix.md](support-matrix.md).
+Every block, element, text object, composition object and view that `@riqtit/ui-kit` defines, with its fields as the types declare them. For where each one is accepted and rendered, see [support-matrix.md](support-matrix.md).
 
 ## Layout blocks
 
@@ -334,7 +334,7 @@ Source: [`packages/ui-kit/src/blocks/layout/PreviewBlock.ts`](../../../packages/
 
 Source: [`packages/ui-kit/src/blocks/layout/RichTextBlock.ts`](../../../packages/ui-kit/src/blocks/layout/RichTextBlock.ts)
 
-Structured rich text. Fuselage maps it to the `@rocket.chat/message-parser` AST and renders it with the same `Markup` component as a chat message.
+Structured rich text. Fuselage maps it to the `@riqtit/message-parser` AST and renders it with the same `Markup` component as a chat message.
 
 | Field | Type | Required | Notes |
 | --- | --- | --- | --- |
@@ -377,7 +377,7 @@ Notes:
 - `citation` is a link labelled `[index]`. Its accessible name is `[index] text`, with line breaks removed, and its title is `host — text`, where `host` is the host the link opens; the sender-supplied source names in `details` are not shown, so they cannot pass for the destination. `details` is not drawn, and `from_llm` is ignored. A citation whose `url` is not http(s) shows `[index]` as text.
 - `message_mention` links to `url` when it is an http(s) URL, and otherwise to the message's permalink, built from the room found through `/v1/rooms.info`. Messages are identified by `message_id`, not by a timestamp. Without a resolvable link the label shows as text.
 - `attachment_mention` only links http(s) URLs; `app_id` and `icon_url` are accepted and ignored.
-- `usergroup` and `team` both take a team id and read the name from `/v1/teams.info`. Rocket.Chat has no user groups, so `usergroup` mentions a team the way a user mention would. Both show the id until the name loads.
+- `usergroup` and `team` both take a team id and read the name from `/v1/teams.info`. Riqtit has no user groups, so `usergroup` mentions a team the way a user mention would. Both show the id until the name loads.
 - `style` on `message_mention`, `attachment_mention`, `usergroup`, `team` and `tag` applies `bold`, `italic` and `strike`; `code` only applies to text and tags. `color` has no `style`. The `style` of a `link` element is ignored, as it always was.
 
 - Mentions arrive by id and are resolved on the client with cached requests; the id is shown until the name loads, and stays if the lookup fails.

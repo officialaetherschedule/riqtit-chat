@@ -35,7 +35,7 @@ The answer is either a design note decision or a row in [Deviations](#deviations
 | --- | --- |
 | No frame bails to the runtime; no `@tamagui/*` reachable from the client | zero `enforce` mode in `build:vite`, and the zero graph receipt |
 | Compiled output looks like the runtime output | visual regression, runtime and zero legs against the same baselines |
-| `className` never in a render-element spread; no `{...props}` on a frame | lint rule `rocket.chat/render-element-spread` (arrives with L1, not yet available) |
+| `className` never in a render-element spread; no `{...props}` on a frame | lint rule `riqtit/render-element-spread` (arrives with L1, not yet available) |
 | Values come from `fuselage-tokens`; generated sections are in sync | `generate:frame-values --check` (arrives with L1, not yet available) |
 | No text node directly in a `View` | jest dev-mode check ([`textNodes.spec.tsx`](../../packages/fuselage/src/testing/textNodes.spec.tsx)) |
 | Raw layout and style props don't grow | `scripts/scan-raw-layout.mjs`, `scripts/scan-style-props.mjs` ratchets |
@@ -66,14 +66,14 @@ Every component, with the evidence table in the pull request.
 | **G4** Behaviour and API | G0 specs green in jest and zero Storybook; axe on every story (not run by `dod.mjs` or CI yet: pending, checked in review); `.d.ts` diff reviewed; consumer survey, spreading wrappers included; Fuselage typecheck, lint and jest; Meteor `tsc`; `ui-client`, `fuselage-ui-kit` and `ui-*` typecheck and jest. e2e runs per pull request, not per component; a class-contract change greps e2e, apps and docs. | CI, the DoD script |
 | **G5** Budgets | Size inside the batch's share of +25 kB gzip JS; CSS reported, no growth beyond dedupe; Message and Sidebar benches within +10% of `develop`, from the first batch on. | Size-report CI, [`perf-bench.mjs`](../../packages/fuselage/scripts/verify/perf-bench.mjs), both read by [`dod.mjs`](../../packages/fuselage/scripts/verify/dod.mjs) |
 | **G6** Diff decisions | Every non-zero result is a row: what, why, and **noise** (reproduces on two `develop` captures), **intended** (reason and approver) or **regression** (fixed before merge). Precedents go in [Precedents](#precedents), deviations in [Deviations](#deviations). | The evidence table, reviewed |
-| **G7** Tamagui by the book | Frames follow the rules above. Frames, neutral prop types and values are portable: a frame reads `$tokens` and theme keys from the Tamagui config, never `var(--rcx-*)`. CSS stays in web-only files ([ADR-0013](../adr/0013-fuselage-one-contract-web-and-native-renderers.md)). | [`frame-platform.mjs`](../../packages/fuselage/scripts/verify/frame-platform.mjs) (`yarn workspace @rocket.chat/fuselage test:verify`): frame modules import no DOM types and no `react-dom`, and read no browser global; review |
+| **G7** Tamagui by the book | Frames follow the rules above. Frames, neutral prop types and values are portable: a frame reads `$tokens` and theme keys from the Tamagui config, never `var(--rcx-*)`. CSS stays in web-only files ([ADR-0013](../adr/0013-fuselage-one-contract-web-and-native-renderers.md)). | [`frame-platform.mjs`](../../packages/fuselage/scripts/verify/frame-platform.mjs) (`yarn workspace @riqtit/fuselage test:verify`): frame modules import no DOM types and no `react-dom`, and read no browser global; review |
 | **G8** Review and release | Code review pass; human CODEOWNER review; changeset per [Releases](#releases); the program checklist updated. | Review, changeset check |
 
 ## Policies
 
 Decided once, so no component reopens them.
 
-1. **z-index is a layer token.** Use `zIndex` from `@rocket.chat/fuselage-tokens` (`raised` 1, `overlap` 2, `sticky` 10, `overlay` 100). A literal z-index is forbidden. A component adopts the tokens in its own migration commit.
+1. **z-index is a layer token.** Use `zIndex` from `@riqtit/fuselage-tokens` (`raised` 1, `overlap` 2, `sticky` 10, `overlay` 100). A literal z-index is forbidden. A component adopts the tokens in its own migration commit.
 2. **Plain CSS only in allowed categories, and only on properties the frame doesn't set.** The categories are what a frame can't express: `:invalid`, a disabled `fieldset`, `::placeholder` and the like. If the frame sets the property, it becomes a variant instead, because Tamagui's atomic rules are unlayered and win. Each rule carries a comment naming its category, and never uses `[class]`.
 3. **Existing hacks go when their component migrates:** sibling `+` rules, `:has()`, `[class]` bumps, negative margins, `display: contents` compensation. One stays only with a [Deviations](#deviations) row.
 4. **A container that holds text is `Text`-based** (`Tile`, `TableCell`, `TabsItem`, `CardBody`). A pure layout container is a `View`, and callers wrap their text. A frame that extends another frame (`FramedIcon` extends `IconFrame`) follows the same G1 accounting as the base.
@@ -88,7 +88,7 @@ Decided once, so no component reopens them.
 
 ## Releases
 
-- Changesets are **`minor`** on the affected package's current release line (the Fuselage packages are versioned independently of `@rocket.chat/meteor`), even though the packages are on npm.
+- Changesets are **`minor`** on the affected package's current release line (the Fuselage packages are versioned independently of `@riqtit/meteor`), even though the packages are on npm.
 - Each changeset has a **"Breaking for npm consumers"** section listing every API change (props removed, renamed or narrowed, `style` no longer accepted, tags changed), plus the visible changes.
 - A removal of Box styling from a family ships as its own minor changeset, before that family's migration ([ADR-0011](../adr/0011-fuselage-components-take-no-styling-props.md)).
 

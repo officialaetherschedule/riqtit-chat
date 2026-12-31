@@ -17,7 +17,7 @@ component with a native port beside it:
 - **The contract was DOM-shaped:** `onClick`, HTML attributes, `is` tags. A `.native.tsx` sibling mapped `onClick` to
   `onPress`.
 - **`rcx-*` classes and `--rcx-*` variables were treated as public API,** because workspace admins' Custom CSS targets
-  them. Specs asserted on classes, and a class change required a `@rocket.chat/meteor` changeset.
+  them. Specs asserted on classes, and a class change required a `@riqtit/meteor` changeset.
 - **The npm build was web-locked:** it bundled the Tamagui runtime and forced `TAMAGUI_TARGET=web`.
 
 A review of the open migration batches found the first three in every layer, so the batches are regenerated on the
@@ -60,7 +60,7 @@ of L1 and L3, and in the few L2 components that differ structurally.
    in its `.web` leaf and `ref.measure` in its `.native` leaf.
 3. **`rcx-*` classes and `--rcx-*` variables are not public API.** They carry no guarantee and no alias. Custom CSS
    that targets them breaks silently, so the release that changes them carries a strong release note.
-4. **One package.** `@rocket.chat/fuselage` holds `.web` and `.native` files beside a shared contract file. CI keeps
+4. **One package.** `@riqtit/fuselage` holds `.web` and `.native` files beside a shared contract file. CI keeps
    graph receipts both ways: the web client contains no `@tamagui/*`, `react-native` or `*.native.*`; the native
    bundle contains no `react-dom`, `react-aria` or CSS import.
 5. **The native theme is a static palette bundled in the app.** Native ignores the server's custom palette.

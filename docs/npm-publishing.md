@@ -1,6 +1,6 @@
 # npm publishing
 
-The public `@rocket.chat/*` packages under `packages/` are published to npm by
+The public `@riqtit/*` packages under `packages/` are published to npm by
 `.github/workflows/release.yml`, which delegates to the local `packages/release-action`.
 Everything else in the workspace is `private: true` and never published.
 
@@ -58,10 +58,10 @@ both references (the `setup-node` input and the `Release` step's `env`).
 npm allows one trusted publisher per package, so packages move over one at a time:
 
 1. Register the package (see below). Watch for packages previously released from another repo —
-   `@rocket.chat/emitter`'s last provenance came from `RocketChat/fuselage`'s `cd.yml`, and that
+   `@riqtit/emitter`'s last provenance came from `Riqtit/fuselage`'s `cd.yml`, and that
    registration has to be re-pointed here before this workflow can publish it.
 2. Let a release run. The job log is not evidence — a token fallback looks identical to success.
-3. Confirm with `npm view @rocket.chat/<name> --json dist.attestations`; non-null means the package
+3. Confirm with `npm view @riqtit/<name> --json dist.attestations`; non-null means the package
    is publishing through OIDC.
 4. When all published packages are attested, remove `NPM_TOKEN` from `release.yml`.
 
@@ -84,21 +84,21 @@ Register from a machine with npm >= 11.15.0 and account-level 2FA (granular toke
 bypass-2FA option are rejected):
 
 ```sh
-npm trust github @rocket.chat/<name> \
+npm trust github @riqtit/<name> \
   --file release.yml \
-  --repo RocketChat/Rocket.Chat \
+  --repo officialaetherschedule/riqtit-chat \
   --allow-publish
 
-npm trust list @rocket.chat/<name>
+npm trust list @riqtit/<name>
 ```
 
-Or on `npmjs.com/package/@rocket.chat/<name>/access`:
+Or on `npmjs.com/package/@riqtit/<name>/access`:
 
 | Field             | Value                                  |
 | ----------------- | -------------------------------------- |
 | Provider          | GitHub Actions                         |
-| Organization      | `RocketChat`                           |
-| Repository        | `Rocket.Chat`                          |
+| Organization      | `Riqtit`                           |
+| Repository        | `Riqtit`                          |
 | Workflow filename | `release.yml` (filename only, no path) |
 | Environment       | _(blank)_                              |
 | Allowed actions   | `npm publish`                          |
@@ -115,17 +115,17 @@ in**. Every published package therefore needs:
 ```json
 "repository": {
   "type": "git",
-  "url": "git+https://github.com/RocketChat/Rocket.Chat.git",
+  "url": "git+https://github.com/officialaetherschedule/riqtit-chat.git",
   "directory": "packages/<name>"
 }
 ```
 
-The org/repo casing (`RocketChat/Rocket.Chat`) has to match too.
+The org/repo casing (`officialaetherschedule/riqtit-chat`) has to match too.
 
 Verify after a release:
 
 ```sh
-npm view @rocket.chat/<name> --json dist.attestations
+npm view @riqtit/<name> --json dist.attestations
 ```
 
 A non-null result is proof the publish went through OIDC — token-based publishes from this repo

@@ -1,9 +1,9 @@
 # LiveKit native video conference
 
 LiveKit is a **native provider of the Video Conference feature**: the camera button starts a LiveKit call the same
-way it starts a Jitsi or Google Meet call, but the call runs inside Rocket.Chat's own
+way it starts a Jitsi or Google Meet call, but the call runs inside Riqtit's own
 [conference window](../video-conference-persistent-chat/README.md) instead of at the provider's page. How to deploy
-LiveKit next to Rocket.Chat is in [deployment.md](deployment.md). The feature as a whole (providers, the message
+LiveKit next to Riqtit is in [deployment.md](deployment.md). The feature as a whole (providers, the message
 block, ringing) is described in [video-conference.md](../video-conference.md).
 
 ## Where the call runs
@@ -13,11 +13,11 @@ The call is mounted by the conference window's composition root, around the wind
 - The window looks up the component registered for the call's `providerName` (`embeddedCallProviders`, filled at
   client startup) and wraps itself in it. Core code never names LiveKit; the registration line does.
 - The LiveKit component connects once the window has joined, and provides the call contexts from
-  `@rocket.chat/ui-conference` (call state, call actions, devices, diagnostics). The window's
+  `@riqtit/ui-conference` (call state, call actions, devices, diagnostics). The window's
   header, stage and controls read those contexts directly: no portal, no state pushed back up to a parent.
 - The tree is the same before and after the join, so connecting never remounts the window.
 
-The LiveKit client is its own package, `@rocket.chat/ui-livekit`, loaded lazily so the SDK stays out of the bundle for
+The LiveKit client is its own package, `@riqtit/ui-livekit`, loaded lazily so the SDK stays out of the bundle for
 every other provider.
 
 Because the call only renders in the window, the server registers the provider only when LiveKit is fully configured

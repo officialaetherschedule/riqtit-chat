@@ -7,7 +7,7 @@ A screen piece (anything under `apps/meteor/client/views/`) should run without M
 - Reusable components (`apps/meteor/client/components/**`, `packages/ui-client`, layout containers) and presentational views take only props and callbacks: no `useEndpoint`, `useQuery`, `useStream`, router, browser APIs or Meteor.
 - A subpart that needs data gets a thin container next to it (the `XWithData` pattern, or `X` rendering `XView`). The container owns its query and its loading or Suspense boundary, and passes props down. Don't lift queries to the top of the screen: `useEndpoint` plus `useQuery` are already platform-isolated through `ui-contexts` (another platform provides another `ServerContext`), and lifting them makes the whole screen suspend and remount on every refetch. One slow query should only affect its subpart.
 - Screen-level orchestration that isn't a query goes in a named hook (`useXActions`): actions that combine endpoint, router, toast and modal, state shared between subparts, effects that touch the platform.
-- Containers and hooks reach the world only through `ui-contexts` ([section 2](#2-reach-the-server-and-the-app-only-through-rocketchatui-contexts)); browser APIs sit behind a hook ([section 3](#3-browser-apis-live-behind-a-hook)); web-only widgets behind an app component ([section 4](#4-web-only-widgets-go-through-a-component-the-app-owns)).
+- Containers and hooks reach the world only through `ui-contexts` ([section 2](#2-reach-the-server-and-the-app-only-through-riqtitui-contexts)); browser APIs sit behind a hook ([section 3](#3-browser-apis-live-behind-a-hook)); web-only widgets behind an app component ([section 4](#4-web-only-widgets-go-through-a-component-the-app-owns)).
 
 ```tsx
 // illustrative: the Outlook list isn't split like this yet
@@ -37,7 +37,7 @@ const OutlookEventsList = () => {
 
 Where it holds: `views/room/UserCard/UserCardWithData.tsx` owns its user query and loading state and hands props to `UserCard`, and `views/mediaCallHistory/MediaCallHistoryInternal.tsx` takes `data`, `onClose` and callbacks as props, with its actions in `useMediaCallInternalHistoryActions`. Where it doesn't: `views/outlookCalendar/OutlookEventsList/OutlookEventsList.tsx` fetches, virtualizes and calls `window.open` in one component.
 
-## 2. Reach the server and the app only through `@rocket.chat/ui-contexts`
+## 2. Reach the server and the app only through `@riqtit/ui-contexts`
 
 Views and their hooks read and change the world through `useEndpoint`, `useStream`, `useRouter`, `useSetting`, `useUser`, `useTranslation` and the toast and modal contexts. A test or another platform provides those contexts; it cannot provide Meteor.
 
@@ -46,13 +46,13 @@ Views and their hooks read and change the world through `useEndpoint`, `useStrea
 
 ## 3. Browser APIs live behind a hook
 
-`window`, `document`, `navigator`, `localStorage`, `sessionStorage` and `matchMedia` are not used inline in a view. A hook owns the access, in the shape [dom-hooks.md](dom-hooks.md) describes (a callback ref when it binds to a node), and the view calls the hook. Prefer an existing hook (`useLocalStorage`, `useMediaQuery` from `@rocket.chat/fuselage-hooks`) over a new one.
+`window`, `document`, `navigator`, `localStorage`, `sessionStorage` and `matchMedia` are not used inline in a view. A hook owns the access, in the shape [dom-hooks.md](dom-hooks.md) describes (a callback ref when it binds to a node), and the view calls the hook. Prefer an existing hook (`useLocalStorage`, `useMediaQuery` from `@riqtit/fuselage-hooks`) over a new one.
 
 The scan counts hooks too, not only components: a hook that touches the browser is the one place a native twin has to be written, so it should stay small and named for what it does (`useOpenExternalUrl`, not `useWindow`). `views/root/hooks/useAnalytics.ts` is the extreme: 26 direct reaches in one hook.
 
 ## 4. Web-only widgets go through a component the app owns
 
-react-aria menus and selects, `react-virtuoso`, `react-dom` portals and `@rocket.chat/gazzodown` rendering have no React Native version. A screen doesn't import them. It uses an app component with the props the screen needs, and that component is the one that gets a native twin. `MarkdownText` is one already; a virtualized list and a portal wrapper don't exist yet.
+react-aria menus and selects, `react-virtuoso`, `react-dom` portals and `@riqtit/gazzodown` rendering have no React Native version. A screen doesn't import them. It uses an app component with the props the screen needs, and that component is the one that gets a native twin. `MarkdownText` is one already; a virtualized list and a portal wrapper don't exist yet.
 
 Today these web-only widgets are used directly by views:
 

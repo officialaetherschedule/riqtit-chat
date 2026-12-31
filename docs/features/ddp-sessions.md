@@ -1,7 +1,7 @@
 # DDP sessions
 
 Clients that speak DDP (the web client, mobile, desktop and bots) connect over a WebSocket. In the monolith that
-WebSocket is served in process by `@rocket.chat/ddp-server`, the DDP server ddp-streamer also runs
+WebSocket is served in process by `@riqtit/ddp-server`, the DDP server ddp-streamer also runs
 ([ADR 0008](../adr/0008-ddp-server-package-in-ce.md)), not by Meteor's DDP server. This page explains what a session
 can do, what still runs through Meteor, and who reacts to a session's life. The decision is recorded in
 [ADR 0010](../adr/0010-own-http-server-in-front-of-meteor.md); the HTTP side is in [HTTP server](http-server.md).
@@ -55,7 +55,7 @@ connected, logged in, activity, logged out, disconnected). Their consumers:
 
 - **Presence (EE):** a logged-in session is a presence connection of this instance, refreshed on activity and removed
   on logout or disconnection. The instance's connection count follows the sessions.
-- **Metrics:** `rocketchat_ddp_sessions_count`, `rocketchat_ddp_sessions_auth` and `rocketchat_ddp_connected_users`
+- **Metrics:** `riqtit_ddp_sessions_count`, `riqtit_ddp_sessions_auth` and `riqtit_ddp_connected_users`
   count these sessions.
 - **`RealtimeService`:** closes the sessions of a forced logout, keeps the login services and client versions the
   publications serve up to date, and terminates every session when the server stops.

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Riqtit CI: the MIT license requires keeping the original copyright notice.
-// This guards against accidentally stripping Rocket.Chat's attribution.
+// This guards against accidentally stripping Riqtit's attribution.
 import { readFileSync } from 'node:fs';
 
 let fail = 0;

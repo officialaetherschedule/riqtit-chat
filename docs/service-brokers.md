@@ -1,6 +1,6 @@
 # Service brokers
 
-Rocket.Chat's server code is split into services. A service is a class extending
+Riqtit's server code is split into services. A service is a class extending
 `ServiceClass` that is handed to `api.registerService(...)`, and callers reach it
 through a proxy rather than by importing it:
 
@@ -18,7 +18,7 @@ whichever **broker** is installed. The broker is the only thing that knows wheth
 the service is an object in this process or a container on the other side of the
 network, which is what lets the same call site work in both deployments.
 
-Everything above `@rocket.chat/core-services` is written against `IBroker`
+Everything above `@riqtit/core-services` is written against `IBroker`
 (`packages/core-services/src/types/IBroker.ts`) and never learns which
 implementation it got.
 
@@ -61,7 +61,7 @@ and `emitToOne()` never leave the process. See
 ## MoleculerBroker
 
 Wraps a Moleculer `ServiceBroker`. Moleculer supplies the registry, discovery,
-heartbeats, load balancing and transport; `MoleculerBroker` adapts Rocket.Chat's
+heartbeats, load balancing and transport; `MoleculerBroker` adapts Riqtit's
 service classes onto Moleculer's schema format.
 
 **Dispatch.** Moleculer resolves the call against its registry. If the target is

@@ -56,7 +56,7 @@ Three guards were added after tests proved each necessary. Well formed HTML is a
 
 - ### Vendor the NTLM message layer, and write channel binding by hand
 
-`@rocket.chat/server-fetch` cannot carry NTLM, for two independent reasons. The handshake is three messages that must travel on the same TCP connection, and `fetch` models requests as independent with no connection affinity. And the channel binding token is a hash of the certificate of the connection carrying the handshake, which requires `tlsSocket.getPeerCertificate()`, and `fetch` abstracts the socket away.
+`@riqtit/server-fetch` cannot carry NTLM, for two independent reasons. The handshake is three messages that must travel on the same TCP connection, and `fetch` models requests as independent with no connection affinity. And the channel binding token is a hash of the certificate of the connection carrying the handshake, which requires `tlsSocket.getPeerCertificate()`, and `fetch` abstracts the socket away.
 
 `@ewsjs/ntlm-client` is MIT licensed, has zero dependencies, and is 742 lines across five files, so taking it costs nothing on the audit-surface axis that decided the SOAP question above. NTLM message construction is cryptographic code, and borrowing a working implementation is lower risk than writing one. Vendoring rather than depending on it means a security reviewer can read all of it in one sitting, and it is the only way to reach the channel binding insertion point.
 
@@ -165,7 +165,7 @@ The practical consequence is that in a workspace living in Outlook on the web th
 
 **Phone numbers are normalized to E.164 on ingest**, into a field beside the raw value, because the number as stored is a display string and the reverse lookup for caller ID needs a key. A number that cannot be resolved to a country is stored raw with no key, and simply never matches.
 
-**A contact's photo is filed under the contact.** An earlier design keyed it by the mailbox owner plus the folder plus the external id, which meant a contact created in Rocket.Chat could never have one, and forced the avatar route to derive that triple from a contact it had already loaded. Keying by contact id removes the derivation and the limitation together, and it is what a future link between a contact and a workspace user would need anyway. The cost moved to the sync, which crosses the external key a photo arrives under to the contact it belongs to, one query per folder and only when photo sync is enabled.
+**A contact's photo is filed under the contact.** An earlier design keyed it by the mailbox owner plus the folder plus the external id, which meant a contact created in Riqtit could never have one, and forced the avatar route to derive that triple from a contact it had already loaded. Keying by contact id removes the derivation and the limitation together, and it is what a future link between a contact and a workspace user would need anyway. The cost moved to the sync, which crosses the external key a photo arrives under to the contact it belongs to, one query per folder and only when photo sync is enabled.
 
 **A photo never arrives with its contact**, in either provider, and that is what makes avatars the expensive half of the sync. Everything else about a contact, categories included, comes in the same payload as the contact. The photo takes a second round trip: Graph reads `photo/$value` per contact, and EWS takes two, one `GetItem` to find the attachment marked `IsContactPhoto` and a `GetAttachment` to pull the bytes. That is why photo sync is a setting of its own rather than part of the contact read, and why turning it on changes the cost of a folder rather than adding to it at the margin.
 
@@ -189,7 +189,7 @@ Settings follow the existing convention rather than a bespoke encryption scheme,
 
 - ### Data retention
 
-The integration stores users' calendar events and their personal contacts, with no per-user consent moment: enrollment follows from having a verified email that matches a mailbox. Because a workspace running this has to stay GDPR compliant, managing what was ingested is the integration's responsibility rather than the mailbox's: what is stored for a user has to be listable and removable on the Rocket.Chat side, so an erasure request is satisfied without depending on Exchange. The retention period itself is the workspace's policy, not a setting of the integration.
+The integration stores users' calendar events and their personal contacts, with no per-user consent moment: enrollment follows from having a verified email that matches a mailbox. Because a workspace running this has to stay GDPR compliant, managing what was ingested is the integration's responsibility rather than the mailbox's: what is stored for a user has to be listable and removable on the Riqtit side, so an erasure request is satisfied without depending on Exchange. The retention period itself is the workspace's policy, not a setting of the integration.
 
 ---
 
@@ -201,7 +201,7 @@ The integration stores users' calendar events and their personal contacts, with 
 | ------------------- | --------------------------------------------------------- | ---------------------------------------------------------- |
 | Protocol            | REST over HTTPS, JSON                                     | SOAP over HTTPS, XML                                       |
 | Authentication      | OAuth 2.0 client credentials                              | NTLMv2 with channel binding, or Basic                      |
-| HTTP client         | `@rocket.chat/server-fetch`                               | Bespoke `https.Agent`                                      |
+| HTTP client         | `@riqtit/server-fetch`                               | Bespoke `https.Agent`                                      |
 | Air-gap enforcement | None: Graph is Microsoft's cloud. SSRF validation stays on | `AllowlistedAgent.createConnection` refuses any other host |
 | Calendar delta      | `calendarView/delta`, opaque `deltaLink`                  | `SyncFolderItems` as a probe, then a `CalendarView` snapshot |
 | Cursor scope        | The requested window                                      | The calendar folder                                        |
@@ -210,7 +210,7 @@ The integration stores users' calendar events and their personal contacts, with 
 | Recurrence          | Expanded, but occurrences arrive as stubs of their master | Expanded in full by `CalendarView`                         |
 | Contact scope       | `default` plus each `contactFolder`                       | Each `IPF.Contact` folder under the contacts root          |
 | Contact photos      | `photo/$value` per contact                                | `GetAttachment` on the `IsContactPhoto` file attachment    |
-| Contact favorite    | Set by the user in Rocket.Chat                            | `IsFavorite` named property in `PSETID_Address`            |
+| Contact favorite    | Set by the user in Riqtit                            | `IsFavorite` named property in `PSETID_Address`            |
 | Per-mailbox scoping | `ApplicationAccessPolicy`, configured on Microsoft's side | `ExchangeImpersonation` SOAP header                        |
 | Credential          | Client secret, tenant-wide, reachable from the internet   | Service account, usually network restricted                |
 
@@ -236,7 +236,7 @@ We also own the recurrence reconciliation on the Graph side. Nothing about "a pa
 
 - **Contact categories and photos cannot be set from the on-premises Outlook Web App.** Both are ordinary EWS writes, `item:Categories` through `UpdateItem` and a `ContactPicture.jpg` file attachment through `CreateAttachment`, and both work against Exchange 2019. What the on-premises OWA does not have is the interface for either, so a lab without Outlook desktop or a mobile ActiveSync client has to set them over raw SOAP. Exchange Server SE does not change this: SE RTM is code equivalent to Exchange 2019 CU15, so it ships the same OWA.
 
-- **Graph cannot sync contact favorites.** The `contact` resource has no favorite property, in v1.0 or beta, and favoriting a contact in Outlook does not touch the item: its `changeKey` stays the same, so neither a read nor the contacts delta sees it. To make up for it, with Graph the favorite of a synced contact belongs to the user, who sets it in Rocket.Chat as on a local contact, and the sync never writes it. Each synced contact records the provider it came from, so the rule holds per contact rather than per workspace: during a switch between providers, a contact whose favorite Outlook owns is never offered a star. Those favorites never reach Outlook, and they are lost with the contact record: when a contact moves to another folder in Outlook, which gives it a new id, and when the workspace switches to EWS.
+- **Graph cannot sync contact favorites.** The `contact` resource has no favorite property, in v1.0 or beta, and favoriting a contact in Outlook does not touch the item: its `changeKey` stays the same, so neither a read nor the contacts delta sees it. To make up for it, with Graph the favorite of a synced contact belongs to the user, who sets it in Riqtit as on a local contact, and the sync never writes it. Each synced contact records the provider it came from, so the rule holds per contact rather than per workspace: during a switch between providers, a contact whose favorite Outlook owns is never offered a star. Those favorites never reach Outlook, and they are lost with the contact record: when a contact moves to another folder in Outlook, which gives it a new id, and when the workspace switches to EWS.
 
 - **MD4 is not available from Node.** `crypto.createHash('md4')` throws on Node 22 with OpenSSL 3.5, because MD4 moved to the legacy provider. NTLM cannot work without it, so the module ships a pure JavaScript implementation pinned to the RFC 1320 appendix A.5 vectors plus the canonical NTLM hash of `password`. The desktop app never hit this because Electron bundles its own OpenSSL. Anything server-side does.
 

@@ -2,8 +2,8 @@
 
 ## What the feature does
 
-Rocket.Chat can already show a user their Outlook calendar, but only if that user signs in to Exchange
-themselves, from the Rocket.Chat Desktop App, with their own credentials. Coverage is therefore whatever
+Riqtit can already show a user their Outlook calendar, but only if that user signs in to Exchange
+themselves, from the Riqtit Desktop App, with their own credentials. Coverage is therefore whatever
 each person happened to do. Someone who never opened that dialog has no calendar, no busy status and no
 meeting reminders.
 
@@ -29,7 +29,7 @@ integrations:
   and tomorrow by default, so the next day is already there before anyone asks for it. An administrator
   can widen it to a week.
 - **Personal contacts**, so an incoming call from an external number can be matched to a name instead of
-  ringing as a bare phone number. Contacts are a feature of Rocket.Chat in their own right: a user can
+  ringing as a bare phone number. Contacts are a feature of Riqtit in their own right: a user can
   create, edit and delete their own, and that works with or without Exchange. What this integration adds
   on top is the Outlook address book, **read only**. Synced contacts can be searched and called like any
   other, but they are changed in Outlook, not here, except for the favorite on Exchange Online.
@@ -62,12 +62,12 @@ requires a premium license that includes the `outlook-calendar` module.
    without impersonating anyone. A missing permission or impersonation role, or an access policy that
    leaves a user out, shows up on the first sync instead, as those mailboxes being refused.
 
-After that there is nothing per user to do. Every user whose verified Rocket.Chat email address matches a
+After that there is nothing per user to do. Every user whose verified Riqtit email address matches a
 mailbox is covered from the next sync onwards.
 
 ### Who gets synced
 
-A user is included when their Rocket.Chat email address is **verified** and names their Exchange mailbox.
+A user is included when their Riqtit email address is **verified** and names their Exchange mailbox.
 Users without a verified address are skipped and counted, never treated as a failure of the run, so one
 unmappable account cannot stop the sync for everyone else.
 
@@ -84,11 +84,11 @@ Nothing to set up, which is the point.
   because the workspace no longer needs anything from the user to read their calendar.
 - **An unknown number resolves to a name.** When a call comes in from a number saved in their Outlook
   contacts, the caller shows as that person, and the call history shows names instead of digits.
-- **Their Outlook contacts are searchable in Rocket.Chat**, alongside contacts they create by hand here.
+- **Their Outlook contacts are searchable in Riqtit**, alongside contacts they create by hand here.
 - **Their favorite contacts show with a star and in the Favorites tab.** On Exchange on-premises these are
   the contacts they marked as favorites in Outlook on the web, and they are changed in Outlook, not here.
   On Exchange Online, which cannot read Outlook's favorites, they mark synced contacts as favorites in
-  Rocket.Chat, the same way as the contacts they created here.
+  Riqtit, the same way as the contacts they created here.
 
 Contacts are **private to each user**. A person's Outlook contacts are visible only to them: nothing is
 shared across the workspace, and no administrator view of them exists. Deleting a user deletes all their
@@ -99,11 +99,11 @@ is already deleted at that point, and the photo stays in storage.
 
 ## What does not change
 
-- **Events a user created in Rocket.Chat are never touched** by any of this. They stay editable and
+- **Events a user created in Riqtit are never touched** by any of this. They stay editable and
   deletable as before.
 - **The legacy desktop integration keeps working** for workspaces that stay in `Legacy` mode. Switching
   modes is the only thing that decides which one is in charge, and the two can never both write.
-- **Events that came from Outlook cannot be edited or deleted in Rocket.Chat.** The sync owns them: it
+- **Events that came from Outlook cannot be edited or deleted in Riqtit.** The sync owns them: it
   re-reads the window on every run, so an edit would silently revert and a deletion would come straight
   back. They are changed in Outlook.
 
@@ -138,8 +138,8 @@ left as an intention.
   out of scope. Contacts, by contrast, are read from every address book the user has.
 - **Past events are kept on purpose** and are not removed when they fall out of the sync window.
 - **Contact favorites are not synced from Exchange Online.** Microsoft Graph does not expose whether a
-  contact is a favorite in Outlook, so with that provider users mark favorites in Rocket.Chat instead.
-  Those stay in Rocket.Chat and never reach Outlook. They are lost when the contact is moved to another
+  contact is a favorite in Outlook, so with that provider users mark favorites in Riqtit instead.
+  Those stay in Riqtit and never reach Outlook. They are lost when the contact is moved to another
   address book in Outlook, and when the workspace switches to EWS.
 
 ## Where the decisions are written down

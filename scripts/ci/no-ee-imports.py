@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Riqtit CI guard: the tree must stay free of Rocket.Chat EE (proprietary) code.
+"""Riqtit CI guard: the tree must stay free of Riqtit EE (proprietary) code.
 
 Fails if:
   - the ee/ or apps/meteor/ee/ directories exist, or
@@ -12,23 +12,23 @@ import re
 import sys
 
 EE_NAMES = {
-    "@rocket.chat/abac",
-    "@rocket.chat/authorization-service",
-    "@rocket.chat/account-service",
-    "@rocket.chat/ddp-streamer",
-    "@rocket.chat/federation-matrix",
-    "@rocket.chat/license",
-    "@rocket.chat/media-calls",
-    "@rocket.chat/network-broker",
-    "@rocket.chat/omni-core-ee",
-    "@rocket.chat/omnichannel-services",
-    "@rocket.chat/omnichannel-transcript",
-    "@rocket.chat/pdf-worker",
-    "@rocket.chat/presence",
-    "@rocket.chat/presence-service",
-    "@rocket.chat/queue-worker",
-    "@rocket.chat/xmpp-server",
-    "@rocket.chat/xmpp-server-service",
+    "@riqtit/abac",
+    "@riqtit/authorization-service",
+    "@riqtit/account-service",
+    "@riqtit/ddp-streamer",
+    "@riqtit/federation-matrix",
+    "@riqtit/license",
+    "@riqtit/media-calls",
+    "@riqtit/network-broker",
+    "@riqtit/omni-core-ee",
+    "@riqtit/omnichannel-services",
+    "@riqtit/omnichannel-transcript",
+    "@riqtit/pdf-worker",
+    "@riqtit/presence",
+    "@riqtit/presence-service",
+    "@riqtit/queue-worker",
+    "@riqtit/xmpp-server",
+    "@riqtit/xmpp-server-service",
 }
 EE_DIRS = ("ee", os.path.join("apps", "meteor", "ee"))
 SKIP_DIRS = {".git", "node_modules", ".yarn"}
@@ -83,4 +83,4 @@ if problems:
     for p in problems[:50]:
         print("  " + p)
     sys.exit(1)
-print("EE-CHECK OK: no Rocket.Chat EE code or imports found")
+print("EE-CHECK OK: no Riqtit EE code or imports found")

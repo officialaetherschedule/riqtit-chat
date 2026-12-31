@@ -1,6 +1,6 @@
 # Message parse length limit
 
-`MESSAGE_MAX_PARSE_LENGTH` caps how long a message can be before Rocket.Chat stops parsing it into a markdown tree (`md`). Messages over the limit are stored without `md` and rendered as plain text, line breaks included (`toPlainTextRoot`).
+`MESSAGE_MAX_PARSE_LENGTH` caps how long a message can be before Riqtit stops parsing it into a markdown tree (`md`). Messages over the limit are stored without `md` and rendered as plain text, line breaks included (`toPlainTextRoot`).
 
 The server reads it in `BeforeSaveMarkdownParser`. The client gets the same value through the `rc-message-parser-max-length` meta tag, so messages that arrive without `md` are not parsed in the browser either.
 
@@ -14,7 +14,7 @@ The limit is compared against `msg.length`, so the unit is UTF-16 code units (ch
 
 ## Why the default is 10000
 
-Until 9.0.0 the default was `0`. It was changed after benchmarking `@rocket.chat/message-parser` (production bundle, full options: colors, emoticons, KaTeX) against payloads from 1K to 2M characters. Each payload ran in a fresh Node 24 process on an Apple M3 Pro, and the median of 3–5 runs was recorded.
+Until 9.0.0 the default was `0`. It was changed after benchmarking `@riqtit/message-parser` (production bundle, full options: colors, emoticons, KaTeX) against payloads from 1K to 2M characters. Each payload ran in a fresh Node 24 process on an Apple M3 Pro, and the median of 3–5 runs was recorded.
 
 Parsing is synchronous, so the parse time is how long the event loop is blocked for every other user on that instance.
 

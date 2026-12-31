@@ -1,6 +1,6 @@
 # Form Validation Guidelines
 
-This document outlines the standardized form validation patterns and guidelines established in PR [#39590](https://github.com/RocketChat/Rocket.Chat/pull/39590) to ensure consistent user experience across Rocket.Chat forms.
+This document outlines the standardized form validation patterns and guidelines established in PR [#39590](https://github.com/officialaetherschedule/riqtit-chat/pull/39590) to ensure consistent user experience across Riqtit forms.
 
 ## Overview
 
@@ -73,7 +73,7 @@ Receives a callback as the first parameter (your submit handler), and an object 
 **Usage:**
 
 ```tsx
-import { useFormSubmitWithDirtyCheck } from '@rocket.chat/ui-client';
+import { useFormSubmitWithDirtyCheck } from '@riqtit/ui-client';
 
 const handleSave = useFormSubmitWithDirtyCheck(
   async (data: FormData) => {
@@ -105,7 +105,7 @@ This hook is recommended when the same form component is used for both creation 
 
 ```tsx
 import { useForm, Controller } from 'react-hook-form';
-import { useFormSubmitWithDirtyCheck } from '@rocket.chat/ui-client';
+import { useFormSubmitWithDirtyCheck } from '@riqtit/ui-client';
 
 type FormData = {
   name: string;
@@ -232,4 +232,4 @@ useForm({
 
 - [React Hook Form Documentation](https://react-hook-form.com/)
 - [WCAG 2.1 Form Guidelines](https://www.w3.org/WAI/WCAG21/quickref/?showtechniques=332#error-identification)
-- [PR #39590 - Form Validation Standardization](https://github.com/RocketChat/Rocket.Chat/pull/39590)
+- [PR #39590 - Form Validation Standardization](https://github.com/officialaetherschedule/riqtit-chat/pull/39590)
