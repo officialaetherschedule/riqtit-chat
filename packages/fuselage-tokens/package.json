@@ -1,26 +1,26 @@
 {
-	"name": "@rocket.chat/fuselage-tokens",
+	"name": "@riqtit/fuselage-tokens",
 	"version": "0.37.0",
-	"description": "Design tokens for Fuselage, Rocket.Chat's design system",
+	"description": "Design tokens for Fuselage, Riqtit's design system",
 	"keywords": [
 		"design",
 		"tokens",
 		"fuselage",
-		"rocket.chat"
+		"riqtit"
 	],
-	"homepage": "https://github.com/RocketChat/Rocket.Chat#readme",
+	"homepage": "https://github.com/officialaetherschedule/riqtit-chat#readme",
 	"bugs": {
-		"url": "https://github.com/RocketChat/Rocket.Chat/issues"
+		"url": "https://github.com/officialaetherschedule/riqtit-chat/issues"
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/RocketChat/Rocket.Chat.git",
+		"url": "git+https://github.com/officialaetherschedule/riqtit-chat.git",
 		"directory": "packages/fuselage-tokens"
 	},
 	"license": "MIT",
 	"author": {
-		"name": "Rocket.Chat",
-		"url": "https://rocket.chat/"
+		"name": "Riqtit",
+		"url": "https://github.com/officialaetherschedule/riqtit-chat/"
 	},
 	"type": "module",
 	"files": [

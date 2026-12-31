@@ -1,6 +1,6 @@
 import type { IncomingMessage, ServerResponse } from 'node:http';
 
-import type { IIncomingMessage } from '@rocket.chat/core-typings';
+import type { IIncomingMessage } from '@riqtit/core-typings';
 import type { NextFunction } from 'connect';
 import { parseCookie } from 'cookie';
 import parser from 'ua-parser-js';
@@ -118,16 +118,16 @@ export const handleBrowserVersionCheck = (request: IncomingMessage, res: ServerR
 				color: #ffffff;
 				border-width: 0.125rem;
 				border-style: solid;
-				border-color: #1d74f5;
+				border-color: #400D9D;
 				border-radius: 0.125rem;
-				background-color: #1d74f5;
+				background-color: #400D9D;
 				-webkit-appearance: none;
 				-moz-appearance: none;
 				appearance: none;
 			}
 
 			.rcx-box--text-color-primary {
-				color: #1d74f5;
+				color: #400D9D;
 			}
 			.rcx-box.rcx-\@s6mi60{margin:0.75rem !important;}.rcx-box.rcx-\@19aubzx{margin:2rem !important;}.rcx-box.rcx-\@1kgm1vs{-webkit-align-items:center !important;-webkit-box-align:center !important;-ms-flex-align:center !important;align-items:center !important;-webkit-box-pack:center !important;-webkit-justify-content:center !important;-ms-flex-pack:center !important;justify-content:center !important;-webkit-flex-direction:column !important;-ms-flex-direction:column !important;flex-direction:column !important;}.rcx-box.rcx-\@1qvl0ud{display:-webkit-box !important;display:-webkit-flex !important;display:-ms-flexbox !important;display:flex !important;}
 		</style>
@@ -135,7 +135,7 @@ export const handleBrowserVersionCheck = (request: IncomingMessage, res: ServerR
 		<section class="rcx-box not-supported-browser rcx-@1kgm1vs rcx-@1qvl0ud">
 			<div class="rcx-box">
 				<div class="rcx-box rcx-box--text-color-alternative not-supported-browser__text rcx-@s6mi60">Browser not supported</div>
-				<a class="rcx-box rcx-button rcx-button--primary" href="https://rocket.chat/docs/getting-support/#supported-browser-versions" target="_blank">Check the documentation</a>
+				<a class="rcx-box rcx-button rcx-button--primary" href="https://github.com/officialaetherschedule/riqtit-chat/docs/getting-support/#supported-browser-versions" target="_blank">Check the documentation</a>
 				<a class="rcx-box rcx-button rcx-button--primary" href="#" onclick="document.cookie = 'browser_version_check=bypass; path=/'; location.reload(true);">Proceed anyway</a>
 			</div>
 		</section>

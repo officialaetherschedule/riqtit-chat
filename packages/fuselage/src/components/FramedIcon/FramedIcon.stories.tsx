@@ -55,34 +55,34 @@ type Story = StoryObj<typeof FramedIcon>;
 
 export const Default: Story = {
 	args: {
-		icon: 'rocket',
+		icon: 'star',
 	},
 };
 
 export const Info: Story = {
 	args: {
-		icon: 'rocket',
+		icon: 'star',
 		info: true,
 	},
 };
 
 export const Success: Story = {
 	args: {
-		icon: 'rocket',
+		icon: 'star',
 		success: true,
 	},
 };
 
 export const Warning: Story = {
 	args: {
-		icon: 'rocket',
+		icon: 'star',
 		warning: true,
 	},
 };
 
 export const Danger: Story = {
 	args: {
-		icon: 'rocket',
+		icon: 'star',
 		danger: true,
 	},
 };

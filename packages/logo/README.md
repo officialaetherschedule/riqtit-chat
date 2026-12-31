@@ -1,19 +1,19 @@
-# `@rocket.chat/logo`
+# `@riqtit/logo`
 
-> The Rocket.Chat logo as React components, plus prebuilt SVG and PNG files.
+> The Riqtit logo as React components, plus prebuilt SVG and PNG files.
 
-[![npm](https://img.shields.io/npm/v/@rocket.chat/logo?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/logo) [![downloads](https://img.shields.io/npm/dw/@rocket.chat/logo?style=flat-square)](https://www.npmjs.com/package/@rocket.chat/logo)
+[![npm](https://img.shields.io/npm/v/@riqtit/logo?style=flat-square)](https://www.npmjs.com/package/@riqtit/logo) [![downloads](https://img.shields.io/npm/dw/@riqtit/logo?style=flat-square)](https://www.npmjs.com/package/@riqtit/logo)
 
-This package renders the horizontal Rocket.Chat logo (symbol and wordmark) as an inline SVG. It is used by Rocket.Chat's layout and onboarding screens.
+This package renders the horizontal Riqtit logo (symbol and wordmark) as an inline SVG. It is used by Riqtit's layout and onboarding screens.
 
-- `RocketChatLogo` renders the logo in a single color, red by default.
-- `TaggedRocketChatLogo` renders the logo next to an optional pill-shaped tag, such as an edition name.
+- `RiqtitLogo` renders the logo in a single color, red by default.
+- `TaggedRiqtitLogo` renders the logo next to an optional pill-shaped tag, such as an edition name.
 - `dist/logo.svg` and `dist/logo.png` are static copies of the default logo for places where React is not available.
 
 ## Installation
 
 ```sh
-npm install @rocket.chat/logo react react-dom
+npm install @riqtit/logo react react-dom
 ```
 
 `react` and `react-dom` are peer dependencies. The components use `useId`, so React 18 or later is required. The package ships both CommonJS and ES modules, with TypeScript declarations.
@@ -23,32 +23,32 @@ npm install @rocket.chat/logo react react-dom
 ### Plain logo
 
 ```tsx
-import { RocketChatLogo } from '@rocket.chat/logo';
+import { RiqtitLogo } from '@riqtit/logo';
 
 const Header = () => (
 	<div style={{ width: 224 }}>
-		<RocketChatLogo />
+		<RiqtitLogo />
 	</div>
 );
 ```
 
-The SVG fills its container (`width` and `height` are `100%`) and keeps its aspect ratio, so size it through the parent element. It has an accessible title, "Rocket.Chat".
+The SVG fills its container (`width` and `height` are `100%`) and keeps its aspect ratio, so size it through the parent element. It has an accessible title, "Riqtit".
 
 Pass `color` to change the fill:
 
 ```tsx
-<RocketChatLogo color='#ffffff' />
-<RocketChatLogo color='currentColor' />
+<RiqtitLogo color='#ffffff' />
+<RiqtitLogo color='currentColor' />
 ```
 
 ### Logo with a tag
 
 ```tsx
-import { TaggedRocketChatLogo } from '@rocket.chat/logo';
+import { TaggedRiqtitLogo } from '@riqtit/logo';
 
 const Header = () => (
 	<div style={{ width: 224 }}>
-		<TaggedRocketChatLogo tagTitle='Enterprise' />
+		<TaggedRiqtitLogo tagTitle='Enterprise' />
 	</div>
 );
 ```
@@ -59,28 +59,28 @@ The tag only renders when `tagTitle` is set. Extra props are passed to the wrapp
 
 The build also writes the default red logo to:
 
-- `@rocket.chat/logo/dist/logo.svg`
-- `@rocket.chat/logo/dist/logo.png` (1000 px wide)
+- `@riqtit/logo/dist/logo.svg`
+- `@riqtit/logo/dist/logo.png` (1000 px wide)
 
 These are files on disk, not URLs your app serves. With a bundler that handles asset imports, import the file to get a URL:
 
 ```tsx
-import logoUrl from '@rocket.chat/logo/dist/logo.svg';
+import logoUrl from '@riqtit/logo/dist/logo.svg';
 
-const Logo = () => <img src={logoUrl} alt='Rocket.Chat' />;
+const Logo = () => <img src={logoUrl} alt='Riqtit' />;
 ```
 
 Without one, copy the file into a directory your server publishes and point `src` at its URL there.
 
 ## API
 
-### `RocketChatLogo`
+### `RiqtitLogo`
 
 | Prop    | Type     | Default                     | Description                   |
 | ------- | -------- | --------------------------- | ----------------------------- |
 | `color` | `string` | `#F5455C` (Fuselage `r400`) | Fill color of the whole logo. |
 
-### `TaggedRocketChatLogo`
+### `TaggedRiqtitLogo`
 
 Accepts every `<div>` attribute, plus:
 
@@ -92,17 +92,17 @@ Accepts every `<div>` attribute, plus:
 
 ## Development
 
-This package lives in the [Rocket.Chat monorepo](https://github.com/RocketChat/Rocket.Chat/tree/develop/packages/logo). From the repository root:
+This package lives in the [Riqtit monorepo](https://github.com/officialaetherschedule/riqtit-chat/tree/develop/packages/logo). From the repository root:
 
 ```sh
-yarn workspace @rocket.chat/logo build
-yarn workspace @rocket.chat/logo testunit
-yarn workspace @rocket.chat/logo typecheck
-yarn workspace @rocket.chat/logo lint
+yarn workspace @riqtit/logo build
+yarn workspace @riqtit/logo testunit
+yarn workspace @riqtit/logo typecheck
+yarn workspace @riqtit/logo lint
 ```
 
 `build` compiles the ES and CommonJS outputs, then renders the default logo to `dist/logo.svg` and `dist/logo.png`.
 
 ## License
 
-MIT — see [LICENSE](https://github.com/RocketChat/Rocket.Chat/blob/develop/LICENSE).
+MIT — see [LICENSE](https://github.com/officialaetherschedule/riqtit-chat/blob/develop/LICENSE).

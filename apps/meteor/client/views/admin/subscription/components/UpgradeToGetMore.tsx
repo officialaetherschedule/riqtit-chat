@@ -1,4 +1,4 @@
-import { States, StatesIcon, StatesTitle, StatesSubtitle, Button, ButtonGroup, CardGrid, Stack } from '@rocket.chat/fuselage';
+import { States, StatesIcon, StatesTitle, StatesSubtitle, Button, ButtonGroup, CardGrid, Stack } from '@riqtit/fuselage';
 import type { ReactNode } from 'react';
 import { Children, memo } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -51,7 +51,7 @@ const UpgradeToGetMore = ({ activeModules, children }: UpgradeToGetMoreProps) =>
 		<Stack gap='x24'>
 			<div>
 				<States>
-					<StatesIcon name='rocket' />
+					<StatesIcon name='star' />
 					<StatesTitle>{t('UpgradeToGetMore_Headline')}</StatesTitle>
 					<StatesSubtitle>{t('UpgradeToGetMore_Subtitle')}</StatesSubtitle>
 				</States>

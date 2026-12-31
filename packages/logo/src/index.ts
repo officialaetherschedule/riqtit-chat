@@ -1,2 +1,2 @@
-export { default as RocketChatLogo } from './RocketChatLogo';
-export { default as TaggedRocketChatLogo } from './TaggedRocketChatLogo';
+export { default as RiqtitLogo } from './RiqtitLogo';
+export { default as TaggedRiqtitLogo } from './TaggedRiqtitLogo';

@@ -23,16 +23,16 @@ export default {
 	source: ['src/**/*.json'],
 	platforms: {
 		'fuselage/json': {
-			transformGroup: 'json/rocketchat',
+			transformGroup: 'json/riqtit',
 			buildPath: 'dist/',
 			files: categories.map((category) => ({
 				destination: `${category}.json`,
-				format: 'json/rocketchat',
+				format: 'json/riqtit',
 				filter: filterByCategory(category),
 			})),
 		},
 		'fuselage/scss': {
-			transformGroup: 'scss/rocketchat',
+			transformGroup: 'scss/riqtit',
 			buildPath: 'dist/',
 			files: categories.map((category) => ({
 				destination: `${category}.scss`,
@@ -44,11 +44,11 @@ export default {
 			})),
 		},
 		'fuselage/ts': {
-			transformGroup: 'json/rocketchat',
+			transformGroup: 'json/riqtit',
 			buildPath: 'dist/',
 			files: categories.map((category) => ({
 				destination: `${category}.d.json.ts`,
-				format: 'dts/rocketchat',
+				format: 'dts/riqtit',
 				options: {
 					mapName: kebabCase(category),
 				},

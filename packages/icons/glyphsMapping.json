@@ -911,9 +911,6 @@
 	"desktop-text": {
 		"start": "\ue125"
 	},
-	"rocket": {
-		"start": "\ue127"
-	},
 	"burger-menu": {
 		"start": "\ue129"
 	},
@@ -953,8 +950,8 @@
 	"person-arms-spread": {
 		"start": "\ue145"
 	},
-	"rocketchat": {
-		"start": "\ue147"
+	"riqtit": {
+		"start": "\ue1d0"
 	},
 	"arrow-up": {
 		"start": "\ue149"

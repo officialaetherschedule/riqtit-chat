@@ -6,11 +6,11 @@ import React from 'react';
 import ReactDOMServer from 'react-dom/server';
 import sharp from 'sharp';
 
-import RocketChatLogo from '../dist/cjs/RocketChatLogo/index.js';
+import RiqtitLogo from '../dist/cjs/RiqtitLogo/index.js';
 
 const distDir = fileURLToPath(new URL('../dist/', import.meta.url));
 
-const html = ReactDOMServer.renderToStaticMarkup(React.createElement(RocketChatLogo.default));
+const html = ReactDOMServer.renderToStaticMarkup(React.createElement(RiqtitLogo.default));
 
 const prettySvg = await prettier.format(html, { parser: 'html' });
 

@@ -28,7 +28,7 @@ const selection: Extension = EditorView.theme({
 
 	'.cm-matchingBracket': {
 		backgroundColor: 'transparent !important',
-		border: '1px solid #1d74f580',
+		border: '1px solid #400D9D80',
 	},
 });
 
