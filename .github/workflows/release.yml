@@ -37,6 +37,16 @@ jobs:
           # CI buffers memory for the Meteor build afterwards
           NODE_OPTIONS: --max-old-space-size=4096
 
+      - name: Build workspace packages
+        # Fuselage ships as a built dist that the vite config requires at load
+        # time, and several dist-only packages (@riqtit/i18n, core-typings,
+        # message-parser…) are consumed by the app build — turbo builds them
+        # all in dependency order. @riqtit/meteor has no `build` script, so it
+        # is skipped here.
+        run: yarn build
+        env:
+          NODE_OPTIONS: --max-old-space-size=6144
+
       - name: Build app bundle
         run: yarn workspace @riqtit/meteor run build:ci
         env:
