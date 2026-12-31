@@ -1,0 +1,84 @@
+# Riqtit Savings Engine — full stack.
+#
+# The chat platform's MongoDB is deliberately NOT part of this file: the
+# savings engine runs fully decoupled from messaging (spec: "not even a
+# scratch"). Point CHAT_INTERNAL_URL at the existing chat deployment.
+name: riqtit-savings
+
+services:
+  postgres:
+    image: postgres:16
+    restart: always
+    environment:
+      POSTGRES_USER: riqtit_savings
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      POSTGRES_DB: riqtit_savings
+    volumes:
+      - savings-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U riqtit_savings"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    restart: always
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build: .
+    restart: always
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql+psycopg2://riqtit_savings:${POSTGRES_PASSWORD}@postgres:5432/riqtit_savings
+      REDIS_URL: redis://redis:6379/0
+      CHAT_INTERNAL_URL: ${CHAT_INTERNAL_URL:?set CHAT_INTERNAL_URL}
+      CHAT_OAUTH_CLIENT_ID: ${CHAT_OAUTH_CLIENT_ID:?set CHAT_OAUTH_CLIENT_ID}
+      CHAT_OAUTH_CLIENT_SECRET: ${CHAT_OAUTH_CLIENT_SECRET:?set CHAT_OAUTH_CLIENT_SECRET}
+      MASTER_ENCRYPTION_KEY: ${MASTER_ENCRYPTION_KEY:?set MASTER_ENCRYPTION_KEY}
+      APP_BASE_URL: ${APP_BASE_URL:?set APP_BASE_URL}
+
+  worker:
+    build: .
+    restart: always
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    command: celery -A app.settlement.tasks worker --loglevel=INFO --concurrency=2
+    environment:
+      DATABASE_URL: postgresql+psycopg2://riqtit_savings:${POSTGRES_PASSWORD}@postgres:5432/riqtit_savings
+      REDIS_URL: redis://redis:6379/0
+      CHAT_INTERNAL_URL: ${CHAT_INTERNAL_URL}
+      CHAT_OAUTH_CLIENT_ID: ${CHAT_OAUTH_CLIENT_ID}
+      CHAT_OAUTH_CLIENT_SECRET: ${CHAT_OAUTH_CLIENT_SECRET}
+      MASTER_ENCRYPTION_KEY: ${MASTER_ENCRYPTION_KEY}
+      APP_BASE_URL: ${APP_BASE_URL}
+
+  beat:
+    build: .
+    restart: always
+    depends_on:
+      redis:
+        condition: service_healthy
+    command: celery -A app.settlement.tasks beat --loglevel=INFO
+    environment:
+      DATABASE_URL: postgresql+psycopg2://riqtit_savings:${POSTGRES_PASSWORD}@postgres:5432/riqtit_savings
+      REDIS_URL: redis://redis:6379/0
+      MASTER_ENCRYPTION_KEY: ${MASTER_ENCRYPTION_KEY}
+      APP_BASE_URL: ${APP_BASE_URL}
+
+volumes:
+  savings-pgdata:

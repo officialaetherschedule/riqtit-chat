@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}KYC Queue — Riqtit Savings{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div>
+    <h1>KYC Queue</h1>
+    <p class="page-sub">Ghana Card verification requests awaiting review.</p>
+  </div>
+</div>
+
+<section class="card note-card">
+  <p>Ghana Card numbers are stored only as salted SHA-256 hashes; the plaintext is never stored.</p>
+</section>
+
+<div class="card table-card">
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Submitted</th>
+          <th>User</th>
+          <th>User ID</th>
+          <th>Ghana Card hash</th>
+          <th>Status</th>
+          <th class="th-actions">Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for k in kyc|default([], true) %}
+        <tr>
+          <td class="nowrap">{{ k.created_at }}</td>
+          <td>{{ k.user_full_name }}</td>
+          <td class="mono">{{ k.user_id }}</td>
+          <td class="mono">{{ k.ghana_card_hash }}</td>
+          <td><span class="pill ks-{{ k.status|lower }}">{{ k.status }}</span></td>
+          <td class="td-actions">
+            <button type="button" class="btn btn-primary btn-xs" data-post="/admin/api/kyc/{{ k.id }}/approve"{% if k.status != 'PENDING' %} disabled{% endif %}>Approve</button>
+            <button type="button" class="btn btn-danger btn-xs" data-post="/admin/api/kyc/{{ k.id }}/reject"
+                    data-confirm="Reject this KYC submission? The member will need to submit their Ghana Card again."{% if k.status != 'PENDING' %} disabled{% endif %}>Reject</button>
+          </td>
+        </tr>
+        {% else %}
+        <tr><td colspan="6" class="empty">The KYC queue is empty.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

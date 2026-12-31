@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="noindex">
+  <title>Complete your profile — Riqtit Savings</title>
+  <link rel="stylesheet" href="/static/admin.css">
+</head>
+<body class="standalone">
+<main class="standalone-wrap">
+  <div class="card auth-card">
+    <span class="standalone-mark">Riqtit</span>
+    <h1>Complete your Riqtit profile</h1>
+    <p>Savings groups, goal deposits and payouts are blocked until your profile is complete. This is required for regulatory and security reasons.</p>
+    <p>The following fields are still missing:</p>
+    <ul class="missing-list">
+      {% for f in missing_fields|default([], true) %}
+      <li>{{ f|replace('_', ' ') }}</li>
+      {% else %}
+      <li>No missing fields detected — try again.</li>
+      {% endfor %}
+    </ul>
+    <div class="auth-actions">
+      <a class="btn btn-primary" href="/">Back to the Riqtit chat app</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>

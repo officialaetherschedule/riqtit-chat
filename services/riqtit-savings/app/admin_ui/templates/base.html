@@ -1,0 +1,63 @@
+{# NOTE ON MONEY: every amount is rendered through the backend-registered
+   `ghs` filter (integer pesewas -> "GHS 1,234.56"). Usages are written as
+   `value|ghs if value is defined` because Jinja >= 3.1 asserts filter
+   existence at template-compile time; the conditional keeps the templates
+   compilable by a plain Environment before the filter is registered, and
+   renders empty instead of raising when a money value is absent. #}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="noindex">
+  <title>{% block title %}Riqtit Savings{% endblock %}</title>
+  <link rel="stylesheet" href="/static/admin.css">
+  <script src="/static/admin.js" defer></script>
+</head>
+<body>
+<div class="scrim" data-scrim></div>
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <span class="brand-mark">Riqtit</span>
+      <span class="brand-sub">Savings Control Plane</span>
+    </div>
+    <nav class="nav" aria-label="Admin navigation">
+      <a href="/admin">Dashboard</a>
+      <a href="/admin/settings">Settings</a>
+      <a href="/admin/payouts">Payouts</a>
+      <a href="/admin/groups">Groups</a>
+      <a href="/admin/merchants">Merchants</a>
+      <a href="/admin/kyc">KYC Queue</a>
+      <a href="/admin/audit">Audit Log</a>
+    </nav>
+    <div class="sidebar-footer">
+      <a href="/auth/logout" class="signout">Sign out</a>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <button type="button" class="hamburger" id="sidebarToggle" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="topbar-user">
+        <span class="user-name">{{ user.full_name }}</span>
+        <span class="user-role">{{ user.role_label }}</span>
+      </div>
+    </header>
+    <main class="content">
+      <div class="flash-area" id="flashArea" aria-live="polite">
+        {% if flash %}
+        <div class="flash-banner flash-{{ flash_kind|default('ok', true) }}" data-flash>
+          <span class="flash-text">{{ flash }}</span>
+          <button type="button" class="flash-close" data-flash-close aria-label="Dismiss message">&times;</button>
+        </div>
+        {% endif %}
+      </div>
+      {% block content %}{% endblock %}
+    </main>
+  </div>
+</div>
+</body>
+</html>
