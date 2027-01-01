@@ -55,7 +55,9 @@ async def test_admin_updates_permission_roles(client, admin_headers):
     assert perms["brand-new-perm"] == ["user"]
 
 
-async def test_permission_change_takes_effect(client, admin_headers, user_headers):
+async def test_permission_change_takes_effect(
+    client, user_headers, other_user_headers, admin_headers
+):
     # grant view-full-other-user-info to the plain user role, then alice can see emails
     r = await client.post(
         "/api/v1/permissions.update",

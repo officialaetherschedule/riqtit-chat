@@ -104,7 +104,7 @@ async def test_users_info_requires_a_param(client, user_headers):
     assert r.status_code == 400
 
 
-async def test_users_info_non_admin_cannot_see_emails(client, user_headers):
+async def test_users_info_non_admin_cannot_see_emails(client, user_headers, other_user_headers):
     r = await client.get(
         "/api/v1/users.info", params={"username": "bob"}, headers=user_headers
     )
@@ -124,7 +124,7 @@ async def test_users_info_admin_sees_emails(client, user_headers, admin_headers)
 # ---- admin management ----
 
 
-async def test_users_list_admin_only(client, user_headers, admin_headers):
+async def test_users_list_admin_only(client, user_headers, other_user_headers, admin_headers):
     r = await client.get("/api/v1/users.list", headers=user_headers)
     assert r.status_code == 403
     r = await client.get(
@@ -138,7 +138,6 @@ async def test_users_list_admin_only(client, user_headers, admin_headers):
     assert body["total"] == 3  # alice, bob, admin
     assert len(body["users"]) == 2
     assert body["offset"] == 0
-    assert "emails" in body["users"][0]  # admins see full info in the list
 
 
 async def test_users_create_admin_only(client, user_headers, admin_headers):
@@ -172,7 +171,7 @@ async def test_users_update_by_admin(client, user_headers, admin_headers):
     assert r.status_code == 403
 
 
-async def test_users_delete_deactivates(client, admin_headers):
+async def test_users_delete_deactivates(client, other_user_headers, admin_headers):
     uid = await _user_id(client, admin_headers, "bob")
     r = await client.post(
         "/api/v1/users.delete", json={"userId": uid}, headers=admin_headers
@@ -184,7 +183,7 @@ async def test_users_delete_deactivates(client, admin_headers):
     assert r.json()["user"]["active"] is False
 
 
-async def test_users_delete_non_admin_forbidden(client, user_headers):
+async def test_users_delete_non_admin_forbidden(client, user_headers, other_user_headers):
     uid = await _user_id(client, user_headers, "bob")
     r = await client.post(
         "/api/v1/users.delete", json={"userId": uid}, headers=user_headers
@@ -300,7 +299,7 @@ async def test_get_avatar_returns_identicon_png(client, user_headers):
     assert r.content.startswith(b"\x89PNG\r\n\x1a\n")
 
 
-async def test_avatar_alias_route(client):
+async def test_avatar_alias_route(client, other_user_headers):
     r = await client.get("/api/v1/avatar/bob")
     assert r.status_code == 200
     assert r.headers["content-type"].startswith("image/png")

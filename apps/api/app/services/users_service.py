@@ -147,7 +147,9 @@ async def create_user(
         email=email,
         name=name or "",
         password_hash=hash_password(password),
-        settings={"preferences": await default_preferences(db)},
+        # stored flat: the frozen user_dict(include_prefs=True) wraps this dict
+        # under "preferences" when serializing, yielding settings.preferences.*
+        settings=await default_preferences(db),
     )
     db.add(user)
     await db.flush()

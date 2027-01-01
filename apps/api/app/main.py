@@ -53,9 +53,11 @@ def create_app() -> FastAPI:
     )
 
     from app.api.v1 import api_router
+    from app.api.v1.misc import avatar_router
     from app.realtime.gateway import router as realtime_router
 
     app.include_router(api_router)
+    app.include_router(avatar_router)
     app.include_router(realtime_router)
 
     @app.get("/health", include_in_schema=False)

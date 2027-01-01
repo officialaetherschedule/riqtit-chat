@@ -50,7 +50,7 @@ async def test_login_unknown_user(client):
     assert r.status_code == 401
 
 
-async def test_login_inactive_user(client, admin_headers):
+async def test_login_inactive_user(client, user_headers, admin_headers):
     r = await client.get(
         "/api/v1/users.info", params={"username": "alice"}, headers=admin_headers
     )

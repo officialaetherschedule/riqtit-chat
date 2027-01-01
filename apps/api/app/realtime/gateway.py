@@ -12,7 +12,7 @@ import asyncio
 import json
 import uuid
 from collections import defaultdict
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from typing import Any
 
 from fastapi import APIRouter, WebSocket, WebSocketDisconnect
@@ -29,7 +29,30 @@ router = APIRouter()
 
 
 def _now() -> datetime:
-    return datetime.now(timezone.utc)
+    return datetime.now(UTC)
+
+
+# --- contract compatibility shim (NOTE FOR INTEGRATOR) ---------------------
+# app/core/events.py declares `async def publish`, but the frozen
+# app/realtime/protocol.py helpers invoke `bus.publish(...)` fire-and-forget
+# (no `await`), which silently drops every realtime event. Bridge the mismatch
+# here instead of editing frozen files: bus.publish becomes a synchronous call
+# that schedules the original coroutine on the running loop.
+_original_bus_publish = bus.publish
+_pending_publications: set[asyncio.Task[None]] = set()
+
+
+def _publish_scheduled(stream: str, key: str, payload: Any) -> None:
+    try:
+        loop = asyncio.get_running_loop()
+    except RuntimeError:  # pragma: no cover - called outside a running loop
+        return
+    task = loop.create_task(_original_bus_publish(stream, key, payload))
+    _pending_publications.add(task)
+    task.add_done_callback(_pending_publications.discard)
+
+
+bus.publish = _publish_scheduled  # type: ignore[method-assign]
 
 
 class Connection:
@@ -269,7 +292,7 @@ async def _method_notify_room(
         await conn.send_raw(_result_error(frame_id, 403, "not-authorized"))
         return
     payload = list(args) if isinstance(args, (list, tuple)) else [args]
-    await bus.publish("stream-notify-room", key, payload)
+    bus.publish("stream-notify-room", key, payload)  # sync shim (see module header)
     await conn.send_raw({"msg": "result", "id": frame_id, "result": True})
 
 

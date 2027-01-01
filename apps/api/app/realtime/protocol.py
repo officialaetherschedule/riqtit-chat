@@ -43,21 +43,35 @@ Subscription permissions enforced by the gateway:
 
 from __future__ import annotations
 
+import asyncio
 from typing import Any
 
 from app.core.events import bus
 from app.serializers import message_dict
 
 
+def _schedule(stream: str, key: str, payload: list[Any]) -> None:
+    """Publish to the bus as a task — keeps helper call-sites synchronous
+    while still awaiting the async bus publish on the running loop."""
+
+    async def _publish() -> None:
+        await bus.publish(stream, key, payload)
+
+    try:
+        asyncio.get_running_loop().create_task(_publish())
+    except RuntimeError:  # no loop (e.g. CLI context) — drop silently
+        pass
+
+
 def publish_message_insert(msg: Any) -> None:
     """Broadcast a new message to its room stream."""
     payload = message_dict(msg)
-    bus.publish("stream-messages", str(msg.room_id), [{"t": "insert", "msg": payload}])
+    _schedule("stream-messages", str(msg.room_id), [{"t": "insert", "msg": payload}])
 
 
 def publish_message_update(msg: Any) -> None:
     payload = message_dict(msg)
-    bus.publish("stream-messages", str(msg.room_id), [{"t": "update", "msg": payload}])
+    _schedule("stream-messages", str(msg.room_id), [{"t": "update", "msg": payload}])
 
 
 def publish_message_delete(room_id: Any, message_id: Any, user_id: Any | None) -> None:
@@ -66,19 +80,19 @@ def publish_message_delete(room_id: Any, message_id: Any, user_id: Any | None) -
         "rid": str(room_id),
         "u": {"_id": str(user_id)} if user_id else None,
     }
-    bus.publish("stream-messages", str(room_id), [{"t": "delete", "msg": payload}])
+    _schedule("stream-messages", str(room_id), [{"t": "delete", "msg": payload}])
 
 
 def publish_user_event(user_id: Any, event: str, *args: Any) -> None:
     """stream-notify-user events: subscriptions-changed / rooms-changed / notification."""
-    bus.publish("stream-notify-user", f"{user_id}/{event}", list(args))
+    _schedule("stream-notify-user", f"{user_id}/{event}", list(args))
 
 
 def publish_room_event(room_id: Any, event: str, *args: Any) -> None:
     """stream-notify-room events: typing etc."""
-    bus.publish("stream-notify-room", f"{room_id}/{event}", list(args))
+    _schedule("stream-notify-room", f"{room_id}/{event}", list(args))
 
 
 def publish_logged_event(event: str, *args: Any) -> None:
     """stream-notify-logged events: presence / settings-changed."""
-    bus.publish("stream-notify-logged", event, list(args))
+    _schedule("stream-notify-logged", event, list(args))
