@@ -3,12 +3,9 @@
 from __future__ import annotations
 
 from fastapi import APIRouter, Depends
-from pydantic import BaseModel
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.api.deps import CurrentUser, Pagination, get_current_user, get_db, get_pagination
-from app.serializers import message_dict, paginated, room_dict
-from app.services import rooms_service
 from app.api.v1.channels import (
     CreateChannelBody,
     MemberBody,
@@ -16,6 +13,8 @@ from app.api.v1.channels import (
     RoomRefBody,
     TopicBody,
 )
+from app.serializers import message_dict, paginated, room_dict
+from app.services import rooms_service
 
 router = APIRouter(tags=["groups"])
 
@@ -82,7 +81,9 @@ async def groups_history(
     pagination: Pagination = Depends(get_pagination),
 ):
     room = await rooms_service.find_room(db, room_id=roomId)
-    rows, total = await rooms_service.room_history(db, current.user, room, pagination.count, pagination.offset)
+    rows, total = await rooms_service.room_history(
+        db, current.user, room, pagination.count, pagination.offset
+    )
     return paginated(
         "messages",
         [message_dict(m) for m in rows],

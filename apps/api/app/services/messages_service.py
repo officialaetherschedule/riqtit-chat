@@ -7,7 +7,7 @@ Functions commit their transaction and publish events after commit.
 from __future__ import annotations
 
 import re
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from typing import Any
 
 from fastapi import HTTPException
@@ -23,14 +23,14 @@ from app.realtime.protocol import (
     publish_message_update,
     publish_user_event,
 )
-from app.serializers import message_dict, subscription_dict, user_mini
+from app.serializers import subscription_dict, user_mini
 
 MENTION_RE = re.compile(r"@([a-zA-Z0-9._-]+)")
 MAX_MESSAGE_LENGTH = 10000
 
 
 def _now() -> datetime:
-    return datetime.now(timezone.utc)
+    return datetime.now(UTC)
 
 
 async def get_room_or_404(db: AsyncSession, room_id: str) -> Room:
@@ -106,7 +106,12 @@ async def parse_mentions(
 
 
 async def _publish_unread_updates(
-    db: AsyncSession, room: Room, sender: User, message: Message, mentions: list[dict], has_group_mention: bool
+    db: AsyncSession,
+    room: Room,
+    sender: User,
+    message: Message,
+    mentions: list[dict],
+    has_group_mention: bool,
 ) -> None:
     mentioned_ids = {m["_id"] for m in mentions}
     subs = (

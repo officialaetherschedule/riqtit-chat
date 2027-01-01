@@ -49,7 +49,9 @@ async def im_history(
     pagination: Pagination = Depends(get_pagination),
 ):
     room = await rooms_service.find_room(db, room_id=roomId)
-    rows, total = await rooms_service.room_history(db, current.user, room, pagination.count, pagination.offset)
+    rows, total = await rooms_service.room_history(
+        db, current.user, room, pagination.count, pagination.offset
+    )
     return paginated(
         "messages",
         [message_dict(m) for m in rows],
