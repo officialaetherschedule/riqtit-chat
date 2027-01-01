@@ -1,8 +1,0 @@
-{
-	"extends": "@riqtit/tsconfig/server.json",
-	"compilerOptions": {
-	"module": "nodenext",
-	"moduleResolution": "nodenext",
-	},
-	"include": ["src"]
-}

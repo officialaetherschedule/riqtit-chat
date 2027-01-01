@@ -1,8 +1,0 @@
-import { Box } from '@riqtit/fuselage';
-import type { AllHTMLAttributes } from 'react';
-
-const EmojiPickerListArea = (props: Omit<AllHTMLAttributes<HTMLDivElement>, 'is' | 'style'>) => (
-	<Box {...props} width='full' height='full' paddingInlineStart='x12' overflow='hidden' />
-);
-
-export default EmojiPickerListArea;

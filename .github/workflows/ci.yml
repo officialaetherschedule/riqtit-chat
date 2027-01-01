@@ -1,45 +1,68 @@
 name: CI
 
 on:
-  push:
-    branches: [main]
   pull_request:
+  push:
+    branches: [main, "feat/**", "fix/**"]
 
 jobs:
-  validate:
-    name: Validate (JSON, branding, license, EE-free, deploy)
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: riqtit_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      RIQTIT_DATABASE_URL: postgresql://postgres:postgres@localhost:5432/riqtit_test
+      RIQTIT_ADMIN_PASSWORD: ci-admin-password
+    defaults:
+      run:
+        working-directory: apps/api
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: python -m ruff check app tests
+      - run: python -m pytest tests -q
+
+  frontend:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Build
+        working-directory: apps/web
+        run: |
+          if [ ! -f package.json ]; then echo "apps/web not present yet"; exit 0; fi
+          npm ci
+          npx tsc --noEmit
+          npm run build
 
-      - name: Validate JSON files
-        run: node scripts/ci/validate-json.mjs
-
-      - name: Check Riqtit branding
-        run: node scripts/ci/brand-check.mjs
-
-      - name: Check license attribution is preserved
-        run: node scripts/ci/license-check.mjs
-
-      - name: Ensure tree stays free of Riqtit EE code
-        run: python3 scripts/ci/no-ee-imports.py .
-
-      - name: Validate deployment compose file
-        run: docker compose -f deploy/docker-compose.yml config -q
-
-  shell-syntax:
-    name: Shell script syntax
+  docker:
     runs-on: ubuntu-latest
+    needs: [backend, frontend]
     steps:
       - uses: actions/checkout@v4
-      - name: bash -n on all shell scripts
+      - name: Build API image
+        run: docker build -t riqtit-api ./apps/api
+      - name: Build web image
         run: |
-          fail=0
-          while IFS= read -r -d '' f; do
-            bash -n "$f" || fail=1
-          done < <(find . -path ./.git -prune -o -type f -name '*.sh' -print0)
-          exit $fail
+          if [ -f apps/web/package.json ]; then
+            docker build -t riqtit-web ./apps/web
+          else
+            echo "apps/web not present yet - skipping"
+          fi

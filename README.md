@@ -1,116 +1,57 @@
-<p align="center">
-  <img src="branding/riqtit-logo.png" alt="Riqtit logo" width="360" />
-</p>
+# Riqtit
 
-<h1 align="center">Riqtit</h1>
+Team chat, rewritten. A self-hosted chat platform with a **Python** backend
+(FastAPI + PostgreSQL) and a **Next.js** frontend.
 
-<p align="center">
-  Self-hosted team chat that stays on infrastructure you control.<br/>
-  <img src="https://img.shields.io/badge/version-9.1.2-blue" alt="Version 9.1.2" />
-  <img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT" />
-</p>
+> The entire backend of the previous generation of this project (TypeScript)
+> has been removed and replaced. This codebase is Riqtit's own: Python API,
+> PostgreSQL database, Next.js web app. All documentation is ours and lives
+> in [`docs/`](docs/).
 
-Riqtit is a self-hosted communications platform for teams that want their conversations to stay on servers they own. It is written in TypeScript, runs on the Meteor platform, and stores its data in MongoDB.
+## Stack
 
-## Features
+| Layer    | Technology                                          |
+| -------- | --------------------------------------------------- |
+| API      | Python 3.12, FastAPI, SQLAlchemy 2 (async), Pydantic |
+| Database | PostgreSQL 16 (schema via Alembic)                   |
+| Realtime | WebSocket gateway (DDP-style JSON frames)            |
+| Web      | Next.js 15 (App Router), React 19, TypeScript        |
+| Infra    | Docker, docker compose, GitHub Actions, GHCR images  |
 
-- **Channels and direct messages** — public and private rooms for team collaboration, direct messages for one-on-one conversations, and threads for focused discussions.
-- **Voice and video calls** — audio calls, video conferencing, and screen sharing.
-- **File sharing** — drag-and-drop uploads with configurable storage backends.
-- **Livechat** — talk to customers, users, or citizens right from your workspace.
-- **Roles and permissions** — role-based access control for administration and moderation.
-- **Integrations** — incoming and outgoing webhooks plus a REST API to connect external systems.
-- **Internationalization** — the interface is translated into many languages.
-
-## Quick start (Docker Compose)
-
-The repository ships a one-command production stack in [`deploy/docker-compose.yml`](deploy/docker-compose.yml): the app on port 3000 and a bundled MongoDB 7 configured as a single-node replica set, with its data kept in a named Docker volume.
+## Quick start (Docker)
 
 ```bash
-git clone https://github.com/officialaetherschedule/riqtit-chat.git
-cd riqtit-chat
-docker compose -f deploy/docker-compose.yml up -d
+cp .env.example .env          # set RIQTIT_ADMIN_PASSWORD!
+docker compose up --build
 ```
 
-Then open <http://localhost:3000>. Before exposing the service beyond localhost, set `ROOT_URL` in the compose file to the URL users will actually visit.
-
-### Plain Docker alternative
-
-If you prefer not to use Compose, run MongoDB and the app as two containers on a shared network:
-
-```bash
-docker network create riqtit
-
-# MongoDB as a single-node replica set (required)
-docker run -d --name riqtit-mongo --network riqtit \
-  docker.io/bitnami/mongodb:7.0 \
-  mongod --replSet rs0 --bind_ip_all
-docker exec riqtit-mongo mongosh --quiet --eval 'rs.initiate()'
-
-# Riqtit app
-RIQTIT_IMAGE=ghcr.io/officialaetherschedule/riqtit-chat:9.1.2  # image published from this source by CI; see DEPLOYMENT.md to build your own image instead
-docker run -d --name riqtit --network riqtit -p 3000:3000 \
-  -e ROOT_URL='http://localhost:3000' \
-  -e MONGO_URL='mongodb://riqtit-mongo:27017/riqtit?replicaSet=rs0' \
-  -e MONGO_OPLOG_URL='mongodb://riqtit-mongo:27017/local?replicaSet=rs0' \
-  "$RIQTIT_IMAGE"
-```
-
-### First run
-
-On the first visit the setup wizard walks you through creating the first admin account and the initial workspace settings.
-
-You can also bootstrap the first admin non-interactively with environment variables; they only take effect while no admin user exists yet. Setting `ADMIN_PASS` triggers the bootstrap, optionally combined with `ADMIN_USERNAME`, `ADMIN_NAME`, `ADMIN_EMAIL` (and `ADMIN_EMAIL_VERIFIED=true` to pre-verify the address).
-
-## Configuration
-
-Riqtit is configured through environment variables. The most used ones:
-
-| Variable | Purpose |
-|----------|---------|
-| `MONGO_URL` | MongoDB connection string for the application database. |
-| `MONGO_OPLOG_URL` | Connection string for the replica set's `local` (oplog) database. |
-| `ROOT_URL` | The public URL of the deployment; affects generated links, OAuth callbacks, and email content. |
-| `PORT` | HTTP port the server listens on (default `3000`). |
-| `OVERWRITE_SETTING_<SettingId>` | Overrides an admin setting by its ID on startup, e.g. `OVERWRITE_SETTING_Log_Level=2`. |
-| `ADMIN_PASS` | Triggers the first-admin bootstrap on startup when no admin user exists; combine with `ADMIN_USERNAME`, `ADMIN_NAME`, `ADMIN_EMAIL`, `ADMIN_EMAIL_VERIFIED`. |
+- Web: http://localhost:3000
+- API: http://localhost:8000 (`/docs` for OpenAPI)
+- First-boot seeds roles, permissions, settings and an admin user from the
+  `RIQTIT_ADMIN_*` environment variables.
 
 ## Development
 
-Prerequisites:
-
-- Node.js `>=22.22.3 <23` or `>=24.15.0 <25` (pinned range in the root `package.json`; Volta users get `24.22.3` automatically)
-- Yarn `4.18.1` (shipped via Corepack: `corepack enable`)
-- Meteor `3.5.2` (pinned in `apps/meteor/.meteor/release`)
-- MongoDB — see the replica-set note below
-- 16 GB of RAM or more for building from source
+See [docs/development.md](docs/development.md). In short:
 
 ```bash
-./scripts/check-deps.sh --install   # optional helper that checks Node, Yarn and Meteor versions
-yarn                                # install all workspaces (slow the first time)
-yarn build                          # build the workspace packages the app loads
-cd apps/meteor
-yarn dev                            # Meteor server + web client with hot reload
+# backend (needs a PostgreSQL at localhost:5432)
+cd apps/api
+pip install -e ".[dev]"
+RIQTIT_DATABASE_URL=postgresql+asyncpg://postgres:postgres@localhost/riqtit \
+RIQTIT_ADMIN_PASSWORD=dev-password uvicorn app.main:app --reload
+
+# frontend
+cd apps/web
+npm install
+NEXT_PUBLIC_API_URL=http://localhost:8000 npm run dev
 ```
 
-Then open <http://localhost:3000> and complete the setup wizard.
+## Documentation
 
-A MongoDB replica set is required, in development as in production: MongoDB transactions and change streams — both used by the app — only work against a replica set. For local development, Meteor can start a bundled single-node replica set automatically; to use an external MongoDB instead, export `MONGO_URL` (and `MONGO_OPLOG_URL`) in your shell before starting the app. Production deployments should always provide `MONGO_OPLOG_URL` pointing at the replica set's `local` database.
+- [docs/architecture.md](docs/architecture.md) — system design, data model, realtime protocol
+- [docs/api-reference.md](docs/api-reference.md) — REST + WebSocket reference
+- [docs/development.md](docs/development.md) — local setup, tests, migrations
+- [docs/deployment.md](docs/deployment.md) — images, compose, environment variables
 
-For a deeper developer guide see [docs/getting-started.md](docs/getting-started.md), and [docs/local-dev/troubleshooting.md](docs/local-dev/troubleshooting.md) when something does not work.
-
-## Deployment
-
-See [DEPLOYMENT.md](DEPLOYMENT.md) for production guidance: the bundled Compose stack, the MongoDB replica-set requirement, reverse proxy and TLS, persistent volumes, backup and restore, upgrades, and building your own image from this source.
-
-## Contributing
-
-Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report issues, propose features, and open pull requests.
-
-## Security
-
-Please report vulnerabilities responsibly — see [SECURITY.md](SECURITY.md). Do not open public issues for security problems.
-
-## License
-
-Riqtit is released under the [MIT license](LICENSE).
+© Riqtit. All rights reserved.

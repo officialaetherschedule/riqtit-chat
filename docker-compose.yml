@@ -1,0 +1,48 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: riqtit
+      POSTGRES_PASSWORD: riqtit
+      POSTGRES_DB: riqtit
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U riqtit"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build: ./apps/api
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      RIQTIT_DATABASE_URL: postgresql+asyncpg://riqtit:riqtit@db:5432/riqtit
+      RIQTIT_ADMIN_USERNAME: ${RIQTIT_ADMIN_USERNAME:-admin}
+      RIQTIT_ADMIN_EMAIL: ${RIQTIT_ADMIN_EMAIL:-admin@example.com}
+      RIQTIT_ADMIN_PASSWORD: ${RIQTIT_ADMIN_PASSWORD:-change-me-please}
+      RIQTIT_CORS_ORIGINS: http://localhost:3000
+      RIQTIT_UPLOAD_DIR: /app/data/uploads
+    ports:
+      - "8000:8000"
+    volumes:
+      - uploads:/app/data/uploads
+
+  web:
+    build:
+      context: ./apps/web
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+    restart: unless-stopped
+    depends_on:
+      - api
+    ports:
+      - "3000:3000"
+
+volumes:
+  pgdata:
+  uploads:

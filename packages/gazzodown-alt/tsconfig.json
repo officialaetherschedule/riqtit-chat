@@ -1,9 +1,0 @@
-{
-	"extends": "@riqtit/tsconfig/client.json",
-	"compilerOptions": {
-		"module": "nodenext",
-		"moduleResolution": "nodenext",
-		"rootDirs": ["./src", "./"]
-	},
-	"include": ["./src/**/*", "./jest.config.ts"]
-}

@@ -1,9 +1,0 @@
-{
-	"extends": "@riqtit/tsconfig/client.json",
-	"compilerOptions": {
-		"rootDirs": ["./src", "./"],
-		"outDir": "./dist",
-		"isolatedModules": true
-	},
-	"include": ["./src/**/*", "./jest.config.ts"]
-}
