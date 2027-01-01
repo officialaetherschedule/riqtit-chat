@@ -1,3 +1,0 @@
-import { useSetting } from '@riqtit/ui-contexts';
-
-export const useShowVoipExtension = () => useSetting('VoIP_TeamCollab_SIP_Integration_Enabled', false);

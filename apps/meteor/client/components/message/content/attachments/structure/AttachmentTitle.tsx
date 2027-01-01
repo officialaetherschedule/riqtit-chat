@@ -1,8 +1,0 @@
-import { Box } from '@riqtit/fuselage';
-import type { ComponentPropsWithoutRef } from 'react';
-
-export type AttachmentTitleProps = ComponentPropsWithoutRef<typeof Box>;
-
-const AttachmentTitle = (props: AttachmentTitleProps) => <Box withTruncatedText fontScale='c1' color='hint' {...props} />;
-
-export default AttachmentTitle;

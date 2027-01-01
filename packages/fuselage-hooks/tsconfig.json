@@ -1,8 +1,0 @@
-{
-	"extends": "@riqtit/tsconfig/client.json",
-	"compilerOptions": {
-		"outDir": "./dist"
-	},
-	"include": ["src", "mocks", "jest.config.ts"],
-	"exclude": ["dist", "node_modules"]
-}

@@ -1,4 +1,0 @@
-import { memoize } from '@riqtit/memo';
-
-export const cssSupports: (value: string) => boolean =
-	typeof window !== 'undefined' && window.CSS?.supports ? memoize((value: string) => window.CSS.supports(value)) : () => false;
